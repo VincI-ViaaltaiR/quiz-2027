@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz Présidentielle 2027</title>
+  <meta name="description" content="Notez des propositions anonymes des programmes 2027, puis découvrez qui les porte.">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- type="module" : le navigateur charge main.js comme un module ES,
+       ce qui autorise les import/export entre nos fichiers JS.
+       Un module est aussi exécuté APRÈS la lecture du HTML (comme "defer"),
+       donc tous les éléments ci-dessous existent déjà quand le JS démarre. -->
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <!-- LOT 1 : bandeau à retirer quand les vraies données (pilote, lot 4) arriveront. -->
+  <p class="bandeau-fictif" role="note">
+    Version de test : les partis, candidats, propositions et sources que vous voyez ici sont <strong>inventés</strong>.
+  </p>
+
+  <main id="app">
+    <!-- Chaque écran est une <section>. L'attribut "hidden" la masque ;
+         le JS l'enlève sur l'écran actif (voir afficherEcran dans main.js).
+         C'est l'équivalent d'afficher/masquer des nœuds dans une scène Godot. -->
+
+    <!-- ÉCRAN 1 : accueil -->
+    <section id="ecran-accueil" class="ecran" aria-labelledby="titre-accueil">
+      <!-- tabindex="-1" : le titre peut recevoir le focus par le JS (pas par Tab).
+           Utile pour qu'un lecteur d'écran annonce le nouvel écran. -->
+      <h1 id="titre-accueil" tabindex="-1" data-titre-ecran>Quiz Présidentielle 2027</h1>
+      <p>
+        Vous allez lire des propositions tirées des programmes 2027, <strong>sans savoir quel parti les défend</strong>.
+        Dites ce que vous en pensez ; vous découvrirez à la fin qui les propose.
+      </p>
+      <p class="encadre">
+        <strong>Ce site ne vous dit pas pour qui voter.</strong>
+        Vos réponses restent sur votre appareil : rien n'est envoyé, rien n'est gardé.
+      </p>
+      <p>Propositions mises à jour le <time id="date-maj">…</time>.</p>
+      <button type="button" id="btn-commencer" class="btn btn-principal" disabled>Commencer</button>
+      <p><a href="methodologie.html">Comment ce quiz est-il fait ?</a></p>
+    </section>
+
+    <!-- ÉCRAN 2 : choix des thèmes -->
+    <section id="ecran-themes" class="ecran" aria-labelledby="titre-themes" hidden>
+      <h2 id="titre-themes" tabindex="-1" data-titre-ecran>Quels sujets vous intéressent ?</h2>
+      <form id="form-themes">
+        <!-- fieldset + legend : les lecteurs d'écran annoncent le groupe de cases. -->
+        <fieldset>
+          <legend>Cochez un ou plusieurs thèmes</legend>
+          <div id="liste-themes" class="liste-themes"></div>
+        </fieldset>
+        <!-- aria-live="polite" : le total est relu automatiquement quand il change. -->
+        <p id="total-questions" aria-live="polite"></p>
+        <button type="submit" id="btn-lancer" class="btn btn-principal" disabled>Lancer le quiz</button>
+      </form>
+    </section>
+
+    <!-- ÉCRAN 3 : une question -->
+    <section id="ecran-question" class="ecran" aria-labelledby="texte-question" hidden>
+      <p id="progression-texte" class="discret"></p>
+      <progress id="progression" max="1" value="0" aria-hidden="true"></progress>
+
+      <h2 id="texte-question" tabindex="-1" data-titre-ecran></h2>
+
+      <!-- Les 5 boutons sont créés par le JS à partir de NIVEAUX (quiz.js) :
+           une seule source de vérité pour les libellés et les notes. -->
+      <div id="niveaux" class="niveaux" role="group" aria-label="Votre avis sur cette proposition"></div>
+
+      <!-- <details> natif : repliable au clavier et accessible sans une ligne de JS. -->
+      <details id="en-savoir-plus">
+        <summary>En savoir plus</summary>
+        <p id="explication"></p>
+        <h3 class="petit-titre">Sources</h3>
+        <ul id="liste-sources" class="liste-sources"></ul>
+      </details>
+
+      <button type="button" id="btn-passer" class="btn btn-secondaire">Passer cette question</button>
+    </section>
+
+    <!-- ÉCRAN 4 : récapitulatif avec révélation des partis -->
+    <section id="ecran-recap" class="ecran" aria-labelledby="titre-recap" hidden>
+      <h2 id="titre-recap" tabindex="-1" data-titre-ecran>Qui propose quoi ?</h2>
+      <p>Voici vos réponses, avec le ou les partis qui défendent chaque proposition.</p>
+      <ol id="liste-recap" class="liste-recap"></ol>
+      <button type="button" id="btn-voir-affinite" class="btn btn-principal">Voir mes affinités avec les partis</button>
+    </section>
+
+    <!-- ÉCRAN 5 : affinité -->
+    <section id="ecran-affinite" class="ecran" aria-labelledby="titre-affinite" hidden>
+      <h2 id="titre-affinite" tabindex="-1" data-titre-ecran>Vos affinités avec les partis</h2>
+      <p>
+        Pour chaque parti, ce score résume vos avis sur <em>ses</em> propositions :
+        0 % si vous les avez toutes jugées « Défavorable », 100 % si vous les avez toutes jugées « Très favorable ».
+        Les partis sont rangés par ordre alphabétique, pas selon votre score.
+      </p>
+      <ul id="liste-affinites" class="liste-affinites"></ul>
+      <p class="encadre">
+        <strong>À garder en tête.</strong> Ce score dit seulement si les propositions d'un parti vous plaisent.
+        Il ignore qu'un parti peut combattre la mesure d'un autre. Ce n'est donc ni une mesure complète
+        de votre proximité politique, ni un conseil de vote.
+      </p>
+      <button type="button" id="btn-recommencer" class="btn btn-secondaire">Refaire le quiz</button>
+    </section>
+
+    <!-- role="alert" : message lu immédiatement par les lecteurs d'écran. -->
+    <p id="erreur" class="erreur" role="alert" hidden></p>
+  </main>
+
+  <footer class="pied">
+    <a href="methodologie.html">Comment ce quiz est fait</a> · Aucune donnée collectée
+  </footer>
+</body>
+</html>

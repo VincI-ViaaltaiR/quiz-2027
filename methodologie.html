@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Méthodologie — Quiz Présidentielle 2027</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Page 100 % statique : aucun JavaScript nécessaire. -->
+</head>
+<body>
+  <p class="bandeau-fictif" role="note">
+    Version de test : les propositions que montre le quiz pour l'instant sont <strong>inventées</strong>.
+  </p>
+
+  <main>
+    <h1>Comment ce quiz est fait</h1>
+    <p><a href="index.html">← Retour au quiz</a></p>
+
+    <h2>Quels partis figurent dans le quiz ?</h2>
+    <p>
+      <strong>Un parti entre dans le quiz s'il a un candidat déclaré et un programme 2027 publié.</strong>
+      C'est cette règle qui choisit, pas l'éditeur du site. Les programmes de 2022 ne sont pas utilisés.
+      La liste est figée à la publication officielle des candidats par le Conseil constitutionnel.
+    </p>
+
+    <h2>Comment les propositions sont-elles préparées ?</h2>
+    <ul>
+      <li>Chaque proposition est réécrite de façon <strong>neutre</strong>, avec des mots de tous les jours et sans slogan. Le sens et les chiffres ne changent pas.</li>
+      <li>Si plusieurs partis proposent la même mesure, elle devient <strong>une seule question</strong>, rattachée à chacun d'eux.</li>
+      <li>Vous ne voyez le texte d'origine et le lien vers le programme qu'à la fin.</li>
+      <li>Les questions arrivent dans un <strong>ordre aléatoire</strong>, différent à chaque partie.</li>
+      <li>Chaque proposition passe par plusieurs étapes séparées : on la relève dans le programme, on la réécrit, on cherche et on vérifie des sources, on contrôle la neutralité. Une <strong>personne relit et valide</strong> le tout avant publication.</li>
+    </ul>
+
+    <h2>D'où viennent les explications ?</h2>
+    <p>
+      Chaque explication s'appuie sur <strong>au moins deux sources d'orientations différentes</strong>, jamais une seule.
+      Quand aucune analyse indépendante n'existe, le quiz l'indique au lieu de citer une source isolée.
+      Le programme d'un parti n'est jamais utilisé comme source sur l'effet de ses propres mesures.
+    </p>
+    <p>Classement des sources par orientation :</p>
+    <div class="tableau-defilant">
+      <table>
+        <thead>
+          <tr><th scope="col">Catégorie</th><th scope="col">Exemples</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Institutionnel public</td><td>Cour des comptes, INSEE, COR, HCFP, Banque de France, DREES, France Stratégie, CPO</td></tr>
+          <tr><td>Académique</td><td>IPP, OFCE (perçu centre-gauche), CEPII, travaux universitaires</td></tr>
+          <tr><td>Think tank libéral / droite</td><td>Institut Montaigne, IFRAP, Fondapol</td></tr>
+          <tr><td>Think tank gauche / centre-gauche</td><td>Terra Nova, Fondation Jean-Jaurès, Institut Rousseau</td></tr>
+          <tr><td>International</td><td>OCDE, FMI, Commission européenne</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="discret">
+      Classer une source est déjà un jugement : nous publions ce classement pour qu'il puisse être vérifié et discuté.
+    </p>
+
+    <h2>Comment l'affinité est-elle calculée ?</h2>
+    <p>Chaque avis reçoit une note : Défavorable −2, Peu favorable −1, Indifférent 0, Favorable +1, Très favorable +2.</p>
+    <p class="encadre">
+      Affinité d'un parti = moyenne, sur ses propositions que vous avez notées, de (note + 2) ÷ 4 × 100.
+    </p>
+    <p>
+      En clair : 100 % si vous avez jugé toutes ses propositions « Très favorable », 50 % si vos avis
+      s'équilibrent, 0 % si vous les avez toutes jugées « Défavorable ».
+    </p>
+    <ul>
+      <li>Les questions « passées » ne comptent pas.</li>
+      <li>Le nombre de propositions notées est affiché à côté de chaque score.</li>
+      <li>En dessous de 5 propositions notées, le score n'est pas affiché : il ne serait pas fiable.</li>
+      <li>Les partis sont présentés par ordre alphabétique, jamais classés par score.</li>
+    </ul>
+    <p>
+      <strong>À garder en tête :</strong> ce score dit seulement si les propositions d'un parti vous plaisent.
+      Il ignore qu'un parti peut combattre la mesure d'un autre. Ce n'est donc ni une mesure complète
+      de votre proximité politique, ni un conseil de vote.
+    </p>
+
+    <h2>Vos données</h2>
+    <p>
+      Le site ne collecte rien : vos réponses sont calculées dans votre navigateur et ne sont envoyées nulle part.
+      Aucune statistique, aucun cookie, aucun service tiers ajouté par l'éditeur.
+    </p>
+    <!-- Honnêteté : « ne collecte rien » vaut pour le site, pas pour l'hébergeur.
+         Tout serveur web enregistre au minimum l'adresse IP de chaque visite.
+         LOT 5 : ajouter le lien vers la politique de confidentialité de GitHub dans les mentions légales. -->
+    <p>
+      Seul l'hébergeur (GitHub Pages), comme tout serveur web, conserve des journaux techniques
+      (dont l'adresse IP des visiteurs) pour sa sécurité ; l'éditeur du site n'y a pas accès.
+    </p>
+
+    <h2>Signaler une erreur</h2>
+    <!-- LOT 5 : remplacer par l'adresse ou le formulaire définitif. -->
+    <p>Vous avez repéré une erreur ? L'adresse pour nous l'écrire sera indiquée ici <em>avant la mise en ligne publique</em>.</p>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html">Retour au quiz</a> · Aucune donnée collectée
+  </footer>
+</body>
+</html>

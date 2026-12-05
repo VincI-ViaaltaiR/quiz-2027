@@ -1,0 +1,52 @@
+[
+  {
+    "id": "src-fictif-institutionnel",
+    "titre": "Rapport fictif sur les finances publiques",
+    "auteur": "Organisme public fictif",
+    "categorie": "institutionnel",
+    "url": "https://example.org/rapport-institutionnel",
+    "date": "2025-03-12",
+    "citation": "Extrait fictif de démonstration.",
+    "verifie_le": "2026-11-27"
+  },
+  {
+    "id": "src-fictif-academique",
+    "titre": "Étude universitaire fictive",
+    "auteur": "Laboratoire fictif",
+    "categorie": "academique",
+    "url": "https://example.org/etude-academique",
+    "date": "2025-09-01",
+    "citation": "Extrait fictif de démonstration.",
+    "verifie_le": "2026-11-27"
+  },
+  {
+    "id": "src-fictif-tt-droite",
+    "titre": "Note fictive d'un think tank libéral",
+    "auteur": "Think tank fictif n° 1",
+    "categorie": "think-tank-droite",
+    "url": "https://example.org/note-tt-droite",
+    "date": "2026-01-20",
+    "citation": "Extrait fictif de démonstration.",
+    "verifie_le": "2026-11-27"
+  },
+  {
+    "id": "src-fictif-tt-gauche",
+    "titre": "Note fictive d'un think tank de gauche",
+    "auteur": "Think tank fictif n° 2",
+    "categorie": "think-tank-gauche",
+    "url": "https://example.org/note-tt-gauche",
+    "date": "2026-02-05",
+    "citation": "Extrait fictif de démonstration.",
+    "verifie_le": "2026-11-27"
+  },
+  {
+    "id": "src-fictif-international",
+    "titre": "Rapport fictif d'une organisation internationale",
+    "auteur": "Organisation internationale fictive",
+    "categorie": "international",
+    "url": "https://example.org/rapport-international",
+    "date": "2025-06-30",
+    "citation": "Extrait fictif de démonstration.",
+    "verifie_le": "2026-11-27"
+  }
+]

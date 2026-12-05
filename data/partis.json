@@ -1,0 +1,44 @@
+[
+  {
+    "id": "fictif-alpha",
+    "nom": "Parti Alpha (fictif)",
+    "candidat": "Candidate A (fictive)",
+    "programme_url": "https://example.org/programme-alpha",
+    "programme_date": "2026-10-01",
+    "programme_hash": "sha256:fictif"
+  },
+  {
+    "id": "fictif-beta",
+    "nom": "Parti Bêta (fictif)",
+    "candidat": "Candidat B (fictif)",
+    "programme_url": "https://example.org/programme-beta",
+    "programme_date": "2026-10-15",
+    "programme_hash": "sha256:fictif"
+  },
+  {
+    "id": "fictif-gamma",
+    "nom": "Parti Gamma (fictif)",
+    "candidat": "Candidate C (fictive)",
+    "programme_url": "https://example.org/programme-gamma",
+    "programme_date": "2026-11-02",
+    "programme_hash": "sha256:fictif"
+  },
+  {
+    "id": "fictif-delta",
+    "nom": "Parti Delta (fictif)",
+    "candidat": "Candidat D (fictif)",
+    "programme_url": "https://example.org/programme-delta",
+    "programme_date": "2026-11-10",
+    "programme_hash": "sha256:fictif"
+  },
+  {
+    "id": "lfi",
+    "nom": "La France insoumise",
+    "candidat": "Jean-Luc Mélenchon",
+    "alias": ["LFI", "France insoumise", "insoumis", "insoumise", "insoumises",
+              "Mélenchon", "Melenchon", "Avenir en commun", "AEC"],
+    "programme_url": "https://melenchon2027.fr/programme/laec/",
+    "programme_date": "2026-11-06",
+    "programme_hash": "sha256:fictif"
+  }
+]

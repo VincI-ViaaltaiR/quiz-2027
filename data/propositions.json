@@ -1,0 +1,736 @@
+[
+  {
+    "id": "eco-001",
+    "theme": "economie",
+    "texte_neutre": "Réduire de 2 points le taux normal de TVA.",
+    "origines": [
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 10
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-academique"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "eco-002",
+    "theme": "economie",
+    "texte_neutre": "Créer une prime annuelle versée par l'État aux salariés des PME.",
+    "origines": [
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 11
+      },
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 11
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-tt-gauche",
+      "src-fictif-tt-droite"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "eco-003",
+    "theme": "economie",
+    "texte_neutre": "Supprimer un impôt local payé par les entreprises.",
+    "origines": [
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 12
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-tt-droite",
+      "src-fictif-tt-gauche"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "eco-004",
+    "theme": "economie",
+    "texte_neutre": "Instaurer un impôt annuel sur les patrimoines supérieurs à 10 millions d'euros.",
+    "origines": [
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 13
+      },
+      {
+        "parti": "fictif-delta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-delta",
+        "page": 13
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-international"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "eco-005",
+    "theme": "economie",
+    "texte_neutre": "Créer un guichet unique en ligne pour la création d'entreprise.",
+    "origines": [
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 14
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-academique"
+    ],
+    "statut": "brouillon",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "san-001",
+    "theme": "sante",
+    "texte_neutre": "Recruter 10 000 soignants supplémentaires dans les hôpitaux publics.",
+    "origines": [
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 15
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-academique"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "san-002",
+    "theme": "sante",
+    "texte_neutre": "Rembourser intégralement les soins dentaires de base.",
+    "origines": [
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 16
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-tt-droite",
+      "src-fictif-tt-gauche"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "san-003",
+    "theme": "sante",
+    "texte_neutre": "Obliger les jeunes médecins à exercer deux ans dans une zone qui en manque.",
+    "origines": [
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 17
+      },
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 17
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-academique",
+      "src-fictif-tt-gauche",
+      "src-fictif-tt-droite"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "san-004",
+    "theme": "sante",
+    "texte_neutre": "Créer une franchise annuelle de 50 € sur les médicaments remboursés.",
+    "origines": [
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 18
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-tt-droite",
+      "src-fictif-tt-gauche"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "san-005",
+    "theme": "sante",
+    "texte_neutre": "Ouvrir les centres de santé publics le samedi.",
+    "origines": [
+      {
+        "parti": "fictif-delta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-delta",
+        "page": 19
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-academique"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "env-001",
+    "theme": "ecologie",
+    "texte_neutre": "Interdire la vente de voitures neuves à essence ou diesel à partir de 2032.",
+    "origines": [
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 20
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-international",
+      "src-fictif-tt-droite",
+      "src-fictif-tt-gauche"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "env-002",
+    "theme": "ecologie",
+    "texte_neutre": "Financer la rénovation énergétique de 500 000 logements par an.",
+    "origines": [
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 21
+      },
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 21
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-tt-gauche",
+      "src-fictif-tt-droite"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "env-003",
+    "theme": "ecologie",
+    "texte_neutre": "Baisser de 10 centimes par litre la taxe sur les carburants.",
+    "origines": [
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 22
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-academique"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "env-004",
+    "theme": "ecologie",
+    "texte_neutre": "Rendre les transports en commun gratuits pour les moins de 25 ans.",
+    "origines": [
+      {
+        "parti": "fictif-delta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-delta",
+        "page": 23
+      },
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 23
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-academique",
+      "src-fictif-tt-droite",
+      "src-fictif-tt-gauche"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "edu-001",
+    "theme": "education",
+    "texte_neutre": "Limiter les classes de l'école primaire à 20 élèves.",
+    "origines": [
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 24
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-academique"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "edu-002",
+    "theme": "education",
+    "texte_neutre": "Instaurer une tenue commune obligatoire dans les écoles publiques.",
+    "origines": [
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 25
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-academique",
+      "src-fictif-tt-gauche",
+      "src-fictif-tt-droite"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "edu-003",
+    "theme": "education",
+    "texte_neutre": "Augmenter de 10 % le salaire des enseignants en début de carrière.",
+    "origines": [
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 26
+      },
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 26
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-tt-droite",
+      "src-fictif-tt-gauche"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "edu-004",
+    "theme": "education",
+    "texte_neutre": "Rendre obligatoire l'apprentissage de la programmation au collège.",
+    "origines": [
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 27
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "sec-001",
+    "theme": "securite",
+    "texte_neutre": "Recruter 5 000 policiers et gendarmes supplémentaires.",
+    "origines": [
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 28
+      },
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 28
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-tt-gauche",
+      "src-fictif-tt-droite"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "sec-002",
+    "theme": "securite",
+    "texte_neutre": "Créer une police de proximité dans chaque commune de plus de 10 000 habitants.",
+    "origines": [
+      {
+        "parti": "fictif-alpha",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-alpha",
+        "page": 29
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-academique",
+      "src-fictif-tt-droite",
+      "src-fictif-tt-gauche"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "sec-003",
+    "theme": "securite",
+    "texte_neutre": "Installer des caméras de surveillance dans toutes les gares régionales.",
+    "origines": [
+      {
+        "parti": "fictif-gamma",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-gamma",
+        "page": 30
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-academique"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  },
+  {
+    "id": "sec-004",
+    "theme": "securite",
+    "texte_neutre": "Remplacer les courtes peines de prison par des travaux d'intérêt général.",
+    "origines": [
+      {
+        "parti": "fictif-delta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-delta",
+        "page": 31
+      },
+      {
+        "parti": "fictif-beta",
+        "citation": "Citation fictive de démonstration : aucun parti réel ne porte ce texte.",
+        "url": "https://example.org/programme-beta",
+        "page": 31
+      }
+    ],
+    "explication": "Explication fictive : elle décrirait en 2 ou 3 phrases le but de la mesure, son coût estimé avec sa source, et la population concernée.",
+    "sources": [
+      "src-fictif-institutionnel",
+      "src-fictif-tt-gauche",
+      "src-fictif-tt-droite"
+    ],
+    "statut": "valide",
+    "historique": [
+      {
+        "date": "2026-11-27",
+        "etape": "brouillon",
+        "par": "donnees-fictives"
+      },
+      {
+        "date": "2026-11-27",
+        "etape": "valide",
+        "par": "donnees-fictives"
+      }
+    ]
+  }
+]

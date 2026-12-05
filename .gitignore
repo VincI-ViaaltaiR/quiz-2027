@@ -1,0 +1,6 @@
+# Lots en cours de la chaîne d'agents (brouillons, PDF de programmes téléchargés).
+# La trace utile est conservée dans le champ "historique" de data/propositions.json.
+travail/
+
+# Fichiers compilés que Python crée automatiquement.
+__pycache__/

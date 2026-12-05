@@ -1,0 +1,27 @@
+# Validation des données à chaque envoi (lot 3).
+#
+# À chaque push et à chaque pull request, GitHub lance tools/valider.py.
+# S'il trouve une ERREUR, le script renvoie le code 1 : la coche devient rouge (✗)
+# et la pull request affiche l'échec. Les AVERTISSEMENTS ne bloquent pas.
+# C'est un filet de sécurité : la règle reste de lancer « py tools/valider.py » AVANT de committer.
+
+name: Validation des données
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  valider:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Vérifier data/
+        run: python tools/valider.py

@@ -1,0 +1,63 @@
+# Veille hebdomadaire des programmes (lot 3).
+#
+# Chaque lundi, GitHub lance une machine Linux, récupère le dépôt, recalcule l'empreinte de
+# chaque programme (tools/empreinte.py) et, si un programme a changé ou est inaccessible,
+# ouvre une issue. Rien n'est modifié dans le dépôt : le retraitement reste humain.
+#
+# Bon à savoir :
+# - « schedule » ne tourne que sur la branche par défaut (main), et l'heure est en UTC.
+# - Sur un dépôt public SANS aucun commit pendant 60 jours, GitHub désactive les tâches
+#   planifiées (un courriel prévient ; un clic les réactive).
+# - « workflow_dispatch » ajoute un bouton « Run workflow » (onglet Actions) pour tester à la main.
+
+name: Veille des programmes
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # minute heure jour-du-mois mois jour-de-semaine → lundi 6 h UTC
+  workflow_dispatch:
+
+# Principe du moindre privilège : lire le code, écrire des issues, rien d'autre.
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v7
+
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # Sous Linux la commande est « python » (« py » n'existe que sous Windows).
+      - name: Comparer les empreintes
+        run: python tools/empreinte.py verifier --rapport rapport.md
+
+      # rapport.md n'existe QUE s'il y a quelque chose à signaler.
+      # Pour éviter une nouvelle issue chaque lundi tant que l'alerte n'est pas traitée,
+      # on cherche d'abord une issue ouverte portant l'étiquette « veille-programmes » :
+      # s'il y en a une, on y ajoute un commentaire au lieu d'en ouvrir une autre.
+      - name: Ouvrir ou compléter l'issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}   # jeton temporaire fourni par GitHub, limité aux permissions ci-dessus
+        run: |
+          if [ ! -f rapport.md ]; then
+            echo "Rien à signaler."
+            exit 0
+          fi
+          gh label create veille-programmes --color FBCA04 \
+            --description "Alerte de la veille hebdomadaire des programmes" 2>/dev/null || true
+          numero=$(gh issue list --state open --label veille-programmes --json number --jq '.[0].number')
+          if [ -n "$numero" ]; then
+            gh issue comment "$numero" --body-file rapport.md
+          else
+            gh issue create --title "Veille : programme(s) modifié(s) ou inaccessible(s)" \
+              --label veille-programmes --body-file rapport.md
+          fi

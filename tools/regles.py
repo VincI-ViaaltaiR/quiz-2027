@@ -1,0 +1,186 @@
+"""regles.py — Règles communes aux scripts de tools/.
+
+Rôle : c'est la SEULE source des règles du cahier des charges côté Python
+(statuts, thèmes, catégories de sources, équilibre, masquage des noms).
+valider.py et chaine.py l'importent : une règle changée ici change partout.
+
+Attention : THEMES et CATEGORIES existent aussi dans js/donnees.js (côté site).
+Si vous en ajoutez un, modifiez les DEUX fichiers.
+"""
+
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+# Racine du projet = le dossier parent de tools/.
+# Path(__file__) est le chemin de CE fichier ; .parent remonte d'un cran.
+RACINE = Path(__file__).resolve().parent.parent
+DATA = RACINE / "data"
+
+# --- Vocabulaire contrôlé -------------------------------------------------
+
+# Cycle de vie d'une proposition, dans l'ordre (rejete est à part : sortie possible à tout moment).
+STATUTS = ("brouillon", "sources_ok", "neutre_ok", "valide", "rejete")
+
+# Clé du thème → préfixe des identifiants (eco-001, edu-002…).
+# Les préfixes reprennent ceux des données du lot 1.
+THEMES = {
+    "economie": "eco",
+    "travail": "trv",
+    "sante": "san",
+    "education": "edu",
+    "ecologie": "env",
+    "securite": "sec",
+    "immigration": "imm",
+    "institutions": "ins",
+    "europe": "eur",
+}
+
+CATEGORIES = ("institutionnel", "academique", "think-tank-droite", "think-tank-gauche", "international")
+THINK_TANKS = {"think-tank-droite", "think-tank-gauche"}
+
+MOTS_MAX_EXPLICATION = 60
+
+# Adjectifs de jugement interdits dans une explication (liste indicative, à compléter).
+# On cherche le début du mot : "coûteu" attrape coûteux, coûteuse, coûteuses.
+JUGEMENTS = ("coûteu", "ambitieu", "irréaliste", "démagogique", "courageu", "absurde",
+             "dangereu", "généreu", "historique", "indispensable", "scandaleu")
+
+# Vocabulaire de campagne repéré dans le texte neutre (avertissement, liste à enrichir au pilote).
+MOTS_DE_CAMPAGNE = ("remigration", "planification écologique", "libérer le travail",
+                    "grand remplacement", "ensauvagement", "écologie punitive", "assistanat",
+                    "superprofits", "casse sociale", "submersion")
+
+# Empreinte d'un programme (champ programme_hash de partis.json), calculée par empreinte.py :
+# "sha256:" suivi de 64 caractères hexadécimaux. La valeur fictive marque les partis de
+# démonstration du lot 1 : la veille hebdomadaire les ignore.
+EMPREINTE_FICTIVE = "sha256:fictif"
+RE_EMPREINTE = re.compile(r"^sha256:[0-9a-f]{64}$")
+
+RE_ID_PROPOSITION = re.compile(r"^[a-z]{3}-\d{3}$")
+RE_ID_SIMPLE = re.compile(r"^[a-z0-9-]+$")
+
+
+# --- Petits outils --------------------------------------------------------
+
+def sortie_utf8():
+    """Évite les caractères illisibles (é, →) dans la console Windows."""
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    except AttributeError:
+        pass  # flux déjà remplacé (ex. par un outil de test) : on laisse tel quel
+
+
+def charger_json(chemin):
+    """Lit un fichier JSON. En cas d'erreur, arrête le script avec un message clair
+    (fichier, ligne, colonne) plutôt qu'une longue trace Python."""
+    chemin = Path(chemin)
+    try:
+        with open(chemin, encoding="utf-8") as f:
+            return json.load(f)
+    except FileNotFoundError:
+        sys.exit(f"ERREUR : fichier introuvable : {chemin}")
+    except json.JSONDecodeError as e:
+        sys.exit(f"ERREUR : JSON invalide dans {chemin}, ligne {e.lineno}, colonne {e.colno} : {e.msg}")
+
+
+def ecrire_json(chemin, donnees):
+    """Écrit un JSON lisible (indenté, accents conservés grâce à ensure_ascii=False)."""
+    with open(chemin, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(donnees, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def est_date_iso(valeur):
+    """Vrai si la valeur est une date AAAA-MM-JJ valide (le 2026-02-30 est refusé)."""
+    if not isinstance(valeur, str):
+        return False
+    try:
+        date.fromisoformat(valeur)
+        return len(valeur) == 10
+    except ValueError:
+        return False
+
+
+def est_url(valeur):
+    return isinstance(valeur, str) and valeur.startswith(("https://", "http://"))
+
+
+def texte_non_vide(valeur):
+    return isinstance(valeur, str) and valeur.strip() != ""
+
+
+def compter_mots(texte):
+    """Compte les mots séparés par des espaces. Simple et prévisible :
+    « l'État » compte pour 1 mot. C'est un plafond indicatif, pas une règle typographique."""
+    return len(texte.split())
+
+
+def jugements_trouves(texte):
+    """Renvoie les adjectifs de jugement repérés dans le texte (début de mot)."""
+    mots = re.findall(r"\w+", texte.lower())
+    return sorted({m for m in mots for j in JUGEMENTS if m.startswith(j)})
+
+
+# --- Équilibre des sources ------------------------------------------------
+
+def problemes_equilibre(categories):
+    """Applique les règles d'équilibre du cahier des charges à une liste de catégories
+    (une par source). Renvoie (erreurs, avertissements), deux listes de phrases.
+
+    Liste vide = « Aucune analyse indépendante identifiée » : c'est autorisé.
+    """
+    erreurs, avertissements = [], []
+    if not categories:
+        return erreurs, avertissements
+    if len(categories) == 1:
+        erreurs.append("une seule source : il en faut au moins 2, ou aucune (« aucune analyse indépendante »)")
+    elif len(set(categories)) < 2:
+        erreurs.append(f"toutes les sources ont la même orientation ({categories[0]})")
+    presents = THINK_TANKS & set(categories)
+    if len(presents) == 1:
+        erreurs.append(f"un think tank est cité ({presents.pop()}) sans think tank d'une autre orientation")
+    if categories and "institutionnel" not in categories:
+        avertissements.append("aucune source institutionnelle : vérifier qu'il n'en existe vraiment pas")
+    return erreurs, avertissements
+
+
+# --- Masquage des partis --------------------------------------------------
+
+def noms_des_partis(partis):
+    """Liste tout ce qui peut trahir un parti : id, nom, candidat, alias.
+    Pour « Parti Alpha (fictif) », on ajoute aussi la forme courte « Parti Alpha »."""
+    noms = set()
+    for p in partis:
+        valeurs = [p.get("id"), p.get("nom"), p.get("candidat"), *p.get("alias", [])]
+        for v in valeurs:
+            if not texte_non_vide(v):
+                continue
+            noms.add(v.strip())
+            if " (" in v:
+                noms.add(v.split(" (")[0].strip())
+    # Moins de 2 lettres : trop de faux positifs.
+    return sorted((n for n in noms if len(n) >= 2), key=len, reverse=True)
+
+
+def motif_des_partis(partis):
+    """Expression régulière qui repère n'importe quel nom de parti dans un texte.
+
+    - re.escape protège les caractères spéciaux (le « . » de « M. X » par exemple) ;
+    - les plus longs noms d'abord, pour que « Parti Alpha (fictif) » passe avant « Parti Alpha » ;
+    - (?<!\\w) et (?!\\w) = « pas collé à une lettre » : « RN » ne se déclenche pas dans « tourne ».
+    """
+    noms = noms_des_partis(partis)
+    if not noms:
+        return None
+    alternatives = "|".join(re.escape(n) for n in noms)
+    return re.compile(rf"(?<!\w)(?:{alternatives})(?!\w)", re.IGNORECASE)
+
+
+def noms_trouves(texte, motif):
+    if motif is None or not isinstance(texte, str):
+        return []
+    return sorted({m.group(0) for m in motif.finditer(texte)})

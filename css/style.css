@@ -1,0 +1,193 @@
+/* style.css — Mise en page « mobile d'abord ».
+   On écrit d'abord le style du téléphone, puis on l'élargit avec @media (min-width).
+   Aucune couleur de parti : une seule teinte neutre pour toute l'interface. */
+
+/* --- Couleurs centralisées (variables CSS), comme un Theme Godot --- */
+:root {
+  --fond: #ffffff;
+  --fond-carte: #f4f5f8;
+  --texte: #1a1d23;
+  --texte-discret: #4a5060; /* contraste ≈ 8:1 sur blanc, au-dessus du seuil AA (4,5:1) */
+  --bordure: #c9cdd6;
+  --accent: #2f4fa2; /* texte blanc dessus : contraste ≈ 7,6:1 */
+  --accent-texte: #ffffff;
+  --fictif-fond: #fff4cc;
+  --fictif-texte: #5c4300;
+  --erreur: #a3141d;
+  --focus: #1f6feb;
+  --rayon: 10px;
+}
+
+/* Mode sombre automatique si le système de l'utilisateur le demande. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #15171c;
+    --fond-carte: #20232a;
+    --texte: #e8eaef;
+    --texte-discret: #b3b8c4;
+    --bordure: #3a3f4a;
+    --accent: #9db3f0;
+    --accent-texte: #10131a;
+    --fictif-fond: #3d3000;
+    --fictif-texte: #ffe08a;
+    --erreur: #ff8a8f;
+    --focus: #79b0ff;
+  }
+}
+
+/* --- Base --- */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Filet de sécurité : "hidden" doit toujours masquer, même si une règle display s'applique. */
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  /* Polices du système : aucune police téléchargée = aucun appel à un serveur tiers. */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  background: var(--fond);
+  color: var(--texte);
+}
+
+main, .pied {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 { font-size: 1.75rem; line-height: 1.2; }
+h2 { font-size: 1.35rem; line-height: 1.3; }
+/* Les titres reçoivent le focus par le JS : pas de contour, ce n'est pas une commande. */
+[data-titre-ecran]:focus { outline: none; }
+
+a { color: var(--accent); }
+
+/* Contour de focus bien visible pour la navigation au clavier. */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.discret { color: var(--texte-discret); font-size: 0.95rem; }
+.petit-titre { font-size: 0.95rem; font-weight: 600; margin: 1rem 0 0.25rem; }
+
+.bandeau-fictif {
+  margin: 0;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  background: var(--fictif-fond);
+  color: var(--fictif-texte);
+  font-size: 0.95rem;
+}
+
+.encadre {
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--accent);
+  background: var(--fond-carte);
+  border-radius: 0 var(--rayon) var(--rayon) 0;
+}
+
+.erreur { color: var(--erreur); font-weight: 600; }
+
+/* --- Boutons : 44 px de haut minimum, taille de cible tactile recommandée --- */
+.btn {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin: 0.5rem 0;
+  padding: 0.65rem 1rem;
+  font: inherit;
+  border-radius: var(--rayon);
+  cursor: pointer;
+}
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.btn-principal {
+  background: var(--accent);
+  color: var(--accent-texte);
+  border: 2px solid var(--accent);
+  font-weight: 600;
+}
+
+.btn-secondaire, .btn-niveau {
+  background: transparent;
+  color: var(--texte);
+  border: 2px solid var(--bordure);
+}
+.btn-niveau:hover, .btn-secondaire:hover { border-color: var(--accent); }
+
+/* Les 5 niveaux : empilés sur téléphone, en ligne sur grand écran. */
+.niveaux { margin: 1.25rem 0; }
+
+@media (min-width: 40rem) {
+  .niveaux { display: flex; gap: 0.5rem; }
+  .btn-niveau { flex: 1; margin: 0; font-size: 0.95rem; }
+  .btn { width: auto; display: inline-block; }
+  .niveaux .btn { width: auto; }
+}
+
+/* --- Écran thèmes --- */
+fieldset { border: 1px solid var(--bordure); border-radius: var(--rayon); padding: 0.5rem 1rem 1rem; }
+legend { padding: 0 0.25rem; font-weight: 600; }
+
+.case-theme {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.case-theme input { width: 1.25rem; height: 1.25rem; accent-color: var(--accent); }
+
+/* --- Écran question --- */
+progress { width: 100%; height: 0.5rem; accent-color: var(--accent); }
+
+details {
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+}
+summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.liste-sources { padding-left: 1.25rem; font-size: 0.95rem; }
+.liste-sources li { margin-bottom: 0.4rem; }
+
+/* --- Récapitulatif et affinité --- */
+.liste-recap, .liste-affinites { list-style: none; padding: 0; }
+
+.carte {
+  background: var(--fond-carte);
+  border-radius: var(--rayon);
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+.carte-titre { font-size: 1.05rem; margin: 0 0 0.5rem; }
+.carte p { margin: 0.25rem 0; }
+.carte details { background: var(--fond); }
+
+blockquote {
+  margin: 0.25rem 0;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--bordure);
+  font-style: italic;
+}
+
+.barre {
+  height: 0.75rem;
+  margin-top: 0.4rem;
+  background: var(--fond);
+  border: 1px solid var(--bordure);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.barre-remplissage { height: 100%; background: var(--accent); }
+
+/* --- Pied de page --- */
+.pied { color: var(--texte-discret); font-size: 0.9rem; border-top: 1px solid var(--bordure); }
+
+/* --- Page méthodologie : tableaux lisibles sur mobile --- */
+.tableau-defilant { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.5rem; border-bottom: 1px solid var(--bordure); vertical-align: top; }
