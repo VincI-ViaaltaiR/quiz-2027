@@ -5,6 +5,16 @@ L'éditeur ouvre une nouvelle session dans ce dossier et colle le message d'ouve
 avec le premier lot « à faire » de la file. En fin de session, l'orchestrateur met à jour cette
 file : statut du lot, date, nombre de fiches livrées.
 
+## Plan d'ensemble (décidé le 05/12/2026)
+
+| # | Étape | Statut |
+| --- | --- | --- |
+| 1 | Fiabiliser la chaîne : `integrer` / `retour` / `livrer`, plusieurs documents par parti, affichage « programme non publié » | fait le 05/12/2026 |
+| 2 | Inventaire des candidats (tableau ci-dessous), avec URL officielles et alias proposés | fait le 05/12/2026 (validé par l'éditeur, intégré à `partis.json`) |
+| 3 | Pilote `lfi-sante`, puis bilan des questions du § 3 de docs/pilote-lot4.md avec l'éditeur | à faire |
+| 4 | Extension : un lot par session, depuis la file | à faire |
+| 5 | Mars 2027 : liste du Conseil constitutionnel, retrait des partis fictifs avant mise en ligne | à faire |
+
 ## Périmètre (décidé le 05/12/2026)
 
 - **Qui** : les candidats **officiellement déclarés** ET soutenus par un parti **représenté au
@@ -18,11 +28,48 @@ file : statut du lot, date, nombre de fiches livrées.
 
 ## Candidats retenus
 
-À remplir lors de la session d'inventaire (étape 2 du plan). Une ligne par candidat :
+Inventaire du 05/12/2026 (étape 2 du plan). Règles appliquées, décidées avec l'éditeur ce jour-là :
+
+- **Représenté au Parlement** = critère strict, vérifiable sur texte officiel : parti présent dans
+  l'annexe II du décret n° 2026-149 du 3 mars 2026 (JO du 4 mars 2026 ; députés et sénateurs
+  rattachés), ou parti national affiché pour un député européen sur europarl.europa.eu.
+  Conséquence : Delphine Batho (Génération écologie) et David Lisnard (Nouvelle Énergie) sont
+  écartés jusqu'à la liste du Conseil constitutionnel (mars 2027).
+- **Programme partiel** : on déclare tout ce qui est publié sur le site officiel pour 2027
+  (livre, plans, chapitres, livrets) ; la veille repère les ajouts.
+- **Repérage** des candidatures via la liste franceinfo au 03/12/2026 (37 déclarés), puis chaque
+  ligne retenue est vérifiée sur un site officiel. Rien n'est noté sans vérification ; les
+  réserves sont écrites en clair.
+
+Abréviations : AN = Assemblée nationale, S = Sénat, PE = Parlement européen ; les nombres
+d'élus viennent de l'annexe II du décret (AN/S).
 
 | id | Candidat | Parti(s) de soutien | Représentation | Programme 2027 (URL officielle) | Publié le | Vérifié le |
 | --- | --- | --- | --- | --- | --- | --- |
-| `lfi` | Jean-Luc Mélenchon | La France insoumise | AN, PE | voir `partis.json` (plan santé + livre) | 2026-11 | à l'inventaire |
+| `lfi` | Jean-Luc Mélenchon | La France insoumise | AN 68 | melenchon2027.fr/programme/ : livre « L'Avenir en commun », 6e éd. 2027, et 9 plans thématiques | livre non daté ; plans mer et féminisme 25/11/2026 ; autres non datés | 2026-12-05 |
+| `rn` | Marine Le Pen | Rassemblement national | AN 123, S 3 | aucun programme 2027 trouvé : mlafrance.fr est le site de **2022** | — | 2026-12-05 (*) |
+| `renaissance` | Gabriel Attal | Renaissance | AN/S via « Ensemble ! » (122/18) ; PE (V. Hayer) | attalpresident.fr/programme : « en construction, complété au fil de la campagne », 173 mesures | MAJ 27/11/2026 ; candidature 22/05/2026 | 2026-12-05 |
+| `horizons` | Édouard Philippe | Horizons | AN 34, S 21 | edouardphilippe.fr/programme : 18 chapitres, « s'écrit tout au long de la campagne » ; livret vol. 1 derrière formulaire (non déclaré) | MAJ 30/11/2026 | 2026-12-05 |
+| `lr` | Bruno Retailleau | Les Républicains | AN 45, S 124 | republicains.fr/nos-propositions/ : 8 brochures PDF du parti | non datées (dossiers de janv. à sept. 2026) ; candidature affirmée le 31/05/2026 | 2026-12-05 |
+| `place-publique` | Raphaël Glucksmann | Place publique ; Parti socialiste (vainqueur de la primaire) | PE (R. Glucksmann) ; PS : AN 64, S 64 | glucks2027.fr : livret « Révolution écologique », 1re partie | 9 nov. (2026, dossier 2026/11) ; candidature 25/08/2026 ; soutien PS publié le 16/11/2026 | 2026-12-05 |
+| `pcf` | Fabien Roussel | Parti communiste français | AN 14, S 17 | fabienroussel2027.fr : « Nos propositions » en 20 mesures | non daté ; désignation 06/09/2026 (72,06 %) | 2026-12-05 |
+| `dlf` | Nicolas Dupont-Aignan | Debout la France | AN 1, S 1 | debout-la-france.fr/projet/ : économie (30 mesures) et immigration (« projet présidentiel 2027 ») ; autres pages projet non vérifiées | non daté ; « Je suis candidat » 03/12/2026 | 2026-12-05 |
+| `reconquete` | Éric Zemmour | Reconquête | PE (S. Knafo) ; AN/S : 0 | aucun programme : 5 « priorités » non datées et consultation en ligne | — | 2026-12-05 (**) |
+| *en attente* | Marine Tondelier | Les Écologistes | AN 33, S 16 | marinetondelier.fr/livrets-thematiques : 9 livrets « rejoints par de nouveaux » | non datés | 2026-12-05 (***) |
+
+(*) Candidature de Marine Le Pen : rassemblementnational.fr refuse la lecture automatique (307).
+Elle est attestée par les extraits officiels du site (« équipe de campagne de Marine Le Pen » ;
+Julien Sanchez nommé directeur de campagne, communiqué du 27/05/2026). La presse annonce une
+décision de la Cour de cassation sur son éligibilité début janvier 2027 : à revérifier alors.
+(Jordan Bardella figure dans les alias.)
+(**) Candidature déclarée le 10/11/2026 selon la presse ; le site officiel (ericzemmour.fr)
+affiche « Parrainer le candidat », sans déclaration datée. À confirmer.
+(***) Vote des adhérents « mi-décembre » sur un protocole d'accord avec LFI (marinetondelier.fr,
+01/12/2026) ; s'il est adopté, elle n'est plus candidate. Aucune entrée `partis.json` avant le
+résultat ; lesecologistes.fr refuse la lecture automatique (403).
+
+Écartés (critère strict) : candidats sans parti représenté, dont Batho, Lisnard, Villepin,
+Philippot, Lassalle, Arthaud, Asselineau, Becht (sans parti), et 19 autres de la liste franceinfo.
 
 Chaque mois (et dès qu'une parution est annoncée) : revérifier la colonne « Programme 2027 »
 des candidats sans programme. La veille hebdomadaire ne voit que les documents **déjà** traités.

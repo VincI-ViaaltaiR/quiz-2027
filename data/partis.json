@@ -76,7 +76,369 @@
         "titre": "Livre-programme, 6e édition (2027), partie 4, chapitre 4",
         "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
         "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique ruralités",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique enseignement supérieur, recherche et formation continue",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique pauvreté",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique enfance",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique mer (25 novembre 2026)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique féminisme (25 novembre 2026)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique handicap",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan thématique eau",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Orientations budgétaires 2027 (comptes publics)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "empreinte": "sha256:fictif"
       }
     ]
+  },
+  {
+    "id": "rn",
+    "nom": "Rassemblement national",
+    "candidat": "Marine Le Pen",
+    "alias": [
+      "RN",
+      "Front national",
+      "FN",
+      "frontiste",
+      "frontistes",
+      "Le Pen",
+      "lepéniste",
+      "lepénistes",
+      "MLP",
+      "Bardella",
+      "Jordan Bardella",
+      "M la France"
+    ],
+    "documents": []
+  },
+  {
+    "id": "renaissance",
+    "nom": "Renaissance",
+    "candidat": "Gabriel Attal",
+    "alias": [
+      "Attal",
+      "La Force d'agir",
+      "En marche",
+      "La République en marche",
+      "LREM",
+      "LaREM",
+      "macroniste",
+      "macronistes",
+      "macronie",
+      "Ensemble pour la République"
+    ],
+    "documents": [
+      {
+        "titre": "Programme, page d'ensemble (173 mesures au 27 novembre 2026, « en construction »)",
+        "url": "https://attalpresident.fr/programme",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Chantier éducation",
+        "url": "https://attalpresident.fr/programme/education",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Chantier travail et salaires",
+        "url": "https://attalpresident.fr/programme/travail-salaires",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Chantier frontières",
+        "url": "https://attalpresident.fr/programme/frontieres",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Chantier intelligence artificielle",
+        "url": "https://attalpresident.fr/programme/intelligence-artificielle",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Chantier dette de l'État",
+        "url": "https://attalpresident.fr/programme/dette-de-letat",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Chantier dette écologique",
+        "url": "https://attalpresident.fr/programme/dette-ecologique",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Thématique santé",
+        "url": "https://attalpresident.fr/programme/thematiques/sante",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Thématique défense",
+        "url": "https://attalpresident.fr/programme/thematiques/defense",
+        "empreinte": "sha256:fictif"
+      }
+    ]
+  },
+  {
+    "id": "horizons",
+    "nom": "Horizons",
+    "candidat": "Édouard Philippe",
+    "alias": [
+      "Edouard Philippe",
+      "Philippe",
+      "Avec Édouard",
+      "Avec Edouard",
+      "Croire en nous"
+    ],
+    "documents": [
+      {
+        "titre": "Programme : sécurité",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : justice",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : immigration",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : défense",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : travail et salaires",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : entreprises et industrie",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : finances publiques",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : retraites",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : école",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : famille",
+        "url": "https://www.edouardphilippe.fr/programme/famille",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : protection de l'enfance",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : santé",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : logement",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : handicap",
+        "url": "https://www.edouardphilippe.fr/programme/handicap",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : intelligence artificielle",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : énergie",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : adaptation climatique",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Programme : outre-mer",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "sha256:fictif"
+      }
+    ]
+  },
+  {
+    "id": "lr",
+    "nom": "Les Républicains",
+    "candidat": "Bruno Retailleau",
+    "alias": [
+      "LR",
+      "Retailleau",
+      "UMP"
+    ],
+    "documents": [
+      {
+        "titre": "Compétitivité et pouvoir d'achat",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Produire plus pour vivre mieux",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Réarmer notre agriculture",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Retrouver une vraie politique familiale",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Baisser la facture d'électricité des Français",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Se loger mieux et moins cher",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "L'IA au service des Français",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Pour une école de la transmission, de l'égalité des chances, de l'autorité et de la liberté",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "empreinte": "sha256:fictif"
+      }
+    ]
+  },
+  {
+    "id": "place-publique",
+    "nom": "Place publique",
+    "candidat": "Raphaël Glucksmann",
+    "alias": [
+      "Glucksmann",
+      "Raphael Glucksmann",
+      "Glucks",
+      "Parti socialiste",
+      "PS",
+      "socialiste",
+      "socialistes",
+      "Jadot"
+    ],
+    "documents": [
+      {
+        "titre": "Livret « Révolution écologique », 1re partie : les premiers 100 jours (novembre 2026)",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+        "empreinte": "sha256:fictif"
+      }
+    ]
+  },
+  {
+    "id": "pcf",
+    "nom": "Parti communiste français",
+    "candidat": "Fabien Roussel",
+    "alias": [
+      "PCF",
+      "Parti communiste",
+      "communiste",
+      "communistes",
+      "Roussel"
+    ],
+    "documents": [
+      {
+        "titre": "Nos propositions, en 20 mesures",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "sha256:fictif"
+      }
+    ]
+  },
+  {
+    "id": "dlf",
+    "nom": "Debout la France",
+    "candidat": "Nicolas Dupont-Aignan",
+    "alias": [
+      "DLF",
+      "Dupont-Aignan",
+      "Dupont Aignan",
+      "NDA"
+    ],
+    "documents": [
+      {
+        "titre": "Économie et finances : produire en France et récompenser le travail (30 mesures)",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Immigration et assimilation",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "sha256:fictif"
+      }
+    ]
+  },
+  {
+    "id": "reconquete",
+    "nom": "Reconquête",
+    "candidat": "Éric Zemmour",
+    "alias": [
+      "Eric Zemmour",
+      "Zemmour",
+      "zemmourien",
+      "zemmouriens",
+      "Knafo"
+    ],
+    "documents": []
   }
 ]
