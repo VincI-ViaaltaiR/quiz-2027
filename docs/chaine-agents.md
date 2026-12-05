@@ -54,62 +54,90 @@ en parallèle produiraient les **mêmes identifiants**. On termine donc un lot (
 | `fiches.json` | `chaine.py creer`, puis orchestrateur | oui |
 | `etape-N-entree.json` | `chaine.py masquer N` | **non** |
 | `etape-N-sortie.json` | orchestrateur (réponse de l'agent N) | non |
+| `etape-N-integree.txt` | `chaine.py integrer` (empreinte de la réponse intégrée) | non |
 
 ## Déroulé pas à pas
 
-À chaque étape N (2 à 8) le cycle est identique :
+### Étape 1 (extracteur)
 
-1. `py tools/chaine.py masquer N travail/<lot>` (option `--ids a,b` pour ne relancer que certaines fiches) ;
+1. Vérifier que les documents à lire sont **déclarés** dans `data/partis.json` (`documents` :
+   titre, url, `"empreinte": "sha256:fictif"` tant qu'ils ne sont pas traités). Un extrait tiré
+   d'un document non déclaré est refusé : sinon la veille ne le surveillerait pas.
+2. Lancer l'extracteur en lui donnant : l'id du parti, **la liste des documents (titre + url)**, le thème.
+3. Enregistrer sa réponse dans `etape-1-sortie.json`, puis `py tools/chaine.py controler 1 travail/<lot>`.
+4. `py tools/chaine.py creer travail/<lot>`.
+
+### Étapes 2 à 8 : un cycle identique
+
+1. `py tools/chaine.py masquer N travail/<lot>` ;
 2. lancer l'agent N en lui donnant **le contenu de `etape-N-entree.json` tel quel**, rien d'autre ;
 3. enregistrer sa réponse brute dans `etape-N-sortie.json` ;
-4. `py tools/chaine.py controler N travail/<lot>` : en cas d'ERREUR, relancer l'agent en lui citant les erreurs ;
-5. intégrer la réponse dans `fiches.json` (tableau ci-dessous), puis
-   `py tools/valider.py --propositions travail/<lot>/fiches.json`.
+4. `py tools/chaine.py integrer N travail/<lot>`.
+   Cette commande **contrôle** d'abord la réponse (comme `controler N`) et refuse tout en cas
+   d'ERREUR : relancer alors l'agent en lui citant les erreurs. Sinon elle verse la réponse dans
+   `fiches.json` (et si besoin dans `data/`), trace chaque changement de statut dans `historique`,
+   puis relance `valider.py` sur le lot. Elle refuse aussi une réponse déjà intégrée, ou plus
+   ancienne que la dernière entrée masquée.
+5. **Retours** : si `integrer` affiche « Fiches en retour », les traiter avant d'avancer :
+   `py tools/chaine.py masquer <vers> travail/<lot> --retours`, puis reprendre le cycle à partir
+   de cette étape, pour ces fiches seulement (`--ids` aux étapes suivantes).
 
-| Étape | Agent | Intégration dans `fiches.json` |
+`py tools/chaine.py controler N travail/<lot>` reste disponible pour contrôler une réponse sans l'intégrer.
+
+Ce que fait `integrer` à chaque étape (pour relire le résultat, pas pour le refaire à la main) :
+
+| Étape | Agent | Effet dans `fiches.json` |
 | --- | --- | --- |
-| 1 | extracteur | Lui donner : id du parti, `programme_url`, thème. Puis `py tools/chaine.py creer travail/<lot>` |
-| 2 | neutraliseur | Copier `texte_neutre` ; supprimer `retour` s'il existe |
-| 3 | controleur-fidelite | Fiche non fidèle → `"retour": {"vers": 2, "depuis": 3, "motif": "<ecarts>"}`, refaire l'étape 2 pour elle |
+| 2 | neutraliseur | Copie `texte_neutre` ; solde un `retour` vers 2 |
+| 3 | controleur-fidelite | Fiche non fidèle → `"retour": {"vers": 2, "depuis": 3, "motif": "<ecarts>"}` |
 | 4 | regroupeur | Voir « Regroupement » ci-dessous |
-| 5 | redacteur | Copier `explication` |
-| 6 | chercheur-sources | Copier `sources` dans `sources_proposees` ; une `remarque` qui contredit un chiffre → `retour` vers 5. Liste vide (aucune analyse) : `masquer 7` saute la fiche → `sources: []`, statut `sources_ok` |
+| 5 | redacteur | Copie `explication` ; solde un `retour` vers 5 |
+| 6 | chercheur-sources | Copie `sources` dans `sources_proposees`. Liste vide → `sources: []`, statut `sources_ok` (pas d'étape 7). Une `remarque` est **affichée** : si elle contredit un chiffre, c'est à l'orchestrateur de décider (commande `retour`, ci-dessous) |
 | 7 | verificateur | Voir « Sources validées » ci-dessous |
-| 8 | auditeur-neutralite | `RETOUR → étape 2` affiché → `retour` vers 2 avec `indice` comme motif, puis refaire 2, 3, 8. Sinon statut `neutre_ok` |
+| 8 | auditeur-neutralite | Certitude forte sur la **forme** → `retour` vers 2 avec l'`indice` (puis refaire 2, 3, 8 pour elle). Sinon statut `neutre_ok` |
 
-Chaque changement de statut ajoute une ligne à `historique` :
+Chaque changement de statut ajoute à `historique` :
 `{"date": "AAAA-MM-JJ", "etape": "<nouveau statut>", "par": "agent-<nom>"}`.
+
+Renvoi décidé par l'orchestrateur (ex. remarque du chercheur qui contredit un chiffre) :
+`py tools/chaine.py retour travail/<lot> --id san-003 --vers 5 --depuis 6 --motif "…"`.
+Le motif est transmis (masqué) à l'agent : il doit dire **quoi** corriger, pas proposer un texte.
 
 ### Regroupement (étape 4)
 
-Pour chaque groupe validé par `controler 4` :
-- si le groupe contient une proposition **déjà en base** : ajouter les `origines` des fiches nouvelles
-  à cette proposition dans `data/propositions.json` ; elle repasse au statut `neutre_ok`
-  (l'éditeur doit revoir une attribution modifiée) ;
-- sinon : garder la première fiche du groupe et lui ajouter les `origines` des autres ;
-- les fiches absorbées passent en `rejete` avec `"notes": "regroupée dans <id>"` (on n'efface rien).
+Pour chaque groupe validé :
+- si le groupe contient une proposition **déjà en base** : les `origines` des fiches nouvelles sont
+  ajoutées à cette proposition dans `data/propositions.json` ; une proposition `valide` repasse
+  au statut `neutre_ok` (l'éditeur doit revoir une attribution modifiée) ;
+- sinon : la première fiche du groupe reçoit les `origines` des autres ;
+- les fiches absorbées passent en `rejete` avec `"notes": "regroupée dans <id>"` (on n'efface rien) ;
+- une seule origine par parti : si le même parti cite la mesure dans deux documents, la première
+  citation est gardée, l'autre reste lisible dans la fiche rejetée.
 
 ### Sources validées (étape 7)
 
-`controler 7` liste les sources écartées et les fiches à renvoyer à l'étape 6.
-Pour une fiche dont les sources restantes respectent l'équilibre :
-1. ajouter chaque source retenue à `data/sources.json`, avec un `id` du type
-   `src-<auteur>-<AAAA>-<MM>` et `"verifie_le": "<date du jour>"` (réutiliser l'id si l'URL y est déjà) ;
-2. mettre ces ids dans `sources` de la fiche, supprimer `sources_proposees` ;
-3. statut `sources_ok`.
-
-Aucune source retenue et aucune trouvée : `"sources": []` est autorisé (« Aucune analyse indépendante identifiée »).
-Une seule source retenue : retour à l'étape 6 (jamais une source isolée).
+Une source est retenue si `accessible`, `citation_trouvee` et `appuie_explication` valent tous `true`.
+- Si les sources retenues respectent l'équilibre : chacune est ajoutée à `data/sources.json`
+  (id `src-<auteur>-<AAAA>-<MM>`, `verifie_le` = date du jour ; id réutilisé si l'URL y est déjà),
+  la fiche garde leurs ids dans `sources` et passe en `sources_ok`.
+- Sinon (une seule source, ou aucune, ou une seule orientation) : `retour` vers 6, avec la liste
+  des sources écartées comme motif. Jamais de source isolée.
 
 ## Fin du lot : remise à l'éditeur
 
-1. Copier les fiches au statut `neutre_ok` dans `data/propositions.json`.
-2. `py tools/valider.py` doit afficher 0 erreur.
-3. **L'éditeur** relit chaque fiche (citation ↔ programme, texte neutre, explication, sources),
-   puis passe celles qu'il approuve en `valide` avec `"par": "editeur"`, et committe.
+1. `py tools/chaine.py livrer travail/<lot>` : copie les fiches `neutre_ok` dans `data/propositions.json`
+   (sans les champs de travail) et lance `valider.py`, qui doit afficher 0 erreur.
+   Refusé si une fiche n'est pas terminée ; `--partiel` livre seulement les fiches prêtes
+   (à noter au journal : les autres attendent une prochaine session).
+2. **L'éditeur** relit chaque fiche (citation ↔ document, texte neutre, explication, sources),
+   puis passe celles qu'il approuve en `valide` avec `"par": "editeur"`.
+3. Pour chaque document traité : `py tools/empreinte.py calculer <url>`, et reporter `empreinte`
+   et `traite_le` dans `data/partis.json` (la commande `livrer` affiche la liste des URL).
+4. `py tools/valider.py` (0 erreur), puis commit par l'éditeur.
 
 ## Rappels
 
 - Ne jamais transmettre `fiches.json`, `etape-1-sortie.json` ou `data/` à un agent 2 à 8.
 - Ne jamais corriger soi-même un texte neutre ou une explication : le renvoyer à l'agent concerné.
+- Ne jamais modifier `fiches.json` à la main : passer par `integrer`, `retour` ou `livrer`.
 - Un programme volumineux se traite thème par thème : une session par lot (voir « Une session = un lot »).

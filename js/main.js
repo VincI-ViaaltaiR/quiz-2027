@@ -9,7 +9,7 @@ import {
 } from "./donnees.js";
 import { Partie, NIVEAUX } from "./quiz.js";
 import { calculerAffinites } from "./score.js";
-import { afficherRecap, afficherAffinites } from "./recap.js";
+import { afficherRecap, afficherAffinites, afficherSansProgramme } from "./recap.js";
 
 // Raccourci pour récupérer un élément par son id.
 const $ = (id) => document.getElementById(id);
@@ -187,8 +187,14 @@ function brancherEvenements() {
   });
 
   $("btn-voir-affinite").addEventListener("click", () => {
-    const resultats = calculerAffinites(donnees.partis, partie.questions, partie.notes);
+    // Un parti sans document (programme 2027 pas encore publié) n'a aucune proposition :
+    // lui afficher un score n'aurait pas de sens. On le nomme à part, pour que
+    // le visiteur sache qu'il n'a pas été oublié.
+    const avecProgramme = donnees.partis.filter((p) => p.documents.length > 0);
+    const sansProgramme = donnees.partis.filter((p) => p.documents.length === 0);
+    const resultats = calculerAffinites(avecProgramme, partie.questions, partie.notes);
     afficherAffinites($("liste-affinites"), resultats);
+    afficherSansProgramme($("partis-sans-programme"), sansProgramme);
     afficherEcran("affinite");
   });
 

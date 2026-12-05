@@ -49,16 +49,31 @@ Code de sortie 0 = aucune erreur. À lancer avant chaque commit qui touche `data
 Champ facultatif de `partis.json` : `"alias": ["…"]`, autres noms qui trahiraient le parti
 (sigle, surnom des militants) ; ils sont masqués comme le nom et le candidat.
 
+Champ `documents` de `partis.json` : les textes officiels du programme réellement traités
+(livre, plan thématique, chapitre…), chacun avec son empreinte :
+
+```json
+"documents": [
+  {"titre": "Plan thématique santé (novembre 2026)", "url": "https://…/plan.pdf",
+   "empreinte": "sha256:…", "traite_le": "2026-12-10"}
+]
+```
+
+Liste vide = programme 2027 pas encore publié : le parti est cité à la fin du quiz, sans score.
+Une citation (`origines[].url`) doit venir d'un document déclaré ici.
+
 ## Veille des programmes
 
-Après avoir traité un programme, enregistrer son empreinte dans `partis.json` :
+Après avoir traité un document, enregistrer son empreinte dans `partis.json` :
 
 ```powershell
 py tools/empreinte.py calculer https://exemple.fr/programme.pdf   # ou un fichier local : calculer travail\programme.pdf
 ```
 
-Copier la valeur affichée (`sha256:…`) dans `programme_hash`, et la date du jour dans `programme_date`.
-Chaque lundi, GitHub Actions recalcule les empreintes et ouvre une issue étiquetée
-`veille-programmes` si un programme a changé ou ne répond plus (une seule issue ouverte à la fois,
+Copier la valeur affichée (`sha256:…`) dans l'`empreinte` du document, et la date du jour dans son `traite_le`.
+Chaque lundi, GitHub Actions recalcule les empreintes de tous les documents et ouvre une issue étiquetée
+`veille-programmes` si un document a changé ou ne répond plus (une seule issue ouverte à la fois,
 complétée par des commentaires). Test manuel : `py tools/empreinte.py verifier`, ou le bouton
-« Run workflow » de l'onglet Actions. Les partis à empreinte `sha256:fictif` sont ignorés.
+« Run workflow » de l'onglet Actions. Les documents à empreinte `sha256:fictif` (pas encore traités) sont ignorés.
+La veille ne détecte pas la **parution** d'un nouveau programme : c'est le rôle de la file des lots
+(`docs/file-des-lots.md`).

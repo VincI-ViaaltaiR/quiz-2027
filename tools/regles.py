@@ -13,6 +13,7 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
+from urllib.parse import urlparse
 
 # Racine du projet = le dossier parent de tools/.
 # Path(__file__) est le chemin de CE fichier ; .parent remonte d'un cran.
@@ -53,7 +54,7 @@ MOTS_DE_CAMPAGNE = ("remigration", "planification écologique", "libérer le tra
                     "grand remplacement", "ensauvagement", "écologie punitive", "assistanat",
                     "superprofits", "casse sociale", "submersion")
 
-# Empreinte d'un programme (champ programme_hash de partis.json), calculée par empreinte.py :
+# Empreinte d'un document de programme (champ « empreinte » de partis.json), calculée par empreinte.py :
 # "sha256:" suivi de 64 caractères hexadécimaux. La valeur fictive marque les partis de
 # démonstration du lot 1 : la veille hebdomadaire les ignore.
 EMPREINTE_FICTIVE = "sha256:fictif"
@@ -178,6 +179,21 @@ def motif_des_partis(partis):
         return None
     alternatives = "|".join(re.escape(n) for n in noms)
     return re.compile(rf"(?<!\w)(?:{alternatives})(?!\w)", re.IGNORECASE)
+
+
+def documents_des_partis(partis):
+    """Toutes les URL de documents de programme (champ « documents » de partis.json).
+    Sert à deux contrôles : une URL de programme ne doit jamais atteindre un agent à l'aveugle
+    (elle trahirait le parti), et un programme n'est jamais une « source d'analyse »."""
+    return [d["url"] for p in partis for d in p.get("documents", [])
+            if isinstance(d, dict) and est_url(d.get("url"))]
+
+
+def domaine(url):
+    """« https://www.exemple.fr/a/b » → « exemple.fr ». On retire « www. » pour que
+    www.exemple.fr et exemple.fr soient reconnus comme le même site."""
+    hote = urlparse(url).netloc.lower()
+    return hote[4:] if hote.startswith("www.") else hote
 
 
 def noms_trouves(texte, motif):

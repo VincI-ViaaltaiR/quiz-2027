@@ -21,7 +21,8 @@ from regles import (CATEGORIES, DATA, EMPREINTE_FICTIVE, MOTS_MAX_EXPLICATION, R
                     jugements_trouves, motif_des_partis, noms_trouves, problemes_equilibre,
                     sortie_utf8, texte_non_vide)
 
-CHAMPS_PARTI = ("id", "nom", "candidat", "programme_url", "programme_date", "programme_hash")
+CHAMPS_PARTI = ("id", "nom", "candidat", "documents")
+CHAMPS_DOCUMENT = ("titre", "url", "empreinte")
 CHAMPS_SOURCE = ("id", "titre", "auteur", "categorie", "url", "date", "citation", "verifie_le")
 CHAMPS_PROPOSITION = ("id", "theme", "texte_neutre", "origines", "explication", "sources",
                       "statut", "historique")
@@ -82,31 +83,76 @@ def verifier_ids_uniques(objets, nom_fichier, rapport):
 
 # --- partis.json ----------------------------------------------------------
 
+def valider_documents(p, ou, rapport):
+    """« documents » : les textes officiels du programme réellement traités (plan, livre, chapitre…).
+    Liste vide = programme 2027 pas encore publié : le parti figure dans le quiz (ses noms sont
+    masqués) mais n'a ni proposition ni score. Chaque document a sa propre empreinte, suivie
+    par la veille : un chapitre peut changer sans que la page d'accueil du programme bouge."""
+    documents = p.get("documents")
+    if not isinstance(documents, list):
+        rapport.erreur(ou, "documents doit être une liste (vide = programme non publié)")
+        return
+    urls = set()
+    for n, d in enumerate(documents, start=1):
+        ou_d = f"{ou} document {n}"
+        if not isinstance(d, dict):
+            rapport.erreur(ou_d, "doit être un objet { … }")
+            continue
+        verifier_champs(d, CHAMPS_DOCUMENT, ou_d, rapport, tolères=("traite_le",))
+        if not texte_non_vide(d.get("titre")):
+            rapport.erreur(ou_d, "« titre » est vide")
+        if not est_url(d.get("url")):
+            rapport.erreur(ou_d, "url doit commencer par http:// ou https://")
+        elif d["url"] in urls:
+            rapport.erreur(ou_d, "même url que le document précédent")
+        else:
+            urls.add(d["url"])
+        # Empreinte : soit la valeur fictive (document pas encore traité, ignoré par la veille),
+        # soit un vrai SHA-256 produit par « py tools/empreinte.py calculer ». Un format faux casserait la veille.
+        empreinte = d.get("empreinte")
+        if empreinte == EMPREINTE_FICTIVE:
+            rapport.avertir(ou_d, "empreinte fictive : la veille hebdomadaire ignore ce document")
+        elif not (isinstance(empreinte, str) and RE_EMPREINTE.match(empreinte)):
+            rapport.erreur(ou_d, "empreinte doit être « sha256: » + 64 caractères hexadécimaux "
+                                 "(voir py tools/empreinte.py calculer)")
+        elif not est_date_iso(d.get("traite_le")):
+            # Une vraie empreinte n'a de sens qu'avec la date où on l'a prise.
+            rapport.erreur(ou_d, "traite_le (AAAA-MM-JJ) obligatoire dès que l'empreinte est réelle")
+        if "traite_le" in d and not est_date_iso(d["traite_le"]):
+            rapport.erreur(ou_d, "traite_le doit être une date AAAA-MM-JJ")
+
+
 def valider_partis(partis, rapport):
     for p in partis:
         ou = f"partis.json [{p.get('id', '?')}]"
         verifier_champs(p, CHAMPS_PARTI, ou, rapport, tolères=("alias",))
         if not (isinstance(p.get("id"), str) and RE_ID_SIMPLE.match(p["id"])):
             rapport.erreur(ou, "id invalide (minuscules, chiffres et tirets uniquement)")
-        for champ in ("nom", "candidat", "programme_hash"):
+        for champ in ("nom", "candidat"):
             if champ in p and not texte_non_vide(p[champ]):
                 rapport.erreur(ou, f"« {champ} » est vide")
-        # Empreinte : soit la valeur fictive du lot 1 (ignorée par la veille), soit un vrai
-        # SHA-256 produit par « py tools/empreinte.py calculer ». Un format faux casserait la veille.
-        empreinte = p.get("programme_hash")
-        if empreinte == EMPREINTE_FICTIVE:
-            rapport.avertir(ou, "empreinte fictive : la veille hebdomadaire ignore ce parti")
-        elif texte_non_vide(empreinte) and not RE_EMPREINTE.match(empreinte):
-            rapport.erreur(ou, "programme_hash doit être « sha256: » + 64 caractères hexadécimaux "
-                               "(voir py tools/empreinte.py calculer)")
-        if "programme_url" in p and not est_url(p["programme_url"]):
-            rapport.erreur(ou, "programme_url doit commencer par http:// ou https://")
-        if "programme_date" in p and not est_date_iso(p["programme_date"]):
-            rapport.erreur(ou, "programme_date doit être une date AAAA-MM-JJ")
+        if "documents" in p:
+            valider_documents(p, ou, rapport)
         alias = p.get("alias", [])
         if not (isinstance(alias, list) and all(texte_non_vide(a) for a in alias)):
             rapport.erreur(ou, "alias doit être une liste de textes non vides")
     return verifier_ids_uniques(partis, "partis.json", rapport)
+
+
+def origines_hors_documents(propositions, partis, rapport, nom_fichier):
+    """Une citation doit venir d'un document déclaré du parti : sinon la veille ne
+    surveillerait pas le texte dont elle est tirée, et l'éditeur ne saurait où la relire."""
+    urls_par_parti = {p.get("id"): {d.get("url") for d in p.get("documents", []) if isinstance(d, dict)}
+                      for p in partis if isinstance(p.get("documents"), list)}
+    for prop in propositions:
+        if prop.get("statut") == "rejete":
+            continue
+        for o in prop.get("origines") or []:
+            if not isinstance(o, dict) or o.get("parti") not in urls_par_parti:
+                continue  # parti inconnu : déjà signalé par valider_origines
+            if o.get("url") not in urls_par_parti[o["parti"]]:
+                rapport.avertir(f"{nom_fichier} [{prop.get('id', '?')}]",
+                                f"url d'origine absente des documents de {o['parti']} dans partis.json")
 
 
 # --- sources.json ---------------------------------------------------------
@@ -287,9 +333,11 @@ def main():
         nom = args.propositions
         props = verifier_liste(charger_json(nom), nom, rapport)
         valider_propositions(props, ids_partis, sources_par_id, motif, rapport, nom, travail=True)
+        origines_hors_documents(props, partis, rapport, nom)
     else:
         props = verifier_liste(charger_json(DATA / "propositions.json"), "propositions.json", rapport)
         valider_propositions(props, ids_partis, sources_par_id, motif, rapport)
+        origines_hors_documents(props, partis, rapport, "propositions.json")
         sources_orphelines(props, sources_par_id, rapport)
 
     if rapport.fictives:

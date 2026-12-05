@@ -101,3 +101,15 @@ export function afficherAffinites(liste, resultats) {
     liste.append(item);
   }
 }
+
+// Partis retenus dont le programme 2027 n'est pas encore publié : une phrase, sans score.
+// Ordre alphabétique, comme la liste des affinités. Paragraphe masqué s'il n'y en a aucun.
+export function afficherSansProgramme(paragraphe, partis) {
+  const noms = partis
+    .map((p) => `${p.nom} (${p.candidat})`)
+    .sort((a, b) => a.localeCompare(b, "fr"));
+  paragraphe.hidden = noms.length === 0;
+  paragraphe.textContent = noms.length
+    ? `Programme 2027 pas encore publié, donc absent du quiz pour l'instant : ${noms.join(", ")}.`
+    : "";
+}

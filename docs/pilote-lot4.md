@@ -40,10 +40,8 @@ du pilote : le site ne sort pas avec un seul parti réel (cahier des charges).
 ## 1. Déroulé
 
 Suivre **docs/chaine-agents.md à la lettre**, étapes 1 à 8. Pour l'étape 1, donner à
-l'extracteur : `lfi`, l'URL notée au § 0, `sante`.
-
-Si l'extracteur lit une page de chapitre au lieu de `programme_url`, `chaine.py controler 1`
-affiche l'avertissement « programme_url diffère » : c'est attendu ici, à noter au journal.
+l'extracteur : `lfi`, les **deux documents** déclarés dans `partis.json` (plan santé en PDF,
+chapitre 4 du livre), `sante`. Chaque extrait porte l'URL de son document.
 
 ## 2. Journal de bord (à remplir pendant le pilote)
 
@@ -70,24 +68,22 @@ Points laissés « à réévaluer au pilote » dans les lots précédents :
    propositions santé un programme complet fournit-il réellement ?
 2. **Vocabulaire de campagne** (`MOTS_DE_CAMPAGNE`, tools/regles.py) : quels mots marqués
    l'auditeur ou vous avez repérés ? → liste à enrichir.
-3. **Intégration des réponses dans `fiches.json`** : faite à la main par l'orchestrateur.
-   Combien de temps / d'erreurs ? Si c'est pénible, la scripter dans `chaine.py`.
-4. **Empreinte** : une page de chapitre peut changer sans que la page d'accueil
-   `programme/laec/` change. Faut-il suivre l'URL du chapitre plutôt que celle de l'accueil ?
+3. ~~Intégration des réponses dans `fiches.json`~~ : **réglé le 05/12/2026**, scriptée
+   (`chaine.py integrer`, `retour`, `livrer`). Au pilote : noter tout cas que le script gère mal.
+4. ~~Empreinte de la page d'accueil ou du chapitre~~ : **réglé le 05/12/2026**, on suit chaque
+   document réellement traité (voir q. 6).
 5. **Une session par lot** : le lot santé complet a-t-il tenu dans une session (durée,
    longueur du contexte, interruptions) ? Sinon, faut-il découper un thème en sous-axes ?
 
-6. **Veille sur plusieurs documents** : `partis.json` ne suit qu'une URL par parti
-   (`programme_url`). Avec un plan thématique en plus du livre, faut-il suivre plusieurs
-   empreintes par parti (une par document traité) ?
+6. ~~Veille sur plusieurs documents~~ : **réglé le 05/12/2026**, `partis.json` porte une liste
+   `documents` (une empreinte par document), et `empreinte.py verifier` les suit tous.
 
 ## 4. Fin du pilote
 
 1. Remise à l'éditeur comme prévu (docs/chaine-agents.md, « Fin du lot »).
-2. Calculer l'empreinte de l'URL **réellement traitée** et la recopier dans `programme_hash`
-   (avec `programme_date` = date du traitement) :
-   `py tools/empreinte.py calculer <URL>`.
-   Tant que la valeur reste `sha256:fictif`, la veille ignore le parti : c'est voulu, on ne
-   surveille un programme qu'une fois traité.
+2. Pour **chaque document** traité, calculer l'empreinte et la recopier dans son `empreinte`
+   (avec `traite_le` = date du traitement) : `py tools/empreinte.py calculer <URL>`.
+   Tant que la valeur reste `sha256:fictif`, la veille ignore le document : c'est voulu, on ne
+   surveille un document qu'une fois traité.
 3. Me rapporter le journal (§ 2) et les réponses aux questions (§ 3) : on décide ensemble
    des ajustements avant d'ouvrir d'autres programmes.

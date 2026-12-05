@@ -2,12 +2,14 @@
 
 Principe : une « empreinte » (hash SHA-256) est un résumé de 64 caractères d'un contenu.
 Le même contenu donne TOUJOURS la même empreinte ; le moindre changement en donne une autre.
-On stocke l'empreinte du programme traité dans data/partis.json (champ programme_hash),
-puis on recalcule chaque semaine : si elle diffère, le programme a bougé → à retraiter.
+On stocke l'empreinte de chaque document traité dans data/partis.json (champ « empreinte »
+de chaque élément de « documents »), puis on recalcule chaque semaine : si elle diffère,
+le document a bougé → à retraiter. Un parti peut avoir plusieurs documents (livre, plan
+thématique, chapitre) : chacun est suivi séparément.
 
 Usage (depuis le dossier du projet) :
     py tools/empreinte.py calculer <url ou fichier>   # affiche l'empreinte à coller dans partis.json
-    py tools/empreinte.py verifier                    # compare tous les partis, affiche le bilan
+    py tools/empreinte.py verifier                    # compare tous les documents, affiche le bilan
     py tools/empreinte.py verifier --rapport r.md     # idem + écrit r.md S'IL Y A quelque chose à signaler
                                                       # (c'est ce que fait GitHub Actions chaque semaine)
 
@@ -19,7 +21,7 @@ Ce que l'on hashe (choix validé au lot 3) :
          Reste possible : un texte visible qui change sans toucher au programme
          (« mis à jour le… », actualités en bas de page) → l'éditeur juge.
 
-Ce script ne modifie AUCUN fichier de data/ : mettre à jour programme_hash reste un geste humain,
+Ce script ne modifie AUCUN fichier de data/ : mettre à jour une empreinte reste un geste humain,
 APRÈS avoir retraité le programme (sinon on effacerait l'alerte sans avoir rien relu).
 
 Bibliothèque standard uniquement (pas de pip install), comme les autres scripts de tools/.
@@ -163,30 +165,34 @@ def commande_calculer(source):
         sys.exit(f"ERREUR : {source} : {e}")
     print(f"Nature : {nature}")
     print(f"Empreinte : {valeur}")
-    print("→ À copier dans data/partis.json (programme_hash) APRÈS traitement du programme.")
+    print("→ À copier dans data/partis.json (« empreinte » du document, avec « traite_le »)"
+          " APRÈS traitement du document.")
 
 
 def commande_verifier(chemin_rapport):
-    """Compare chaque parti à son empreinte enregistrée. Trois issues possibles par parti :
-    identique, modifié, inaccessible. Un parti à empreinte fictive est ignoré (données du lot 1)."""
+    """Compare chaque document de chaque parti à son empreinte enregistrée. Trois issues
+    possibles : identique, modifié, inaccessible. Un document à empreinte fictive est ignoré
+    (pas encore traité). Un parti sans document (programme non publié) n'est pas surveillé."""
     modifies, inaccessibles, ignores, identiques = [], [], [], 0
 
     for p in charger_json(DATA / "partis.json"):
-        if p.get("programme_hash") == EMPREINTE_FICTIVE:
-            ignores.append(p["id"])
-            continue
-        try:
-            actuelle, nature = empreinte(*telecharger(p["programme_url"]))
-        except Exception as e:
-            inaccessibles.append((p, str(e)))
-            print(f"  ?  {p['id']} : inaccessible ({e})")
-            continue
-        if actuelle == p["programme_hash"]:
-            identiques += 1
-            print(f"  =  {p['id']}")
-        else:
-            modifies.append((p, actuelle, nature))
-            print(f"  ≠  {p['id']} : MODIFIÉ ({nature})")
+        for d in p.get("documents", []):
+            nom = f"{p['id']} — {d.get('titre', d.get('url'))}"
+            if d.get("empreinte") == EMPREINTE_FICTIVE:
+                ignores.append(nom)
+                continue
+            try:
+                actuelle, nature = empreinte(*telecharger(d["url"]))
+            except Exception as e:
+                inaccessibles.append((p, d, str(e)))
+                print(f"  ?  {nom} : inaccessible ({e})")
+                continue
+            if actuelle == d["empreinte"]:
+                identiques += 1
+                print(f"  =  {nom}")
+            else:
+                modifies.append((p, d, actuelle, nature))
+                print(f"  ≠  {nom} : MODIFIÉ ({nature})")
 
     print(f"\nBilan : {identiques} identique(s), {len(modifies)} modifié(s), "
           f"{len(inaccessibles)} inaccessible(s), {len(ignores)} ignoré(s) (empreinte fictive).")
@@ -203,24 +209,27 @@ def rediger_rapport(modifies, inaccessibles):
     juger si le changement est réel reste le travail de l'éditeur."""
     lignes = [f"Veille automatique du {date.today().isoformat()}.", ""]
     if modifies:
-        lignes += ["## Programmes modifiés", "",
-                   "| Parti | Traité le | URL | Nouvelle empreinte |", "|---|---|---|---|"]
-        for p, actuelle, nature in modifies:
-            lignes.append(f"| `{p['id']}` | {p['programme_date']} | {p['programme_url']} "
+        lignes += ["## Documents modifiés", "",
+                   "| Parti | Document | Traité le | URL | Nouvelle empreinte |", "|---|---|---|---|---|"]
+        for p, d, actuelle, nature in modifies:
+            lignes.append(f"| `{p['id']}` | {d.get('titre', '')} | {d.get('traite_le', '?')} | {d['url']} "
                           f"| `{actuelle[:19]}…` ({nature}) |")
         lignes.append("")
     if inaccessibles:
-        lignes += ["## Programmes inaccessibles", "",
-                   "Panne passagère, ou programme retiré / déplacé ? À vérifier à la main.", ""]
-        for p, erreur in inaccessibles:
-            lignes.append(f"- `{p['id']}` — {p['programme_url']} — {erreur}")
+        lignes += ["## Documents inaccessibles", "",
+                   "Panne passagère, ou document retiré / déplacé ? À vérifier à la main.", ""]
+        for p, d, erreur in inaccessibles:
+            lignes.append(f"- `{p['id']}` — {d.get('titre', '')} — {d['url']} — {erreur}")
         lignes.append("")
     lignes += ["## Que faire ?", "",
-               "1. Ouvrir le programme et repérer ce qui a changé (une page HTML peut changer "
+               "1. Ouvrir le document et repérer ce qui a changé (une page HTML peut changer "
                "sans que le programme change : dans ce cas, seulement mettre à jour l'empreinte).",
                "2. Si le fond a changé : retraiter les thèmes concernés en suivant `docs/chaine-agents.md`.",
                "3. Puis `py tools/empreinte.py calculer <url>` et reporter l'empreinte et la date "
-               "dans `data/partis.json`, valider, committer, fermer cette issue."]
+               "(`traite_le`) du document dans `data/partis.json`, valider, committer, fermer cette issue.",
+               "",
+               "Rappel : un parti dont le programme 2027 vient de paraître n'est pas détecté ici "
+               "(rien à comparer) : la file des lots (`docs/file-des-lots.md`) le suit."]
     return "\n".join(lignes) + "\n"
 
 
@@ -230,7 +239,7 @@ def main():
     sous = parseur.add_subparsers(dest="commande", required=True)
     calc = sous.add_parser("calculer", help="affiche l'empreinte d'une URL ou d'un fichier")
     calc.add_argument("source")
-    verif = sous.add_parser("verifier", help="compare tous les partis de data/partis.json")
+    verif = sous.add_parser("verifier", help="compare tous les documents de data/partis.json")
     verif.add_argument("--rapport", help="fichier Markdown à écrire s'il y a quelque chose à signaler")
     args = parseur.parse_args()
 
