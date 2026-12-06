@@ -2,8 +2,8 @@
 
 La liste des lots à traiter, dans l'ordre. **Une session = un lot**, voir docs/chaine-agents.md.
 L'éditeur ouvre une nouvelle session dans ce dossier et colle le message d'ouverture (plus bas),
-avec le premier lot « à faire » de la file. En fin de session, l'orchestrateur met à jour cette
-file : statut du lot, date, nombre de fiches livrées.
+avec le premier lot « à faire » de la file. En fin de session, l'orchestrateur suit la
+« Clôture d'une session » (en bas de ce document).
 
 ## Plan d'ensemble (décidé le 05/12/2026)
 
@@ -11,8 +11,11 @@ file : statut du lot, date, nombre de fiches livrées.
 | --- | --- | --- |
 | 1 | Fiabiliser la chaîne : `integrer` / `retour` / `livrer`, plusieurs documents par parti, affichage « programme non publié » | fait le 05/12/2026 |
 | 2 | Inventaire des candidats (tableau ci-dessous), avec URL officielles et alias proposés | fait le 05/12/2026 (validé par l'éditeur, intégré à `partis.json`) |
-| 3 | Pilote `lfi-sante`, puis bilan des questions du § 3 de docs/pilote-lot4.md avec l'éditeur | en cours : étapes 1-5 faites, étapes 6-7 : paquets 1-2 sur 6 faits (06/12/2026), reprise au paquet 3 |
-| 4 | Extension : un lot par session, depuis la file | à faire |
+| 3 | Pilote `lfi-sante`, puis bilan des questions du § 3 de docs/pilote-lot4.md avec l'éditeur | en pause : étapes 1-5 faites sur les 146 fiches, étapes 6-7 : paquets 1-4 sur 6 (06/12/2026). Arrêté après deux points d'étape (procédé jugé trop lent) : voir 3 bis |
+| 3 bis | Appliquer les décisions du 06/12/2026 (§ 10 de travail/point-projet-2026-12-06-bis.md) : tirage de 5 mesures par parti et par thème, sources « fait » / « avis », explication sobre sans source, consignes du rédacteur, deux tours au maximum | fait le 06/12/2026 (docs, agents, `chaine.py`, `regles.py`, `valider.py`, méthodologie, `main.js`) |
+| 3 ter | Reprise du pilote avec la nouvelle méthode : `tirer`, puis étape 5 refaite sur les 5 fiches tirées, étapes 6 à 8, `livrer` (premier `data/tirages.json`) | **prochaine session** |
+| 3 quater | Écran « tout voir » (mesures non tirées : citation + lien, depuis `data/tirages.json`) et contrôle de ce fichier par `valider.py` | à faire, après 3 ter (il faut un vrai tirage publié pour le tester) |
+| 4 | Extension : un lot par session, depuis la file (chaque lot : étape 1, `tirer`, étapes 2 à 8 sur 5 fiches) | à faire |
 | 5 | Mars 2027 : liste du Conseil constitutionnel, retrait des partis fictifs avant mise en ligne | à faire |
 
 ## Périmètre (décidé le 05/12/2026)
@@ -81,7 +84,7 @@ Thèmes : economie, travail, sante, education, ecologie, securite, immigration, 
 
 | # | Lot (dossier `travail/…`) | Parti | Thème | Documents (titres dans partis.json) | Statut | Date | Fiches livrées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | en cours (étapes 1-5 ; 6-7 : paquets 1-2/6 faits, san-046 soumise à l'éditeur ; reprise au paquet 3) | 2026-12-06 | |
+| 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | en pause (étapes 1-5 ; 6-7 : paquets 1-4/6). Reprise = plan 3 ter : `tirer` (5 fiches), étape 5 refaite, 6-8, `livrer` | 2026-12-06 | |
 
 Après le pilote et le bilan avec l'éditeur, on ajoute ici les autres thèmes de `lfi`, puis
 les lots des autres candidats, à mesure que leurs programmes paraissent.
@@ -92,9 +95,30 @@ les lots des autres candidats, à mesure que leurs programmes paraissent.
 Lot n° <#> de docs/file-des-lots.md : <dossier>, parti <id>, thème <theme>.
 Suis docs/chaine-agents.md à la lettre, de l'étape 1 à « Fin du lot » (livrer).
 Avant l'étape 1 : vérifie que les documents du lot sont bien déclarés dans data/partis.json.
+Juste après l'étape 1 : py tools/chaine.py tirer (une seule fois) ; seules les 5 mesures tirées
+passent les étapes 2 à 8.
 N'utilise que integrer / retour / livrer pour modifier les fiches.
-Arrête-toi et demande-moi si : un document est inaccessible, un agent échoue 3 fois de suite
-à la même étape, ou une fiche demande un jugement que la procédure ne tranche pas.
-En fin de session : mets à jour la ligne du lot dans la file, et donne-moi le récap
-(fiches livrées, retours, sources écartées, points à relire en priorité).
+Arrête-toi et demande-moi si : un document est inaccessible, un agent rend 3 réponses
+refusées de suite à la même étape, une fiche atteint deux tours de retour à la même étape,
+ou une fiche demande un jugement que la procédure ne tranche pas.
+En fin de session : suis « Clôture d'une session » dans docs/file-des-lots.md.
 ```
+
+## Clôture d'une session
+
+Toute session (lot de programme ou session de travail sur les outils) se termine ainsi,
+**sans committer** : l'éditeur relit, teste et committe lui-même.
+
+1. **Arrêt propre** : la dernière étape lancée est intégrée (`integrer` sans erreur) ou pas
+   commencée ; rien ne reste à moitié collé dans un `etape-N-sortie.json`.
+2. **Contrôle** : `py tools/valider.py` affiche 0 erreur (obligatoire si `data/` a changé).
+3. **Journal du lot** (`travail/<lot>/journal.md`) : dernière étape terminée, fiches en retour
+   et leur nombre de tours, points « à trancher par l'éditeur ».
+4. **Ce document** : ligne du lot dans la file (statut, date, fiches livrées) et, si besoin,
+   ligne du plan d'ensemble.
+5. **Récap à l'éditeur**, fichier par fichier : ce qui a changé, ce qui a été testé et comment,
+   ce qui ne l'a pas été, points à relire en priorité (fiches livrées, retours, sources écartées).
+6. **Suite** : la prochaine session prévue (ligne du plan ou de la file) et son message
+   d'ouverture prêt à coller.
+7. **Nom de commit proposé**, au format des précédents (`étape <n> : <objet> (<pause|fin>)`).
+   L'orchestrateur ne lance jamais `git commit`.

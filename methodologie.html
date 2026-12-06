@@ -32,11 +32,45 @@
       <li>Chaque proposition passe par plusieurs étapes séparées : on la relève dans le programme, on la réécrit, on cherche et on vérifie des sources, on contrôle la neutralité. Une <strong>personne relit et valide</strong> le tout avant publication.</li>
     </ul>
 
+    <h2>Pourquoi 5 questions par parti et par thème ?</h2>
+    <p>
+      Certains programmes comptent plus de cent mesures sur un thème, d'autres une dizaine.
+      Tout poser rendrait le quiz interminable et donnerait plus de poids aux programmes les plus longs.
+      Le quiz pose donc <strong>5 mesures par parti et par thème</strong>, le même nombre pour tous.
+      C'est aussi le minimum pour qu'un score s'affiche : un seul thème suffit.
+    </p>
+    <p>
+      Ces 5 mesures sont <strong>tirées au sort</strong>, une seule fois, juste après le relevé du programme
+      et avant toute réécriture. Personne ne les choisit. Le tirage se vérifie : pour chaque mesure, on calcule
+      l'empreinte SHA-256 du texte « parti-thème-date du relevé », suivi d'un retour à la ligne et de la citation
+      exacte. Les 5 plus petites empreintes sont retenues. N'importe quel outil SHA-256 redonne le même résultat.
+    </p>
+    <!-- Session suivante : affichage « tout voir » (mesures non tirées, citation + lien), à partir de data/tirages.json. -->
+    <p>
+      Les mesures non tirées ne disparaissent pas : la liste complète des mesures relevées, avec le lien
+      vers le programme et le résultat du tirage, est publiée avec le site.
+    </p>
+
     <h2>D'où viennent les explications ?</h2>
     <p>
-      Chaque explication s'appuie sur <strong>au moins deux sources d'orientations différentes</strong>, jamais une seule.
-      Quand aucune analyse indépendante n'existe, le quiz l'indique au lieu de citer une source isolée.
-      Le programme d'un parti n'est jamais utilisé comme source sur l'effet de ses propres mesures.
+      Une source peut servir à deux choses, et chacune a sa règle.
+    </p>
+    <ul>
+      <li>
+        <strong>Vérifier un fait.</strong> Si l'explication donne un chiffre ou dit qu'un dispositif existe déjà,
+        une source publique le confirme : une loi, une statistique officielle, un rapport public.
+        Une seule suffit, car elle fait foi.
+      </li>
+      <li>
+        <strong>Donner des avis sur la mesure.</strong> Quand nous citons des analyses qui la jugent, il y en a
+        au moins deux, de catégories différentes. Un think tank d'un bord n'est jamais cité sans un think tank de l'autre.
+      </li>
+    </ul>
+    <p>
+      Sans source pour vérifier les faits, l'explication décrit seulement la mesure, sans chiffre ni comparaison
+      avec la situation actuelle, et le quiz le signale. Les estimations annoncées par un programme sont
+      présentées comme telles (« selon ses auteurs »), jamais comme des faits établis. Le programme d'un parti
+      n'est jamais utilisé comme source sur l'effet de ses propres mesures.
     </p>
     <p>Classement des sources par orientation :</p>
     <div class="tableau-defilant">
@@ -45,16 +79,17 @@
           <tr><th scope="col">Catégorie</th><th scope="col">Exemples</th></tr>
         </thead>
         <tbody>
-          <tr><td>Institutionnel public</td><td>Cour des comptes, INSEE, COR, HCFP, Banque de France, DREES, France Stratégie, CPO</td></tr>
-          <tr><td>Académique</td><td>IPP, OFCE (perçu centre-gauche), CEPII, travaux universitaires</td></tr>
+          <tr><td>Institutionnel public</td><td>Cour des comptes, INSEE, COR, HCFP, Banque de France, DREES, France Stratégie, CPO, rapports de l'Assemblée nationale et du Sénat, Légifrance, Santé publique France, IGAS</td></tr>
+          <tr><td>Académique</td><td>IPP, OFCE (perçu centre-gauche), CEPII, Inserm, Irdes, travaux universitaires</td></tr>
           <tr><td>Think tank libéral / droite</td><td>Institut Montaigne, IFRAP, Fondapol</td></tr>
           <tr><td>Think tank gauche / centre-gauche</td><td>Terra Nova, Fondation Jean-Jaurès, Institut Rousseau</td></tr>
-          <tr><td>International</td><td>OCDE, FMI, Commission européenne</td></tr>
+          <tr><td>International</td><td>OCDE, FMI, Commission européenne, OMS</td></tr>
         </tbody>
       </table>
     </div>
     <p class="discret">
       Classer une source est déjà un jugement : nous publions ce classement pour qu'il puisse être vérifié et discuté.
+      Pour vérifier un fait, seules les sources publiques, académiques ou internationales sont acceptées.
     </p>
 
     <h2>Comment l'affinité est-elle calculée ?</h2>

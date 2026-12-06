@@ -52,6 +52,7 @@ en parallèle produiraient les **mêmes identifiants**. On termine donc un lot (
 | --- | --- | --- |
 | `etape-1-sortie.json` | orchestrateur (réponse de l'extracteur) | oui |
 | `fiches.json` | `chaine.py creer`, puis orchestrateur | oui |
+| `tirage.json` | `chaine.py tirer` (une seule fois) | oui |
 | `etape-N-entree.json` | `chaine.py masquer N` | **non** |
 | `etape-N-sortie.json` | orchestrateur (réponse de l'agent N) | non |
 | `etape-N-integree.txt` | `chaine.py integrer` (empreinte de la réponse intégrée) | non |
@@ -67,6 +68,24 @@ en parallèle produiraient les **mêmes identifiants**. On termine donc un lot (
 3. Enregistrer sa réponse dans `etape-1-sortie.json`, puis `py tools/chaine.py controler 1 travail/<lot>`.
 4. `py tools/chaine.py creer travail/<lot>`.
 
+### Tirage (juste après l'étape 1)
+
+`py tools/chaine.py tirer travail/<lot>`
+
+Seules **5 mesures par parti et par thème** passent les étapes 2 à 8 (décision du 06/12/2026).
+Pourquoi 5 : un score n'est affiché qu'à partir de 5 réponses (`js/score.js`), donc un seul
+thème coché suffit au visiteur ; et le quiz reste autour de 30 à 45 questions par thème.
+
+- **Règle** (personne ne choisit) : graine = `parti-thème-date du relevé` ; pour chaque citation,
+  empreinte SHA-256 de `graine + retour à la ligne + citation` ; on garde les 5 plus petites.
+  Moins de 5 mesures : toutes sont gardées. Le calcul se refait avec n'importe quel outil SHA-256.
+- **Une seule fois** : `tirer` refuse un lot qui a déjà son `tirage.json`. Ne jamais l'effacer pour retirer.
+- Les mesures non tirées restent dans `fiches.json` ; `masquer`, `retour` et `livrer` les ignorent.
+- `livrer` publie le tirage dans `data/tirages.json` (graine, règle, toutes les citations relevées
+  avec leur lien, tirées ou non) : c'est ce que le visiteur pourra consulter en « tout voir ».
+- Pas de remplacement : si deux mesures tirées sont regroupées à l'étape 4, le parti en garde 4.
+- Les fiches déjà `rejete` (doublons regroupés, cas du pilote tiré après coup) ne participent pas.
+
 ### Étapes 2 à 8 : un cycle identique
 
 1. `py tools/chaine.py masquer N travail/<lot>` ;
@@ -81,6 +100,12 @@ en parallèle produiraient les **mêmes identifiants**. On termine donc un lot (
 5. **Retours** : si `integrer` affiche « Fiches en retour », les traiter avant d'avancer :
    `py tools/chaine.py masquer <vers> travail/<lot> --retours`, puis reprendre le cycle à partir
    de cette étape, pour ces fiches seulement (`--ids` aux étapes suivantes).
+6. **Deux tours au maximum** (décision du 06/12/2026) : une fiche renvoyée deux fois à la même
+   étape (ex. neutraliseur ↔ contrôleur de fidélité) n'y retourne pas une troisième fois. Elle
+   s'arrête et l'orchestrateur la note au journal, « à trancher par l'éditeur », avec les deux
+   motifs. Raison : au pilote, le contrôleur ne convergeait pas toujours (il soulevait de
+   nouveaux écarts, voire rejetait sa propre suggestion). Le script ne compte pas les tours :
+   c'est à l'orchestrateur de les suivre dans le journal.
 
 `py tools/chaine.py controler N travail/<lot>` reste disponible pour contrôler une réponse sans l'intégrer.
 
@@ -91,13 +116,21 @@ Ce que fait `integrer` à chaque étape (pour relire le résultat, pas pour le r
 | 2 | neutraliseur | Copie `texte_neutre` ; solde un `retour` vers 2 |
 | 3 | controleur-fidelite | Fiche non fidèle → `"retour": {"vers": 2, "depuis": 3, "motif": "<ecarts>"}` |
 | 4 | regroupeur | Voir « Regroupement » ci-dessous |
-| 5 | redacteur | Copie `explication` ; solde un `retour` vers 5 |
-| 6 | chercheur-sources | Copie `sources` dans `sources_proposees`. Liste vide → `sources: []`, statut `sources_ok` (pas d'étape 7). Une `remarque` est **affichée** : si elle contredit un chiffre, c'est à l'orchestrateur de décider (commande `retour`, ci-dessous) |
-| 7 | verificateur | Voir « Sources validées » ci-dessous |
+| 5 | redacteur | Copie `explication` ; solde un `retour` vers 5. Retour « explication sobre » → statut `sources_ok` directement (plus rien à vérifier : pas d'étapes 6-7) |
+| 6 | chercheur-sources | Copie `sources` dans `sources_proposees`. Liste vide → `sources: []` et retour vers 5 « explication sobre » (pas d'étape 7). Une `remarque` est **affichée** : fait non vérifié ou contredit → c'est à l'orchestrateur de décider (commande `retour`, ci-dessous) |
+| 7 | verificateur | Voir « Sources : deux usages » ci-dessous |
 | 8 | auditeur-neutralite | Certitude forte sur la **forme** → `retour` vers 2 avec l'`indice` (puis refaire 2, 3, 8 pour elle). Sinon statut `neutre_ok` |
 
 Chaque changement de statut ajoute à `historique` :
 `{"date": "AAAA-MM-JJ", "etape": "<nouveau statut>", "par": "agent-<nom>"}`.
+
+### Explication sobre
+
+Une explication ne garde un fait (chiffre, dispositif existant…) que si une source **« fait »**
+vérifiée le confirme. Sinon, `integrer` (étape 6 ou 7) renvoie la fiche au rédacteur avec un motif
+fixe qui commence par « EXPLICATION SOBRE » : il décrit alors seulement la mesure. Au contrôle de
+l'étape 5, un chiffre absent du texte neutre est une ERREUR ; un mot comme « aujourd'hui » ou
+« déjà » est un avertissement, à relire. La fiche passe ensuite directement à l'étape 8.
 
 Renvoi décidé par l'orchestrateur (ex. remarque du chercheur qui contredit un chiffre) :
 `py tools/chaine.py retour travail/<lot> --id san-003 --vers 5 --depuis 6 --motif "…"`.
@@ -114,19 +147,33 @@ Pour chaque groupe validé :
 - une seule origine par parti : si le même parti cite la mesure dans deux documents, la première
   citation est gardée, l'autre reste lisible dans la fiche rejetée.
 
-### Sources validées (étape 7)
+### Sources : deux usages (étapes 6-7)
+
+Décision du 06/12/2026 : chaque source porte un `usage`, et chaque usage a sa règle.
+
+| Usage | Sert à | Règle |
+| --- | --- | --- |
+| `fait` | vérifier un fait de l'explication | **une** source officielle ou primaire suffit (catégorie `institutionnel`, `academique` ou `international`, jamais un think tank) |
+| `avis` | montrer des analyses qui jugent la mesure | facultatif ; si présents : au moins 2, de catégories différentes, et un think tank d'un bord exige un think tank de l'autre |
 
 Une source est retenue si `accessible`, `citation_trouvee` et `appuie_explication` valent tous `true`.
-- Si les sources retenues respectent l'équilibre : chacune est ajoutée à `data/sources.json`
-  (id `src-<auteur>-<AAAA>-<MM>`, `verifie_le` = date du jour ; id réutilisé si l'URL y est déjà),
-  la fiche garde leurs ids dans `sources` et passe en `sources_ok`.
-- Sinon (une seule source, ou aucune, ou une seule orientation) : `retour` vers 6, avec la liste
-  des sources écartées comme motif. Jamais de source isolée.
+À l'intégration de l'étape 7 :
+- les sources retenues sont ajoutées à `data/sources.json` avec leur `usage` (id
+  `src-<auteur>-<AAAA>-<MM>`, `verifie_le` = date du jour ; id réutilisé si l'URL y est déjà) ;
+- avis plus équilibrés après tri → **tous les avis sont écartés** (ils sont facultatifs, on ne
+  relance pas la recherche pour eux) ;
+- au moins un `fait` retenu → `sources_ok` ;
+- aucun `fait` retenu → retour vers 5, « explication sobre ». Si une source « fait » a été écartée
+  pour une raison réparable (lien mort, citation mal recopiée), l'orchestrateur peut préférer
+  `retour --vers 6`, dans la limite des deux tours.
+
+Une source de `data/sources.json` sans `usage` (ancien format) est lue comme un avis.
 
 ## Fin du lot : remise à l'éditeur
 
-1. `py tools/chaine.py livrer travail/<lot>` : copie les fiches `neutre_ok` dans `data/propositions.json`
-   (sans les champs de travail) et lance `valider.py`, qui doit afficher 0 erreur.
+1. `py tools/chaine.py livrer travail/<lot>` : copie les fiches tirées `neutre_ok` dans
+   `data/propositions.json` (sans les champs de travail), publie le tirage dans `data/tirages.json`,
+   et lance `valider.py`, qui doit afficher 0 erreur.
    Refusé si une fiche n'est pas terminée ; `--partiel` livre seulement les fiches prêtes
    (à noter au journal : les autres attendent une prochaine session).
 2. **L'éditeur** relit chaque fiche (citation ↔ document, texte neutre, explication, sources),
@@ -140,4 +187,6 @@ Une source est retenue si `accessible`, `citation_trouvee` et `appuie_explicatio
 - Ne jamais transmettre `fiches.json`, `etape-1-sortie.json` ou `data/` à un agent 2 à 8.
 - Ne jamais corriger soi-même un texte neutre ou une explication : le renvoyer à l'agent concerné.
 - Ne jamais modifier `fiches.json` à la main : passer par `integrer`, `retour` ou `livrer`.
+- Ne jamais refaire un tirage (ni effacer `tirage.json`) ; ne jamais traiter une mesure non tirée.
+- Deux tours au maximum par étape et par fiche ; au-delà, l'éditeur tranche.
 - Un programme volumineux se traite thème par thème : une session par lot (voir « Une session = un lot »).

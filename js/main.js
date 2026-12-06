@@ -122,10 +122,13 @@ function afficherQuestion() {
 
   const liste = $("liste-sources");
   liste.replaceChildren();
-  // Règle d'équilibre : jamais une seule source. Moins de 2 → message dédié.
-  if (sources.length < 2) {
+  // Deux usages (voir la méthodologie) : une source « fait » vérifie l'explication (une seule
+  // suffit) ; un « avis » juge la mesure (l'équilibre est contrôlé par tools/valider.py).
+  // Aucune source : l'explication a été réduite à la description de la mesure, on le dit.
+  if (sources.length === 0) {
     const li = document.createElement("li");
-    li.textContent = "Nous n'avons trouvé aucune analyse indépendante de cette mesure.";
+    li.textContent =
+      "Nous n'avons pas trouvé de source publique pour aller plus loin : l'explication se limite donc à décrire la mesure.";
     liste.append(li);
   } else {
     for (const s of sources) {
@@ -135,7 +138,10 @@ function afficherQuestion() {
       lien.target = "_blank";
       lien.rel = "noopener noreferrer";
       lien.textContent = `${s.titre} (nouvel onglet)`;
-      li.append(lien, ` — ${s.auteur}, ${libelleCategorie(s.categorie)}, ${formaterDate(s.date)}`);
+      // Sans « usage » (ancien format), la source est lue comme un avis, comme dans regles.py.
+      const role = s.usage === "fait" ? "Vérifie l'explication" : "Avis sur la mesure";
+      li.append(`${role} : `, lien,
+        ` — ${s.auteur}, ${libelleCategorie(s.categorie)}, ${formaterDate(s.date)}`);
       liste.append(li);
     }
   }

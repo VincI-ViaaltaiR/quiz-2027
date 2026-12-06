@@ -42,6 +42,14 @@ THEMES = {
 CATEGORIES = ("institutionnel", "academique", "think-tank-droite", "think-tank-gauche", "international")
 THINK_TANKS = {"think-tank-droite", "think-tank-gauche"}
 
+# Deux usages d'une source (décision du 06/12/2026) :
+#   « fait » : elle VÉRIFIE un fait de l'explication (chiffre, loi existante…). Une seule
+#              suffit, à condition d'être officielle ou primaire : jamais un think tank.
+#   « avis » : elle JUGE la mesure. Là seulement, l'équilibre des orientations est exigé.
+# Une source sans « usage » (ancien format) est lue comme un avis : c'était l'ancienne règle.
+USAGES_SOURCE = ("fait", "avis")
+CATEGORIES_FAIT = ("institutionnel", "academique", "international")
+
 MOTS_MAX_EXPLICATION = 60
 
 # Adjectifs de jugement interdits dans une explication (liste indicative, à compléter).
@@ -129,24 +137,43 @@ def jugements_trouves(texte):
 # --- Équilibre des sources ------------------------------------------------
 
 def problemes_equilibre(categories):
-    """Applique les règles d'équilibre du cahier des charges à une liste de catégories
-    (une par source). Renvoie (erreurs, avertissements), deux listes de phrases.
+    """Règles d'équilibre, appliquées aux seuls AVIS (une catégorie par avis).
+    Renvoie (erreurs, avertissements), deux listes de phrases.
 
-    Liste vide = « Aucune analyse indépendante identifiée » : c'est autorisé.
+    Liste vide = aucun avis cité : c'est autorisé (les avis sont facultatifs).
     """
     erreurs, avertissements = [], []
     if not categories:
         return erreurs, avertissements
     if len(categories) == 1:
-        erreurs.append("une seule source : il en faut au moins 2, ou aucune (« aucune analyse indépendante »)")
+        erreurs.append("un seul avis : il en faut au moins 2, d'orientations différentes, ou aucun")
     elif len(set(categories)) < 2:
-        erreurs.append(f"toutes les sources ont la même orientation ({categories[0]})")
+        erreurs.append(f"tous les avis ont la même orientation ({categories[0]})")
     presents = THINK_TANKS & set(categories)
     if len(presents) == 1:
         erreurs.append(f"un think tank est cité ({presents.pop()}) sans think tank d'une autre orientation")
-    if categories and "institutionnel" not in categories:
-        avertissements.append("aucune source institutionnelle : vérifier qu'il n'en existe vraiment pas")
     return erreurs, avertissements
+
+
+def usage_de(source):
+    """« fait » ou « avis » ; absent (ancien format) = avis."""
+    return source.get("usage", "avis")
+
+
+def problemes_sources(sources):
+    """Règles complètes sur les sources d'une fiche (dictionnaires avec « categorie » et
+    « usage »). Renvoie (erreurs, avertissements).
+    - un fait se vérifie avec UNE source officielle ou primaire : pas d'équilibre à chercher ;
+    - les avis, eux, doivent être équilibrés (problemes_equilibre)."""
+    erreurs, avertissements = [], []
+    for s in sources:
+        if usage_de(s) not in USAGES_SOURCE:
+            erreurs.append(f"usage inconnu « {s.get('usage')} » (attendu : fait ou avis)")
+        elif usage_de(s) == "fait" and s.get("categorie") not in CATEGORIES_FAIT:
+            erreurs.append(f"une source « {s.get('categorie')} » ne peut pas vérifier un fait "
+                           "(seulement institutionnel, academique ou international) : la classer en avis")
+    e, a = problemes_equilibre([s.get("categorie") for s in sources if usage_de(s) == "avis"])
+    return erreurs + e, avertissements + a
 
 
 # --- Masquage des partis --------------------------------------------------

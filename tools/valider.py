@@ -18,12 +18,14 @@ import sys
 from regles import (CATEGORIES, DATA, EMPREINTE_FICTIVE, MOTS_MAX_EXPLICATION, RE_EMPREINTE,
                     RE_ID_PROPOSITION, RE_ID_SIMPLE,
                     STATUTS, THEMES, charger_json, compter_mots, est_date_iso, est_url,
-                    jugements_trouves, motif_des_partis, noms_trouves, problemes_equilibre,
-                    sortie_utf8, texte_non_vide)
+                    jugements_trouves, motif_des_partis, noms_trouves, problemes_sources,
+                    sortie_utf8, USAGES_SOURCE, texte_non_vide)
 
 CHAMPS_PARTI = ("id", "nom", "candidat", "documents")
 CHAMPS_DOCUMENT = ("titre", "url", "empreinte")
 CHAMPS_SOURCE = ("id", "titre", "auteur", "categorie", "url", "date", "citation", "verifie_le")
+# « usage » (fait ou avis) : facultatif, une source sans usage est lue comme un avis (ancien format).
+CHAMPS_SOURCE_FACULTATIFS = ("usage",)
 CHAMPS_PROPOSITION = ("id", "theme", "texte_neutre", "origines", "explication", "sources",
                       "statut", "historique")
 # Champs tolérés en plus, uniquement dans un fichier de travail de la chaîne d'agents.
@@ -160,7 +162,9 @@ def origines_hors_documents(propositions, partis, rapport, nom_fichier):
 def valider_sources(sources, rapport):
     for s in sources:
         ou = f"sources.json [{s.get('id', '?')}]"
-        verifier_champs(s, CHAMPS_SOURCE, ou, rapport)
+        verifier_champs(s, CHAMPS_SOURCE, ou, rapport, tolères=CHAMPS_SOURCE_FACULTATIFS)
+        if "usage" in s and s["usage"] not in USAGES_SOURCE:
+            rapport.erreur(ou, f"usage inconnu « {s['usage']} » (attendu : fait ou avis)")
         for champ in ("id", "titre", "auteur", "citation"):
             if champ in s and not texte_non_vide(s[champ]):
                 rapport.erreur(ou, f"« {champ} » est vide")
@@ -232,16 +236,17 @@ def valider_contenu(prop, ou, sources_par_id, motif, rapport):
     if not isinstance(ids_sources, list):
         rapport.erreur(ou, "sources doit être une liste d'identifiants (vide = aucune analyse)")
         return
-    categories = []
+    citees = []
     ids_texte = [i for i in ids_sources if isinstance(i, str)]
     for i in ids_sources:
         if not isinstance(i, str) or i not in sources_par_id:
             rapport.erreur(ou, f"source inconnue « {i} » (absente de sources.json)")
         else:
-            categories.append(sources_par_id[i].get("categorie"))
+            citees.append(sources_par_id[i])
     if len(set(ids_texte)) != len(ids_texte):
         rapport.erreur(ou, "la même source est citée deux fois")
-    erreurs, avertissements = problemes_equilibre(categories)
+    # Un fait : une source officielle suffit. Des avis : équilibre exigé (voir regles.py).
+    erreurs, avertissements = problemes_sources(citees)
     for e in erreurs:
         rapport.erreur(ou, e)
     for a in avertissements:
