@@ -732,5 +732,185 @@
         "par": "donnees-fictives"
       }
     ]
+  },
+  {
+    "id": "san-026",
+    "theme": "sante",
+    "texte_neutre": "Définir collectivement la liste des soins et produits remboursés selon leur utilité médicale, et renégocier les prix jugés excessifs de certains laboratoires et professionnels.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Lutter contre les dépenses inutiles en définissant démocratiquement un périmètre de la solidarité de tous les biens et services médicaux dont l'utilité médicale est reconnue en renégociant les prix exorbitants exigés par certains laboratoires pharmaceutiques et certaines catégories de professionnel·les (optique, dentaire, audioprothèse, etc.)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 19
+      }
+    ],
+    "explication": "L'Assurance maladie rembourserait les soins et produits selon une liste établie collectivement, en fonction de leur utilité médicale. Les prix jugés trop élevés de certains laboratoires et professionnels de santé seraient renégociés. La Haute Autorité de santé évalue déjà l'utilité des médicaments ; la mesure change la façon d'établir la liste.",
+    "sources": [
+      "src-haute-autorite-de-sante-2026-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-05",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "sources_ok",
+        "par": "agent-chercheur-sources"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-100",
+    "theme": "sante",
+    "texte_neutre": "Développer une production publique de médicaments issus du vivant, notamment pour soigner les cancers.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Développer une production publique de biomédicaments notamment pour les thérapies contre le cancer",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36
+      }
+    ],
+    "explication": "Les médicaments issus du vivant, appelés biomédicaments, sont obtenus par un procédé biotechnologique à partir d'une source biologique, comme des protéines ou des cellules. Des établissements publics en produiraient davantage, en particulier pour soigner les cancers.",
+    "sources": [
+      "src-ansm-agence-nationale-de-securite-du-med-2022-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-05",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "sources_ok",
+        "par": "agent-chercheur-sources"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-129",
+    "theme": "sante",
+    "texte_neutre": "Rendre aux pharmacies des hôpitaux la capacité de fabriquer des médicaments.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Reconstruire les capacités de fabrication de médicaments des pharmacies hospitalières",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4"
+      }
+    ],
+    "explication": "Préparer des médicaments fait déjà partie des missions des pharmacies des hôpitaux. La mesure leur redonnerait les moyens d'en fabriquer elles-mêmes.",
+    "sources": [
+      "src-legifrance-2022-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-05",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-171",
+    "theme": "sante",
+    "texte_neutre": "Lancer un plan national de prévention et de soins des troubles alimentaires, comme l'anorexie ou la boulimie.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Lancer un plan national de prévention et de prise en charge des troubles des conduites alimentaires",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4"
+      }
+    ],
+    "explication": "Un plan national fixerait, pour tout le pays, des actions pour prévenir et soigner les troubles alimentaires. Ce sont des maladies liées au rapport à la nourriture, comme l'anorexie, où l'on se prive de manger, ou la boulimie, où l'on mange beaucoup d'un coup.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-05",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-174",
+    "theme": "sante",
+    "texte_neutre": "Traiter les causes des addictions et mener une politique de réduction des risques au lieu de sanctionner les consommateurs.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "S’attaquer aux causes des addictions pour engager une politique de réduction des risques plutôt que de continuer une politique de répression des consommateurs",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4"
+      }
+    ],
+    "explication": "La réduction des risques, déjà pratiquée en France, cherche à limiter les dangers de la drogue sans exiger l'arrêt, par exemple avec des seringues propres ou des salles de consommation encadrées. Elle deviendrait la priorité, avec le traitement des causes des addictions, plutôt que les sanctions contre les consommateurs.",
+    "sources": [
+      "src-sante-publique-france-drogues-info-servi-2025-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-05",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-06",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

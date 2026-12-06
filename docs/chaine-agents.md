@@ -100,6 +100,8 @@ thème coché suffit au visiteur ; et le quiz reste autour de 30 à 45 questions
 5. **Retours** : si `integrer` affiche « Fiches en retour », les traiter avant d'avancer :
    `py tools/chaine.py masquer <vers> travail/<lot> --retours`, puis reprendre le cycle à partir
    de cette étape, pour ces fiches seulement (`--ids` aux étapes suivantes).
+   Tant qu'une fiche porte un retour vers une étape, `masquer` ne la sort à aucune autre :
+   sans `--ids`, il l'écarte en le disant ; avec `--ids`, il refuse.
 6. **Deux tours au maximum** (décision du 06/12/2026) : une fiche renvoyée deux fois à la même
    étape (ex. neutraliseur ↔ contrôleur de fidélité) n'y retourne pas une troisième fois. Elle
    s'arrête et l'orchestrateur la note au journal, « à trancher par l'éditeur », avec les deux

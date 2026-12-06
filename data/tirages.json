@@ -1,0 +1,1141 @@
+[
+  {
+    "lot": "lfi-sante",
+    "parti": "lfi",
+    "theme": "sante",
+    "graine": "lfi-sante-2026-12-05",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-06",
+    "extraits": [
+      {
+        "id": "san-026",
+        "citation": "Lutter contre les dépenses inutiles en définissant démocratiquement un périmètre de la solidarité de tous les biens et services médicaux dont l'utilité médicale est reconnue en renégociant les prix exorbitants exigés par certains laboratoires pharmaceutiques et certaines catégories de professionnel·les (optique, dentaire, audioprothèse, etc.)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 19,
+        "empreinte": "0311e3ef98e9deec648b7ddfb567be7c2b8a494601deb3c54929b84a8debfa31",
+        "tiree": true
+      },
+      {
+        "id": "san-171",
+        "citation": "Lancer un plan national de prévention et de prise en charge des troubles des conduites alimentaires",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "0395e38088a438325e9211d6445c349f644015c6dd4de8df83079f6cf48bf9f8",
+        "tiree": true
+      },
+      {
+        "id": "san-100",
+        "citation": "Développer une production publique de biomédicaments notamment pour les thérapies contre le cancer",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "04457e74e532d8be948e1e7f663f9062933dd41a4900b9088b683df830aa9e7f",
+        "tiree": true
+      },
+      {
+        "id": "san-174",
+        "citation": "S’attaquer aux causes des addictions pour engager une politique de réduction des risques plutôt que de continuer une politique de répression des consommateurs",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "0463c57a1d7a8998dded121b14cd0c5e160f7c803501c4fc7281b948d7ecdd11",
+        "tiree": true
+      },
+      {
+        "id": "san-129",
+        "citation": "Reconstruire les capacités de fabrication de médicaments des pharmacies hospitalières",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "0b2fab883995ddc25e42d33144bfcc3cc1984734a336d856465918bdc72ecec9",
+        "tiree": true
+      },
+      {
+        "id": "san-078",
+        "citation": "Porter l’alimentation dans la restauration collective et scolaire à 100 % biologique et locale, diversifier les sources de protéines en augmentant la part des protéines végétales et garantir l’accès à une option végétarienne quotidienne",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 29,
+        "empreinte": "0b68eddea341ba39804e5309cea036aa6194680e0a96d9f93df63d7b4c57aa07",
+        "tiree": false
+      },
+      {
+        "id": "san-153",
+        "citation": "Recruter des médecins publics",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "0bcf1470d475f8605c8a8078d300011af6e583a7598726dd333dd6e7599345c1",
+        "tiree": false
+      },
+      {
+        "id": "san-009",
+        "citation": "Adapter la durée et les modalités d'indemnisation aux maladies chroniques, aux traitements prolongés et aux besoins de convalescence",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 16,
+        "empreinte": "14a43b8684d8c67a2afeea96745bcf89a62568bb9dfa1939fa41a8463e6a5130",
+        "tiree": false
+      },
+      {
+        "id": "san-086",
+        "citation": "Maintenir l’accès aux soins des personnes sans titre de séjour et renforcer les dispositifs de droit commun accessibles à toutes et tous",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 33,
+        "empreinte": "1530a3eee73342a9c9e995af2e22e0fda4cb5abe09b9ed5be993fbca11713900",
+        "tiree": false
+      },
+      {
+        "id": "san-031",
+        "citation": "Réguler l’installation des médecins et généraliser les guichets uniques pour les démarches d’installation des soignants",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "154543d6fede8e36e97ecda8f3ddde31fe8c6ad665b0f43fef013e9507b449c7",
+        "tiree": false
+      },
+      {
+        "id": "san-032",
+        "citation": "Réguler l’installation des médecins et généraliser les guichets uniques pour les démarches d’installation des soignants",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "154543d6fede8e36e97ecda8f3ddde31fe8c6ad665b0f43fef013e9507b449c7",
+        "tiree": false
+      },
+      {
+        "id": "san-152",
+        "citation": "Mailler le territoire de centres de santé publics en exercice salarié et de maisons de santé pluriprofessionnelles",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "15903e1587fca5929079eff627f25627249f4a49ae6558cdd61d5284f8c4ee84",
+        "tiree": false
+      },
+      {
+        "id": "san-172",
+        "citation": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins médicales et récréatives dans des conditions permettant de lutter publiquement contre l’addiction",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "176d4016df04bb8b7729a6a64e3283c33bdc38e49313345b34a53b3ea8d4457b",
+        "tiree": false
+      },
+      {
+        "id": "san-175",
+        "citation": "Pérenniser et généraliser les salles de consommation à moindre risque sur l’ensemble du territoire",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "17fd11e687e4bf10bd564d729976e210e995ad988e94b7cb8bac846897d5fe86",
+        "tiree": false
+      },
+      {
+        "id": "san-107",
+        "citation": "Interdire le dépôt de brevets sur les médicaments et les équipements nécessaires à une réponse sanitaire urgente",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 37,
+        "empreinte": "187baf2a797aeb27baea5253a7555d66b22007879a19cb866ebdcee7ceab2a60",
+        "tiree": false
+      },
+      {
+        "id": "san-080",
+        "citation": "Assurer une visite médicale annuelle (a minima) de tout le personnel de santé afin de prévenir les risques psychosociaux",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 30,
+        "empreinte": "19c9b360f2096415a4415118df0d47310613ec1044d91a895e2a8117fad931db",
+        "tiree": false
+      },
+      {
+        "id": "san-045",
+        "citation": "Réformer la gouvernance des hôpitaux afin d’assurer un fonctionnement collégial organisé autour des soins et du projet médical",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 24,
+        "empreinte": "1e98c08f81e625788fef2e10aee7f763a57716b91859ca4d0dd76bda8ff13aa0",
+        "tiree": false
+      },
+      {
+        "id": "san-164",
+        "citation": "Renforcer le maillage territorial et les moyens des centres médico-­psychologiques et des centres médico-psycho-pédagogiques",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "21537e26e83d7dfd9f35f94846d41b6840125a64a49f25408394477129f241c5",
+        "tiree": false
+      },
+      {
+        "id": "san-058",
+        "citation": "Généraliser les contrats d’études dans toutes les formations paramédicales (infirmier·es, aides-soignant·es, ambulancier·es, etc.) avec une rémunération au SMIC pendant la formation contre un engagement à servir dans un établissement ou dans un territoire pendant un certain nombre d'années",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "215a5d2ffe66282f98332cd7dc28340911e053c577e3ea68aef7ae963f456d89",
+        "tiree": false
+      },
+      {
+        "id": "san-072",
+        "citation": "Créer un fonds d’indemnisation spécifique des victimes, offrant une prise en charge intégrale pour toutes les victimes de maladies liées au chlordécone, qu’elles soient professionnelles ou environnementales",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "22a9385b67c8ee7b9c21bdd00e8c1994d2499f6d0d785dda838f62695634add2",
+        "tiree": false
+      },
+      {
+        "id": "san-165",
+        "citation": "Réouvrir des lits de psychiatrie publics",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "2954333b3d49895fa6a62e7c088664e860cf0a427b216ace16e0f9bd11a53b9b",
+        "tiree": false
+      },
+      {
+        "id": "san-019",
+        "citation": "Renforcer les équipes mobiles, l’accueil des crises et la prévention du suicide ; garantir un relais de soins effectif après chaque hospitalisation",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "2967e8ea8af7dcf0350cb045165285ffe1644f7a7cd8f4cc2f71f075586bb513",
+        "tiree": false
+      },
+      {
+        "id": "san-167",
+        "citation": "Augmenter le nombre de places en faculté de médecine dans la filière « psy » et créer des formations délocalisées d’infirmières en pratique avancée et/ou spécialisées en psychiatrie",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "29a148533a55a306287ca84a1834c51257b579eaf829e55afaef746e4999c4d6",
+        "tiree": false
+      },
+      {
+        "id": "san-168",
+        "citation": "Augmenter le nombre de places en faculté de médecine dans la filière « psy » et créer des formations délocalisées d’infirmières en pratique avancée et/ou spécialisées en psychiatrie",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "29a148533a55a306287ca84a1834c51257b579eaf829e55afaef746e4999c4d6",
+        "tiree": false
+      },
+      {
+        "id": "san-065",
+        "citation": "Adopter un plan national d’éradication des maladies chroniques liées à l'exposition aux pollutions (pesticides, radioactivité, amiante, produits chimiques, etc.) à partir des plans écorégionaux",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "2aa05d64cde74c5848772df4ea7e02e7815b2e2d25a1469b1ff36198e7f4479b",
+        "tiree": false
+      },
+      {
+        "id": "san-111",
+        "citation": "Mieux encadrer l’utilisation future des technologies de l’intelligence artificielle en santé : leurs algorithmes devront être transparents, explicités et consultables par tou·tes avec des tâches spécifiées et limitées.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 38,
+        "empreinte": "2ac04ac0125f956775ad79e83b8c0138cb35faea23a2a52aa893fcdb3ec1c556",
+        "tiree": false
+      },
+      {
+        "id": "san-096",
+        "citation": "Assurer le contrôle des prix de l'ensemble des produits de santé et communiquer sur leurs coûts réels",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "2e351affaec2574434feab13b135dc7ee71c8248ea91064a96c4f7d2f19e3f2b",
+        "tiree": false
+      },
+      {
+        "id": "san-014",
+        "citation": "Coordonner avec les mairies un nombre suffisant de logements à des loyers accessibles permettant au personnel hospitalier d’habiter proche de son lieu de travail",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "321e8a56c6ce45068cd44f44405ac888bcb7ba4683262adc3c5c8e88853b2588",
+        "tiree": false
+      },
+      {
+        "id": "san-084",
+        "citation": "Construire un véritable service public de prévention périnatale, du projet parental aux deux ans de l’enfant, accessible à toutes les familles et renforcé selon leurs besoins.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 32,
+        "empreinte": "340f2f44594070bf04f3d96f712e61a23b5117e702f88a11504fd064f1c156b3",
+        "tiree": false
+      },
+      {
+        "id": "san-160",
+        "citation": "Lutter contre les déserts de pharmacies, notamment par le déploiement d’un réseau de pharmacies communautaires",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "3575dc64ac0d943a9e21fe80ec8039021f1784f401ed4bb9820ac735f1c11cb6",
+        "tiree": false
+      },
+      {
+        "id": "san-027",
+        "citation": "Pour cela, la priorité sera de rétablir les élections permettant de désigner les représentants des assurés sociaux dans les conseils d'administration.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 21,
+        "empreinte": "35c1baaa6bbeca216a2ec40e82eed3aaef39e47157b05989db87be92e4c4893d",
+        "tiree": false
+      },
+      {
+        "id": "san-043",
+        "citation": "Rouvrir progressivement des lits en fonction des capacités avec l’objectif de garder un taux de lits vacants disponibles de 20 % pour pouvoir gérer sans tension les variations d’activité",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 24,
+        "empreinte": "36aa5614a3cc3980a36118d98e51bfd6e7509efd95740331fe9412f8ec3b1f2c",
+        "tiree": false
+      },
+      {
+        "id": "san-090",
+        "citation": "Éradiquer l’épidémie de VIH en France par un grand plan national de prévention, dépistage, traitement, de lutte contre la désinformation et la discrimination des personnes séropositives, et renforcer la contribution française au Fonds Mondial",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 34,
+        "empreinte": "36dfd216c391c6cf22a16130c25240ac0852699d9193665dbf540b49e11de7ad",
+        "tiree": false
+      },
+      {
+        "id": "san-049",
+        "citation": "Lancer un plan national de rénovation thermique et d’adaptation climatique des établissements de santé, avec priorité aux bâtiments les plus vétustes et aux structures accueillant des publics vulnérables.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 25,
+        "empreinte": "3780cb18d728f84b0f057972f7be22e20edd50761c0dc37b2a760c5291caf941",
+        "tiree": false
+      },
+      {
+        "id": "san-159",
+        "citation": "Généraliser les contrats d’études dans les formations médicales et paramédicales",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "37af019231130573fc10efb4bc71f630c00f63e97dbbf5d0411f8b3d8e528ee3",
+        "tiree": false
+      },
+      {
+        "id": "san-077",
+        "citation": "Garantir en permanence l’accès à cinq fruits et légumes de saison à prix bloqués",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 29,
+        "empreinte": "385eb5165c60a33c463952ffab859534987eeb99b8f9fe98b14a16d374b959da",
+        "tiree": false
+      },
+      {
+        "id": "san-067",
+        "citation": "Appliquer un principe de précaution sanitaire avec une liste d’interdiction des substances dangereuses avérées, suspectées et présumées",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "39009963002d0e881095a44cc1f6717dd13d0aa8cdfbd6b2c854678078d301ce",
+        "tiree": false
+      },
+      {
+        "id": "san-143",
+        "citation": "Renforcer la place de l’éducation à la nutrition dans les programmes scolaires",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "3a661eaa628088bc7a26a1f561016f0bc8d13ffb184709ef92519cd38151828d",
+        "tiree": false
+      },
+      {
+        "id": "san-060",
+        "citation": "Augmenter le recours au contrat d'engagement de service public (CESP) pour les étudiant·es en médecine avec un objectif de 10 000 contrats conclus à la fin du quinquennat",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "3c676f4057cd492764b6a0cf63633338a11fd831c25844277a1bb12ff8d6a11f",
+        "tiree": false
+      },
+      {
+        "id": "san-011",
+        "citation": "Revaloriser immédiatement les salaires des soignants par une augmentation du point d'indice de 10 %",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "41d402f80535ddefd2aae9fb5a80771f12f8c7e84bd6c3a3b1ad58098c950a16",
+        "tiree": false
+      },
+      {
+        "id": "san-066",
+        "citation": "Adopter un plan d’action national de protection de la santé contre les perturbateurs endocriniens poursuivant l’objectif « zéro exposition »",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "46c5637a1514b42c8d50650af7e8145614d64046f2ae73835f015d2c9114cb42",
+        "tiree": false
+      },
+      {
+        "id": "san-054",
+        "citation": "Rendre obligatoire des ratios minimum de soignant·es par patient·es afin d'en finir avec la maltraitance institutionnelle",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "46f4bbd3a803042cccf6ba62eb245efd47be3ebe08ff4fc77416ab3d892061bb",
+        "tiree": false
+      },
+      {
+        "id": "san-038",
+        "citation": "désaturer les centres d’appel 15 qui connaissent jusqu’à 30 minutes d’attente, via un plan de recrutement, une revalorisation salariale et un accompagnement psychologique des assistant·es",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 23,
+        "empreinte": "47b8025a2c36db491d90d2542d56871c83b18f66b649bb375a34f674302d6cea",
+        "tiree": false
+      },
+      {
+        "id": "san-076",
+        "citation": "Créer une heure hebdomadaire d’éducation à la nutrition de la maternelle au collège",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 29,
+        "empreinte": "4dfb4b07a3716cc3f28ff9c99a3f62baf06126caab34edbcf81b09d6fa73d4ab",
+        "tiree": false
+      },
+      {
+        "id": "san-035",
+        "citation": "Renforcer les stages en soins primaires et les liens entre les centres de santé, les universités et les hôpitaux publics, afin de mieux préparer les futurs professionnel·les au travail en équipe et à la prise en charge coordonnée des patient·es",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "596ecd5475c826ddb4bad6ab93a74e76f72ae469949883e79b62972ce3459678",
+        "tiree": false
+      },
+      {
+        "id": "san-081",
+        "citation": "Garantir la traçabilité des expositions pendant et après la carrière, notamment aux cancérogènes, à l’amiante et aux pesticides",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 30,
+        "empreinte": "5da44f823110b3dfb924a811f8c4ac139be31dddfdc302d3f7de3a0510ffc91f",
+        "tiree": false
+      },
+      {
+        "id": "san-145",
+        "citation": "Remplacer l’objectif national des dépenses d’assurance maladie (ONDAM) par un objectif national des besoins d’assurance maladie (ONBAM)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "5e8a5ac6941a2da207bb17313da34e1da1d0b610dd44798105f506b6e4c814ee",
+        "tiree": false
+      },
+      {
+        "id": "san-075",
+        "citation": "Interdire la publicité alimentaire sur tous les supports (radiophonique, audiovisuel et électronique) à destination des enfants et adolescents",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 29,
+        "empreinte": "5f2310c0786b3dc858b6eacb3ab202d05db147d88082b3bb318c3967aa1cf361",
+        "tiree": false
+      },
+      {
+        "id": "san-042",
+        "citation": "Intégrer explicitement les sages-femmes en tant que professionnel·les de soins primaires et ouvrir la prescription au nécessaire à leur exercice",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 23,
+        "empreinte": "616546ffeb1128ec29cb5503ad38771c20d432aa937908f2882e8a83d8613b3e",
+        "tiree": false
+      },
+      {
+        "id": "san-052",
+        "citation": "Réformer en profondeur les ordres professionnels de santé et les pouvoirs disciplinaires pour mettre fin aux dérives aux dépens des patient·es",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 25,
+        "empreinte": "61bd71ea565f6f7e62fae606e679c7f17b700b8b8f30759960e126a2ad2ab09c",
+        "tiree": false
+      },
+      {
+        "id": "san-071",
+        "citation": "Mettre en place un interrogatoire allergique lors des visites de médecine scolaire et de médecine du travail pour prévenir le risque allergique",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "655ff0d4d775465bdd0b5eee647c1a7be6c51da64c271666f3031c8482ea92c3",
+        "tiree": false
+      },
+      {
+        "id": "san-051",
+        "citation": "Interdire la concession des parkings des établissements publics de santé à des opérateurs privés et organiser la sortie progressive des contrats existants",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 25,
+        "empreinte": "68697b6613a4d60d6600b5b997c7031088a9b44111ae74fc95f053429284ef6c",
+        "tiree": false
+      },
+      {
+        "id": "san-117",
+        "citation": "Augmenter les moyens de l’Institut national du cancer pour améliorer la connaissance sur l’épidémie de cancer via le déploiement effectif du registre national des cancers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "6a28eddd7ab4ebd2b8846c9c8a0199de8a55337c5c29385b9bd71107433eeec1",
+        "tiree": false
+      },
+      {
+        "id": "san-029",
+        "citation": "Développer un réseau de centres de santé publics ou communautaires, pluridisciplinaires et accessibles à toutes et tous, en priorité dans les territoires où l’accès aux soins est le plus difficile. Ces centres reposeront sur des équipes coordonnées et salariées, bénéficiant d’un financement pérenne pour répondre aux besoins de santé de la population et garantir une prise en charge de proximité",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "6bbd6ff41bb3da33f5de64421d7ca0d6501cf5ff9b46866cba9edba37feb6a2d",
+        "tiree": false
+      },
+      {
+        "id": "san-083",
+        "citation": "Revaloriser le salaire des psychologues dans la fonction publique et créer des postes supplémentaires",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 31,
+        "empreinte": "6db2000d87f02720a131e363eec7884697809974421fcae4990382ed0e109358",
+        "tiree": false
+      },
+      {
+        "id": "san-039",
+        "citation": "supprimer 10 millions de certificats médicaux annuels qui gaspillent du temps médical (certificat pour enfant malade, pour grossesse dans la fonction publique, pour pratique de chant en chorale...)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 23,
+        "empreinte": "77d847f48f1df85bf7f348cbd96cf3e026143f101d8a7981bf83e04b04202fef",
+        "tiree": false
+      },
+      {
+        "id": "san-025",
+        "citation": "Supprimer l'Objectif national de dépenses de l’assurance maladie (ONDAM) et affecter à l'Assurance maladie des ressources propres indépendantes du budget de l'État",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 19,
+        "empreinte": "7a7fae926eea9608fe29766229ba77ce0add12f11fd2e21aea5ae6797162085d",
+        "tiree": false
+      },
+      {
+        "id": "san-012",
+        "citation": "Protéger les métiers, par exemple en reclassant les ambulanciers hospitaliers en catégorie B ou en programmant le retour à l'exclusivité pour les infirmier·es de bloc opératoire",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "7b1bab58d850e7c71fd44d578ff3076014d7a8ab83523615dc30803fd9075b1a",
+        "tiree": false
+      },
+      {
+        "id": "san-013",
+        "citation": "Protéger les métiers, par exemple en reclassant les ambulanciers hospitaliers en catégorie B ou en programmant le retour à l'exclusivité pour les infirmier·es de bloc opératoire",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "7b1bab58d850e7c71fd44d578ff3076014d7a8ab83523615dc30803fd9075b1a",
+        "tiree": false
+      },
+      {
+        "id": "san-089",
+        "citation": "Financer les dispositifs de réduction des risques dans les festivals, concerts et lieux festifs, avec des équipes formées et des liens avec les structures locales",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 34,
+        "empreinte": "7dbdf2e352f558f748585afa242cb4cbc12d0c87e5f9380c35a037fa86e79559",
+        "tiree": false
+      },
+      {
+        "id": "san-055",
+        "citation": "Augmenter le nombre de places en faculté de médecine et créer des écoles normales de la santé et du social dans les collectivités afin de former davantage de professionnel·les de santé et du médico-social",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "80285b8d5a657c8ee4e7853f195bcf58aa9875e22150e6b14a3944c8fc8d3a96",
+        "tiree": false
+      },
+      {
+        "id": "san-056",
+        "citation": "Augmenter le nombre de places en faculté de médecine et créer des écoles normales de la santé et du social dans les collectivités afin de former davantage de professionnel·les de santé et du médico-social",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "80285b8d5a657c8ee4e7853f195bcf58aa9875e22150e6b14a3944c8fc8d3a96",
+        "tiree": false
+      },
+      {
+        "id": "san-109",
+        "citation": "Renforcer le dispositif « Mon Espace Santé » avec un outil de prise de rendez-vous médical. De plus, animer une politique publique d’incitation à la migration des professionnel·les de santé de Doctolib, privé, vers cet outil de service public",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 38,
+        "empreinte": "8354ccf2351915edcc058db1017f2d093b3c4f15a3986323e0c7b56887ceb4a0",
+        "tiree": false
+      },
+      {
+        "id": "san-082",
+        "citation": "Développer des centres d’accueil et de crise, des unités de crise et des équipes mobiles en psychiatrie sur l’ensemble du territoire, afin de garantir une réponse rapide aux situations de crise psychique.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 31,
+        "empreinte": "83ec717fd26d2e6a1bc15d398bd9169474e7915c0414595b627c4090cfb1e620",
+        "tiree": false
+      },
+      {
+        "id": "san-130",
+        "citation": "Nationaliser certaines filiales critiques (par exemple pour atteindre l’autonomie de production du principe actif Doliprane)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "83f8b39a032372e41b52151ee3f7ad808d2cb5948e2c9dc1bd250f01ab6f9db1",
+        "tiree": false
+      },
+      {
+        "id": "san-144",
+        "citation": "Reconstruire le service public hospitalier et actionner tous les leviers contre les déserts médicaux",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "853c1a15fcabde5d9f05e16a854bfccf3d3bbdcf9d086aecadef8a49315bf58e",
+        "tiree": false
+      },
+      {
+        "id": "san-166",
+        "citation": "Élargir le conventionnement de psychologues par la Sécurité sociale, au-delà de 12 séances par an et avec un remboursement à 100 %",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "85fb4263e90fb8f4c60f4c0ce919c4bc06947f96bb1cee61b31821be7dfb5410",
+        "tiree": false
+      },
+      {
+        "id": "san-015",
+        "citation": "Ouvrir une enveloppe d’urgence destinée aux établissements publics, répartie selon les besoins de soins, les charges et les difficultés territoriales. Sécuriser le versement des crédits destinés aux soins et rendre publiques les décisions de mise en réserve et de régulation",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "87d25f547e9bbaa81a4d854dc14ea65f3fc4fcd85ac66f284a74fadf29f6bfd0",
+        "tiree": false
+      },
+      {
+        "id": "san-006",
+        "citation": "Supprimer les franchises médicales et les participations forfaitaires sur les soins",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 16,
+        "empreinte": "8b880b3e710fff017d4002028b3574e2044dece5bcc5c88e073886d9b4596893",
+        "tiree": false
+      },
+      {
+        "id": "san-177",
+        "citation": "Viser une jeunesse « zéro tabac » : déployer la prévention avant les premiers usages, renforcer l’accès aux traitements de substitution et à l’accompagnement pour sortir de l’addiction, lutter contre les multinationales qui organisent elles-mêmes le trafic de cigarettes",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "8faf27d9dc912fccd4218ac360384105d95ffdfb50a8ab4addb4df254e84b670",
+        "tiree": false
+      },
+      {
+        "id": "san-178",
+        "citation": "Viser une jeunesse « zéro tabac » : déployer la prévention avant les premiers usages, renforcer l’accès aux traitements de substitution et à l’accompagnement pour sortir de l’addiction, lutter contre les multinationales qui organisent elles-mêmes le trafic de cigarettes",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "8faf27d9dc912fccd4218ac360384105d95ffdfb50a8ab4addb4df254e84b670",
+        "tiree": false
+      },
+      {
+        "id": "san-179",
+        "citation": "Viser une jeunesse « zéro tabac » : déployer la prévention avant les premiers usages, renforcer l’accès aux traitements de substitution et à l’accompagnement pour sortir de l’addiction, lutter contre les multinationales qui organisent elles-mêmes le trafic de cigarettes",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "8faf27d9dc912fccd4218ac360384105d95ffdfb50a8ab4addb4df254e84b670",
+        "tiree": false
+      },
+      {
+        "id": "san-112",
+        "citation": "Intégrer la santé environnementale dans toutes les politiques publiques, notamment par une obligation d’évaluation santé-­environnement des projets d’infrastructure et des lois",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "8ff8c4d5bb9de0a047f4d1f5e80a7d06fa0356ab8bde9fb83f79cd5817ee4b48",
+        "tiree": false
+      },
+      {
+        "id": "san-007",
+        "citation": "Renforcer immédiatement les permanences d’accès aux soins de santé, l’accompagnement aux droits, la médiation en santé et maintenir des accueils physiques pour les personnes éloignées du numérique",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 16,
+        "empreinte": "90d0f848fde2d6c35fe1a4d24975dbeab292d7f639b4ed099ac4bcda4e46fe65",
+        "tiree": false
+      },
+      {
+        "id": "san-030",
+        "citation": "Sanctuariser et développer les structures pionnières d'exercice coordonné participatives (qui offrent des consultations médicales, des rendez-vous de prévention, des échanges avec travailleurs sociaux et des réunions de patient·es) en garantissant leur financement intégral par l'assurance maladie",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "949380d391d776b133e331934cd9c293df8a6ac3bdd8eb9c3774a1bf9a06f699",
+        "tiree": false
+      },
+      {
+        "id": "san-105",
+        "citation": "Élaborer un plan d’adaptation aux pandémies et zoonoses basé sur la planification sanitaire",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 37,
+        "empreinte": "94cc41ceffd4b60262b0cd4acd782756f19404b05f78b222162252eab91a9219",
+        "tiree": false
+      },
+      {
+        "id": "san-010",
+        "citation": "Constituer un véritable service public de soins primaires organisé autour de centres de santé avec des professionnel·les salarié·es",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 16,
+        "empreinte": "9518a17b971a1812f53d859030328a59352dd61123f5d3d827615802f4f3b7be",
+        "tiree": false
+      },
+      {
+        "id": "san-091",
+        "citation": "Intégrer un volet santé dans l’étude d’impact préalable pour tout projet ou proposition de loi",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 34,
+        "empreinte": "97dcac416f163360af9bc82853d7d9a36b52881c07f07367455013ee8dc34209",
+        "tiree": false
+      },
+      {
+        "id": "san-169",
+        "citation": "Donner les moyens aux professionnels de santé d’aller vers l’abolition de la contention et de la mise à l’isolement, pratiques attentatoires à la dignité humaine, et les remplacer par d’autres pratiques thérapeutiques fondées sur le respect de la personne",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "9a9d672ca1092e4cca2c29d878fa5af789d851171d64cc251ee7010ed93618de",
+        "tiree": false
+      },
+      {
+        "id": "san-079",
+        "citation": "Élargir la médecine du travail aux chômeur·ses et faire enfin appliquer la loi sur les visites médicales, obligatoires en entreprise tous les 5 ans (et plus fréquemment pour les postes dangereux)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 30,
+        "empreinte": "9afcf3f97e4d181be273877d8b075826705cb300e11a23b63e2551823c23a648",
+        "tiree": false
+      },
+      {
+        "id": "san-070",
+        "citation": "Former massivement les professionnel·les de santé pour renforcer le dépistage et la prévention des maladies écologiques, et la prise en charge des plus vulnérables",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "9c83c9874c056f6b2177c727c7d3486b17bdf580c9cc01918e8d8fa0c1e45625",
+        "tiree": false
+      },
+      {
+        "id": "san-162",
+        "citation": "Instaurer un bouclier contre la financiarisation de la santé, notamment en interdisant la détention de structures médicales et médico-sociales par des fonds de capital-investissement",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "9ce6c9196daae839110fa57bd3816532b8cf8f7ed3d214b722937106b088a0d0",
+        "tiree": false
+      },
+      {
+        "id": "san-127",
+        "citation": "Assurer une relocalisation de la production de médicaments et une capacité souveraine de production de vaccins",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "9d53ca1d32206ff626f172c6484e92bfba1c80552f6b81c4dad02a0e97ae3772",
+        "tiree": false
+      },
+      {
+        "id": "san-087",
+        "citation": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins récréatives dans des conditions permettant de lutter contre l’addiction",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 34,
+        "empreinte": "a123ac7e62f9008516efe6511a9f21fe6592b4d5585243d374fe3df73996180f",
+        "tiree": false
+      },
+      {
+        "id": "san-068",
+        "citation": "Doubler le budget du programme national de recherche environnement - santé - travail et publier ses enquêtes",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "a25982ec202e020b9bfec4185912a8a58242f13175ce2522fff0a1182fcc2b35",
+        "tiree": false
+      },
+      {
+        "id": "san-061",
+        "citation": "Titulariser l’ensemble des contractuel·les à l’hôpital et encourager la formation du personnel. Organiser la polyvalence inter-services uniquement sur la base du volontariat",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 27,
+        "empreinte": "a65e4e46c2efde6c24ee9c99020167012cca2218416fdfce6691868cabf109ba",
+        "tiree": false
+      },
+      {
+        "id": "san-063",
+        "citation": "Créer par un cadre juridique spécifique un statut rémunéré d’« infirmier·e junior » pour les étudiant·es en fin de formation qui le souhaitent, après validation des compétences requises",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 27,
+        "empreinte": "a6d3ffa1bd2e6a8e7ef1d688315e41d8cba7fc245aba2aac92c197b55055337a",
+        "tiree": false
+      },
+      {
+        "id": "san-008",
+        "citation": "Garantir une indemnisation protectrice pendant les arrêts de travail et supprimer les restrictions qui fragilisent les revenus, compromettent la continuité des soins ou contraignent à une reprise prématurée",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 16,
+        "empreinte": "a6e7472499dfc17a3dcef0bc6b6a94fd71e95e2a9fb22ec226378cdb4dc2589e",
+        "tiree": false
+      },
+      {
+        "id": "san-034",
+        "citation": "Socialiser et territorialiser les soins pharmaceutiques, notamment par la création de pharmacies publiques et communautaires là où les besoins de la population l’exigent",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "a8358ec5a89ad3e0d4c86aa29147c3abdc6408ccb513bf84be9a406678549b91",
+        "tiree": false
+      },
+      {
+        "id": "san-099",
+        "citation": "Financer la recherche et développement publics sur les antibiotiques et l'antibiorésistance pour développer des solutions thérapeutiques",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "a8ae871a3d9ae5e8ac528e925e9f6fd96ab385d27e8c12f014e8a4a60d2d0ff0",
+        "tiree": false
+      },
+      {
+        "id": "san-147",
+        "citation": "Imposer la transparence totale sur le nombre de décès et de complications après un défaut de prise en charge lié au manque de moyens hospitaliers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "b0a626f32f166b6796958e527c794cdb6ac3bcce2384fd664df261a461e57732",
+        "tiree": false
+      },
+      {
+        "id": "san-016",
+        "citation": "Suspendre les fermetures de services et de lits motivées par les seules économies budgétaires. Réexaminer les capacités nécessaires avec les équipes et les usagers, en garantissant la sécurité clinique",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "b2cd26f3bb456c0e593600c154a7e8c6c365fc43459e5269ebc89fbcc8327938",
+        "tiree": false
+      },
+      {
+        "id": "san-064",
+        "citation": "notamment en instaurant une obligation d’évaluation santé-environnement pour chaque projet d’infrastructure ou de lois.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "b31e120f24f7d4c9310d7e3941e2ee53030b942bebaed11a6f2cb5530aad4585",
+        "tiree": false
+      },
+      {
+        "id": "san-156",
+        "citation": "Rétablir l’obligation de participation de l’ensemble des médecins à la permanence des soins dans chaque département, en coopération avec l’ensemble des soignants de premier recours",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "b3b7e70c98b3f2ca59a0110ced5beeb0c4da792703b61a89ee54701d67b7b9f5",
+        "tiree": false
+      },
+      {
+        "id": "san-040",
+        "citation": "Mettre en place une rotation de permanence de soins en centre de santé grâce à la mise en place d’un quota horaire mensuel à effectuer en zone de désert médical régionale (généraliste et spécialiste). Ces vacations permettront de venir en aide aux confrères et consœurs de ces localités et d’assurer un accès aux soins à tou·tes (quatre à douze heures mensuelles à définir selon les régions).",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 23,
+        "empreinte": "b434f5789ebc3ebd548a05cbfb28dd0fa0d9ed5bc56646e60b1a01cccdf8b39e",
+        "tiree": false
+      },
+      {
+        "id": "san-047",
+        "citation": "Après revalorisation des rémunérations, mettre fin aux dépassements d’honoraires dans une réforme plus profonde du financement",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 24,
+        "empreinte": "b500fad52e5df316eea03db140bf8aa4205f9a6883c6ab1834709912d2f0f529",
+        "tiree": false
+      },
+      {
+        "id": "san-041",
+        "citation": "Créer des postes salariés d’infirmier·e de pratique avancée dans les centres de santé locaux en lien avec les médecins vacataires",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 23,
+        "empreinte": "bb0bb0ebd73178b0a82da9a3c2d333e0812f3914c7d90b5c860f6b3cafff943f",
+        "tiree": false
+      },
+      {
+        "id": "san-073",
+        "citation": "Fixer des taux maximaux de sel, de sucre et d’acides gras saturés dans les aliments transformés et garantir l’application de la loi dans les Outre-mer",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 29,
+        "empreinte": "bd59c07477cf3909943bad4d4c56e9ff8c0acddcc509edccf3665190c49b46f7",
+        "tiree": false
+      },
+      {
+        "id": "san-036",
+        "citation": "Faire adopter un dispositif anti-concentration contre la financiarisation des structures médicales et médico-sociales impliquant l’interdiction de monopoles privés locaux et une limitation du nombre de structures possédées",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 23,
+        "empreinte": "bea9a070596a32b7a1947efda501579d68fce64d08921e3faa6d8b5efd941a79",
+        "tiree": false
+      },
+      {
+        "id": "san-057",
+        "citation": "Augmenter les moyens alloués aux facultés de médecine et réformer la formation pratique pour rendre effective la fin du numerus apertus (qui avait lui-même remplacé le numerus clausus après sa suppression en 2020) et rétablir la possibilité de redoublement pour l'entrée en faculté de médecine",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "bf296058bfe119699bbc43f50a5a650bb37f710e201f79147820e3e788cab5bc",
+        "tiree": false
+      },
+      {
+        "id": "san-093",
+        "citation": "Pour changer ce rapport de force, nous créerons un pôle public du médicament.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 35,
+        "empreinte": "c3a53619cb209ecd740d70fe4acb38228ed0b3cd8e8fab0c5e8a0b16d46194f1",
+        "tiree": false
+      },
+      {
+        "id": "san-149",
+        "citation": "Engager un plan pluriannuel de recrutement des professionnels du soin et du médico-social (médecins, infirmières, aides-­soignantes et personnels administratifs)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "c5556aabd7432267140b49d76c46ab43ccbfe98ba81a854627c35cb383a1bd71",
+        "tiree": false
+      },
+      {
+        "id": "san-103",
+        "citation": "Il faudra aussi revoir le système d’autorisation de mise sur le marché de dispositifs médicaux, afin d’en finir avec la certification par des organismes privés au niveau européen, qui a prouvé son inefficacité.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "c77ea83fb0ba279da601439be3dfcf8fe5ba94af2d86f7a0bb94680ab9a9bf66",
+        "tiree": false
+      },
+      {
+        "id": "san-163",
+        "citation": "Instaurer une stratégie nationale pluriannuelle de lutte contre les discriminations dans les soins et renforcer la prévention des discriminations dans la formation des professionnels de santé",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "c8ce49f72168cdf2f328fc2e7b3a26d64f8ef64b5bc308484423f2f711a20b31",
+        "tiree": false
+      },
+      {
+        "id": "san-033",
+        "citation": "Intégrer dans les centres de santé publics, coopératifs et communautaires des médiateurs de santé, des interprètes de santé",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "c8d9dcf0696ff46367c7386927b7d421d15a41cf428e6d0846be9571dc47445a",
+        "tiree": false
+      },
+      {
+        "id": "san-088",
+        "citation": "Affecter les recettes des taxes sur le cannabis à des programmes de lutte contre les addictions, notamment en milieu scolaire, et à une politique de prévention, de réduction des risques et d’aide à la désintoxication",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 34,
+        "empreinte": "ca65fe9756d02cbfe2671d33ca244bd17f13c8e7c49ce15bed2b0c58ca6ce627",
+        "tiree": false
+      },
+      {
+        "id": "san-044",
+        "citation": "Rouvrir graduellement des services d’urgences et maternités de proximité afin d’assurer un service de santé public à moins de 30 minutes de chaque Français·e",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 24,
+        "empreinte": "ccc8f8f614052b5992f248b7273733d13865f6e33dbb239d9592de1243a25749",
+        "tiree": false
+      },
+      {
+        "id": "san-048",
+        "citation": "Reconnaître la spécificité des pratiques professionnelles du médico-social et renforcer sa dotation en moyens humains et financiers. Le financement du médico-social sera réalisé à la dotation globale et non à l’activité",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 25,
+        "empreinte": "cf957315b3a57e6b7c0493475ce8b2ad17cd1c4f224819b02ab26f891927ee07",
+        "tiree": false
+      },
+      {
+        "id": "san-022",
+        "citation": "Nous prendrons en charge un réel suivi médical pour les personnes exposées au cadmium",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 18,
+        "empreinte": "d1674892b995b71c97b8f017bdfb0b87fac87064c72365aecafaff96356b6b7e",
+        "tiree": false
+      },
+      {
+        "id": "san-176",
+        "citation": "Confier le pilotage de la politique de lutte contre les drogues au ministère de la Santé et non plus de l’Intérieur (qui doit voir son rôle réorienté vers la lutte contre le crime organisé)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "d28529ea5579b0c8378d42942baab3ec04a9b9dce633811f7f320989df14d8bc",
+        "tiree": false
+      },
+      {
+        "id": "san-098",
+        "citation": "Produire et diffuser massivement les vaccins et traitements passés sous licence d’office",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "d3e5928f7118fb6f28d2d9fac776c85533fb856348a26a788d24b6b4e15358fa",
+        "tiree": false
+      },
+      {
+        "id": "san-074",
+        "citation": "Rendre le nutri-score (étiquetage nutritionnel) obligatoire pour en finir avec la désinformation de la grande distribution",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 29,
+        "empreinte": "d403e015903869c78c794e23f58d2030e666bd0f4462e6261a1cf496c02ce44f",
+        "tiree": false
+      },
+      {
+        "id": "san-017",
+        "citation": "Recruter des psychiatres et des soignant·es et créer 2 500 postes de psychologues dans les centres médico-psychologiques, pour réduire les délais d’attente et assurer la continuité des soins",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "d482cb2ce3a7512da5ef3cd17a50a7c3bb7ab464c52630f041e695162f683788",
+        "tiree": false
+      },
+      {
+        "id": "san-108",
+        "citation": "Développer un service public de prise de rendez-vous en ligne et d’hébergeur de données de santé",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 38,
+        "empreinte": "d73763615cc62301da9bc33455b94253fbd66ed01430020dc02b11b00c6433d2",
+        "tiree": false
+      },
+      {
+        "id": "san-150",
+        "citation": "Revaloriser les métiers et les salaires dans le domaine du soin et la tarification de certains actes libéraux des infirmières et infirmiers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "d8d806f992b819f30c2416948d6d5b1b726359ae33d0075abe9d5147a92ce0e1",
+        "tiree": false
+      },
+      {
+        "id": "san-151",
+        "citation": "Revaloriser les métiers et les salaires dans le domaine du soin et la tarification de certains actes libéraux des infirmières et infirmiers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "d8d806f992b819f30c2416948d6d5b1b726359ae33d0075abe9d5147a92ce0e1",
+        "tiree": false
+      },
+      {
+        "id": "san-024",
+        "citation": "Instaurer le « 100 % Sécu » : intégrer les complémentaires privées à la Sécurité sociale et utiliser l'argent ainsi récupéré pour rembourser à 100 % les soins de santé prescrits (dont les soins et appareils dentaires, optiques, auditifs, prothèses)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 19,
+        "empreinte": "de09086ea1031af828d873294257a68ea19ab830641da48d66f79ecb15d976b1",
+        "tiree": false
+      },
+      {
+        "id": "san-023",
+        "citation": "Nous aiderons les victimes des pollutions et les lanceurs d’alerte sur la base d’un fonds abondé par les consommations polluantes",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 18,
+        "empreinte": "df6b7d85f9dbc229d67dc29983c3d8f81a0bcca34f770ebade8f9c4ee82eb7ed",
+        "tiree": false
+      },
+      {
+        "id": "san-050",
+        "citation": "Rendre gratuits les parkings des établissements publics de santé pour les patient·es, leurs proches et les personnels, afin que le stationnement ne constitue pas un obstacle supplémentaire à l’accès aux soins.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 25,
+        "empreinte": "e0e975fa8fa0cb224ebff22391282af0007704d16f8013137a82810e7f4f3ec5",
+        "tiree": false
+      },
+      {
+        "id": "san-146",
+        "citation": "Sortir de la tarification à l’acte (T2A) à l’hôpital par un financement diversifié (dotation forfaitaire et en fonction de la population, prix de la journée, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "e2616f7868956567caa14d7f568d4a43e6c85fb2670a15e847161913087f6f07",
+        "tiree": false
+      },
+      {
+        "id": "san-170",
+        "citation": "Renforcer la prise en charge par l’Assurance maladie des séances de psychothérapie",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "e28a1549f167effb5b04db3160f2f4d50a434d02994e8b70bacc07290b4ac1e9",
+        "tiree": false
+      },
+      {
+        "id": "san-097",
+        "citation": "Mettre en place des conditionnalités aux aides perçues par les entreprises privées pour la recherche de vaccins et médicaments",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "e35f59ff76d6a222f48486bf6fff9b728b4e5cbdd88dc949f0943dd34be7dded",
+        "tiree": false
+      },
+      {
+        "id": "san-148",
+        "citation": "Réouvrir progressivement des services d’urgence, des maternités et des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) publics assurant un service public de santé de proximité à moins de 30 minutes de chaque Français",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "e6638993064fddf59185cdf802a435ff4e854989dfdcb674ce9fc23bc73c2832",
+        "tiree": false
+      },
+      {
+        "id": "san-028",
+        "citation": "Mailler le territoire de centres de santé pluri-professionnels. Favoriser l'exercice des soins primaires en équipes (médecins, infirmier·es, kinésithérapeutes, diététicien·nes, médiateur·ices de santé, etc.) et leurs liens avec les hôpitaux publics de secteur.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 22,
+        "empreinte": "e7b09ad02626d677522b400762c3e456ebbf933078d2c55bae11650bfccca89b",
+        "tiree": false
+      },
+      {
+        "id": "san-037",
+        "citation": "Organiser des assises participatives de la médecine de proximité dans chaque écorégion avec les acteur·ices concerné·es (représentant·es des usager·es, médecins généralistes et spécialistes, régulation SAMU, infirmier·es libéral·es, internes de régions, service d’urgence de secteur, syndicats représentatifs, instances territoriales, etc.) afin de solutionner collectivement les problématiques de désertification médicale et d’accès aux soins",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 23,
+        "empreinte": "e96858fdc6f8f5504234ded4720cb88cf38734affedcdbf7872b6ea76cd0e6ae",
+        "tiree": false
+      },
+      {
+        "id": "san-110",
+        "citation": "Interdire la pratique d’une activité unique de téléconsultations ou de télé-expertise par certaines entreprises",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 38,
+        "empreinte": "e9b899495e44b2afbf8069a76336dc3e9f5c6d53a19bfd7443cccdf73fdee4b6",
+        "tiree": false
+      },
+      {
+        "id": "san-069",
+        "citation": "Augmenter les moyens de l’Institut national du cancer pour améliorer la connaissance sur l’épidémie de cancer via le déploiement effectif du registre national des cancers et décliner dans chaque écorégion ce registre",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 28,
+        "empreinte": "eaf2e1215738dc0e8dcd2dddb566e7c20177447b19e4ccb6d8046836e4994f47",
+        "tiree": false
+      },
+      {
+        "id": "san-106",
+        "citation": "Réquisitionner les entreprises indispensables à la production de matériel sanitaire (masques, tests, purificateurs) en cas de pandémie",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 37,
+        "empreinte": "ecb8619858c212cef085cd3f7679f4cfb1e4a38408aff516cbd983779f377208",
+        "tiree": false
+      },
+      {
+        "id": "san-092",
+        "citation": "Elle sera facilitée par l'autorisation de la vente de médicaments à l’unité, privilégiant le contrôle des stocks au taux de marge des fabricants.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 35,
+        "empreinte": "ee7d7221d8496d24463c2c864c330c932c222e5f4c4aa5f2b89e3c3587d2a6ff",
+        "tiree": false
+      },
+      {
+        "id": "san-113",
+        "citation": "Adopter un plan d’éradication des maladies chroniques liées à l’exposition aux pollutions (pesticides, radioactivité, amiante, produits chimiques, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "f0852fb4a72fdc8832d0af3b61547ed933111b127ca16b184d02526150d72823",
+        "tiree": false
+      },
+      {
+        "id": "san-053",
+        "citation": "Engager un plan de recrutement pluriannuel pour avoir 100 000 soignant·es et médecins supplémentaires à l'hôpital, 300 000 dans le secteur médico-social et les EHPAD.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "f31bb584b93e30196dde83a6e8610d7a830e998cb2ab13a41dc85b3dc5e1b56d",
+        "tiree": false
+      },
+      {
+        "id": "san-161",
+        "citation": "Permettre aux médecins et praticiens diplômés hors Union européenne d’exercer de manière pérenne en France par la validation des équivalences reconnues",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "f3d5fb004945ce9f34e52c838fa3386c801e9ccb49b8fada28f4401d718954db",
+        "tiree": false
+      },
+      {
+        "id": "san-046",
+        "citation": "Sortir du tout T2A (tarification à l’activité) et de la politique du chiffre qui met les établissements hospitaliers en situation de conflits d’intérêt avec la Sécurité sociale. La T2A sera réservée aux actes techniques, standardisés et programmés tandis que les spécialités ayant à traiter des maladies générales seront financées par une dotation globale. Enfin, pour les soins palliatifs, nous reviendrons au prix de journée",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 24,
+        "empreinte": "f44cecaf1d222c6a228c351437626d305cd3270e4de866580fe0f30071f7d972",
+        "tiree": false
+      },
+      {
+        "id": "san-141",
+        "citation": "Porter l’alimentation dans la restauration collective et scolaire à 100  % biologique et locale, diversifier les sources de protéines en augmentant la part des protéines végétales et garantir l’accès à une option végétarienne quotidienne",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "f49379d97763d425d982647bf8ada794d873900f1d19b7e85c43a92044dce597",
+        "tiree": false
+      },
+      {
+        "id": "san-142",
+        "citation": "Porter l’alimentation dans la restauration collective et scolaire à 100  % biologique et locale, diversifier les sources de protéines en augmentant la part des protéines végétales et garantir l’accès à une option végétarienne quotidienne",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "empreinte": "f49379d97763d425d982647bf8ada794d873900f1d19b7e85c43a92044dce597",
+        "tiree": false
+      },
+      {
+        "id": "san-101",
+        "citation": "Pour parvenir à cette indépendance vis-à-vis des lobbys pharmaceutiques, la publicité sur les médicaments et les visiteurs médicaux (hospitaliers ou ambulatoires) seront interdits.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "f4b34528dbdaa72993e590f59d9068d9756fc4811836d44336eba205a7aed344",
+        "tiree": false
+      },
+      {
+        "id": "san-102",
+        "citation": "Pour parvenir à cette indépendance vis-à-vis des lobbys pharmaceutiques, la publicité sur les médicaments et les visiteurs médicaux (hospitaliers ou ambulatoires) seront interdits.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "f4b34528dbdaa72993e590f59d9068d9756fc4811836d44336eba205a7aed344",
+        "tiree": false
+      },
+      {
+        "id": "san-020",
+        "citation": "Engager l’interdiction de la contention mécanique, en développant les alternatives, la formation et les effectifs indispensables. Faire cesser immédiatement les pratiques illégales d’isolement et de contention et garantir les droits des personnes hospitalisées, notamment leur liberté d’aller et venir en soins libres",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 18,
+        "empreinte": "f7242b4f2730842bcf76f24eb1aaad57587a4f3206705a393f41d9dcc9b263da",
+        "tiree": false
+      },
+      {
+        "id": "san-062",
+        "citation": "Indexer annuellement les tarifs conventionnels des actes infirmiers ainsi que les indemnités forfaitaires et kilométriques de déplacement sur l’inflation.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 27,
+        "empreinte": "f7868b23516b3517ebbcfcf675b8b0531b99b17724c6716445158a8496f33c4b",
+        "tiree": false
+      },
+      {
+        "id": "san-085",
+        "citation": "Garantir l’accès à la contraception, à l’IVG et aux soins de santé sexuelle, et améliorer les parcours pour l’endométriose, les douleurs chroniques et les troubles de la fertilité",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 33,
+        "empreinte": "facd9d4780c0e3e070988624333fc68ba5f7f21c1678706b5acfce53bb23e0ec",
+        "tiree": false
+      },
+      {
+        "id": "san-018",
+        "citation": "Ouvrir au moins 360 lits en pédopsychiatrie, avec les équipes nécessaires, et organiser des prises en charge adaptées pour mettre fin aux hospitalisations d’enfants dans les unités pour adultes",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 17,
+        "empreinte": "fbcc02bde180506d0ee2a8c18fc6eeb420a36d971a389e52667e8f35cf32b535",
+        "tiree": false
+      },
+      {
+        "id": "san-095",
+        "citation": "Garantir l’approvisionnement d’une réserve stratégique des médicaments dits « essentiels »",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "fbd529707aea98c86f928e6368aa8f5f527eab94de46b13b031daf145b3df323",
+        "tiree": false
+      },
+      {
+        "id": "san-059",
+        "citation": "Permettre aux étudiant·es en médecine d’étudier dans des conditions correctes jusqu’à la fin de leur internat grâce à une garantie d’autonomie de 1 337 euros et reconnaître leur travail de stage",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 26,
+        "empreinte": "fc3363267193cc1dfebf133753138228d8a40e6e5966a21edf6d62dde8a17490",
+        "tiree": false
+      },
+      {
+        "id": "san-094",
+        "citation": "Assurer une relocalisation de la production de médicaments, de principes actifs, de réactifs, de dispositifs de diagnostic et de matériels médicaux",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 36,
+        "empreinte": "fcc7eac6a87533ddf8cd631d1840d6fdda5d8b9e5fa4043d8b359103dff48367",
+        "tiree": false
+      },
+      {
+        "id": "san-104",
+        "citation": "Reconnaître les épidémies et pandémies au titre des catastrophes naturelles",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 37,
+        "empreinte": "fd4a476804bd16cf2ef00972475f76cfe82fed415e67c2e3fe73617210fa78f1",
+        "tiree": false
+      },
+      {
+        "id": "san-021",
+        "citation": "Nous interdirons d’urgence les additifs dangereux pour la santé en limitant la liste à ceux autorisés dans l’agriculture biologique",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+        "page": 18,
+        "empreinte": "ffea84bdc64a2cf2614e00838878788e7e07498f8addbf2b7c1c0fd7cce8e216",
+        "tiree": false
+      }
+    ]
+  }
+]

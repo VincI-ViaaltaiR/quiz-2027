@@ -350,6 +350,21 @@ def commande_masquer(ctx, etape, ids, retours=False):
         inconnus = set(ids) - {f["id"] for f in choisies}
         sys.exit(f"ERREUR : id(s) absent(s), rejeté(s) ou non tiré(s) dans ce lot : {', '.join(sorted(inconnus))}")
 
+    # Une fiche en retour vers une AUTRE étape attend cette étape-là : son contenu va changer.
+    # L'envoyer ici ferait travailler l'agent sur une version périmée (cas vu au pilote :
+    # « masquer 7 » reprenait deux fiches renvoyées au rédacteur). Le retour n'est levé
+    # qu'à l'intégration de l'étape visée (lever_retour).
+    en_attente = {f["id"]: f["retour"].get("vers") for f in choisies
+                  if isinstance(f.get("retour"), dict) and f["retour"].get("vers") != etape}
+    if en_attente and ids:
+        # Ids choisis à la main : on refuse plutôt que d'en écarter en silence.
+        detail = ", ".join(f"{i} (retour vers {v})" for i, v in sorted(en_attente.items()))
+        sys.exit(f"ERREUR : fiche(s) en retour vers une autre étape : {detail}. Traitez d'abord ce retour.")
+    if en_attente:
+        for i, v in sorted(en_attente.items()):
+            print(f"  {i} écartée : en retour vers l'étape {v} (à traiter d'abord)")
+        choisies = [f for f in choisies if f["id"] not in en_attente]
+
     if etape == 7 and not ids:
         # Seules les fiches qui ATTENDENT une vérification : celles où le chercheur a proposé
         # des sources. Une fiche sans analyse trouvée est déjà passée en sources_ok à

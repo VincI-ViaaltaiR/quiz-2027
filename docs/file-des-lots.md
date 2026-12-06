@@ -13,8 +13,8 @@ avec le premier lot « à faire » de la file. En fin de session, l'orchestrateu
 | 2 | Inventaire des candidats (tableau ci-dessous), avec URL officielles et alias proposés | fait le 05/12/2026 (validé par l'éditeur, intégré à `partis.json`) |
 | 3 | Pilote `lfi-sante`, puis bilan des questions du § 3 de docs/pilote-lot4.md avec l'éditeur | en pause : étapes 1-5 faites sur les 146 fiches, étapes 6-7 : paquets 1-4 sur 6 (06/12/2026). Arrêté après deux points d'étape (procédé jugé trop lent) : voir 3 bis |
 | 3 bis | Appliquer les décisions du 06/12/2026 (§ 10 de travail/point-projet-2026-12-06-bis.md) : tirage de 5 mesures par parti et par thème, sources « fait » / « avis », explication sobre sans source, consignes du rédacteur, deux tours au maximum | fait le 06/12/2026 (docs, agents, `chaine.py`, `regles.py`, `valider.py`, méthodologie, `main.js`) |
-| 3 ter | Reprise du pilote avec la nouvelle méthode : `tirer`, puis étape 5 refaite sur les 5 fiches tirées, étapes 6 à 8, `livrer` (premier `data/tirages.json`) | **prochaine session** |
-| 3 quater | Écran « tout voir » (mesures non tirées : citation + lien, depuis `data/tirages.json`) et contrôle de ce fichier par `valider.py` | à faire, après 3 ter (il faut un vrai tirage publié pour le tester) |
+| 3 ter | Reprise du pilote avec la nouvelle méthode : `tirer`, puis étape 5 refaite sur les 5 fiches tirées, étapes 6 à 8, `livrer` (premier `data/tirages.json`) | fait le 06/12/2026 : 5/5 fiches livrées (san-026, 100, 129, 171, 174), `data/tirages.json` publié ; relecture éditeur à faire (journal du lot). Correctif `masquer` (fiches en retour) fait le même jour |
+| 3 quater | Écran « tout voir » (mesures non tirées : citation + lien, depuis `data/tirages.json`) et contrôle de ce fichier par `valider.py` | **prochaine session** (le tirage du pilote est publié) |
 | 4 | Extension : un lot par session, depuis la file (chaque lot : étape 1, `tirer`, étapes 2 à 8 sur 5 fiches) | à faire |
 | 5 | Mars 2027 : liste du Conseil constitutionnel, retrait des partis fictifs avant mise en ligne | à faire |
 
@@ -84,7 +84,7 @@ Thèmes : economie, travail, sante, education, ecologie, securite, immigration, 
 
 | # | Lot (dossier `travail/…`) | Parti | Thème | Documents (titres dans partis.json) | Statut | Date | Fiches livrées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | en pause (étapes 1-5 ; 6-7 : paquets 1-4/6). Reprise = plan 3 ter : `tirer` (5 fiches), étape 5 refaite, 6-8, `livrer` | 2026-12-06 | |
+| 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | livré (plan 3 ter : tirage 5/146, étapes 5-8, `livrer`) ; attend la relecture de l'éditeur | 2026-12-06 | san-026, san-100, san-129, san-171, san-174 |
 
 Après le pilote et le bilan avec l'éditeur, on ajoute ici les autres thèmes de `lfi`, puis
 les lots des autres candidats, à mesure que leurs programmes paraissent.

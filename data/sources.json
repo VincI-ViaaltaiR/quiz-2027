@@ -448,5 +448,49 @@
     "date": "2019-11-01",
     "citation": "La France a choisi de longue date de garantir l'accès aux soins des étrangers en situation irrégulière",
     "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-haute-autorite-de-sante-2026-09",
+    "titre": "Comprendre l'évaluation des médicaments",
+    "auteur": "Haute Autorité de santé",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://has-sante.fr/jcms/c_412115/fr/comprendre-l-evaluation-des-medicaments",
+    "date": "2026-09-01",
+    "citation": "La CT rend un avis sur le service médical rendu (SMR), critère qui permet d'apprécier le bien-fondé du remboursement.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-sante-publique-france-drogues-info-servi-2025-11",
+    "titre": "Drogues, se faire aider : La réduction des risques",
+    "auteur": "Santé publique France - Drogues Info Service",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.sante.fr/node/798471",
+    "date": "2025-11-04",
+    "citation": "Depuis octobre 2016, les Haltes soins Addictions (HSA), anciennement appelées salles de consommations à moindre risque",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-ansm-agence-nationale-de-securite-du-med-2022-05",
+    "titre": "Médicaments biosimilaires",
+    "auteur": "ANSM (Agence nationale de sécurité du médicament et des produits de santé)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://ansm.sante.fr/qui-sommes-nous/notre-perimetre/les-medicaments/p/medicaments-biosimilaires",
+    "date": "2022-05-11",
+    "citation": "Les médicaments biologiques ou biomédicaments, sont obtenus par un procédé biotechnologique qui implique une source biologique",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-legifrance-2022-12",
+    "titre": "Code de la santé publique, article L5126-1",
+    "auteur": "Légifrance",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006690067",
+    "date": "2022-12-25",
+    "citation": "D'assurer la gestion, l'approvisionnement, la vérification des dispositifs de sécurité, la préparation, le contrôle, la détention, l'évaluation et la dispensation des médicaments",
+    "verifie_le": "2026-12-06"
   }
 ]
