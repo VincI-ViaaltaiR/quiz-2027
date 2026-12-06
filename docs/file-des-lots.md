@@ -11,7 +11,7 @@ file : statut du lot, date, nombre de fiches livrées.
 | --- | --- | --- |
 | 1 | Fiabiliser la chaîne : `integrer` / `retour` / `livrer`, plusieurs documents par parti, affichage « programme non publié » | fait le 05/12/2026 |
 | 2 | Inventaire des candidats (tableau ci-dessous), avec URL officielles et alias proposés | fait le 05/12/2026 (validé par l'éditeur, intégré à `partis.json`) |
-| 3 | Pilote `lfi-sante`, puis bilan des questions du § 3 de docs/pilote-lot4.md avec l'éditeur | en cours : étapes 1-3 faites (06/12/2026), reprise à l'étape 4 |
+| 3 | Pilote `lfi-sante`, puis bilan des questions du § 3 de docs/pilote-lot4.md avec l'éditeur | en cours : étapes 1-5 faites, étapes 6-7 : paquet 1 sur 6 fait (06/12/2026), reprise au paquet 2 |
 | 4 | Extension : un lot par session, depuis la file | à faire |
 | 5 | Mars 2027 : liste du Conseil constitutionnel, retrait des partis fictifs avant mise en ligne | à faire |
 
@@ -81,7 +81,7 @@ Thèmes : economie, travail, sante, education, ecologie, securite, immigration, 
 
 | # | Lot (dossier `travail/…`) | Parti | Thème | Documents (titres dans partis.json) | Statut | Date | Fiches livrées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | en cours (étapes 1-3 ; reprise à l'étape 4) | 2026-12-06 | |
+| 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | en cours (étapes 1-5 ; 6-7 : paquet 1/6 fait ; reprise au paquet 2) | 2026-12-06 | |
 
 Après le pilote et le bilan avec l'éditeur, on ajoute ici les autres thèmes de `lfi`, puis
 les lots des autres candidats, à mesure que leurs programmes paraissent.

@@ -48,5 +48,145 @@
     "date": "2025-06-30",
     "citation": "Extrait fictif de démonstration.",
     "verifie_le": "2026-11-27"
+  },
+  {
+    "id": "src-efsa-autorite-europeenne-de-securite-des-2021-05",
+    "titre": "Titanium dioxide: E171 no longer considered safe when used as a food additive",
+    "auteur": "EFSA (Autorité européenne de sécurité des aliments)",
+    "categorie": "international",
+    "url": "https://www.efsa.europa.eu/en/news/titanium-dioxide-e171-no-Longer-CONSIDERED-SAFE-WHEN-USED-Food-Additive",
+    "date": "2021-05-06",
+    "citation": "the Panel concluded that titanium dioxide can no longer be considered safe as a food additive.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-inserm-inrae-cnam-universite-sorbonne-pa-2024-02",
+    "titre": "La consommation de certains additifs alimentaires émulsifiants serait associée à un risque accru de cancers",
+    "auteur": "Inserm, INRAE, Cnam, Université Sorbonne Paris Nord, Université Paris Cité (cohorte NutriNet-Santé)",
+    "categorie": "academique",
+    "url": "https://www.cnam.fr/actualites/recherche-innovation/au-coeur-des-labos/la-consommation-de-certains-additifs-alimentaires-emulsifiants-serait-associee-a-un-risque-accru-de-cancers",
+    "date": "2024-02-13",
+    "citation": "suggèrent une association entre l'ingestion de certains additifs émulsifiants et un risque accru de cancers",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-sante-fr-service-public-d-information-en-2026-06",
+    "titre": "Cadmium et alimentation : démêler le vrai du faux",
+    "auteur": "Santé.fr – Service public d'information en santé",
+    "categorie": "institutionnel",
+    "url": "https://www.sante.fr/decryptage/nos-reponses/cadmium-et-alimentation-demeler-le-vrai-du-faux",
+    "date": "2026-06-16",
+    "citation": "le cadmium entraîne des atteintes rénales, pouvant évoluer à terme vers une insuffisance rénale et une fragilité osseuse",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-efsa-autorite-europeenne-de-securite-des-2009-03",
+    "titre": "EFSA sets lower tolerable intake level for cadmium in food",
+    "auteur": "EFSA (Autorité européenne de sécurité des aliments)",
+    "categorie": "international",
+    "url": "https://www.efsa.europa.eu/es/press/news/090320",
+    "date": "2009-03-20",
+    "citation": "Foodstuffs are the main source of cadmium exposure for the non-smoking population.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-brigitte-dormont-universite-paris-dauphi-2024-01",
+    "titre": "Crise de l'hôpital : la régulation des dépenses de soins en cause",
+    "auteur": "Brigitte Dormont, Université Paris Dauphine - PSL",
+    "categorie": "academique",
+    "url": "https://dauphine.psl.eu/eclairages/article/crise-de-lhopital-comment-reguler-les-depenses-de-soins-en-ville",
+    "date": "2024-01-08",
+    "citation": "En France, le pilotage de la dépense de santé porte sur l’Objectif national de dépenses d’assurance maladie, ou Ondam.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-cour-des-comptes-rapporte-par-la-banque-2025-04",
+    "titre": "Dépenses d'assurance maladie : les prescriptions de la Cour des comptes",
+    "auteur": "Cour des comptes (rapporté par la Banque des Territoires)",
+    "categorie": "institutionnel",
+    "url": "https://www.banquedesterritoires.fr/depenses-dassurance-maladie-les-prescriptions-de-la-cour-des-comptes",
+    "date": "2025-04-14",
+    "citation": "d’engager un programme pluriannuel de maîtrise de la progression des dépenses de l’Ondam",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-insee-2026-02",
+    "titre": "L’emploi dans la fonction publique en 2024 (Insee Première n° 2094)",
+    "auteur": "INSEE",
+    "categorie": "institutionnel",
+    "url": "https://www.insee.fr/fr/statistiques/8732435",
+    "date": "2026-02-10",
+    "citation": "Au 31 décembre 2024, en France hors Mayotte, la fonction publique emploie 5,9 millions d’agents",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-cour-des-comptes-2022-03",
+    "titre": "1, 2 ou 3 % de hausse du point d’indice : quel impact sur les finances publiques ? (chiffrage de la Cour des comptes rapporté par Acteurs publics)",
+    "auteur": "Cour des comptes",
+    "categorie": "institutionnel",
+    "url": "https://acteurspublics.fr/articles/1-2-ou-3-de-hausse-du-point-dindice-quel-impact-sur-les-finances-publiques",
+    "date": "2022-03-15",
+    "citation": "l’augmentation d’1% de la valeur du point d’indice se traduirait par un surcoût de 2,070 milliards d’euros",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-francois-geerolf-ife-ofce-2026-09",
+    "titre": "Mesurer l’évolution des salaires dans la fonction publique",
+    "auteur": "François Geerolf (IFE-OFCE)",
+    "categorie": "academique",
+    "url": "https://fgeerolf.com/mesurer-les-salaires-dans-la-fonction-publique.html",
+    "date": "2026-09-01",
+    "citation": "Le traitement étant le produit d’un indice majoré et d’une valeur du point restée à 4,92278 €",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-cour-des-comptes-2023-03",
+    "titre": "Mieux coordonner et hiérarchiser les interventions des collectivités territoriales dans l’accès aux soins de premier recours (Rapport public annuel 2023)",
+    "auteur": "Cour des comptes",
+    "categorie": "institutionnel",
+    "url": "https://www.ccomptes.fr/fr/documents/63652",
+    "date": "2023-03-01",
+    "citation": "Ces centres, qui regroupent des professionnels salariés et sont soumis à un régime juridique particulier (les dépassements tarifaires y sont exclus, ils doivent s’ouvrir aux publics vulnérables, etc.)",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-inspection-generale-des-affaires-sociale-2025-02",
+    "titre": "Évaluation du modèle économique des centres de santé pluriprofessionnels",
+    "auteur": "Inspection générale des affaires sociales (IGAS)",
+    "categorie": "institutionnel",
+    "url": "https://www.igas.gouv.fr/evaluation-du-modele-economique-des-centres-de-sante-pluriprofessionnels",
+    "date": "2025-02-11",
+    "citation": "Pourtant, certains centres sont essentiels pour lutter contre la désertification médicale et réduire les inégalités d’accès aux soins, notamment dans les quartiers prioritaires et auprès des populations défavorisées.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-institut-montaigne-iona-lefebvre-emma-ro-2022-09",
+    "titre": "Inégalités de santé : quelle situation dans les quartiers pauvres ?",
+    "auteur": "Institut Montaigne (Iona Lefebvre, Emma Ros)",
+    "categorie": "think-tank-droite",
+    "url": "https://www.institutmontaigne.org/expressions/inegalites-de-sante-quelle-situation-dans-les-quartiers-pauvres",
+    "date": "2022-09-05",
+    "citation": "Une expérience réussie a été menée en Saône et Loire, qui, entre 2018 et 2022 s’est dotée de 6 centres de santé et a embauché 70 médecins.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-terra-nova-melanie-heard-clementine-sirv-2022-09",
+    "titre": "Une « refondation » de l’accès aux soins ?",
+    "auteur": "Terra Nova (Mélanie Heard, Clémentine Sirvent)",
+    "categorie": "think-tank-gauche",
+    "url": "https://tnova.fr/societe/sante/une-refondation-de-lacces-aux-soins/",
+    "date": "2022-09-23",
+    "citation": "sont des territoires où les populations rencontrent diverses difficultés d’accès aux soins",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-institut-montaigne-2023-02",
+    "titre": "Soins ambulatoires et à domicile : un virage essentiel (communiqué de presse)",
+    "auteur": "Institut Montaigne",
+    "categorie": "think-tank-droite",
+    "url": "https://www.institutmontaigne.org/communiques-de-presse/cp-9-fevrier-soins-ambulatoires-et-domicile-un-virage-essentiel",
+    "date": "2023-02-09",
+    "citation": "Développer des espaces d’exercice coordonné entre professionnels des secteurs médical, paramédical et social, adaptés à l’offre et aux besoins locaux de santé.",
+    "verifie_le": "2026-12-06"
   }
 ]
