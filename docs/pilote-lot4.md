@@ -47,9 +47,9 @@ chapitre 4 du livre), `sante`. Chaque extrait porte l'URL de son document.
 
 | Étape | Durée | Relances de l'agent | Erreurs `controler` | Remarques |
 | --- | --- | --- | --- | --- |
-| 1 extracteur | | | | Nb d'extraits : |
-| 2 neutraliseur | | | | |
-| 3 contrôleur fidélité | | | | Nb de fiches renvoyées en 2 : |
+| 1 extracteur | ~6 min | 1 (doc 2 tronqué, relu en copie locale) | 0 | Nb d'extraits : 174 (97 plan + 77 livre) |
+| 2 neutraliseur | ~3 min | 0 | 0 | Citations en double scindées en mesures distinctes |
+| 3 contrôleur fidélité | ~3 min + 3 tours de retours | 3 tours de retours (14 → 3 → 1 → 0) | 0 | Nb de fiches renvoyées en 2 : 14 (délais omis, portée élargie, erreur de définition) ; le contrôleur ne converge pas toujours (voir journal) |
 | 4 regroupeur | | | | |
 | 5 rédacteur | | | | |
 | 6 chercheur sources | | | | Nb de fiches sans source : |
