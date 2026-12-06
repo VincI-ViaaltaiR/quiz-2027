@@ -188,5 +188,65 @@
     "date": "2023-02-09",
     "citation": "Développer des espaces d’exercice coordonné entre professionnels des secteurs médical, paramédical et social, adaptés à l’offre et aux besoins locaux de santé.",
     "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-cour-des-comptes-2024-05",
+    "titre": "L'organisation territoriale des soins de premier recours",
+    "auteur": "Cour des comptes",
+    "categorie": "institutionnel",
+    "url": "https://www.ccomptes.fr/fr/publications/organisation-territoriale-des-soins-de-premier-recours",
+    "date": "2024-05-13",
+    "citation": "Ceux-ci seraient soutenus par une obligation d’exercice partiel en zones médicalement sous-dotées",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-fondation-ifrap-sandrine-gorreri-2023-06",
+    "titre": "Et si la \"pénurie\" de médecins en France était un sujet fiscal ?",
+    "auteur": "Fondation iFRAP (Sandrine Gorreri)",
+    "categorie": "think-tank-droite",
+    "url": "https://www.ifrap.org/budget-et-fiscalite/et-si-la-penurie-de-medecins-en-france-etait-un-sujet-fiscal",
+    "date": "2023-06-20",
+    "citation": "il faudra user de nombreux leviers et surtout éviter d'en venir à la coercition, comme certains l'évoquent",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-terra-nova-nicolas-revel-2025-05",
+    "titre": "La santé des Français : sortir de l'impasse",
+    "auteur": "Terra Nova (Nicolas Revel)",
+    "categorie": "think-tank-gauche",
+    "url": "https://tnova.fr/societe/sante/la-sante-des-francais-sortir-de-limpasse/",
+    "date": "2025-05-26",
+    "citation": "un système obligatoire de consultations avancées dans les zones sous-denses",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-drees-2025-03",
+    "titre": "Urgences : la moitié des patients y restent plus de 3 heures en 2023, 45 minutes de plus qu’en 2013",
+    "auteur": "DREES",
+    "categorie": "institutionnel",
+    "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/250319_ER_urgences-la-moitie-des-patients-y-restent-plus-de-trois-heures-en-2023",
+    "date": "2025-03-19",
+    "citation": "Mais pour 10 % d’entre eux, elle a nécessité plus de 6 heures 10 contre 3 heures 45 en 2013.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-terra-nova-2022-04",
+    "titre": "Conforter le service public hospitalier, restaurer la confiance",
+    "auteur": "Terra Nova",
+    "categorie": "think-tank-gauche",
+    "url": "https://tnova.fr/societe/sante/conforter-le-service-public-hospitalier-restaurer-la-confiance/",
+    "date": "2022-04-13",
+    "citation": "La difficulté croissante de trouver des lits d’aval est une des composantes de la crise des urgences hospitalières",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-fondation-ifrap-2021-03",
+    "titre": "Lits de réanimation : ce que dit le rapport de la Cour des comptes",
+    "auteur": "Fondation iFRAP",
+    "categorie": "think-tank-droite",
+    "url": "https://www.ifrap.org/emploi-et-politiques-sociales/lits-de-reanimation-ce-que-dit-le-rapport-de-la-cour-des-comptes",
+    "date": "2021-03-25",
+    "citation": "les lits de ces unités sont occupés en permanence à 88% en moyenne avec des pics d'activité en hiver",
+    "verifie_le": "2026-12-06"
   }
 ]

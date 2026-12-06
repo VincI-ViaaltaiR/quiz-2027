@@ -196,7 +196,19 @@ def domaine(url):
     return hote[4:] if hote.startswith("www.") else hote
 
 
+# Faux positifs CONNUS du contrôle des noms : personnes réelles sans lien avec un parti, dont
+# le nom contient un alias (ex. « Philippe », alias d'Édouard Philippe). On liste le nom
+# COMPLET, jamais le prénom seul : « Philippe » tout court reste détecté.
+# Chaque ajout est une décision de l'éditeur (à noter au journal du lot).
+NOMS_AUTORISES = [
+    "Philippe François",  # Fondation iFRAP, auteur d'analyses santé (lot lfi-sante, 06/12/2026)
+]
+
+
 def noms_trouves(texte, motif):
     if motif is None or not isinstance(texte, str):
         return []
+    # On efface les noms autorisés AVANT la recherche, sans tenir compte de la casse.
+    for nom in NOMS_AUTORISES:
+        texte = re.sub(re.escape(nom), " ", texte, flags=re.IGNORECASE)
     return sorted({m.group(0) for m in motif.finditer(texte)})
