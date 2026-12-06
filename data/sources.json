@@ -248,5 +248,205 @@
     "date": "2021-03-25",
     "citation": "les lits de ces unités sont occupés en permanence à 88% en moyenne avec des pics d'activité en hiver",
     "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-cour-des-comptes-2019-12",
+    "titre": "La prévention et la prise en charge de l’obésité",
+    "auteur": "Cour des comptes",
+    "categorie": "institutionnel",
+    "url": "https://www.ccomptes.fr/fr/publications/la-prevention-et-la-prise-en-charge-de-lobesite",
+    "date": "2019-12-11",
+    "citation": "La régulation de l’offre et de la demande alimentaire ne repose que sur la bonne volonté du secteur de la grande distribution et de l’agro-alimentaire",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-oms-europe-2025-05",
+    "titre": "De la politique à l’assiette, ou comment les pays peuvent réduire la consommation de sel (…)",
+    "auteur": "OMS Europe",
+    "categorie": "international",
+    "url": "https://www.who.int/europe/fr/news/item/15-05-2025-from-policy-to-plate--how-countries-can-reduce-salt-intake-and-protect-people-s-health",
+    "date": "2025-05-15",
+    "citation": "Le Portugal a été l’un des premiers pays de la Région à se fixer en 2009 un objectif obligatoire concernant la teneur en sel du pain.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-sante-publique-france-2026-03",
+    "titre": "Nutri-Score",
+    "auteur": "Santé publique France",
+    "categorie": "institutionnel",
+    "url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/nutri-score",
+    "date": "2026-03-19",
+    "citation": "le Nutri-Score, qui peut être apposé par les producteurs sur leurs produits sur la base du volontariat",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-cour-des-comptes-europeenne-2024-09",
+    "titre": "Special report 23/2024: Food labelling in the EU",
+    "auteur": "Cour des comptes européenne",
+    "categorie": "international",
+    "url": "https://www.eca.europa.eu/ECAHTML/SR-2024-23/en/body.html",
+    "date": "2024-09-25",
+    "citation": "In the 2020 Farm to Fork strategy, the Commission announced that it would present a legislative proposal on this by the end of 2022, but no proposal has been put forward.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-oms-europe-2023-03",
+    "titre": "De nouvelles lignes directrices de l’OMS pour protéger les enfants contre le marketing d’aliments nocifs pour la santé",
+    "auteur": "OMS Europe",
+    "categorie": "international",
+    "url": "https://www.who.int/europe/fr/news/item/14-03-2023-new-who-guidelines-aim-to-protect-children-from-unhealthy-food-marketing",
+    "date": "2023-03-14",
+    "citation": "De nombreuses marques d’aliments et de boissons font la promotion de leurs produits nocifs pour la santé auprès des enfants.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-sante-publique-france-2022-02",
+    "titre": "Perturbateurs endocriniens",
+    "auteur": "Santé publique France",
+    "categorie": "institutionnel",
+    "url": "https://www.santepubliquefrance.fr/exposition-a-des-substances-chimiques/perturbateurs-endocriniens",
+    "date": "2022-02-28",
+    "citation": "L’ensemble de la population est exposé aux perturbateurs endocriniens (PE), substances chimiques utilisées dans l’habitat,",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-inserm-2024-05",
+    "titre": "Perturbateurs endocriniens",
+    "auteur": "Inserm",
+    "categorie": "academique",
+    "url": "https://www.inserm.fr/dossier/perturbateurs-endocriniens/",
+    "date": "2024-05-06",
+    "citation": "La sensibilité à l’exposition serait plus importante in utero et au cours de la petite enfance, avec des modifications",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-legifrance-journal-officiel-2025-06",
+    "titre": "LOI n° 2025-596 du 30 juin 2025 visant à mettre en place un registre national des cancers",
+    "auteur": "Légifrance (Journal officiel)",
+    "categorie": "institutionnel",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051824503",
+    "date": "2025-06-30",
+    "citation": "Le registre national des cancers mentionné à l'article L. 1415-2, dont l'Institut national du cancer est le responsable du traitement des données, centralise les données populationnelles relatives à l'épidémiologie et aux soins dans le domaine de la cancérologie.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-centre-international-de-recherche-sur-le-2023-10",
+    "titre": "CI5plus – Help",
+    "auteur": "Centre international de recherche sur le cancer (CIRC/IARC, OMS)",
+    "categorie": "international",
+    "url": "https://ci5.iarc.who.int/ci5plus/help",
+    "date": "2023-10-01",
+    "citation": "Its primary function is the maintenance of a file or register of all cancer cases occurring in a defined population",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-sante-publique-france-2026-06",
+    "titre": "Imprégnation de la population antillaise au chlordécone : Santé publique France publie les premiers résultats de Kannari 2",
+    "auteur": "Santé publique France",
+    "categorie": "institutionnel",
+    "url": "https://www.santepubliquefrance.fr/presse/impregnation-de-la-population-antillaise-au-chlordecone-sante-publique-france-publie-les",
+    "date": "2026-06-24",
+    "citation": "En Guadeloupe, 81,3 % de la population adulte ont du chlordécone détectable dans le sang. En Martinique, 85,5 % de la population est concernée.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-inserm-2021-06",
+    "titre": "Inserm publishes its latest collective expert review on the health effects of pesticides",
+    "auteur": "Inserm",
+    "categorie": "academique",
+    "url": "https://presse.inserm.fr/en/inserm-publishes-its-latest-collective-expert-review-on-the-health-effects-of-pesticides/60325/",
+    "date": "2021-06-30",
+    "citation": "Consumption of the contaminated foodstuffs has led to a significant contamination of the whole population.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-sante-publique-france-2025-12",
+    "titre": "Journée mondiale de lutte contre le sida 2025 : promouvoir la prévention pour lutter contre la transmission du VIH et des IST",
+    "auteur": "Santé publique France",
+    "categorie": "institutionnel",
+    "url": "https://www.santepubliquefrance.fr/les-actualites/journee-mondiale-de-lutte-contre-le-sida-2025-promouvoir-la-prevention-pour-lutter-contre-la",
+    "date": "2025-12-01",
+    "citation": "En 2024, environ 5 100 personnes ont découvert qu’elles étaient séropositives",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-oms-europe-avec-l-ecdc-2025-11",
+    "titre": "Europe's hidden HIV crisis",
+    "auteur": "OMS Europe (avec l'ECDC)",
+    "categorie": "international",
+    "url": "https://www.who.int/europe/news/item/27-11-2025-europe-s-hidden-hiv-crisis",
+    "date": "2025-11-27",
+    "citation": "ECDC and WHO/Europe are calling for urgent efforts to routinize, normalize and scale up testing.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-senat-2018-09",
+    "titre": "Pénuries de médicaments et de vaccins : renforcer l'éthique de santé publique dans la chaîne du médicament (rapport d'information n° 737, 2017-2018)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "url": "https://www.senat.fr/rap/r17-737/r17-73710.html",
+    "date": "2018-09-27",
+    "citation": "L'Inde (4 442 sites de fabrication) et la Chine (2 794 sites de fabrication) concentrent à elles seules 61 % des sites de production de substances pharmaceutiques actives enregistrés à la même date dans la base EudraGMDP, destinées à des médicaments commercialisés dans l'EEE.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-senat-commission-d-enquete-sur-la-penuri-2023-07",
+    "titre": "Pénurie de médicaments : Trouver d'urgence le bon remède (rapport n° 828, 2022-2023, tome I)",
+    "auteur": "Sénat, commission d'enquête sur la pénurie de médicaments",
+    "categorie": "institutionnel",
+    "url": "https://www.senat.fr/rap/r22-828-1/r22-828-117.html",
+    "date": "2023-07-04",
+    "citation": "Selon les chiffres de l'Assemblée nationale et la DGE, environ 80 % des principes actifs des médicaments passés dans le domaine public sont produits en Inde et en Chine.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-parlement-europeen-2026-11",
+    "titre": "Critical Medicines Act (Legislative Train Schedule)",
+    "auteur": "Parlement européen",
+    "categorie": "international",
+    "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-critical-medicines-act",
+    "date": "2026-11-20",
+    "citation": "The proposed regulation has four specific objectives: 1/ facilitate investment in manufacturing capacities for critical medicines, their active substances and other essential inputs within the EU;",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-organisation-mondiale-de-la-sante-2026-07",
+    "titre": "Résistance aux antimicrobiens (aide-mémoire)",
+    "auteur": "Organisation mondiale de la santé",
+    "categorie": "international",
+    "url": "https://www.who.int/fr/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "date": "2026-07-16",
+    "citation": "Trop peu de nouveaux antibiotiques sont mis au point pour remplacer ceux qui n’agissent plus, laissant moins d’options de traitement pour les personnes atteintes d’infections pharmacorésistantes.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-agence-nationale-de-la-recherche-anr-2020-01",
+    "titre": "Coup d’envoi du programme prioritaire de recherche sur l’antibiorésistance",
+    "auteur": "Agence nationale de la recherche (ANR)",
+    "categorie": "institutionnel",
+    "url": "https://anr.fr/fr/actus/details/news/coup-denvoi-du-programme-prioritaire-de-recherche-sur-lantibioresistance/",
+    "date": "2020-01-10",
+    "citation": "Agnès Buzyn, Ministre des Solidarités et de la Santé, Frédérique Vidal, Ministre de l’Enseignement supérieur, de la Recherche et de l’Innovation et Guillaume Boudy, Secrétaire général pour l’investissement, donnent aujourd’hui le coup d’envoi du programme prioritaire de recherche doté de 40 millions d’euros dédié à la lutte contre la résistance aux antibiotiques coordonné par l’Inserm pour le compte de l’ensemble de la communauté scientifique nationale.",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-senat-commission-des-finances-rapporteur-2025-11",
+    "titre": "Rapport général n° 139 (2025-2026), tome III, annexe 27 : Santé",
+    "auteur": "Sénat, commission des finances (rapporteur Vincent Delahaye)",
+    "categorie": "institutionnel",
+    "url": "https://www.senat.fr/rap/l25-139-327/l25-139-3273.html",
+    "date": "2025-11-24",
+    "citation": "Les dépenses réelles d'aide médicale d'État s'élèvent en 2024 à 1 387 millions d'euros",
+    "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-irdes-jusot-f-dourgnon-p-wittwer-j-sarhi-2019-11",
+    "titre": "Le recours à l'Aide médicale de l'État des personnes en situation irrégulière en France : premiers enseignements de l'enquête Premiers pas (Questions d'économie de la santé n° 245)",
+    "auteur": "Irdes (Jusot F., Dourgnon P., Wittwer J., Sarhiri J.)",
+    "categorie": "academique",
+    "url": "https://www.irdes.fr/recherche/2019/qes-245-le-recours-a-l-aide-medicale-de-l-etat-des-personnes-en-situation-irreguliere-en-france-enquete-premiers-pas.html",
+    "date": "2019-11-01",
+    "citation": "La France a choisi de longue date de garantir l'accès aux soins des étrangers en situation irrégulière",
+    "verifie_le": "2026-12-06"
   }
 ]
