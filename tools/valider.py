@@ -16,6 +16,7 @@ import argparse
 import sys
 
 from regles import (CATEGORIES, DATA, EMPREINTE_FICTIVE, MOTS_MAX_EXPLICATION, RE_EMPREINTE,
+                    empreinte_tirage,
                     RE_ID_PROPOSITION, RE_ID_SIMPLE,
                     STATUTS, THEMES, charger_json, compter_mots, est_date_iso, est_url,
                     jugements_trouves, motif_des_partis, noms_trouves, problemes_sources,
@@ -312,6 +313,107 @@ def valider_propositions(propositions, ids_partis, sources_par_id, motif, rappor
     verifier_ids_uniques(propositions, nom_fichier, rapport)
 
 
+# --- tirages.json ---------------------------------------------------------
+
+CHAMPS_TIRAGE = ("lot", "parti", "theme", "graine", "n", "regle", "date_tirage", "extraits")
+CHAMPS_EXTRAIT = ("id", "citation", "url", "empreinte", "tiree")
+
+
+def valider_extraits(t, ou, urls_du_parti, rapport):
+    """Les citations d'un tirage : format de chaque ligne, puis on REFAIT le tirage.
+    Renvoie les extraits bien formés (les autres sont déjà signalés)."""
+    extraits = t.get("extraits")
+    if not (isinstance(extraits, list) and extraits):
+        rapport.erreur(ou, "extraits doit être une liste non vide")
+        return []
+    bons = []
+    for x in extraits:
+        ou_x = f"{ou} [{x.get('id', '?') if isinstance(x, dict) else '?'}]"
+        if not isinstance(x, dict):
+            rapport.erreur(ou, "chaque extrait doit être un objet { … }")
+            continue
+        verifier_champs(x, CHAMPS_EXTRAIT, ou_x, rapport, tolères=("page",))
+        if not (isinstance(x.get("id"), str) and RE_ID_PROPOSITION.match(x["id"])):
+            rapport.erreur(ou_x, "id invalide (format attendu : abc-001)")
+        if not texte_non_vide(x.get("citation")):
+            rapport.erreur(ou_x, "citation vide")
+            continue
+        if not isinstance(x.get("tiree"), bool):
+            rapport.erreur(ou_x, "tiree doit valoir true ou false")
+        page = x.get("page")
+        if page is not None and not (isinstance(page, int) and page > 0):
+            rapport.erreur(ou_x, "page doit être un entier positif")
+        # Le lien est montré au visiteur en « tout voir » : il doit mener à un document déclaré.
+        if urls_du_parti is not None and x.get("url") not in urls_du_parti:
+            rapport.avertir(ou_x, f"url absente des documents de {t.get('parti')} dans partis.json")
+        # L'empreinte doit être celle que chacun recalculera : sinon la citation a été retouchée
+        # après le tirage (ou la graine changée), et le tirage n'est plus vérifiable.
+        if x.get("empreinte") != empreinte_tirage(t.get("graine"), x["citation"]):
+            rapport.erreur(ou_x, "empreinte fausse : citation ou graine modifiée après le tirage")
+        bons.append(x)
+
+    # On refait le tirage : les n plus petites empreintes, et elles seules, sont « tiree ».
+    n = t.get("n")
+    if isinstance(n, int) and n > 0 and len(bons) == len(extraits):
+        # On trie sur l'empreinte RECALCULÉE, pas sur celle écrite dans le fichier.
+        recalcul = lambda x: empreinte_tirage(t["graine"], x["citation"])  # noqa: E731
+        attendues = {x["id"] for x in sorted(bons, key=recalcul)[:n]}
+        declarees = {x["id"] for x in bons if x.get("tiree") is True}
+        if attendues != declarees:
+            rapport.erreur(ou, "les mesures marquées « tiree » ne sont pas les "
+                               f"{n} plus petites empreintes (attendu : {', '.join(sorted(attendues))})")
+    return bons
+
+
+def valider_tirages(tirages, partis, propositions, rapport):
+    """data/tirages.json : le tirage publié doit être refaisable par n'importe qui, et cohérent
+    avec propositions.json (une mesure non tirée n'est JAMAIS une question du quiz)."""
+    urls_par_parti = {p.get("id"): {d.get("url") for d in p.get("documents", []) if isinstance(d, dict)}
+                      for p in partis if isinstance(p.get("documents"), list)}
+    props_par_id = {p.get("id"): p for p in propositions}
+    cles, vus = set(), set()
+    for t in tirages:
+        ou = f"tirages.json [{t.get('parti', '?')} × {t.get('theme', '?')}]"
+        verifier_champs(t, CHAMPS_TIRAGE, ou, rapport)
+        parti, theme, graine = t.get("parti"), t.get("theme"), t.get("graine")
+        if parti not in urls_par_parti:
+            rapport.erreur(ou, f"parti inconnu « {parti} »")
+        if theme not in THEMES:
+            rapport.erreur(ou, f"thème inconnu « {theme} »")
+        # Graine = « parti-thème-date du relevé » : rien d'autre, pour qu'on ne puisse pas
+        # essayer plusieurs graines jusqu'à obtenir le tirage voulu.
+        prefixe = f"{parti}-{theme}-"
+        if not (isinstance(graine, str) and graine.startswith(prefixe)
+                and est_date_iso(graine[len(prefixe):])):
+            rapport.erreur(ou, f"graine « {graine} » : format attendu {prefixe}AAAA-MM-JJ")
+            continue  # sans graine fiable, recalculer les empreintes n'aurait pas de sens
+        if not (isinstance(t.get("n"), int) and t["n"] > 0):
+            rapport.erreur(ou, "n doit être un entier positif")
+        if not est_date_iso(t.get("date_tirage")):
+            rapport.erreur(ou, "date_tirage doit être une date AAAA-MM-JJ")
+        if (parti, theme) in cles:
+            rapport.erreur(ou, "deux tirages pour le même parti et le même thème")
+        cles.add((parti, theme))
+
+        for x in valider_extraits(t, ou, urls_par_parti.get(parti), rapport):
+            ou_x = f"{ou} [{x.get('id')}]"
+            if x.get("id") in vus:
+                rapport.erreur(ou_x, "id déjà présent dans un autre extrait de tirages.json")
+            vus.add(x.get("id"))
+            prop = props_par_id.get(x.get("id"))
+            if x.get("tiree") is not True:
+                # Le cœur de la règle : seules les mesures tirées deviennent des questions.
+                if prop is not None and prop.get("statut") != "rejete":
+                    rapport.erreur(ou_x, "mesure NON tirée présente dans propositions.json")
+            elif prop is None:
+                # Possible sans faute (livraison partielle, mesure regroupée avec une autre),
+                # mais l'éditeur doit savoir pourquoi.
+                rapport.avertir(ou_x, "mesure tirée absente de propositions.json")
+            elif not any(isinstance(o, dict) and o.get("citation") == x.get("citation")
+                         for o in prop.get("origines") or []):
+                rapport.avertir(ou_x, "la citation tirée ne figure pas dans les origines de la proposition")
+
+
 def sources_orphelines(propositions, sources_par_id, rapport):
     """Une source que plus personne ne cite n'est pas une faute, mais mérite un ménage."""
     citees = {i for p in propositions for i in (p.get("sources") or []) if isinstance(i, str)}
@@ -344,6 +446,10 @@ def main():
         valider_propositions(props, ids_partis, sources_par_id, motif, rapport)
         origines_hors_documents(props, partis, rapport, "propositions.json")
         sources_orphelines(props, sources_par_id, rapport)
+        # Fichier absent = aucun lot livré encore : rien à contrôler.
+        if (DATA / "tirages.json").exists():
+            tirages = verifier_liste(charger_json(DATA / "tirages.json"), "tirages.json", rapport)
+            valider_tirages(tirages, partis, props, rapport)
 
     if rapport.fictives:
         rapport.avertir("propositions", f"{len(rapport.fictives)} proposition(s) validée(s) par "

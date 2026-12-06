@@ -22,15 +22,17 @@ Puis ouvrir <http://localhost:8000>. `Ctrl+C` dans le terminal pour arrêter.
 | --- | --- |
 | `index.html` | Les 5 écrans (accueil, thèmes, question, récapitulatif, affinité) |
 | `methodologie.html` | Page publique de méthode |
+| `mesures.html` | « Tout voir » : les mesures relevées mais non tirées (citation + lien) |
 | `css/style.css` | Styles, mobile d'abord, mode sombre |
 | `js/main.js` | Point d'entrée : navigation et boutons |
 | `js/donnees.js` | Chargement des JSON, filtre `statut = valide` |
 | `js/quiz.js` | État d'une partie, échelle à 5 niveaux, mélange |
 | `js/score.js` | Calcul d'affinité (fonction pure) |
 | `js/recap.js` | Affichage du récapitulatif et de l'affinité |
-| `data/*.json` | Partis, propositions, sources |
+| `js/mesures.js` | Page « tout voir », construite depuis `data/tirages.json` |
+| `data/*.json` | Partis, propositions, sources, tirages publiés |
 | `tools/regles.py` | Règles communes (statuts, thèmes, équilibre des sources, masquage des noms) |
-| `tools/valider.py` | Vérifie la cohérence des JSON (lot 2) |
+| `tools/valider.py` | Vérifie la cohérence des JSON, dont le recalcul du tirage (lot 2, plan 3 quater) |
 | `tools/chaine.py` | Création des fiches, masquage du parti, contrôle des réponses d'agents (lot 2) |
 | `.claude/agents/*.md` | Les 8 agents de la chaîne à l'aveugle (lot 2) |
 | `docs/chaine-agents.md` | Procédure pas à pas de la chaîne |

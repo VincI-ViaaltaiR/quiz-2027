@@ -74,6 +74,24 @@ export async function chargerDonnees() {
   };
 }
 
+// Pour la page « tout voir » (mesures.html) : les tirages publiés et les partis.
+// Même règle que pour le quiz : on n'affiche un tirage que si l'éditeur a validé au moins
+// une de ses mesures tirées. Tant qu'un lot n'est pas relu, ses citations restent cachées,
+// comme ses questions.
+export async function chargerTirages() {
+  const [partis, propositions, tirages] = await Promise.all([
+    chargerJson("data/partis.json"),
+    chargerJson("data/propositions.json"),
+    chargerJson("data/tirages.json"),
+  ]);
+  // Un Set répond à « cet id est-il dedans ? » sans parcourir toute la liste.
+  const idsValides = new Set(propositions.filter((p) => p.statut === "valide").map((p) => p.id));
+  return {
+    partisParId: new Map(partis.map((p) => [p.id, p])),
+    tirages: tirages.filter((t) => t.extraits.some((x) => x.tiree && idsValides.has(x.id))),
+  };
+}
+
 // Date de mise à jour affichée à l'accueil : la plus récente date de l'historique
 // des propositions publiées. Elle change donc automatiquement à chaque validation.
 function dateDerniereMaj(propositions) {

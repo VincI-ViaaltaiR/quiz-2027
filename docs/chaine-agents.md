@@ -82,7 +82,9 @@ thème coché suffit au visiteur ; et le quiz reste autour de 30 à 45 questions
 - **Une seule fois** : `tirer` refuse un lot qui a déjà son `tirage.json`. Ne jamais l'effacer pour retirer.
 - Les mesures non tirées restent dans `fiches.json` ; `masquer`, `retour` et `livrer` les ignorent.
 - `livrer` publie le tirage dans `data/tirages.json` (graine, règle, toutes les citations relevées
-  avec leur lien, tirées ou non) : c'est ce que le visiteur pourra consulter en « tout voir ».
+  avec leur lien, tirées ou non) : le visiteur en lit les mesures non tirées sur `mesures.html` (« tout voir »), une fois au moins une
+  mesure tirée du lot validée. `valider.py` refait le tirage et refuse qu'une mesure non tirée
+  figure dans `propositions.json`.
 - Pas de remplacement : si deux mesures tirées sont regroupées à l'étape 4, le parti en garde 4.
 - Les fiches déjà `rejete` (doublons regroupés, cas du pilote tiré après coup) ne participent pas.
 

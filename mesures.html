@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toutes les mesures relevées — Quiz Présidentielle 2027</title>
+  <meta name="description" content="Les mesures des programmes 2027 qui n'ont pas été tirées au sort pour le quiz, avec leur citation exacte.">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Le contenu est construit par js/mesures.js à partir de data/tirages.json. -->
+  <script type="module" src="js/mesures.js"></script>
+</head>
+<body>
+  <!-- LOT 5 : bandeau à retirer avec celui de index.html et de methodologie.html. -->
+  <p class="bandeau-fictif" role="note">
+    Version de test : les propositions que montre le quiz pour l'instant sont <strong>inventées</strong>.
+  </p>
+
+  <main>
+    <h1>Les mesures qui ne sont pas dans le quiz</h1>
+    <p><a href="index.html">← Retour au quiz</a></p>
+
+    <p>
+      Pour chaque parti et chaque thème, le quiz pose 5 mesures tirées au sort dans le programme.
+      Voici toutes les autres, recopiées mot pour mot, avec le lien vers le document d'origine.
+      Elles n'ont été ni réécrites ni expliquées.
+    </p>
+    <p class="discret">
+      Les mesures posées dans le quiz ne figurent pas ici, pour ne pas révéler d'avance qui les propose.
+      Le tirage complet, avec le calcul qui permet de le refaire, est dans le fichier
+      <a href="data/tirages.json">tirages.json</a>.
+      <a href="methodologie.html">Comment se fait le tirage ?</a>
+    </p>
+
+    <div id="liste-partis"><p class="discret">Chargement…</p></div>
+
+    <p id="erreur" class="erreur" role="alert" hidden></p>
+  </main>
+
+  <footer class="pied">
+    <a href="index.html">Retour au quiz</a> · <a href="methodologie.html">Comment ce quiz est fait</a> · Aucune donnée collectée
+  </footer>
+</body>
+</html>

@@ -8,6 +8,7 @@ Attention : THEMES et CATEGORIES existent aussi dans js/donnees.js (côté site)
 Si vous en ajoutez un, modifiez les DEUX fichiers.
 """
 
+import hashlib
 import json
 import re
 import sys
@@ -112,6 +113,13 @@ def est_date_iso(valeur):
         return len(valeur) == 10
     except ValueError:
         return False
+
+
+def empreinte_tirage(graine, citation):
+    """Le « dé » public du tirage (voir « tirer » dans chaine.py) : SHA-256 de la graine, d'un
+    retour à la ligne et de la citation exacte. Défini ici, et nulle part ailleurs, parce que
+    chaine.py tire avec et valider.py refait le calcul : deux copies pourraient diverger."""
+    return hashlib.sha256(f"{graine}\n{citation}".encode("utf-8")).hexdigest()
 
 
 def est_url(valeur):

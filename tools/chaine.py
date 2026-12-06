@@ -36,6 +36,7 @@ from pathlib import Path
 
 from regles import (CATEGORIES, DATA, MOTS_DE_CAMPAGNE, MOTS_MAX_EXPLICATION, RACINE, THEMES,
                     USAGES_SOURCE, charger_json, compter_mots, documents_des_partis, domaine,
+                    empreinte_tirage,
                     ecrire_json, est_date_iso, est_url,
                     jugements_trouves, motif_des_partis, noms_trouves, problemes_equilibre,
                     problemes_sources, sortie_utf8, texte_non_vide, usage_de)
@@ -207,9 +208,7 @@ def commande_creer(ctx):
 # remplacé par un calcul public : chacun peut le refaire avec n'importe quel outil SHA-256.
 # Une empreinte SHA-256 est imprévisible (changer une lettre change tout) mais toujours
 # la même pour le même texte : c'est un « dé » que tout le monde peut relancer.
-
-def empreinte_tirage(graine, citation):
-    return hashlib.sha256(f"{graine}\n{citation}".encode("utf-8")).hexdigest()
+# Le calcul lui-même (empreinte_tirage) est dans regles.py : valider.py le refait.
 
 
 def commande_tirer(ctx):
