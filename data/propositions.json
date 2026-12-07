@@ -1672,5 +1672,169 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eco-187",
+    "theme": "economie",
+    "texte_neutre": "Réduire la dépendance dans les secteurs critiques, en relocalisant une partie de la production et en diversifiant les fournisseurs à l'échelle européenne.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut réduire cette dépendance dans les domaines critiques, en relocalisant une partie de la production et en diversifiant les fournisseurs à l'échelle européenne.",
+        "url": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques"
+      }
+    ],
+    "explication": "Les secteurs critiques sont ceux dont le pays a besoin pour fonctionner, même en cas de crise. Une partie de leur production serait relocalisée, c'est-à-dire ramenée plus près de chez nous. Les achats seraient aussi répartis entre davantage de fournisseurs européens, pour ne pas dépendre d'un seul.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-195",
+    "theme": "economie",
+    "texte_neutre": "Écrire à chaque Français éligible pour qu'il connaisse toutes les aides auxquelles il a droit.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Il faut écrire à chaque Français éligible pour qu’aucun Français ne passe à côté des aides auxquelles il a le droit.",
+        "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes"
+      }
+    ],
+    "explication": "Une partie des personnes ne demande pas les aides auxquelles elles ont droit, souvent parce qu'elles ne les connaissent pas. L'administration enverrait à chacune un courrier avec la liste des aides qu'elle peut toucher.",
+    "sources": [
+      "src-drees-2023-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-200",
+    "theme": "economie",
+    "texte_neutre": "Fixer des prix minimum qui suivent les coûts de production pour le lait, la viande et les céréales.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Il propose des prix planchers indexés sur les coûts de production dans les filières structurantes du lait, de la viande et des céréales.",
+        "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles"
+      }
+    ],
+    "explication": "Le lait, la viande et les céréales ne pourraient plus être achetés aux agriculteurs en dessous d'un prix plancher. Ce prix évoluerait avec ce que coûte la production. Les lois Égalim demandent déjà de tenir compte de ces coûts dans les contrats ; ici, un minimum serait fixé.",
+    "sources": [
+      "src-ministere-de-l-agriculture-et-de-la-souv-2019-02"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-207",
+    "theme": "economie",
+    "texte_neutre": "Voter une loi qui fixe la politique du logement sur cinq ans, pour donner un cadre stable aux particuliers et aux professionnels.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Il propose une loi de programmation pour le logement sur cinq ans, qui donne un cadre stable aux particuliers comme aux professionnels",
+        "url": "https://attalpresident.fr/programme/mesures/loi-programmation-logement"
+      }
+    ],
+    "explication": "Le Parlement voterait une loi qui fixe les grandes lignes de la politique du logement pour cinq ans. Le but est que les particuliers et les professionnels du secteur sachent à quoi s'attendre, avec des règles qui ne changent pas chaque année.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-223",
+    "theme": "economie",
+    "texte_neutre": "Ne faire aucun prélèvement sur l'épargne des ménages pour rembourser la dette.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Aucune ponction sur l'épargne des ménages pour rembourser la dette",
+        "url": "https://attalpresident.fr/programme/mesures/preserver-epargne-des-francais"
+      }
+    ],
+    "explication": "L'État s'engagerait à ne pas prendre d'argent sur l'épargne des ménages, par exemple sur les livrets ou les placements, pour rembourser la dette publique.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

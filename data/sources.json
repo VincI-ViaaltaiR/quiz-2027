@@ -624,5 +624,27 @@
     "date": "2026-01-19",
     "citation": "L'obligation de recevoir des factures électroniques s'appliquera pour l'ensemble des entreprises dès le 1er septembre 2026.",
     "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-drees-2023-04",
+    "titre": "Prestations sociales : pour quatre personnes sur dix, le non-recours est principalement lié au manque d’information",
+    "auteur": "DREES",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/prestations-sociales-pour-quatre-personnes",
+    "date": "2023-04-12",
+    "citation": "Près de quatre personnes enquêtées sur dix considèrent que le manque d’information sur les aides est la cause principale du non-recours",
+    "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-ministere-de-l-agriculture-et-de-la-souv-2019-02",
+    "titre": "EGalim 1 : ce que contient la loi Agriculture et Alimentation",
+    "auteur": "Ministère de l'Agriculture et de la Souveraineté alimentaire",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://agriculture.gouv.fr/egalim-1-ce-que-contient-la-loi-agriculture-et-alimentation?bbpage=1",
+    "date": "2019-02-11",
+    "citation": "le contrat et le prix associé seront proposés par les agriculteurs, en prenant en compte les coûts de production.",
+    "verifie_le": "2026-12-07"
   }
 ]

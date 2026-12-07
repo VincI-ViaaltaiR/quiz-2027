@@ -383,6 +383,156 @@
         "titre": "Thématique simplification",
         "url": "https://attalpresident.fr/programme/thematiques/simplification",
         "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Rendre obligatoire un test PME avant chaque loi",
+        "url": "https://attalpresident.fr/programme/mesures/test-pme-avant-chaque-loi",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Une loi de programmation économique, fiscale et énergétique sur dix ans",
+        "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Simplifier l'extension des bâtiments d'élevage",
+        "url": "https://attalpresident.fr/programme/mesures/extension-batiments-elevage",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Des aides directes ciblées plutôt que des baisses de taxes",
+        "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Des fonds d'investissement dédiés aux PME de la défense",
+        "url": "https://attalpresident.fr/programme/mesures/fonds-investissement-defense",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Des clauses miroir dans tous les accords commerciaux",
+        "url": "https://attalpresident.fr/programme/mesures/clauses-miroir-systematiques",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Rendre obligatoire la contractualisation pluriannuelle",
+        "url": "https://attalpresident.fr/programme/mesures/contractualisation-pluriannuelle",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Optimiser la fiscalité du portage du foncier agricole",
+        "url": "https://attalpresident.fr/programme/mesures/fiscalite-portage-foncier",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Des prix planchers indexés sur les coûts de production",
+        "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Refuser le traité Mercosur",
+        "url": "https://attalpresident.fr/programme/mesures/refuser-mercosur",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Refondre la commande publique pour les PME de défense",
+        "url": "https://attalpresident.fr/programme/mesures/commande-publique-defense",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : 1000 € versés par l'État à chaque nouveau-né",
+        "url": "https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Faciliter les donations aux nouvelles générations",
+        "url": "https://attalpresident.fr/programme/mesures/faciliter-donations",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Pas d’augmentation de fiscalité sur les assurances-vie",
+        "url": "https://attalpresident.fr/programme/mesures/fiscalite-assurance-vie-stable",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : L'assurance-vie au service des PME françaises",
+        "url": "https://attalpresident.fr/programme/mesures/assurance-vie-pme",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Une loi de programmation pour le logement sur cinq ans",
+        "url": "https://attalpresident.fr/programme/mesures/loi-programmation-logement",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Taxer les produits chinois vendus à perte",
+        "url": "https://attalpresident.fr/programme/mesures/taxer-produits-chinois-vendus-a-perte",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Contrôler les investissements chinois dans nos infrastructures sensibles",
+        "url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Enclencher l’interdiction de marché public européen pour les entreprises déjà interdites d’un marché public d’un pays européen",
+        "url": "https://attalpresident.fr/programme/mesures/interdiction-marche-public-europeen-etendue",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Supprimer un échelon de collectivité pour lutter contre les doublons administratifs",
+        "url": "https://attalpresident.fr/programme/mesures/big-bang-territorial",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Aucune hausse d'impôts pendant 5 ans",
+        "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Cent mille postes en moins dans l'État et les collectivités",
+        "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Ramener le déficit sous 3% avant 2032",
+        "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Réformer l'assurance chômage et réaliser cinq milliards d'économies",
+        "url": "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Sanctuariser les budgets et les effectifs du régalien et de l’éducation",
+        "url": "https://attalpresident.fr/programme/mesures/sanctuariser-budgets-regaliens",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Zéro déficit public en 2037",
+        "url": "https://attalpresident.fr/programme/mesures/zero-deficit-2037",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Inscrire une règle d'or budgétaire dans la Constitution",
+        "url": "https://attalpresident.fr/programme/mesures/regle-d-or-constitution",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Instaurer une responsabilité budgétaire du gouvernement et de l’administration",
+        "url": "https://attalpresident.fr/programme/mesures/responsabilite-budgetaire-gouvernement",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Aucune hausse d'impôt sur l'héritage",
+        "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Préserver l’épargne des Français de la dette",
+        "url": "https://attalpresident.fr/programme/mesures/preserver-epargne-des-francais",
+        "empreinte": "sha256:fictif"
       }
     ]
   },

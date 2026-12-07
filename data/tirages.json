@@ -3033,5 +3033,282 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-economie",
+    "parti": "renaissance",
+    "theme": "economie",
+    "graine": "renaissance-economie-2026-12-07",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-07",
+    "extraits": [
+      {
+        "id": "eco-200",
+        "citation": "Il propose des prix planchers indexés sur les coûts de production dans les filières structurantes du lait, de la viande et des céréales.",
+        "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles",
+        "empreinte": "055d991853de0a193e16036161564ddb38b5b9005bd539ffe5da85fdae59cbc9",
+        "tiree": true
+      },
+      {
+        "id": "eco-195",
+        "citation": "Il faut écrire à chaque Français éligible pour qu’aucun Français ne passe à côté des aides auxquelles il a le droit.",
+        "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+        "empreinte": "154486c183e453043424b86df02f9971f1b41d907ff185da1bd05a3554301f29",
+        "tiree": true
+      },
+      {
+        "id": "eco-223",
+        "citation": "Aucune ponction sur l'épargne des ménages pour rembourser la dette",
+        "url": "https://attalpresident.fr/programme/mesures/preserver-epargne-des-francais",
+        "empreinte": "1d1717009ba5dbe6f0ee627827fd778881eb7dc2be14c8cbf75bf0a73d1db5ed",
+        "tiree": true
+      },
+      {
+        "id": "eco-187",
+        "citation": "Gabriel Attal veut réduire cette dépendance dans les domaines critiques, en relocalisant une partie de la production et en diversifiant les fournisseurs à l'échelle européenne.",
+        "url": "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques",
+        "empreinte": "1ff703e7bc482bf9b86e7a278ea21b6dc4ba7c70d1f37a452144f3121ba43b85",
+        "tiree": true
+      },
+      {
+        "id": "eco-207",
+        "citation": "Il propose une loi de programmation pour le logement sur cinq ans, qui donne un cadre stable aux particuliers comme aux professionnels",
+        "url": "https://attalpresident.fr/programme/mesures/loi-programmation-logement",
+        "empreinte": "2111b27c5050670928c86f5dde7b03033c460fd34972934ad22dbc10da44dae4",
+        "tiree": true
+      },
+      {
+        "id": "eco-222",
+        "citation": "Gabriel Attal s'engage à ne pas augmenter la fiscalité sur l'héritage.",
+        "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage",
+        "empreinte": "24837af120846fa6e35ab2b64b9ac6a90e1745b31203b31ca57a4ed466b75c88",
+        "tiree": false
+      },
+      {
+        "id": "eco-216",
+        "citation": "avec un frein d’urgence de 20 milliards d’euros d’économies dès 2027",
+        "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+        "empreinte": "28b33918efee6c9911c8b9d1ba53f032bdb940ebb5efb1daf03046dadec9580f",
+        "tiree": false
+      },
+      {
+        "id": "eco-189",
+        "citation": "Gabriel Attal propose, dès 2027, une loi de programmation qui fixe les règles pour dix ans.",
+        "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+        "empreinte": "3088a938312541a9bb7b5466265dbdf982dac37f98a7168280f917efb4ed5e2d",
+        "tiree": false
+      },
+      {
+        "id": "eco-197",
+        "citation": "Gabriel Attal veut intégrer systématiquement des clauses miroir dans les accords commerciaux que la France signe : les produits importés doivent respecter les mêmes normes que ceux de nos producteurs.",
+        "url": "https://attalpresident.fr/programme/mesures/clauses-miroir-systematiques",
+        "empreinte": "32e801a1dbfc73bfe60e341e213a04030b8f442fec0e257ed5e850986d0d1d35",
+        "tiree": false
+      },
+      {
+        "id": "eco-220",
+        "citation": "année blanche en 2028 avec les petites retraites protégées",
+        "url": "https://attalpresident.fr/programme/mesures/zero-deficit-2037",
+        "empreinte": "35e79913b674875be5354ac95f9acce5b53e7b619d32128784201b09fd2d36c6",
+        "tiree": false
+      },
+      {
+        "id": "eco-190",
+        "citation": "Elle garantit la pérennité du crédit d'impôt recherche et du pacte Dutreil",
+        "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+        "empreinte": "375a4cef15d9117d446f7a8cc6516d41695db70c384aca0c75af768da25ec5d7",
+        "tiree": false
+      },
+      {
+        "id": "eco-198",
+        "citation": "Gabriel Attal veut imposer à la grande distribution une contractualisation pluriannuelle de trois à cinq ans avec les producteurs.",
+        "url": "https://attalpresident.fr/programme/mesures/contractualisation-pluriannuelle",
+        "empreinte": "3c9c11ae83a6bb2a754eb39fb8b325856b62192e65356eb01666bf19cfec0bef",
+        "tiree": false
+      },
+      {
+        "id": "eco-221",
+        "citation": "Gabriel Attal veut inscrire une règle d'or d'équilibre budgétaire dans la Constitution.",
+        "url": "https://attalpresident.fr/programme/mesures/regle-d-or-constitution",
+        "empreinte": "3cf3cb730ce7e5589db86cd1bcc64d5c8b9fd41d6c37c6d7e97c943baef7d084",
+        "tiree": false
+      },
+      {
+        "id": "eco-209",
+        "citation": "Gabriel Attal veut soumettre les investissements chinois dans nos infrastructures les plus sensibles à un contrôle strict, pour qu'elles restent sous contrôle français et européen.",
+        "url": "https://attalpresident.fr/programme/mesures/controle-investissements-chinois",
+        "empreinte": "4ce3668f2cc6811b2f0b35e30d1db78ea408eccce77459d65462386199961d8e",
+        "tiree": false
+      },
+      {
+        "id": "eco-186",
+        "citation": "Ramener les comptes de la Sécurité sociale à l'équilibre en 2032, avant la fin du quinquennat.",
+        "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+        "empreinte": "5475a76af0924eb552ad3c062abb3c42e07f0ed7116b519af8894143295441ad",
+        "tiree": false
+      },
+      {
+        "id": "eco-206",
+        "citation": "Gabriel Attal veut faciliter l'orientation de l'assurance-vie vers les PME françaises, pour répondre au défi de la transmission des entreprises.",
+        "url": "https://attalpresident.fr/programme/mesures/assurance-vie-pme",
+        "empreinte": "5dbd065fb7258c10767a06d638063808c524e8e03e35332a97d7ded690ad51d4",
+        "tiree": false
+      },
+      {
+        "id": "eco-219",
+        "citation": "une loi de finances rectificative doit être soumise au Parlement dans les toutes premières semaines",
+        "url": "https://attalpresident.fr/programme/mesures/zero-deficit-2037",
+        "empreinte": "64696139faf65f07f115da3fb3a2dce574a72881f9a5c9d29470ba875e5ec7da",
+        "tiree": false
+      },
+      {
+        "id": "eco-215",
+        "citation": "Repasser sous les 3 % avant 2032 exige 150 milliards d'euros d'économies, dont les deux tiers sur les dépenses sociales.",
+        "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+        "empreinte": "664c3fafb71cf0cce5504f446cf7ceb42d55caf231fe424c609558a9c48a504b",
+        "tiree": false
+      },
+      {
+        "id": "eco-203",
+        "citation": "Gabriel Attal propose qu'à la naissance de chaque enfant, l'État ouvre un plan d'épargne retraite abondé à hauteur de 1 000 euros. Les parents et les grands-parents pourront l'abonder jusqu'aux 18 ans de l'enfant, grâce à un dispositif fiscal incitatif.",
+        "url": "https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne",
+        "empreinte": "7147155eb83f4f58fa575f1cb1b17f75c16842bf169b6a0a8a6269a388295058",
+        "tiree": false
+      },
+      {
+        "id": "eco-193",
+        "citation": "Des procédures allégées pour agrandir ou mettre aux normes les bâtiments d'élevage, sans années de contentieux.",
+        "url": "https://attalpresident.fr/programme/mesures/extension-batiments-elevage",
+        "empreinte": "7380a813c301c0dccbb657bcb756d4a02443b2e7db7edea731e74a8e5575456e",
+        "tiree": false
+      },
+      {
+        "id": "eco-196",
+        "citation": "Gabriel Attal veut créer des fonds pour investir dans les entreprises de la défense.",
+        "url": "https://attalpresident.fr/programme/mesures/fonds-investissement-defense",
+        "empreinte": "79820092227a6753e8c54899d80957856407db1a3a9d0c22551fb8502a740135",
+        "tiree": false
+      },
+      {
+        "id": "eco-192",
+        "citation": "Il veut mener enfin à terme la suppression de la CVAE, un impôt de production qui pénalise les entreprises françaises face à leurs concurrentes allemandes.",
+        "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+        "empreinte": "93acdcd5186ed5b6789f6eb389cf41b77b623ce1d43fe08434c0ee6f3fac01d3",
+        "tiree": false
+      },
+      {
+        "id": "eco-213",
+        "citation": "Supprimer cent mille postes dans l'État et les collectivités, par départs volontaires et non-remplacement, sans licenciement.",
+        "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+        "empreinte": "995a54ea988c85b6dd5d054ba9092c11c8eb42f6f6a4c1b46ff1c528f29554f1",
+        "tiree": false
+      },
+      {
+        "id": "eco-210",
+        "citation": "Lorsqu'une entreprise chinoise est interdite de marchés publics dans un pays pour subventions excessives, elle doit être automatiquement interdite dans tous les autres.",
+        "url": "https://attalpresident.fr/programme/mesures/interdiction-marche-public-europeen-etendue",
+        "empreinte": "c1231260351738456deb009a779ae0a15c29f0ac6e10e14351554c550c4ea3b5",
+        "tiree": false
+      },
+      {
+        "id": "eco-202",
+        "citation": "Dès les premiers mois du mandat, Gabriel Attal veut simplifier drastiquement les règles de la commande publique pour les TPE et PME afin de libérer l'innovation.",
+        "url": "https://attalpresident.fr/programme/mesures/commande-publique-defense",
+        "empreinte": "c1749768120157cab0f4411975dcfc672062117b914e8d2c078cca042bb7798d",
+        "tiree": false
+      },
+      {
+        "id": "eco-194",
+        "citation": "Gabriel Attal défend donc des soutiens directs et ciblés, qui vont à ceux qui travaillent et ont besoin de leur voiture au quotidien.",
+        "url": "https://attalpresident.fr/programme/mesures/aides-directes-plutot-que-baisses-de-taxes",
+        "empreinte": "c86ad2c7ac20fb6138be220e2cbd7ca08ad94b7199b42a20aa7810bf3242d48b",
+        "tiree": false
+      },
+      {
+        "id": "eco-205",
+        "citation": "Gabriel Attal s'engage à ne pas augmenter la fiscalité de l'assurance-vie et s'oppose à toutes les propositions qui l'alourdiraient.",
+        "url": "https://attalpresident.fr/programme/mesures/fiscalite-assurance-vie-stable",
+        "empreinte": "c9073dfb92e4f6582d96a58eff9171ccc35110c628c978c370090f163582d585",
+        "tiree": false
+      },
+      {
+        "id": "eco-217",
+        "citation": "Exclure l'Éducation, les Armées, la Justice et l'Intérieur de l'effort d'économies et sanctuariser leurs budgets.",
+        "url": "https://attalpresident.fr/programme/mesures/sanctuariser-budgets-regaliens",
+        "empreinte": "d3d6d6cf2ab1f8b2a5cad05ed08181f1916536df791f29479caf84d9472e8709",
+        "tiree": false
+      },
+      {
+        "id": "eco-212",
+        "citation": "Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution",
+        "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+        "empreinte": "d6cf8811f47bac9f6d0e2723ee82429d210885595f96996114db167c9f33b02b",
+        "tiree": false
+      },
+      {
+        "id": "eco-211",
+        "citation": "Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat",
+        "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+        "empreinte": "d6d3eb422269abe45e026df698aea36a3ade0e2bd76379c0e65190e2eff0ef43",
+        "tiree": false
+      },
+      {
+        "id": "eco-188",
+        "citation": "Aucune loi votée sans une évaluation préalable de ce qu'elle coûte concrètement et combien elle pèse sur une petite entreprise.",
+        "url": "https://attalpresident.fr/programme/mesures/test-pme-avant-chaque-loi",
+        "empreinte": "d7850e580a8a2ba02c453a007d7d04f22a7e91b9ea1fa4f8b3337fe284093cea",
+        "tiree": false
+      },
+      {
+        "id": "eco-208",
+        "citation": "Gabriel Attal propose des taxes à l'importation ciblées sur les produits chinois vendus à perte, pour que nos usines se battent à armes égales",
+        "url": "https://attalpresident.fr/programme/mesures/taxer-produits-chinois-vendus-a-perte",
+        "empreinte": "e2d30fbe3b5f209a80ca02c9f38313abf539230df184d7f35c488196974f94a0",
+        "tiree": false
+      },
+      {
+        "id": "eco-201",
+        "citation": "Refuser le traité Mercosur en l'état, faute de garanties sur les normes sanitaires et environnementales.",
+        "url": "https://attalpresident.fr/programme/mesures/refuser-mercosur",
+        "empreinte": "e3b2c253643768add2f7230d1578a1a126c46028c8ec7c4e4af3105c65d26e83",
+        "tiree": false
+      },
+      {
+        "id": "eco-204",
+        "citation": "Gabriel Attal veut faciliter les donations du vivant, notamment en direction des petits-enfants, des petits-neveux et des petites-nièces.",
+        "url": "https://attalpresident.fr/programme/mesures/faciliter-donations",
+        "empreinte": "e9ae8b195126c32a9e673d9fddbd20324030f9e38bebbd99cf6b1b07ce541481",
+        "tiree": false
+      },
+      {
+        "id": "eco-218",
+        "citation": "Atteindre l'équilibre des comptes publics en dix ans, en 2037.",
+        "url": "https://attalpresident.fr/programme/mesures/zero-deficit-2037",
+        "empreinte": "efbc08a641c264ba80d73ae1c32c222212f8e8c6a5414fa6522896045ac8c51f",
+        "tiree": false
+      },
+      {
+        "id": "eco-214",
+        "citation": "Ramener le déficit public sous la barre des 3 % du PIB avant 2032, première étape avant l'équilibre.",
+        "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+        "empreinte": "f04d5e61c78ed9c156801b5baa243e2847344dd65285beddcea41d0ee0c78a82",
+        "tiree": false
+      },
+      {
+        "id": "eco-191",
+        "citation": "Le taux de l'impôt sur les sociétés reste à 25 %.",
+        "url": "https://attalpresident.fr/programme/mesures/loi-de-stabilite-fiscale",
+        "empreinte": "f6e943c42cccc737d0896f7461d52e3b7bbf8a8fb857cd344328b2fe5a81dd73",
+        "tiree": false
+      },
+      {
+        "id": "eco-199",
+        "citation": "Une fiscalité du portage foncier revue pour faciliter la transmission des exploitations et l'installation des jeunes agriculteurs.",
+        "url": "https://attalpresident.fr/programme/mesures/fiscalite-portage-foncier",
+        "empreinte": "fee56824476447c706bf02cab126aecb0a9be4a371e9e6795f22d975cc13df7d",
+        "tiree": false
+      }
+    ]
   }
 ]
