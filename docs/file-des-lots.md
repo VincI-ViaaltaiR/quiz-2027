@@ -16,7 +16,7 @@ avec le premier lot « à faire » de la file. En fin de session, l'orchestrateu
 | 3 ter | Reprise du pilote avec la nouvelle méthode : `tirer`, puis étape 5 refaite sur les 5 fiches tirées, étapes 6 à 8, `livrer` (premier `data/tirages.json`) | fait le 06/12/2026 : 5/5 fiches livrées (san-026, 100, 129, 171, 174), `data/tirages.json` publié ; relecture éditeur à faire (journal du lot). Correctif `masquer` (fiches en retour) fait le même jour |
 | 3 quater | Écran « tout voir » (mesures non tirées : citation + lien, depuis `data/tirages.json`) et contrôle de ce fichier par `valider.py` | fait le 06/12/2026 : page à part `mesures.html` (lots dont une mesure tirée est validée), liens depuis la méthodologie et l'écran d'affinité ; `valider.py` refait le tirage. Test navigateur à faire par l'éditeur |
 | 3 quinquies | Inventaire des documents : pour chaque lot de la file, repérer sur le site officiel les pages ou chapitres qui traitent le thème (ex. autres chapitres du livre `lfi`), les déclarer dans `partis.json` avec l'éditeur, remplir la colonne « Documents » | fait le 06/12/2026 : 45 documents déclarés (lfi 26, dlf 18, renaissance 1) + URL Glucksmann remplacée ; 59 lots documentés, 3 « sans document » ; voir « Notes de l'inventaire » |
-| 4 | Extension : un lot par session, depuis la file, dans l'ordre (chaque lot : étape 1, `tirer`, étapes 2 à 8 sur 5 fiches) | à faire, après la relecture du pilote par l'éditeur ; lots `lr` : trancher d'abord la lecture des PDF (notes de l'inventaire) |
+| 4 | Extension : un lot par session, depuis la file, dans l'ordre (chaque lot : étape 1, `tirer`, étapes 2 à 8 sur 5 fiches) | en cours : lot n° 2 livré le 07/12/2026 ; lots `lr` : trancher d'abord la lecture des PDF (notes de l'inventaire) ; à trancher : doublons d'extraction (journal de `renaissance-sante`, « Notes pour le bilan ») |
 | 5 | Mars 2027 : liste du Conseil constitutionnel, retrait des partis fictifs avant mise en ligne | à faire |
 
 ## Périmètre (décidé le 05/12/2026)
@@ -87,7 +87,7 @@ Thèmes : economie, travail, sante, education, ecologie, securite, immigration, 
 | # | Lot (dossier `travail/…`) | Parti | Thème | Documents (titres dans partis.json) | Statut | Date | Fiches livrées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | livré (plan 3 ter : tirage 5/146, étapes 5-8, `livrer`) ; attend la relecture de l'éditeur | 2026-12-06 | san-026, san-100, san-129, san-171, san-174 |
-| 2 | `renaissance-sante` | renaissance | sante | Thématique santé ; page d'ensemble | à faire |  | |
+| 2 | `renaissance-sante` | renaissance | sante | Thématique santé ; page d'ensemble ; 8 fiches de mesure santé (déclarées le 07/12) | livré (tirage 5/9 ; étape 1 refaite, voir journal) ; attend la relecture de l'éditeur | 2026-12-07 | san-180, san-182, san-184, san-187, san-188 |
 | 3 | `horizons-sante` | horizons | sante | Santé ; Handicap ; École ; Travail et salaires ; Finances publiques | à faire |  | |
 | 4 | `lr-sante` | lr | sante | aucune brochure santé ; mention : IA ⚠ PDF non lus (voir notes) | à faire |  | |
 | 5 | `place-publique-sante` | place-publique | sante | — (livret 1re partie sans mesure santé ; 2e partie annoncée, avec la santé) | sans document | 2026-12-06 | |
@@ -183,6 +183,9 @@ document est marqué `sans document` (la veille le rouvrira), pas supprimé.
 - **`renaissance`** : la page d'ensemble donne seulement le **titre** de chaque mesure ; le
   détail est sur ~173 pages `/programme/mesures/…`, non déclarées. À l'étape 1, l'extracteur
   cite le titre, ou l'éditeur décide de déclarer les pages de mesures utiles.
+  **Décidé le 07/12/2026 (lot n° 2)** : on déclare les fiches `/programme/mesures/…` du thème
+  et l'extracteur cite un seul extrait par mesure, pris de la fiche (consigne ponctuelle,
+  à rendre permanente ou non par l'éditeur).
 - **`lfi`** : la page « accords de coalition » est un **projet de protocole LFI–Écologistes**,
   non signé, qui « n'a pas l'exhaustivité d'un programme ». Elle n'est pas déclarée : à revoir
   après le vote des adhérents écologistes (mi-décembre). L'introduction du livre (quelques

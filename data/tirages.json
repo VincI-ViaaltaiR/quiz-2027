@@ -1137,5 +1137,79 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-sante",
+    "parti": "renaissance",
+    "theme": "sante",
+    "graine": "renaissance-sante-2026-12-07",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-07",
+    "extraits": [
+      {
+        "id": "san-188",
+        "citation": "Les dépenses sociales représentent deux tiers de l’ensemble des dépenses publiques, il faut les maîtriser : année blanche, réforme de l'assurance chômage, nouvelle réforme des retraites, plan d'action contre la dérive des arrêts maladie.",
+        "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+        "empreinte": "00fad63929d0ade0585214b1a8acecaadd3dcd27368a54d6c884d6eccfe04942",
+        "tiree": true
+      },
+      {
+        "id": "san-187",
+        "citation": "Ramener les comptes de la Sécurité sociale à l'équilibre en 2032, avant la fin du quinquennat.",
+        "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+        "empreinte": "021e1daf50debc1e6b1f53caee20df6aca484669ec4c2796a5c73afa45ed0259",
+        "tiree": true
+      },
+      {
+        "id": "san-182",
+        "citation": "Gabriel Attal veut rendre automatique le dépistage des PFAS dans tous les captages d'eau potable : il ne dépend plus d'un signalement, d'une alerte locale ou de la vigilance d'une collectivité.",
+        "url": "https://attalpresident.fr/programme/mesures/depistage-pfas-captages",
+        "empreinte": "20a3ef991b081555c48e9bf2fdc2bb802b409d0e3eb91bc1181d68b6437897a4",
+        "tiree": true
+      },
+      {
+        "id": "san-184",
+        "citation": "Un droit à la climatisation et à la rénovation, pour que chacun puisse protéger son logement des canicules.",
+        "url": "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation",
+        "empreinte": "2ca58cb5e95bdbaa97f3efa8670d0463bf629adadc28ecbbb88edbc4c34f22e3",
+        "tiree": true
+      },
+      {
+        "id": "san-180",
+        "citation": "Il propose que chaque Français dispose d'un assistant médical IA.",
+        "url": "https://attalpresident.fr/programme/mesures/assistant-medical-ia",
+        "empreinte": "3b33013c1364bb05063943f52178af4e1da1361ab757c4755f3d5e4d926335a7",
+        "tiree": true
+      },
+      {
+        "id": "san-185",
+        "citation": "Certaines copropriétés s'opposent sans raison aux installations individuelles : Gabriel Attal veut neutraliser ces blocages.",
+        "url": "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation",
+        "empreinte": "7422e4a9d7cfeb99833d639266f8b2506366a2b909fb0f386fcdb7570981591d",
+        "tiree": false
+      },
+      {
+        "id": "san-181",
+        "citation": "Un plan d'urgence pour rafraîchir les écoles et les établissements médico-sociaux, que les canicules rendent impraticables plusieurs semaines par an.",
+        "url": "https://attalpresident.fr/programme/mesures/climatisation-etablissements",
+        "empreinte": "84c734028af6cf3af95a0f9294edcc7a8def9f1beaae2254b29f7791fe3c4646",
+        "tiree": false
+      },
+      {
+        "id": "san-183",
+        "citation": "Se fixer l'objectif de diviser par deux le nombre d'accidents du travail en dix ans.",
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-accidents-du-travail",
+        "empreinte": "d03527e212cdf504e96ddc673fc5c3f96fa966223c367624dfec426727c6443b",
+        "tiree": false
+      },
+      {
+        "id": "san-186",
+        "citation": "Il veut aussi simplifier drastiquement les contraintes patrimoniales imposées par les Architectes des Bâtiments de France, qui empêchent trop souvent la pose de volets ou l'isolation des logements anciens.",
+        "url": "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation",
+        "empreinte": "ef296910657e427eea6786f6c1bdfeae9d369129e23a876679301f16412ea822",
+        "tiree": false
+      }
+    ]
   }
 ]

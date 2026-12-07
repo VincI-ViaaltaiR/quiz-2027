@@ -492,5 +492,38 @@
     "date": "2022-12-25",
     "citation": "D'assurer la gestion, l'approvisionnement, la vérification des dispositifs de sécurité, la préparation, le contrôle, la détention, l'évaluation et la dispensation des médicaments",
     "verifie_le": "2026-12-06"
+  },
+  {
+    "id": "src-agence-regionale-de-sante-ile-de-france-2026-01",
+    "titre": "Per et polyfluoroalkylées (PFAS) : ce qu'il faut savoir",
+    "auteur": "Agence régionale de santé Île-de-France",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.iledefrance.ars.sante.fr/pfas-ce-quil-faut-savoir-0",
+    "date": "2026-01-07",
+    "citation": "Ustensiles de cuisine anti-adhésion, embouts buccaux de cigarette électronique, semelles de fers à repasser ;",
+    "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-09",
+    "titre": "MaPrimeRénov' (MPR)",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35083",
+    "date": "2026-09-01",
+    "citation": "Vous pouvez bénéficier, sous certaines conditions, de l'aide MaPrimeRénov' Rénovation d'ampleur",
+    "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-senat-2026-06",
+    "titre": "Avis n° 747 (2025-2026), commission des finances du Sénat",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/a25-747/a25-747_mono.html",
+    "date": "2026-06-16",
+    "citation": "Ce déficit a doublé depuis deux ans : passant de 10,8 milliards en 2023 à 16,3 milliards en 2024 puis à 21,6 milliards en 2025.",
+    "verifie_le": "2026-12-07"
   }
 ]

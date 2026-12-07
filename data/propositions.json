@@ -912,5 +912,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "san-180",
+    "theme": "sante",
+    "texte_neutre": "Fournir à chaque Français un assistant médical fonctionnant avec l'intelligence artificielle.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Il propose que chaque Français dispose d'un assistant médical IA.",
+        "url": "https://attalpresident.fr/programme/mesures/assistant-medical-ia"
+      }
+    ],
+    "explication": "Chaque Français disposerait d'un assistant médical qui fonctionne avec l'intelligence artificielle, c'est-à-dire un logiciel capable de traiter des informations et de produire des réponses par lui-même.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-182",
+    "theme": "sante",
+    "texte_neutre": "Rechercher automatiquement les PFAS, des substances chimiques très persistantes, dans tous les captages d'eau potable, sans attendre un signalement ou une alerte locale.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut rendre automatique le dépistage des PFAS dans tous les captages d'eau potable : il ne dépend plus d'un signalement, d'une alerte locale ou de la vigilance d'une collectivité.",
+        "url": "https://attalpresident.fr/programme/mesures/depistage-pfas-captages"
+      }
+    ],
+    "explication": "Les PFAS, qu'on surnomme « polluants éternels », sont des produits chimiques qui se dégradent très peu dans la nature. On en trouve par exemple dans certaines poêles antiadhésives et certains textiles. On les chercherait systématiquement dans tous les points où l'on puise l'eau du robinet, même sans alerte locale.",
+    "sources": [
+      "src-agence-regionale-de-sante-ile-de-france-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-184",
+    "theme": "sante",
+    "texte_neutre": "Créer un droit à la climatisation et à la rénovation pour que chacun puisse protéger son logement des canicules.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Un droit à la climatisation et à la rénovation, pour que chacun puisse protéger son logement des canicules.",
+        "url": "https://attalpresident.fr/programme/mesures/droit-a-la-climatisation"
+      }
+    ],
+    "explication": "Ce droit permettrait à chacun d'installer la climatisation chez soi ou de rénover son logement, par exemple en l'isolant, pour mieux supporter les fortes chaleurs. Des aides à la rénovation existent déjà, comme MaPrimeRénov'.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-187",
+    "theme": "sante",
+    "texte_neutre": "Ramener les comptes de la Sécurité sociale à l'équilibre en 2032.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Ramener les comptes de la Sécurité sociale à l'équilibre en 2032, avant la fin du quinquennat.",
+        "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale"
+      }
+    ],
+    "explication": "La Sécurité sociale, qui couvre notamment la maladie, les retraites et la famille, dépense plus qu'elle ne reçoit. L'objectif est qu'en 2032 ses recettes couvrent de nouveau ses dépenses.",
+    "sources": [
+      "src-senat-2026-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-188",
+    "theme": "sante",
+    "texte_neutre": "Limiter les dépenses sociales : gel des prestations pendant un an, réformes de l'assurance chômage et des retraites, plan contre la hausse des arrêts maladie.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Les dépenses sociales représentent deux tiers de l’ensemble des dépenses publiques, il faut les maîtriser : année blanche, réforme de l'assurance chômage, nouvelle réforme des retraites, plan d'action contre la dérive des arrêts maladie.",
+        "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale"
+      }
+    ],
+    "explication": "Le but est de réduire les dépenses sociales. Le montant des prestations, comme les allocations, resterait le même pendant un an, sans hausse. L'assurance chômage et les retraites seraient réformées, et un plan chercherait à freiner la hausse des arrêts maladie.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
