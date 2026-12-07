@@ -1604,5 +1604,142 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-sante",
+    "parti": "dlf",
+    "theme": "sante",
+    "graine": "dlf-sante-2026-12-07",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-07",
+    "extraits": [
+      {
+        "id": "san-244",
+        "citation": "Garantir dans un délai assez bref une place en centre spécialisé lorsqu’une notification de la MDA reconnaît ce besoin, afin qu’une décision administrative ne reste pas sans solution concrète.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "0b94540c25a68ec28c44c3ec1842849ce65866b21e601c794858f6fa6864f373",
+        "tiree": true
+      },
+      {
+        "id": "san-250",
+        "citation": "Faire en sorte que chaque français dispose d’un hôpital à moins de 45 minutes en voiture, doté d’un service d’urgence, d’un scanner et d’un IRM.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "109a5f97bfac0471b4187573a805058d0db1294834bb10722369f1a351c03c2b",
+        "tiree": true
+      },
+      {
+        "id": "san-257",
+        "citation": "interdire les diagnostics médicaux non supervisés par un médecin français",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "17964aab133af1bee12bb70ad360cb014692bb129625b79c1fdad3c16c6eecca",
+        "tiree": true
+      },
+      {
+        "id": "san-258",
+        "citation": "Supprimer l’Aide Médicale d’État (AME)",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "1a1b7fbc6135987a07a765eb8f261a8ddb9c5b26523505453e8a25419dcc8b9e",
+        "tiree": true
+      },
+      {
+        "id": "san-254",
+        "citation": "Favoriser les campagnes d’information sur la contraception, réalisées par le Planning Familial, y compris auprès des jeunes au lycée.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "1cf471c957e87113f155ac3368b99039271c4bb923bda64dd7eba97c2263bcdd",
+        "tiree": true
+      },
+      {
+        "id": "san-259",
+        "citation": "mettre en place dans chaque département un dispensaire d’urgence pour les étrangers en situation irrégulière, avant leur expulsion",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "289642204a8a59cd1700390451133ffcbbf66b916c17a0cc5d8e759a6887dc40",
+        "tiree": false
+      },
+      {
+        "id": "san-246",
+        "citation": "Développer massivement les unités de soins palliatifs, notamment dans les EHPAD.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "400007039944de8cfe63f600f29e89ccb6d8c1923f381ef60f9ca5bceddfa7ce",
+        "tiree": false
+      },
+      {
+        "id": "san-256",
+        "citation": "Suppression du délai de carence de 3 mois imposé à tout Français revenant s’installer en France, lui permettant de bénéficier de la protection universelle maladie dès son arrivée.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "5a936b736a4433665d25ef2215084f7b5350d68faf9558ae5d5a0b791c0a2bad",
+        "tiree": false
+      },
+      {
+        "id": "san-253",
+        "citation": "Diminuer fortement les cotisations sociales des médecins qui acceptent de s’installer dans les déserts médicaux.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "8207510002408b6b40185d916f5e43d75a44f49e766a575d9fc9caf3119a6e27",
+        "tiree": false
+      },
+      {
+        "id": "san-248",
+        "citation": "Arrêt immédiat des fermetures de maternités",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "84e0a5f88e0286caf14eecb4072d2d07adb093f399e8d0c4e28564b83c57d080",
+        "tiree": false
+      },
+      {
+        "id": "san-242",
+        "citation": "Renforcer la recherche et les capacités de diagnostic des maladies rares, afin de réduire l’errance médicale et de permettre une prise en charge plus précoce et mieux adaptée.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "87b5988528f24215a372297fa56d2e562708771e88a9c5c0ea6be0c74dba44c9",
+        "tiree": false
+      },
+      {
+        "id": "san-252",
+        "citation": "Créer une bourse pour les étudiants en médecine, pour mettre fin aux déserts médicaux, en échange de laquelle, ils s’engageront à s’installer dans une zone sous-dotée pendant leurs trois premières années.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "8af990c88b7e3aaa307bdb88091bdbefbce3006bff937218227991a3ec8c9a43",
+        "tiree": false
+      },
+      {
+        "id": "san-251",
+        "citation": "Supprimer les Agences Régionales de Santé et répartir leurs compétences entre les directions départementales de la santé et le ministère compétent.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "a131dc3909ba727339d201b40c69ce3af956ea1db8242df7506b2bd73b5db187",
+        "tiree": false
+      },
+      {
+        "id": "san-247",
+        "citation": "Rendre enfin attractif le métier d’aide à domicile en revalorisant son statut et ses conditions d’exercice.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "a50e40465159bbf850516cbe805d72227be3deab6e2c08082e729abbcb8ab254",
+        "tiree": false
+      },
+      {
+        "id": "san-255",
+        "citation": "Renforcer la politique de santé publique en faveur des femmes afin que les soins spécifiques (gynécologie, maternité, accès à l’IVG, fréquence des tests de dépistage et de contrôle…) soient correctement prodigués.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "b4a472a8a7cb49841a2127d6bf7d331d9a91e74621fcc7d9b5723e9b0a9eb097",
+        "tiree": false
+      },
+      {
+        "id": "san-243",
+        "citation": "Renforcer la formation en psychiatrie des personnels médicaux, afin que les personnes souffrant de troubles psychiques ou de handicaps mentaux bénéficient d’une prise en charge efficace.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "ccdcab0391b0164cb3219fb7dfb1d49198c28899273013b8c872275aeeaf8894",
+        "tiree": false
+      },
+      {
+        "id": "san-249",
+        "citation": "réouverture de lits d’hôpitaux dans les départements qui ont été sacrifiés",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "de3433f5662b9b056ee8291667a850fd70534d69bb9d27172557acee528167fb",
+        "tiree": false
+      },
+      {
+        "id": "san-245",
+        "citation": "Interdire définitivement les transitions de genre médicales chez les mineurs.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "efe55d9204ecb2c7b0d4ab28dd8d569946a13e50686819662fa8c4281c64a450",
+        "tiree": false
+      }
+    ]
   }
 ]

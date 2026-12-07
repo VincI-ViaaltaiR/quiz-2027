@@ -569,5 +569,27 @@
     "date": "2024-01-25",
     "citation": "La branche maladie assure la prise en charge des dépenses de santé des assurés et garantit l’accès aux soins.",
     "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2025-10",
+    "titre": "Interruption volontaire de grossesse (IVG)",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15545",
+    "date": "2025-10-07",
+    "citation": "porté par le mouvement français pour le planning familial (MFPF), est disponible pour répondre à toutes les questions",
+    "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-04",
+    "titre": "Aide médicale de l'État (AME)",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079",
+    "date": "2026-04-01",
+    "citation": "Vous devez résider en France depuis plus de 3 mois.",
+    "verifie_le": "2026-12-07"
   }
 ]

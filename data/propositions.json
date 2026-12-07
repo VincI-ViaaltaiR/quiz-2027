@@ -1342,5 +1342,169 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "san-244",
+    "theme": "sante",
+    "texte_neutre": "Garantir dans un délai court une place en centre spécialisé à toute personne dont le besoin est reconnu par la maison départementale de l'autonomie.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Garantir dans un délai assez bref une place en centre spécialisé lorsqu’une notification de la MDA reconnaît ce besoin, afin qu’une décision administrative ne reste pas sans solution concrète.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/"
+      }
+    ],
+    "explication": "Quand la maison départementale de l'autonomie reconnaît qu'une personne a besoin d'une place en centre spécialisé, cette place lui serait garantie, et elle l'obtiendrait dans un délai court.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-250",
+    "theme": "sante",
+    "texte_neutre": "Garantir à chaque Français un hôpital à moins de 45 minutes en voiture, avec un service d'urgences, un scanner et une IRM.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Faire en sorte que chaque français dispose d’un hôpital à moins de 45 minutes en voiture, doté d’un service d’urgence, d’un scanner et d’un IRM.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/"
+      }
+    ],
+    "explication": "Chaque Français aurait un hôpital à moins de 45 minutes de chez lui en voiture. Cet hôpital aurait un service d'urgences, un scanner et une IRM. Le scanner et l'IRM sont deux appareils d'imagerie qui montrent l'intérieur du corps.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-254",
+    "theme": "sante",
+    "texte_neutre": "Soutenir les campagnes d'information sur la contraception menées par le Planning familial, y compris auprès des lycéens.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Favoriser les campagnes d’information sur la contraception, réalisées par le Planning Familial, y compris auprès des jeunes au lycée.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/"
+      }
+    ],
+    "explication": "Le Planning familial est une association qui informe sur la contraception, l'avortement et la sexualité. Ses campagnes d'information sur la contraception seraient soutenues, y compris celles qui s'adressent aux lycéens.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2025-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-257",
+    "theme": "sante",
+    "texte_neutre": "Interdire tout diagnostic médical posé sans la supervision d'un médecin français.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "interdire les diagnostics médicaux non supervisés par un médecin français",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/"
+      }
+    ],
+    "explication": "Un diagnostic médical consiste à identifier la maladie d'un patient. Il ne pourrait être posé que sous le contrôle d'un médecin français.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-258",
+    "theme": "sante",
+    "texte_neutre": "Supprimer l'aide médicale de l'État (AME).",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Supprimer l’Aide Médicale d’État (AME)",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+      }
+    ],
+    "explication": "L'aide médicale de l'État prend en charge les soins des étrangers en situation irrégulière qui vivent en France depuis plus de trois mois et ont de faibles ressources. Elle serait supprimée.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
