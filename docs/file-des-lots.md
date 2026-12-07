@@ -15,8 +15,8 @@ avec le premier lot « à faire » de la file. En fin de session, l'orchestrateu
 | 3 bis | Appliquer les décisions du 06/12/2026 (§ 10 de travail/point-projet-2026-12-06-bis.md) : tirage de 5 mesures par parti et par thème, sources « fait » / « avis », explication sobre sans source, consignes du rédacteur, deux tours au maximum | fait le 06/12/2026 (docs, agents, `chaine.py`, `regles.py`, `valider.py`, méthodologie, `main.js`) |
 | 3 ter | Reprise du pilote avec la nouvelle méthode : `tirer`, puis étape 5 refaite sur les 5 fiches tirées, étapes 6 à 8, `livrer` (premier `data/tirages.json`) | fait le 06/12/2026 : 5/5 fiches livrées (san-026, 100, 129, 171, 174), `data/tirages.json` publié ; relecture éditeur à faire (journal du lot). Correctif `masquer` (fiches en retour) fait le même jour |
 | 3 quater | Écran « tout voir » (mesures non tirées : citation + lien, depuis `data/tirages.json`) et contrôle de ce fichier par `valider.py` | fait le 06/12/2026 : page à part `mesures.html` (lots dont une mesure tirée est validée), liens depuis la méthodologie et l'écran d'affinité ; `valider.py` refait le tirage. Test navigateur à faire par l'éditeur |
-| 3 quinquies | Inventaire des documents : pour chaque lot de la file, repérer sur le site officiel les pages ou chapitres qui traitent le thème (ex. autres chapitres du livre `lfi`), les déclarer dans `partis.json` avec l'éditeur, remplir la colonne « Documents » | **prochaine session** |
-| 4 | Extension : un lot par session, depuis la file, dans l'ordre (chaque lot : étape 1, `tirer`, étapes 2 à 8 sur 5 fiches) | à faire, après la relecture du pilote par l'éditeur et l'inventaire 3 quinquies |
+| 3 quinquies | Inventaire des documents : pour chaque lot de la file, repérer sur le site officiel les pages ou chapitres qui traitent le thème (ex. autres chapitres du livre `lfi`), les déclarer dans `partis.json` avec l'éditeur, remplir la colonne « Documents » | fait le 06/12/2026 : 45 documents déclarés (lfi 26, dlf 18, renaissance 1) + URL Glucksmann remplacée ; 59 lots documentés, 3 « sans document » ; voir « Notes de l'inventaire » |
+| 4 | Extension : un lot par session, depuis la file, dans l'ordre (chaque lot : étape 1, `tirer`, étapes 2 à 8 sur 5 fiches) | à faire, après la relecture du pilote par l'éditeur ; lots `lr` : trancher d'abord la lecture des PDF (notes de l'inventaire) |
 | 5 | Mars 2027 : liste du Conseil constitutionnel, retrait des partis fictifs avant mise en ligne | à faire |
 
 ## Périmètre (décidé le 05/12/2026)
@@ -57,7 +57,7 @@ d'élus viennent de l'annexe II du décret (AN/S).
 | `lr` | Bruno Retailleau | Les Républicains | AN 45, S 124 | republicains.fr/nos-propositions/ : 8 brochures PDF du parti | non datées (dossiers de janv. à sept. 2026) ; candidature affirmée le 31/05/2026 | 2026-12-05 |
 | `place-publique` | Raphaël Glucksmann | Place publique ; Parti socialiste (vainqueur de la primaire) | PE (R. Glucksmann) ; PS : AN 64, S 64 | glucks2027.fr : livret « Révolution écologique », 1re partie | 9 nov. (2026, dossier 2026/11) ; candidature 25/08/2026 ; soutien PS publié le 16/11/2026 | 2026-12-05 |
 | `pcf` | Fabien Roussel | Parti communiste français | AN 14, S 17 | fabienroussel2027.fr : « Nos propositions » en 20 mesures | non daté ; désignation 06/09/2026 (72,06 %) | 2026-12-05 |
-| `dlf` | Nicolas Dupont-Aignan | Debout la France | AN 1, S 1 | debout-la-france.fr/projet/ : économie (30 mesures) et immigration (« projet présidentiel 2027 ») ; autres pages projet non vérifiées | non daté ; « Je suis candidat » 03/12/2026 | 2026-12-05 |
+| `dlf` | Nicolas Dupont-Aignan | Debout la France | AN 1, S 1 | debout-la-france.fr/notre-projet/ : programme « en cours d'actualisation » ; seules les 20 pages de la catégorie « 2027 » sont retenues (inventaire du 06/12/2026) | non daté ; « Je suis candidat » 03/12/2026 | 2026-12-05 |
 | `reconquete` | Éric Zemmour | Reconquête | PE (S. Knafo) ; AN/S : 0 | aucun programme : 5 « priorités » non datées et consultation en ligne | — | 2026-12-05 (**) |
 | *en attente* | Marine Tondelier | Les Écologistes | AN 33, S 16 | marinetondelier.fr/livrets-thematiques : 9 livrets « rejoints par de nouveaux » | non datés | 2026-12-05 (***) |
 
@@ -87,68 +87,68 @@ Thèmes : economie, travail, sante, education, ecologie, securite, immigration, 
 | # | Lot (dossier `travail/…`) | Parti | Thème | Documents (titres dans partis.json) | Statut | Date | Fiches livrées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `lfi-sante` (pilote) | lfi | sante | Plan santé ; Livre, partie 4, ch. 4 | livré (plan 3 ter : tirage 5/146, étapes 5-8, `livrer`) ; attend la relecture de l'éditeur | 2026-12-06 | san-026, san-100, san-129, san-171, san-174 |
-| 2 | `renaissance-sante` | renaissance | sante | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 3 | `horizons-sante` | horizons | sante | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 4 | `lr-sante` | lr | sante | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 5 | `place-publique-sante` | place-publique | sante | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 6 | `pcf-sante` | pcf | sante | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 7 | `dlf-sante` | dlf | sante | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 8 | `lfi-economie` | lfi | economie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 9 | `renaissance-economie` | renaissance | economie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 10 | `horizons-economie` | horizons | economie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 11 | `lr-economie` | lr | economie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 12 | `place-publique-economie` | place-publique | economie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 13 | `pcf-economie` | pcf | economie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 14 | `dlf-economie` | dlf | economie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 15 | `lfi-travail` | lfi | travail | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 16 | `renaissance-travail` | renaissance | travail | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 17 | `horizons-travail` | horizons | travail | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 18 | `lr-travail` | lr | travail | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 19 | `place-publique-travail` | place-publique | travail | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 20 | `pcf-travail` | pcf | travail | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 21 | `dlf-travail` | dlf | travail | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 22 | `lfi-education` | lfi | education | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 23 | `renaissance-education` | renaissance | education | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 24 | `horizons-education` | horizons | education | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 25 | `lr-education` | lr | education | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 26 | `place-publique-education` | place-publique | education | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 27 | `pcf-education` | pcf | education | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 28 | `dlf-education` | dlf | education | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 29 | `lfi-ecologie` | lfi | ecologie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 30 | `renaissance-ecologie` | renaissance | ecologie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 31 | `horizons-ecologie` | horizons | ecologie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 32 | `lr-ecologie` | lr | ecologie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 33 | `place-publique-ecologie` | place-publique | ecologie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 34 | `pcf-ecologie` | pcf | ecologie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 35 | `dlf-ecologie` | dlf | ecologie | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 36 | `lfi-securite` | lfi | securite | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 37 | `renaissance-securite` | renaissance | securite | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 38 | `horizons-securite` | horizons | securite | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 39 | `lr-securite` | lr | securite | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 40 | `place-publique-securite` | place-publique | securite | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 41 | `pcf-securite` | pcf | securite | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 42 | `dlf-securite` | dlf | securite | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 43 | `lfi-immigration` | lfi | immigration | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 44 | `renaissance-immigration` | renaissance | immigration | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 45 | `horizons-immigration` | horizons | immigration | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 46 | `lr-immigration` | lr | immigration | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 47 | `place-publique-immigration` | place-publique | immigration | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 48 | `pcf-immigration` | pcf | immigration | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 49 | `dlf-immigration` | dlf | immigration | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 50 | `lfi-institutions` | lfi | institutions | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 51 | `renaissance-institutions` | renaissance | institutions | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 52 | `horizons-institutions` | horizons | institutions | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 53 | `lr-institutions` | lr | institutions | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 54 | `place-publique-institutions` | place-publique | institutions | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 55 | `pcf-institutions` | pcf | institutions | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 56 | `dlf-institutions` | dlf | institutions | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 57 | `lfi-europe` | lfi | europe | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 58 | `renaissance-europe` | renaissance | europe | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 59 | `horizons-europe` | horizons | europe | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 60 | `lr-europe` | lr | europe | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 61 | `place-publique-europe` | place-publique | europe | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 62 | `pcf-europe` | pcf | europe | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
-| 63 | `dlf-europe` | dlf | europe | à fixer par l'inventaire (plan 3 quinquies) | à faire | | |
+| 2 | `renaissance-sante` | renaissance | sante | Thématique santé ; page d'ensemble | à faire |  | |
+| 3 | `horizons-sante` | horizons | sante | Santé ; Handicap ; École ; Travail et salaires ; Finances publiques | à faire |  | |
+| 4 | `lr-sante` | lr | sante | aucune brochure santé ; mention : IA ⚠ PDF non lus (voir notes) | à faire |  | |
+| 5 | `place-publique-sante` | place-publique | sante | — (livret 1re partie sans mesure santé ; 2e partie annoncée, avec la santé) | sans document | 2026-12-06 | |
+| 6 | `pcf-sante` | pcf | sante | 20 mesures (n° 14, 16) | à faire |  | |
+| 7 | `dlf-sante` | dlf | sante | Handicap ; Famille ; Équilibre du territoire ; Combat pour les femmes ; Français de l'étranger ; IA ; Logement ; Économie et finances (m. 23) ; Immigration (AME) | à faire |  | |
+| 8 | `lfi-economie` | lfi | economie | Livre P2 ch. 1-3, P1 ch. 2, P3 ch. 2, P4 ch. 3, 6, 7 ; orientations budgétaires ; pôle public bancaire ; plans d'investissement BTP-logement, automobile, textile ; plan pauvreté | à faire |  | |
+| 9 | `renaissance-economie` | renaissance | economie | page d'ensemble ; Dette de l'État ; Frontières ; Travail et salaires | à faire |  | |
+| 10 | `horizons-economie` | horizons | economie | Finances publiques ; Entreprises et industrie ; Famille ; Logement ; Retraites ; Énergie ; Adaptation climatique ; Outre-mer ; Santé ; Travail et salaires ; IA | à faire |  | |
+| 11 | `lr-economie` | lr | economie | Compétitivité et pouvoir d'achat ; Produire plus ; IA ; Logement ; Famille ⚠ PDF non lus (voir notes) | à faire |  | |
+| 12 | `place-publique-economie` | place-publique | economie | Livret Révolution écologique (financement : patrimoines, aérien, livret A) | à faire |  | |
+| 13 | `pcf-economie` | pcf | economie | 20 mesures (n° 2, 3, 8, 10, 12, 13) | à faire |  | |
+| 14 | `dlf-economie` | dlf | economie | Économie et finances ; Produire en France ; Logement ; IA ; Famille ; Français de l'étranger ; Équilibre du territoire ; Automobilistes ; Handicap ; Culture ; Affaires étrangères | à faire |  | |
+| 15 | `lfi-travail` | lfi | travail | Livre P3 ch. 1, P2 ch. 1-2, P3 ch. 2, 3, P4 ch. 3, 7 ; plans pauvreté, féminisme, handicap | à faire |  | |
+| 16 | `renaissance-travail` | renaissance | travail | Travail et salaires ; page d'ensemble ; IA | à faire |  | |
+| 17 | `horizons-travail` | horizons | travail | Travail et salaires ; Retraites ; Finances publiques ; Entreprises et industrie ; Famille ; École ; Santé ; Handicap ; Outre-mer | à faire |  | |
+| 18 | `lr-travail` | lr | travail | Compétitivité et pouvoir d'achat ; Produire plus ; IA ; Famille ; École ⚠ PDF non lus (voir notes) | à faire |  | |
+| 19 | `place-publique-travail` | place-publique | travail | Livret Révolution écologique (1 mesure : travail et chaleur) | à faire |  | |
+| 20 | `pcf-travail` | pcf | travail | 20 mesures (n° 1, 4, 5, 20) | à faire |  | |
+| 21 | `dlf-travail` | dlf | travail | Économie et finances ; Handicap ; Famille ; Combat pour les femmes ; Français de l'étranger ; Culture | à faire |  | |
+| 22 | `lfi-education` | lfi | education | Livre P4 ch. 2, P3 ch. 2, 3, P4 ch. 3, 6, 7 ; plans ESR, enfance, handicap | à faire |  | |
+| 23 | `renaissance-education` | renaissance | education | Éducation ; IA ; Travail et salaires ; Dette écologique | à faire |  | |
+| 24 | `horizons-education` | horizons | education | École ; IA ; Handicap ; Famille ; Protection de l'enfance | à faire |  | |
+| 25 | `lr-education` | lr | education | École ; IA ; Produire plus ⚠ PDF non lus (voir notes) | à faire |  | |
+| 26 | `place-publique-education` | place-publique | education | Livret Révolution écologique (rénovation des écoles) | à faire |  | |
+| 27 | `pcf-education` | pcf | education | 20 mesures (n° 6, 7, 15) | à faire |  | |
+| 28 | `dlf-education` | dlf | education | Éducation ; Français de l'étranger ; Handicap ; Affaires étrangères ; IA ; Famille ; Culture ; Équilibre du territoire ; Immigration | à faire |  | |
+| 29 | `lfi-ecologie` | lfi | ecologie | Livre P1 ch. 1, 3, P4 ch. 1, 5, 6, 7 ; plans mer, eau, ruralités | à faire |  | |
+| 30 | `renaissance-ecologie` | renaissance | ecologie | Dette écologique ; page d'ensemble ; IA ; Frontières | à faire |  | |
+| 31 | `horizons-ecologie` | horizons | ecologie | Énergie ; Adaptation climatique ; Entreprises et industrie ; Outre-mer ; Logement ; Défense ; Sécurité ; IA | à faire |  | |
+| 32 | `lr-ecologie` | lr | ecologie | Électricité ; Agriculture ; Logement ; Produire plus ⚠ PDF non lus (voir notes) | à faire |  | |
+| 33 | `place-publique-ecologie` | place-publique | ecologie | Livret Révolution écologique | à faire |  | |
+| 34 | `pcf-ecologie` | pcf | ecologie | 20 mesures (n° 2, 3, 8, 9, 13) | à faire |  | |
+| 35 | `dlf-ecologie` | dlf | ecologie | Agriculture ; Économie et finances ; Produire en France ; Logement ; Équilibre du territoire ; Automobilistes ; IA | à faire |  | |
+| 36 | `lfi-securite` | lfi | securite | Livre P5 ch. 2, P6 ch. 2, P3 ch. 2, 3, P4 ch. 3, 6, 7 ; plan féminisme | à faire |  | |
+| 37 | `renaissance-securite` | renaissance | securite | page d'ensemble (justice, sécurité) ; Défense ; Frontières ; IA | à faire |  | |
+| 38 | `horizons-securite` | horizons | securite | Sécurité ; Justice ; Défense ; Protection de l'enfance ; IA ; Outre-mer ; Adaptation climatique ; Logement ; Immigration | à faire |  | |
+| 39 | `lr-securite` | lr | securite | aucune brochure sécurité ; mentions : IA, Logement, Électricité ⚠ PDF non lus (voir notes) | à faire |  | |
+| 40 | `place-publique-securite` | place-publique | securite | Livret Révolution écologique (sécurité civile) | à faire |  | |
+| 41 | `pcf-securite` | pcf | securite | 20 mesures (n° 12, 18, 19) | à faire |  | |
+| 42 | `dlf-securite` | dlf | securite | Sécurité ; Justice ; Défense nationale ; Combat pour les femmes ; Automobilistes ; Affaires étrangères ; IA ; Immigration ; Famille ; Logement ; Équilibre du territoire | à faire |  | |
+| 43 | `lfi-immigration` | lfi | immigration | Livre P6 ch. 3, P3 ch. 4, P3 ch. 1, 2 | à faire |  | |
+| 44 | `renaissance-immigration` | renaissance | immigration | Frontières | à faire |  | |
+| 45 | `horizons-immigration` | horizons | immigration | Immigration ; Outre-mer ; Sécurité | à faire |  | |
+| 46 | `lr-immigration` | lr | immigration | aucune brochure immigration, aucune mention ⚠ PDF non lus (voir notes) | à faire |  | |
+| 47 | `place-publique-immigration` | place-publique | immigration | — (livret 1re partie sans mesure immigration) | sans document | 2026-12-06 | |
+| 48 | `pcf-immigration` | pcf | immigration | — (aucune des 20 mesures) | sans document | 2026-12-06 | |
+| 49 | `dlf-immigration` | dlf | immigration | Immigration et assimilation ; Affaires étrangères ; IA ; Économie et finances | à faire |  | |
+| 50 | `lfi-institutions` | lfi | institutions | Livre P5 ch. 1, 3, P3 ch. 2, 3, P4 ch. 3, 7 | à faire |  | |
+| 51 | `renaissance-institutions` | renaissance | institutions | page d'ensemble (démocratie) ; Simplification ; Dette de l'État | à faire |  | |
+| 52 | `horizons-institutions` | horizons | institutions | Finances publiques ; Logement ; Justice ; Handicap ; Entreprises et industrie ; IA ; Sécurité ; Immigration ; École ; Protection de l'enfance ; Santé ; Adaptation climatique | à faire |  | |
+| 53 | `lr-institutions` | lr | institutions | aucune brochure institutions ; mentions : Produire plus, Agriculture, Logement, IA ⚠ PDF non lus (voir notes) | à faire |  | |
+| 54 | `place-publique-institutions` | place-publique | institutions | Livret Révolution écologique (écologie dans la Constitution) | à faire |  | |
+| 55 | `pcf-institutions` | pcf | institutions | 20 mesures (n° 11, audiovisuel public) | à faire |  | |
+| 56 | `dlf-institutions` | dlf | institutions | Refonder et moraliser notre démocratie ; Équilibre du territoire ; Logement ; Français de l'étranger ; Économie et finances ; Immigration ; IA | à faire |  | |
+| 57 | `lfi-europe` | lfi | europe | Livre P6 ch. 1, P3 ch. 2 | à faire |  | |
+| 58 | `renaissance-europe` | renaissance | europe | page d'ensemble (politique étrangère) ; Défense ; Frontières ; IA | à faire |  | |
+| 59 | `horizons-europe` | horizons | europe | Immigration ; Défense ; Entreprises et industrie ; IA ; Énergie ; Finances publiques ; Sécurité ; Protection de l'enfance ; Santé ; Adaptation climatique ; Outre-mer | à faire |  | |
+| 60 | `lr-europe` | lr | europe | aucune brochure Europe ; mentions : Agriculture, Électricité, IA ⚠ PDF non lus (voir notes) | à faire |  | |
+| 61 | `place-publique-europe` | place-publique | europe | Livret Révolution écologique (emprunt européen, taxe UE) | à faire |  | |
+| 62 | `pcf-europe` | pcf | europe | 20 mesures (n° 8) | à faire |  | |
+| 63 | `dlf-europe` | dlf | europe | Affaires européennes ; Économie et finances ; Affaires étrangères ; Automobilistes ; Français de l'étranger ; Logement ; Produire en France | à faire |  | |
 
 Décisions de l'éditeur (06/12/2026) : **tous les thèmes de chaque parti retenu**, exhaustivement ;
 la file est rangée **par thème** (un thème est complet pour tous les partis avant le suivant :
@@ -156,6 +156,44 @@ on ne publie pas un thème où un seul parti aurait ses questions). Partis sans 
 (`rn`, `reconquete`) et Les Écologistes (en attente) : leurs 9 lots s'ajoutent ici, en fin de
 file, dès que leur programme est publié et déclaré. Un lot dont l'inventaire ne trouve aucun
 document est marqué `sans document` (la veille le rouvrira), pas supprimé.
+
+### Notes de l'inventaire (plan 3 quinquies, 06/12/2026)
+
+- **Règle appliquée** (décision de l'éditeur) : exhaustif. Un lot reçoit tout document qui
+  contient **au moins une mesure** du thème. Si l'étape 1 n'en extrait finalement aucune, le
+  lot passe `sans document`. La **défense** fait partie du thème `securite`.
+- **Abréviations de la colonne « Documents »** : « Livre P2 ch. 1 » = Livre-programme, partie 2,
+  chapitre 1 (`lfi`) ; « 20 mesures (n° …) » = page « Nos propositions » (`pcf`), numéros
+  des mesures concernées ; les autres noms sont la fin du titre dans `partis.json`.
+- **`dlf`** : le badge « Projet 2027 » de debout-la-france.fr/notre-projet/ est la catégorie
+  WordPress n° 925 « 2027 » (20 pages, vérifiable :
+  debout-la-france.fr/wp-json/wp/v2/dt_portfolio_category/925). Les pages hors catégorie
+  (santé, retraites, enseignement supérieur, environnement-énergie…) datent de 2022 et ne
+  sont **pas** déclarées. La veille doit revérifier cette catégorie : des pages y entreront.
+- **`lr`** : les 8 brochures PDF contiennent du vrai texte (polices et table Unicode), mais
+  l'outil de lecture web n'en tire rien, et 5 dépassent sa limite de 10 Mo. Avant le premier
+  lot `lr`, **l'éditeur tranche** comment les lire : copie locale (précédent du pilote) avec
+  un extracteur de texte, par exemple `pdftotext` de Poppler, qui n'est pas installé.
+  Les thèmes « mention » ou « aucune brochure » n'ont donc **pas pu être vérifiés** : ils
+  restent `à faire`, et c'est l'étape 1 qui dira s'ils sont `sans document`.
+- **`place-publique`** : l'URL déclarée est désormais la **version accessible** du livret
+  (même contenu ; le PDF graphique ne livre aucun texte). La 2e partie (biodiversité, eau,
+  agriculture, pêche, alimentation, pollutions, santé) est annoncée « dans quelques
+  semaines » : à déclarer dès sa parution, et le lot n° 5 sera rouvert.
+- **`renaissance`** : la page d'ensemble donne seulement le **titre** de chaque mesure ; le
+  détail est sur ~173 pages `/programme/mesures/…`, non déclarées. À l'étape 1, l'extracteur
+  cite le titre, ou l'éditeur décide de déclarer les pages de mesures utiles.
+- **`lfi`** : la page « accords de coalition » est un **projet de protocole LFI–Écologistes**,
+  non signé, qui « n'a pas l'exhaustivité d'un programme ». Elle n'est pas déclarée : à revoir
+  après le vote des adhérents écologistes (mi-décembre). L'introduction du livre (quelques
+  annonces, reprises dans la partie 5) n'est pas déclarée non plus.
+- **À trancher par l'éditeur, pilote `lfi-sante`** : d'autres documents de 2027 contiennent
+  des mesures de santé absentes du pilote : livre P3 ch. 1 (~9), P3 ch. 2 (~12), P3 ch. 3
+  (~5), plan handicap. On peut compléter le lot n° 1 par un lot complémentaire, ou laisser
+  le pilote en l'état.
+- **À trancher par l'éditeur** : votre idée d'un agent dédié aux lots « minces » (1 à 3
+  mesures, ex. `place-publique-travail`, `pcf-europe`). Ce serait un changement de
+  procédure (docs/chaine-agents.md), pas fait ici.
 
 ## Message d'ouverture (à coller dans une nouvelle session)
 
