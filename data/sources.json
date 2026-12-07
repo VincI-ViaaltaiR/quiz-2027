@@ -591,5 +591,38 @@
     "date": "2026-04-01",
     "citation": "Vous devez résider en France depuis plus de 3 mois.",
     "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-banque-de-france-2025-10",
+    "titre": "Les rachats à effet de levier : montages financiers risqués ou opportunités de développement pour les entreprises ?",
+    "auteur": "Banque de France",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/les-rachats-effet-de-levier-montages-financiers-risques-ou-opportunites-de-developpement-pour-les",
+    "date": "2025-10-14",
+    "citation": "Le LBO permet également aux investisseurs de bénéficier d'un effet de levier fiscal : la holding peut en effet déduire de l'impôt sur les sociétés les intérêts de l'emprunt",
+    "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-senat-commission-des-finances-2024-07",
+    "titre": "Facteurs explicatifs des perspectives d'évolution différentes en matière de charge de la dette entre la France et les principaux États européens (rapport d'information n° 719, 2023-2024)",
+    "auteur": "Sénat, commission des finances",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r23-719/r23-7196.html",
+    "date": "2024-07-10",
+    "citation": "Ces politiques, conjuguées aux programmes d'achats d'actifs publics (PSPP et PEPP), ont fait baisser les taux souverains",
+    "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-entreprendre-service-public-gouv-fr-dila-2026-01",
+    "titre": "Facturation électronique : c'est pour bientôt !",
+    "auteur": "Entreprendre.service-public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://entreprendre.service-public.gouv.fr/actualites/A17450",
+    "date": "2026-01-19",
+    "citation": "L'obligation de recevoir des factures électroniques s'appliquera pour l'ensemble des entreprises dès le 1er septembre 2026.",
+    "verifie_le": "2026-12-07"
   }
 ]

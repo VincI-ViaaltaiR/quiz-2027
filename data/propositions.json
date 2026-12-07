@@ -1506,5 +1506,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eco-084",
+    "theme": "economie",
+    "texte_neutre": "Supprimer les avantages fiscaux des rachats d'entreprises financés en grande partie par l'emprunt (LBO).",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "supprimant les avantages fiscaux desdits LBO",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3"
+      }
+    ],
+    "explication": "Dans un rachat avec effet de levier (LBO, en anglais), l'acheteur emprunte une grande partie du prix, puis rembourse cette dette grâce aux bénéfices de l'entreprise rachetée. Ces montages profitent aujourd'hui de règles fiscales favorables, comme la déduction des intérêts d'emprunt du bénéfice imposable. Ces avantages disparaîtraient.",
+    "sources": [
+      "src-banque-de-france-2025-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-102",
+    "theme": "economie",
+    "texte_neutre": "Exiger de l'Union européenne que la Banque centrale européenne annule la dette des États qu'elle détient ou la transforme en dette perpétuelle sans intérêt.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Exiger de l’Union européenne (UE) que la BCE soulage les États membres en annulant ou en transformant en dettes perpétuelles à taux nul la part de dette des États qu’elle possède",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3"
+      }
+    ],
+    "explication": "La Banque centrale européenne a racheté une partie des dettes des États de la zone euro. La France demanderait à l'Union européenne que cette dette soit effacée, ou bien transformée en dette perpétuelle : elle ne serait jamais remboursée et ne coûterait plus d'intérêts. Les traités européens interdisent à la Banque centrale européenne de financer directement les États.",
+    "sources": [
+      "src-senat-commission-des-finances-2024-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-117",
+    "theme": "economie",
+    "texte_neutre": "Fournir aux très petites, petites et moyennes entreprises un outil public gratuit pour gérer leurs factures électroniques.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Mettre à disposition des TPE-PME un outil public et gratuit pour la gestion des factures électroniques",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3"
+      }
+    ],
+    "explication": "Les entreprises doivent progressivement passer à la facture électronique, envoyée et reçue sous forme de fichier numérique. L'État mettrait à la disposition des entreprises de moins de 250 salariés un logiciel gratuit pour émettre, recevoir et suivre ces factures, sans passer par un prestataire payant.",
+    "sources": [
+      "src-entreprendre-service-public-gouv-fr-dila-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-167",
+    "theme": "economie",
+    "texte_neutre": "Suspendre temporairement les remboursements de crédits ou de dettes personnelles.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "le gel temporaire des remboursements de crédit ou de dette personnelle",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/"
+      }
+    ],
+    "explication": "Les personnes qui remboursent un crédit ou une dette pourraient arrêter de payer pendant un temps. Ces remboursements seraient mis en pause, sans être annulés.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-170",
+    "theme": "economie",
+    "texte_neutre": "Rendre gratuite une première tranche de consommation d'électricité, de chaleur, d'eau et de gaz.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Instaurer une première tranche gratuite de consommation d’électricité, de chaleur, d’eau, de gaz",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/"
+      }
+    ],
+    "explication": "Pour l'électricité, la chaleur, l'eau et le gaz, les premières quantités consommées seraient gratuites. On ne paierait que ce qui dépasse cette première tranche.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

@@ -1741,5 +1741,1297 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-economie",
+    "parti": "lfi",
+    "theme": "economie",
+    "graine": "lfi-economie-2026-12-07",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-07",
+    "extraits": [
+      {
+        "id": "eco-117",
+        "citation": "Mettre à disposition des TPE-PME un outil public et gratuit pour la gestion des factures électroniques",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "00104873b900b1c809ac1d988d2fc3d9044999818daf03a095b3106fac5f65ec",
+        "tiree": true
+      },
+      {
+        "id": "eco-167",
+        "citation": "le gel temporaire des remboursements de crédit ou de dette personnelle",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "005ea5ede2d785a718098f0c4bacc295053b2f5d0d1d66af5edbe6cdf25d0994",
+        "tiree": true
+      },
+      {
+        "id": "eco-170",
+        "citation": "Instaurer une première tranche gratuite de consommation d’électricité, de chaleur, d’eau, de gaz",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "008d0aaab23d166f337d7383f785b021cbe5d260d37359cb9596dbb292f110c1",
+        "tiree": true
+      },
+      {
+        "id": "eco-102",
+        "citation": "Exiger de l’Union européenne (UE) que la BCE soulage les États membres en annulant ou en transformant en dettes perpétuelles à taux nul la part de dette des États qu’elle possède",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "016dd0aac5b795e5876bf0e7ea93714bf08d2dd6c4bc4903e17df072d0213876",
+        "tiree": true
+      },
+      {
+        "id": "eco-084",
+        "citation": "supprimant les avantages fiscaux desdits LBO",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "03200c407673ae003f0854299b2fd8485692542016ea4a797991cf987d060e6c",
+        "tiree": true
+      },
+      {
+        "id": "eco-101",
+        "citation": "Proposer la modification du traité de fonctionnement de l’Union européenne (TFUE) et du statut de la BCE pour lui permettre d’acheter de la dette publique sans passer par les banques privées en mettant notamment en place une autorisation de découvert des États auprès d’elle",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "0a3b91b128cc13ea8c5f84df6076aeb24d22507a8abb58aafed7cbeb9a75f9e0",
+        "tiree": false
+      },
+      {
+        "id": "eco-068",
+        "citation": "Mettre fin à la convention judiciaire d’intérêt public, qui permet aux entreprises de négocier leur sanction financière en cas de fraude fiscale",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "0b8f529165ae21e9ebec44daf1b7f36d52604d24f46a7be4f5b6d1d4a9e8260a",
+        "tiree": false
+      },
+      {
+        "id": "eco-093",
+        "citation": "Appliquer strictement les réglementations du secteur des crypto-­actifs pour limiter son impact environnemental nocif et ses usages spéculatifs",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "0c132c528cb9718995201b019057621857a7721eaf49da3ba46ccfeda91b1590",
+        "tiree": false
+      },
+      {
+        "id": "eco-108",
+        "citation": "Renforcer les sanctions pour les retards de paiement des grands groupes aux TPE-PME",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "0ee13dc6007701399cc32239b8d610577422412e48426ab0d308d6a15f2fb0dc",
+        "tiree": false
+      },
+      {
+        "id": "eco-076",
+        "citation": "Séparer strictement les banques d’affaires et les banques de détail",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "0f4714a240844b45338174d18a4274fbbb0e55c5e79b0c35e89d433e1183668f",
+        "tiree": false
+      },
+      {
+        "id": "eco-181",
+        "citation": "en utilisant pleinement ses possibilités de refinancement auprès de la BCE, comme le font toutes les banques dans le cadre des traités",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 14,
+        "empreinte": "1310457f2990e158baa7d9d286519f419af1bc59a7822fce01bc2a9082673bb3",
+        "tiree": false
+      },
+      {
+        "id": "eco-031",
+        "citation": "Rendre effectives les peines de réquisition d’intérêt général pour toute délocalisation ou fermeture d’activité",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "151aa4ba9d83b153dbcdf12e890f57f1f857176b4267882982f2c2aabfaa3b7a",
+        "tiree": false
+      },
+      {
+        "id": "eco-070",
+        "citation": "Mettre fin aux pratiques frauduleuses d’arbitrage de dividendes",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "161a7fc3235a7e565ec87d9860e0f1f1195da7467b99d77cf32d5994ec2ea6fb",
+        "tiree": false
+      },
+      {
+        "id": "eco-059",
+        "citation": "Exonérer de droits de succession les héritages inférieurs à 150 000 euros",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "17db7773d953595fb6aaadb1dcaa3f76d82b6fff8e09fbba912b83de8cf53bd4",
+        "tiree": false
+      },
+      {
+        "id": "eco-122",
+        "citation": "défiscaliser les pensions alimentaires",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "184eed6def761db8f1d5811e6c3c64d29d8e74616b9b6b14a8522a2a8c077883",
+        "tiree": false
+      },
+      {
+        "id": "eco-027",
+        "citation": "Instaurer une taxe kilométrique aux frontières de la France pour dissuader les délocalisations et l’importation de produits trop éloignés",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "195da68a1e30f5609e6e60ee399a194b8bc149c6a6a536c0e2c9df804b8141db",
+        "tiree": false
+      },
+      {
+        "id": "eco-046",
+        "citation": "interdire la « réduflation » (réduction des quantités pour le même prix)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "1c6eb8193ed802ef51cd96827721d96949b5cd63a5d335dde5d349a867470f48",
+        "tiree": false
+      },
+      {
+        "id": "eco-014",
+        "citation": "Constituer une réserve stratégique nationale d’acier et de minerai",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "1ca51746ef69433fb46a4f454c6d6bcc3b2a2a419f4947c4607f35e8977370c9",
+        "tiree": false
+      },
+      {
+        "id": "eco-074",
+        "citation": "Rendre l’impôt plus juste en remplaçant la cotisation sur la valeur ajoutée des entreprises (CVAE) par un nouvel impôt sur les entreprises, dont la progressivité sera fonction du chiffre d’affaires et de l’empreinte écologique globale, pour financer l’action des éco-régions",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "1d20007f54fdc54b9cc82ccf1c935ef6a32c3892524de7e3c0d7d2a13a5ef42f",
+        "tiree": false
+      },
+      {
+        "id": "eco-012",
+        "citation": "Reprendre les sites en difficulté ou en cours de vente à l’étranger pour stopper l’hémorragie dans les secteurs stratégiques comme la chimie, l’automobile, le numérique",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "1e0c07588d87e772d97aa19ecb1b52f05d360a308e45b6ceedfe4f168e455404",
+        "tiree": false
+      },
+      {
+        "id": "eco-065",
+        "citation": "Mettre fin au quotient conjugal, système patriarcal favorisant les inégalités salariales entre les femmes et les hommes",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "20dbb2dca503e85400d4bd7b6c9efa3bae9e16ea3b0692432717c21b4e781f23",
+        "tiree": false
+      },
+      {
+        "id": "eco-103",
+        "citation": "Interdire à la BCE de revendre sur les marchés financiers la part de dette des États qu’elle détient",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "20ef46f4aecdd0a5658dd53654f49eeb9c65c27de22424b4f6d75ee09fa7e391",
+        "tiree": false
+      },
+      {
+        "id": "eco-158",
+        "citation": "Nous fixerons une cible d’au moins 100 GWh de capacité de production annuelle de batteries, un objectif cohérent avec la production de 2 millions de véhicules électriques par an concentrés sur les véhicules sobres.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "24820cf6cc38cc275845e9236131d830dec7e5a03e21426f23b53898fe8ffc54",
+        "tiree": false
+      },
+      {
+        "id": "eco-148",
+        "citation": "Refonder la taxe foncière pour la rendre progressive et que chacun paie à hauteur de son patrimoine total réel",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+        "empreinte": "26965846e40a806198523f6e6b765ed0ec8499bde9844b2b81c15b6c6103baca",
+        "tiree": false
+      },
+      {
+        "id": "eco-183",
+        "citation": "Comme les autres livrets réglementés, il bénéficiera d’une défiscalisation pour ses détenteurs.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 14,
+        "empreinte": "28b7dbc93a9620008b41a45a3383b0be76d32c0fe87ba732f3d82dacc052ce08",
+        "tiree": false
+      },
+      {
+        "id": "eco-025",
+        "citation": "Instaurer des droits de douane sur des critères écologiques (émissions carbone, pollution, consommation d’eau)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "29a2c5066b4489cd511f6c0aed470fb16f27e9522e8dc336360192e1e7d34618",
+        "tiree": false
+      },
+      {
+        "id": "eco-072",
+        "citation": "créer une commission d’enquête afin d’évaluer leur efficacité",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "2b1efc67a715a29706a71d10481c7fffae9d218854ed28b577f8d5fce0a80a41",
+        "tiree": false
+      },
+      {
+        "id": "eco-145",
+        "citation": "Tout octroi ou refus de crédit à une entreprise sera motivé au regard de la grille de critères publiée, avec un recours possible devant la Médiation du crédit de la Banque de France.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 15,
+        "empreinte": "2c9997eaaf8c33b5ce962b453ff3be8d223899f305eceea4eb64f3847a685b3d",
+        "tiree": false
+      },
+      {
+        "id": "eco-019",
+        "citation": "Développer des filières de robotique dans la santé, la mer et l’espace",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "32d7067f87bc9fac7400b3c9109e45cd531cee7f26923db9da6e7c16107762af",
+        "tiree": false
+      },
+      {
+        "id": "eco-131",
+        "citation": "Nationaliser toute entreprise du numérique détenant un savoir-faire essentiel qui risque la faillite, la délocalisation ou le rachat par des fonds prédateurs",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "34dbe5eb22b2720115485f91c23988baa04e2c105e4dcc39a4008b1f9907137a",
+        "tiree": false
+      },
+      {
+        "id": "eco-142",
+        "citation": "par une création monétaire supplémentaire",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 14,
+        "empreinte": "36ee7c2d32c64a4849885dddd73059378549d07afcda427452f7c9c72c533b7e",
+        "tiree": false
+      },
+      {
+        "id": "eco-130",
+        "citation": "Passer sous contrôle public et relocaliser les infrastructures du numérique et des télécommunications",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "3964468c6bf8f6f5f8fbb44642e574631bbad1aa3d5e72fe74f8bbc60e33be40",
+        "tiree": false
+      },
+      {
+        "id": "eco-083",
+        "citation": "Instaurer un régime d’autorisation préalable par l’État pour les grandes opérations de rachat d’entreprise avec effet de levier (LBO)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "3d50f00595ee9c7ae183ee0bf0aad0c3f0b767bbc92431ed140efb2660db07ce",
+        "tiree": false
+      },
+      {
+        "id": "eco-047",
+        "citation": "Renforcer le bouclier qualité-prix dans les Outre-mer",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "3d5cab13ae073de286a2581152d5addc9962e9ae7d7233a46314656ccd22612e",
+        "tiree": false
+      },
+      {
+        "id": "eco-045",
+        "citation": "Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "3f187dd97ece0d43a552583b3474c814bfb4f2efdd610648b65c9d18df215005",
+        "tiree": false
+      },
+      {
+        "id": "eco-064",
+        "citation": "Établir une taxe sur les superprofits de toutes les grandes entreprises, activée en cas de hausse soudaine de leurs bénéfices en période de crise",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "3f409efa8f60ac460ffb4a8f934a05600251a231f81adf0220c425a904cbb158",
+        "tiree": false
+      },
+      {
+        "id": "eco-022",
+        "citation": "Réviser le Code des marchés publics pour favoriser les entreprises sociales et solidaires, écologiques et locales",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "404446586c9f82e4476d082db5a6576d2f74ee6e03747796acf5d8a9ffe5c945",
+        "tiree": false
+      },
+      {
+        "id": "eco-134",
+        "citation": "nous proposons d’augmenter d’un peu plus de 100 milliards d’euros les recettes fiscales pour l’année prochaine – uniquement en faisant contribuer les plus riches",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "page": 6,
+        "empreinte": "433caa8f23ced1c1409a2ccbf7c6b6910a725e1e5b00e05acb48c46a2f1902de",
+        "tiree": false
+      },
+      {
+        "id": "eco-112",
+        "citation": "Interdire la refacturation de la taxe foncière aux locataires dans les baux commerciaux",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "43e512915546346f6c96d7a62d0994b4d86cd22ae7c442dad7ad2ed9a7e201fa",
+        "tiree": false
+      },
+      {
+        "id": "eco-096",
+        "citation": "Garantir la gratuité du socle bancaire essentiel pour tous les titulaires d’un compte courant",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "47682f23b5fb81ddd48ce458d4af096fc1400ae43596305778ace4fb48518859",
+        "tiree": false
+      },
+      {
+        "id": "eco-067",
+        "citation": "Faire de la lutte contre la fraude et l’évasion fiscales une priorité en renforçant massivement les moyens humains et financiers du contrôle fiscal, et en assumant des mesures unilatérales en cas de blocage des négociations au niveau européen ou international",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "4b956196f420ee5d82ffd5eceb90091cff33aa37c3cc1c3dd53e19a32dd7594e",
+        "tiree": false
+      },
+      {
+        "id": "eco-139",
+        "citation": "par une augmentation du plafond du livret A de 23 000 à 30 000 €",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 13,
+        "empreinte": "4c056cb3c353d5f36791ebe156bdfafc61a44994c67e549db8fa8dee996ab63b",
+        "tiree": false
+      },
+      {
+        "id": "eco-044",
+        "citation": "Développer les coopératives d’activités et d’emploi (CAE), afin de lutter contre l’autoentrepreneuriat subi et de développer des formes de travail en commun",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "4e244dd08ab61a82b209b899de7f654b6ab2f51ca065f1718bff0210490ab1af",
+        "tiree": false
+      },
+      {
+        "id": "eco-036",
+        "citation": "Poursuivre les atteintes au patrimoine industriel français relevant des « intérêts fondamentaux de la Nation », comme le prévoit le Code pénal",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "4e51f05762e788e43757569a47baae4695d8f8c9aee264a980bd41e74ca2551c",
+        "tiree": false
+      },
+      {
+        "id": "eco-180",
+        "citation": "nous renforcerons l’arsenal antispéculation en augmentant les taxes sur les transactions financières (5 milliards d’euros), les rachats d’actions (2,5 milliards) et les crypto-actifs (1 milliard)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "page": 14,
+        "empreinte": "4f5ff2e5ffc7043bbf974f5131c3b20576e8067c561bee40b2bc189053643d3d",
+        "tiree": false
+      },
+      {
+        "id": "eco-105",
+        "citation": "Réinstaurer un circuit du Trésor pour sortir la dette publique de la main des marchés financiers",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "5054592643247ec2a0b5fdd6decd9840ab4729c7a2d62ca1fd6296d1dc222e79",
+        "tiree": false
+      },
+      {
+        "id": "eco-147",
+        "citation": "Limiter la concentration immobilière en instaurant un plafond de cinq logements transmissibles par héritage ; au-delà, les biens sont réquisitionnés par l’État et redistribués entre le parc social et des dispositifs d’accès à la propriété par des organismes de foncier solidaire",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+        "empreinte": "5109d9cc75b9656e112e4f030cbc4ec9c8526d78e71af8cf5ce465b5d022326c",
+        "tiree": false
+      },
+      {
+        "id": "eco-152",
+        "citation": "La fin des incitations fiscales qui bénéficient encore aujourd’hui aux véhicules de fonction thermiques contribuera aussi à orienter la demande.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "569c983e438454499b78bfb04bbf1b912e1afe5a5c1c9bd977aa104963842f62",
+        "tiree": false
+      },
+      {
+        "id": "eco-078",
+        "citation": "Identifier et interdire les produits dérivés toxiques et inutiles de la finance",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "577d22aacf03c32af36c54de76815dd4213c4adf97b4a9d4bd4571d50b4e1f95",
+        "tiree": false
+      },
+      {
+        "id": "eco-043",
+        "citation": "sortir de la logique d’appels à projets et généraliser les conventions pluriannuelles afin de leur garantir stabilité, indépendance et visibilité financière",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "57fe2c5a2860a7205687b84cd27b0c5e6341105aafcb68399176dc38a87deeb1",
+        "tiree": false
+      },
+      {
+        "id": "eco-155",
+        "citation": "nous mettrons en place un véritable service public de la location abordable grâce à la constitution d’un parc public de véhicules via des investissements du pôle public bancaire",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "58ac4bee5a9f5d76104af866ac038476f441631c51dfd2cc71769aabc05176a3",
+        "tiree": false
+      },
+      {
+        "id": "eco-127",
+        "citation": "Nationaliser ArianeGroup",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "59afa18b126972b1280f94b2988385acfc49488f19d046fcf067c7a0323c682e",
+        "tiree": false
+      },
+      {
+        "id": "eco-138",
+        "citation": "par les livrets réglementés reversée au pôle public bancaire : elle est actuellement de 60 %, nous la porterons à 80 %, ce qui permettra de drainer 140 Md€ supplémentaires",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 13,
+        "empreinte": "5a81c8bc071b5a481af25f2f5e202225fd0e1f1f2d25f3f0c6cabe60ed6484b1",
+        "tiree": false
+      },
+      {
+        "id": "eco-057",
+        "citation": "Augmenter les droits de succession sur les plus hauts patrimoines en comptabilisant l’ensemble des dons et héritages reçus tout au long de la vie",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "5c073729f78bdf886b5e985ec922fac27f9e2b1aa0389cc99b73c71353298311",
+        "tiree": false
+      },
+      {
+        "id": "eco-146",
+        "citation": "Augmenter le nombre de logements disponibles par une taxe unique sur les logements vacants, progressive selon le nombre de logements vacants détenus",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/",
+        "empreinte": "5c1eb81a0dda86fe849313b572edc28ec14c3d2fa76f69713bba753054ce0beb",
+        "tiree": false
+      },
+      {
+        "id": "eco-153",
+        "citation": "Tout soutien public sera conditionné au respect des objectifs du plan via des conventions pluriannuelles opposables comportant des objectifs de production, de contenu local, d’emploi, d’investissement, de recherche et développement et de commandes aux sous-traitants. Leur non-respect entraînera remboursement, pénalités et exclusion temporaire des dispositifs publics.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "5c368f66d4b27c511047e02fec116a67d8f7444082659af34758c2667f61b713",
+        "tiree": false
+      },
+      {
+        "id": "eco-071",
+        "citation": "Rendre obligatoire la publication du montant des aides publiques perçues par les plus grandes entreprises",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "5cf15cbbfd03e11ad640aeff87feb7619f3eea047f283093a3117db786fde931",
+        "tiree": false
+      },
+      {
+        "id": "eco-128",
+        "citation": "Concentrer les financements publics sur un seul projet de lanceur : MaiaSpace, filiale d’ArianeGroup, en complément d’Ariane 6",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "5f60ee97c81956fc2f8e7b7a7676745f063d497803970d46f48ca32a96768e1e",
+        "tiree": false
+      },
+      {
+        "id": "eco-173",
+        "citation": "Nous abrogerons également la loi modifiant les autorisations de découverts et qui les soumet aux mêmes règles que les crédits à la consommation.",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "62282348c1220deb2a8ce1b7e44bcf7944b274dfaaf26191b7f06fa40842d657",
+        "tiree": false
+      },
+      {
+        "id": "eco-069",
+        "citation": "Intensifier les poursuites judiciaires et durcir les sanctions à l’encontre des criminels en col blanc reconnus coupables de fraude fiscale",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "63168908fefebb71d5a02bc5c85c9e3ec5b6251fd7bea4a0f23990e092c80f09",
+        "tiree": false
+      },
+      {
+        "id": "eco-116",
+        "citation": "Instaurer un service d’affacturage garanti par l’État",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "63b4f6522473bb69eefaea4141cb2d88d57f07b0f73873b11a5177de86647764",
+        "tiree": false
+      },
+      {
+        "id": "eco-171",
+        "citation": "Une garantie d’autonomie sera créée, en commençant par les jeunes de moins de 25 ans aujourd’hui exclu·es des minima sociaux, pour permettre à toute personne résidant en France de disposer d’un revenu au moins égal au seuil de pauvreté actuel, soit 1 337 euros par mois pour une personne seule.",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "651c3155e113aa2bd9c969bcbf7e0bc1e07d2ecf30ee53ec26473a3aaefc3256",
+        "tiree": false
+      },
+      {
+        "id": "eco-118",
+        "citation": "Réserver une partie des marchés publics aux productions locales",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "652175d8b317ebfc549665f7a4bc3ba8b4bf2ce3aa5ea96ff4840c7d073508c4",
+        "tiree": false
+      },
+      {
+        "id": "eco-157",
+        "citation": "nous réformerons et renforcerons le Fonds Avenir Automobile pour la sous-traitance au sein du pôle public bancaire en le dotant de 4 milliards d’euros pour sauver, moderniser et développer les PME et ETI stratégiques de la filière automobile, pour financer leur conversion vers le véhicule électrique",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "66a9389db65bb566062ad6196d58663e86fa5d53efb2090174b69a669cb1f40c",
+        "tiree": false
+      },
+      {
+        "id": "eco-159",
+        "citation": "Le premier pilier de ce plan d’investissement vise à porter à 10 % d’ici 2032 la part des vêtements neufs consommés en France qui sont produits sur le territoire national, contre environ 3 % aujourd’hui.",
+        "url": "https://melenchon2027.fr/plans-investissement/textile/",
+        "empreinte": "684883e95f4f3447c5c4abc19b11810b3c56ca2f8388390466429944a32f7d3f",
+        "tiree": false
+      },
+      {
+        "id": "eco-162",
+        "citation": "Nous introduirons des critères fondés sur une note environnementale dans la commande publique d’habillement, qui représente aujourd’hui environ 722 millions d’euros par an, pour favoriser les cultures de chanvre et lin françaises ainsi que pour valoriser les étapes de transformation et de confection réalisées en France.",
+        "url": "https://melenchon2027.fr/plans-investissement/textile/",
+        "empreinte": "69685d7ea4c6e101a397246506aca07777e49cdd4d993613f05669f7821527ce",
+        "tiree": false
+      },
+      {
+        "id": "eco-055",
+        "citation": "rétablir une exit tax renforcée pour lutter contre l’évasion fiscale",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "6a86e98efdf96b4b63f7d8bcab5c7504f6a2ff89c9ada5e0167a580e96ffadb6",
+        "tiree": false
+      },
+      {
+        "id": "eco-140",
+        "citation": "pour que les épargnants aient davantage recours au livret A et à l’ensemble des livrets réglementés, leur rémunération sera portée à un niveau au moins égal au taux d’inflation",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 13,
+        "empreinte": "6c3a6db5dbdf37a4140c704a3c9cb959b08172042c561471be12a10a1fc9b1a7",
+        "tiree": false
+      },
+      {
+        "id": "eco-109",
+        "citation": "Créer une caisse de péréquation interentreprises, financée grâce à un barème progressif, pour aider les TPE-PME à surmonter des difficultés temporaires de trésorerie",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "6d3924d72b742c78a744ca508793253e6fbb9a2c9500f1a6e4fee403cde457db",
+        "tiree": false
+      },
+      {
+        "id": "eco-137",
+        "citation": "par une utilisation renforcée des fonds de la SFIL",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 13,
+        "empreinte": "6e3e5c13021cc5f4e9aca8af7d99c7d61bd59eb65832033c3a044f2e3f1b6986",
+        "tiree": false
+      },
+      {
+        "id": "eco-048",
+        "citation": "Mettre en place des stocks tampons de matières premières alimentaires pour lisser les prix et garantir une offre en temps de crise",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "6fac5bcf3aa309ff96b4f14fcedae1b2a1fa4749f1c310aca184245060395290",
+        "tiree": false
+      },
+      {
+        "id": "eco-132",
+        "citation": "Structurer une filière industrielle nationale des technologies numériques couvrant l’ensemble des composants matériels critiques (semi-conducteurs, stockage, connectivité) et incluant notamment la création d’une fonderie de microprocesseurs sur le territoire français",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "70ceae17d941b1109203b109fa26ffa23db9ba7789ba2d489b41c820fab31fae",
+        "tiree": false
+      },
+      {
+        "id": "eco-075",
+        "citation": "Instaurer une taxe réelle sur les transactions financières",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "710c49a8bea176cc12ee710161a2ef268becf375c802ef845df3c8d612eddbbb",
+        "tiree": false
+      },
+      {
+        "id": "eco-185",
+        "citation": "Ce pôle ne financera ni les activités polluantes ou inutiles, ni celles qui ont déjà les financements nécessaires, ni celles dont la puissance publique ne peut contrôler ou conditionner strictement les décisions prises, ni encore celles qui profitent essentiellement à de grandes fortunes.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 12,
+        "empreinte": "722b8df294c95142cea443fce7e0c5c04a679e8b36de613504a1671d8df0ee59",
+        "tiree": false
+      },
+      {
+        "id": "eco-015",
+        "citation": "Planifier la construction de modèles de voitures électriques légères et abordables",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "72abbfc7e60c9068744318efb5c169390594331fc04a7e32aaf28d6bc5a84a90",
+        "tiree": false
+      },
+      {
+        "id": "eco-177",
+        "citation": "nous indexerons toutes les pensions, allocations familiales et APL, qui seront rehaussées de 10 %",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "page": 8,
+        "empreinte": "72e3e99898dce8863c99960a6148a0e2eb2f20bf317cb75cf1e6fa1e16f1c5af",
+        "tiree": false
+      },
+      {
+        "id": "eco-161",
+        "citation": "le pôle public bancaire mettra en place un fonds dédié au soutien aux projets de sites de confection textile pour faciliter les projets et en particulier l’acquisition de machines récentes",
+        "url": "https://melenchon2027.fr/plans-investissement/textile/",
+        "empreinte": "7314a1d4ed4ffd86d4402794b64d4b9a333dcae30ad2ea5c3f3f0e85116db93e",
+        "tiree": false
+      },
+      {
+        "id": "eco-079",
+        "citation": "limiter les effets de levier et les rendements actionnariaux exorbitants",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "76944e275cdb6dd73a48c593d8fb0d15eae5a80e00cd26247ebaa57944222f67",
+        "tiree": false
+      },
+      {
+        "id": "eco-066",
+        "citation": "Créer un crédit d’impôt par enfant pour toutes les familles",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "7722ec4828f2b61213d084b31e57bd3f7f27c595f59c0c8492f7f2f19c25ddfd",
+        "tiree": false
+      },
+      {
+        "id": "eco-053",
+        "citation": "Rétablir et renforcer l’impôt de solidarité sur la fortune (ISF) incluant un volet climatique visant à taxer les gros pollueurs",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "79d70d978d54b47cc5d32eede6cb11f8b33c1194ae36ede3c872184fd36b4536",
+        "tiree": false
+      },
+      {
+        "id": "eco-016",
+        "citation": "Développer une filière française de bombardiers d’eau et de drones pour lutter contre les feux de forêts",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "7a98e5d4b2bd4c8a113c96e357f7bbdf13ff70ec1e74c24b95a0b500156d627b",
+        "tiree": false
+      },
+      {
+        "id": "eco-034",
+        "citation": "Rendre effectif le droit de réquisition des usines et entreprises d’intérêt général par l’État",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "7c1ecc0df8d8aa2c13da43a0b6a7d1129ceaea2228916ed3af117775cd530dfc",
+        "tiree": false
+      },
+      {
+        "id": "eco-111",
+        "citation": "Favoriser l’installation d’entreprises, d’artisans, de commerçants par la mise en place d’aides spécifiques",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "7c5b062a9d19ce7f0df95e8d8b0b0f9a6dd7eb8bc951e11173590f129c84c5bb",
+        "tiree": false
+      },
+      {
+        "id": "eco-172",
+        "citation": "Le minimum vieillesse, ou allocation de solidarité aux personnes âgées (ASPA), est lui aussi porté au niveau du seuil de pauvreté.",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "814ce881563a3b09e380883fdbd9466899ce79c05954e4993acc71db3229766f",
+        "tiree": false
+      },
+      {
+        "id": "eco-021",
+        "citation": "Adopter des mesures antidumping d’urgence sur les industries stratégiques : sidérurgie, automobile, pharmaceutique",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "815a5ce61ac9b525cefa5a60a2aeeec64fb155be4255a847d2e140d89ac30b6c",
+        "tiree": false
+      },
+      {
+        "id": "eco-051",
+        "citation": "instaurer un barème progressif",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "81c41539795b1f555a314549b435632bb9232f6f93397a766423a3c53d58772f",
+        "tiree": false
+      },
+      {
+        "id": "eco-058",
+        "citation": "créer un héritage maximal de 12 millions d’euros",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "81c6ab1bcfaa472cb431ecca031378acf111ec774f9291d29fe492ffd41efbe2",
+        "tiree": false
+      },
+      {
+        "id": "eco-030",
+        "citation": "Établir des critères de localisation de l’activité pour la commande publique nationale et locale ainsi que pour l’accord des aides aux entreprises",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "8238b15e1fe717cb25bf2c28a8ce0e95b6680d0840026fb0e2320159dffb52e2",
+        "tiree": false
+      },
+      {
+        "id": "eco-115",
+        "citation": "Plafonner les frais bancaires, notamment sur le paiement par carte bancaire",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "83a28258f1e42a1499b0fc5ecc3520854b4c145bf211f2016ec019ded7eaed7d",
+        "tiree": false
+      },
+      {
+        "id": "eco-120",
+        "citation": "Assurer l’autonomie financière des personnes en situation de handicap en revalorisant l’allocation aux adultes handicapés (AAH) à hauteur du SMIC",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "847b5bbcea182a50e2aa721f91ab5892a321c3ca18979510071b7de9f50555ee",
+        "tiree": false
+      },
+      {
+        "id": "eco-166",
+        "citation": "créer dans la loi un dispositif d’état d’urgence sociale qui permette de répondre rapidement lorsque survient un danger de dégradation grave ou imminente des conditions de vie",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "85334b5ea3c090241fd8203ad58053ab696503afbcead64a2294e283d370871e",
+        "tiree": false
+      },
+      {
+        "id": "eco-107",
+        "citation": "Réformer la Caisse d’amortissement de la dette sociale (Cades), qui prive la Sécurité sociale de 19 milliards d’euros par an",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "8579b4ea5c6cb63736fde5b6322f5d12d0ad9123e9c60f5680ef445bff78089f",
+        "tiree": false
+      },
+      {
+        "id": "eco-026",
+        "citation": "Mettre fin aux niches fiscales sur le kérosène pour limiter le dumping exercé par l’e-commerce depuis l’étranger",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "8637220da00868ec68cbbc911a45a480f4d4de025841b96ac86bc439a5a4ee33",
+        "tiree": false
+      },
+      {
+        "id": "eco-110",
+        "citation": "Garantir que les aides et la commande publiques bénéficient aux PME et à l’ESS, selon leur juste poids dans l’économie et l’emploi",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "873fa82fab993a5f92f548bc5e21d143a487ffced993ba4f2410b23e0e240aeb",
+        "tiree": false
+      },
+      {
+        "id": "eco-042",
+        "citation": "Favoriser le développement des sociétés coopératives d’intérêt collectif (SCIC) et des sociétés coopératives et participatives (Scop), ainsi que de services communs fondés sur une gouvernance partagée entre citoyens et usagers, salariés, partenaires publics et privés",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "87fa77e1cd7066d82a862fa5937be947cfaab85569647dc8b8918b1e08f50380",
+        "tiree": false
+      },
+      {
+        "id": "eco-175",
+        "citation": "Remettre en place des tarifs réglementés de l’énergie calculés à partir des coûts de production, pour les particuliers comme pour les entreprises, les collectivités locales et les bailleurs sociaux et y inclure des objectifs sociaux",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "8e580c98eb05ed731ee592fbe9089a34f71a9cf6a18fe2bb1c843894554bfb7a",
+        "tiree": false
+      },
+      {
+        "id": "eco-104",
+        "citation": "Reprendre, sans attendre de modification des traités, les programmes de rachat de dettes souveraines par la BCE, comme en 2015 et en 2020",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "94b9af5da5b74c191ce5f5e1acdad8164551cfa8f59bf744ef52791a2be8634d",
+        "tiree": false
+      },
+      {
+        "id": "eco-097",
+        "citation": "Établir de nouveaux indicateurs statistiques de progrès humain pour mettre l’économie au service du bien-vivre (santé, éducation, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "957ac6eb879167eb2973100099ae3373a154ad142a3c42a1f7ebfe592fe682e5",
+        "tiree": false
+      },
+      {
+        "id": "eco-149",
+        "citation": "nous planifierons dans le même temps la montée en charge des sites sous-utilisés pour relocaliser progressivement la production de 500000 voitures électriques supplémentaires par an",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "95a16b0e8840bc0e890fd0f5664e901478c1be2cef4689425a87442126019731",
+        "tiree": false
+      },
+      {
+        "id": "eco-121",
+        "citation": "déconjugaliser et revaloriser l’allocation de soutien familial (ASF)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "95c41241c891b9e62fdc4355d87a13aa5649e0ef3664b434b4a9958723a378f0",
+        "tiree": false
+      },
+      {
+        "id": "eco-061",
+        "citation": "Passer au crible les niches fiscales et supprimer celles qui sont injustes, inefficaces socialement ou nuisibles écologiquement",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "96e435853abca3a1e1fe59de165fba0aa2cf9d36ba84f9278ed393a8b1c98233",
+        "tiree": false
+      },
+      {
+        "id": "eco-032",
+        "citation": "Renégocier le cadre de l’Organisation mondiale du commerce (OMC)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "9701348bde66b1c3662963be12f2eaeddcc912a0c247f3469812ca7e68b741aa",
+        "tiree": false
+      },
+      {
+        "id": "eco-174",
+        "citation": "L’eau passera en gestion 100 % publique, en s’appuyant sur des régies locales.",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "982778609d0c0f5e4e5ba049649732b0ac32d370559b135bcb188d13b661559a",
+        "tiree": false
+      },
+      {
+        "id": "eco-049",
+        "citation": "Rendre l’impôt sur le revenu plus progressif avec un barème à 14 tranches contre 5 aujourd’hui",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "992e4237eb897cd60965d3ff0c8f2397a5f4c8aaa8679fcb32cb40fb89bb37b2",
+        "tiree": false
+      },
+      {
+        "id": "eco-028",
+        "citation": "Exiger un dépôt de garantie préalable auprès de la Banque de France en contrepartie d’un investissement étranger dans le pays",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "9b1c0acc936831c230f6ce1e91cdea52517e12327a73d0bdcfb43be0e3805fe7",
+        "tiree": false
+      },
+      {
+        "id": "eco-154",
+        "citation": "Un moratoire sur les fermetures de site sera mis en place.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "9b9f8e01635a4b1ea873f88d0061693e8b97284b0eb558cdafeb7b14ea25153f",
+        "tiree": false
+      },
+      {
+        "id": "eco-113",
+        "citation": "créer un encadrement de ces loyers",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "9e47d04c55b3c593ad157486d2d4f4a581ca9fa75d96de36efdccd8157c5b4ea",
+        "tiree": false
+      },
+      {
+        "id": "eco-033",
+        "citation": "Revenir sur les privatisations (aéroports, autoroutes, Française des jeux, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "9e8e9188d59806abc66356a350350b1000a7fff5ee7fa310ece475aff2f12203",
+        "tiree": false
+      },
+      {
+        "id": "eco-088",
+        "citation": "transformer la Banque publique d’investissement (BPI) en véritable banque publique des besoins productifs",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "9ea8260d4237b2a7d9fafbb75f836853c2a6b8caabf0d4353dcffb9eb277bb7f",
+        "tiree": false
+      },
+      {
+        "id": "eco-129",
+        "citation": "conditionnant toute aide publique aux entreprises start-ups quantiques à des garanties de souveraineté",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "9fa1432908d825306215c8cefe01b165d331efe47105ad06328275f27da00c17",
+        "tiree": false
+      },
+      {
+        "id": "eco-037",
+        "citation": "Constituer des pôles publics dans les secteurs stratégiques : médicament, transports et mobilité, banque et assurance, énergie, armement, mines, satellite",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "a0d53d3f54a272fd65610b8509b2895ae62091eb9071035b723afc28c6315e82",
+        "tiree": false
+      },
+      {
+        "id": "eco-063",
+        "citation": "Instaurer un impôt universel sur les entreprises (basant leur taxation sur l’activité effectivement réalisée en France) et sur les revenus des particuliers pour lutter contre l’évasion fiscale",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "a5bdf038b7cf84133242c98760c3de13dc92c77c7d5879847cef260582c6f9b2",
+        "tiree": false
+      },
+      {
+        "id": "eco-179",
+        "citation": "indexerons leur budget 2027 sur l’inflation, pour un coût de 7 milliards d’euros",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "page": 10,
+        "empreinte": "a5e92178e326662dc9baec1cdbf659b4a7109a0379fc82b61c60931797b72ec6",
+        "tiree": false
+      },
+      {
+        "id": "eco-098",
+        "citation": "Interdire aux entreprises de distribuer un montant de dividendes supérieur à leurs bénéfices de l’année",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "a76a83e788c0abecbb29c9ed4c3a52186ff43ba05f4a882daae03d1f3a68d911",
+        "tiree": false
+      },
+      {
+        "id": "eco-056",
+        "citation": "Supprimer la flat tax et imposer les revenus du capital comme ceux du travail",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "a8ce8ce4869a4a533e28e74ee6114454192eddcb957339bd379f5ab5afd06697",
+        "tiree": false
+      },
+      {
+        "id": "eco-029",
+        "citation": "Supprimer les avantages fiscaux sur l’épargne française investie à l’étranger, notamment pour l’assurance-vie",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "a9badbf4adc869b36373f3af47fde29738792517b6a6ae7d7b315a2c2a8964da",
+        "tiree": false
+      },
+      {
+        "id": "eco-182",
+        "citation": "L’objectif est que l’épargne drainée par le pôle public financier soit doublée, pour mobiliser non plus 6 % (soit 400 Md€) mais 12 % (soit 800 Md€) de l’épargne française",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 14,
+        "empreinte": "ab6c50d821e2549192fe6bb6103512a120ab6fa97bd1b0c9cdb3362f7eba00b8",
+        "tiree": false
+      },
+      {
+        "id": "eco-125",
+        "citation": "Renforcer le financement du sport amateur en augmentant la taxation sur les retransmissions sportives à la télévision",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "ab9ad505eecb543499073212eea3ce57e27c94b962da65729b3018f9dae2cd5f",
+        "tiree": false
+      },
+      {
+        "id": "eco-052",
+        "citation": "moduler l’impôt selon l’usage des bénéfices afin d’encourager leur réinvestissement plutôt que la distribution de dividendes",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "ad4c5bee47786be5f155432956323dc3ed3a7dc2995861aa410e0cd5555abc99",
+        "tiree": false
+      },
+      {
+        "id": "eco-039",
+        "citation": "Généraliser l’économie sociale et solidaire (ESS)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "ae3c82927750f375a5cff83f78139bb1c2a8002d6fc63fe7a7944b48bab5bef8",
+        "tiree": false
+      },
+      {
+        "id": "eco-100",
+        "citation": "moduler les droits de vote des actionnaires selon la durée d’engagement dans l’entreprise",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "aec357370c03c550cf7b0efd6d110a4861a71d65ec896c404894bd316aacfd6d",
+        "tiree": false
+      },
+      {
+        "id": "eco-007",
+        "citation": "Engager un plan de reconstruction industrielle pour mettre fin à la dépendance de la France dans les domaines stratégiques (semi-conducteurs, médicaments, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "aed84adbed498404680443b0dfd4408edfa76095ab9dff8e3b297130764d8855",
+        "tiree": false
+      },
+      {
+        "id": "eco-010",
+        "citation": "Créer des pactes de commande publique entre l’État et certaines filières industrielles pour garantir un niveau de commandes publiques en échange du respect de certains critères écologiques et sociaux dans la production",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "b445f366a3555c399120c6414ca6590a16ea4fed988df9194dc169b62f2aa66a",
+        "tiree": false
+      },
+      {
+        "id": "eco-168",
+        "citation": "Plafonner le prix des carburants à la pompe pour revenir dans un premier temps au prix d’1,70 € le litre",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "b4c86bc4edb2f9bd17dc7bf420651e0de10b58581dc3fab690e4afee25206d00",
+        "tiree": false
+      },
+      {
+        "id": "eco-018",
+        "citation": "Planifier le rattrapage de la France en matière de robotisation de l’industrie pour revenir à hauteur avec l’Allemagne, soit 400 robots pour 10 000 salariés",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "b5455142d031e49abefed971b12a7705642a9bbc205410566f4c5583267ae6b3",
+        "tiree": false
+      },
+      {
+        "id": "eco-006",
+        "citation": "Créer une agence pour les relocalisations, placée sous la tutelle du conseil à la planification écologique, en charge du recensement des secteurs industriels indispensables à la souveraineté nationale et à la bifurcation écologique ainsi que de l’établissement d’un plan de relocalisation pour chaque filière ou production stratégique identifiée",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "b585c4861551e51501082500574707a19e0a7b16bc4d6a4fc4264d47c822d7b9",
+        "tiree": false
+      },
+      {
+        "id": "eco-119",
+        "citation": "Encadrer la sous-traitance en garantissant, par la loi, la responsabilité des donneurs d’ordre vis-à-vis de leurs sous-traitants et en la limitant à un seul niveau",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "b628aa165c953ac3e53d38c0422cb41afcc7322d82b8cd994ad0786e42be9207",
+        "tiree": false
+      },
+      {
+        "id": "eco-082",
+        "citation": "interdire aux banques de prêter aux acteurs les plus risqués de la finance non-bancaire",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "b6b59379f4790a1423527b8f1d357d847ef7f072fbaed7f6d82d530c83a818fc",
+        "tiree": false
+      },
+      {
+        "id": "eco-050",
+        "citation": "Refonder l’impôt sur les sociétés pour établir l’égalité devant l’impôt entre petites et moyennes entreprises (PME) et grands groupes",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "baad71f3f7907ab06b155056a44bc51d06f425f5bca05948f49d0a0b7364e3c7",
+        "tiree": false
+      },
+      {
+        "id": "eco-123",
+        "citation": "Abolir tous les privilèges fiscaux liés au mécénat culturel",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "bb2a2b587bd28292f4ce8d333eeeca3ec8bb6d0a73870a388fffb7197f35591c",
+        "tiree": false
+      },
+      {
+        "id": "eco-009",
+        "citation": "Présenter chaque année devant le Parlement la stratégie industrielle globale des administrateurs de l’État, avec un débat en hémicycle suivi d’un vote",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "bea39be5fe71488755dae335dc9b427c86fcd97a362820c5e2330c3018a52737",
+        "tiree": false
+      },
+      {
+        "id": "eco-150",
+        "citation": "L’enjeu est désormais de proposer un pacte productif entre l’État actionnaire et les constructeurs qui offre un cadre permettant cette montée en charge.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "bf4d26298b3e5d75ac85b5a237ed1c25f1cb4ecc9b02aaa2fd1b2e9c1363627d",
+        "tiree": false
+      },
+      {
+        "id": "eco-085",
+        "citation": "Empêcher les manipulations comptables dans les groupes pour échapper à l’impôt ou pour mettre en faillite artificiellement des filiales en interdisant les remontées abusives vers les holdings, en plafonnant les frais de conseil, les frais de management et les prestations intra-groupe",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "c0178b0b5a2be921956b666fec3904c4f0e180a5be28e41df983f01bc5acff12",
+        "tiree": false
+      },
+      {
+        "id": "eco-024",
+        "citation": "imposer le respect des normes sociales et écologiques pour la commercialisation des produits importés en France",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "c3ccb51fc05b566f1f389ddcabb81b1b51728828de9b353d9ada74020302a25f",
+        "tiree": false
+      },
+      {
+        "id": "eco-086",
+        "citation": "Renforcer le contrôle des investissements étrangers dans tous les secteurs présentant un caractère stratégique, y compris a posteriori, en obligeant la notification de tout investissement étranger au ministère de l’Économie",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "c4454c9f51a1b5e3ead4d4e6a29b78b00068d96c1f0cbd7d473567466fe4cdbf",
+        "tiree": false
+      },
+      {
+        "id": "eco-092",
+        "citation": "Dépolluer les flux financiers en pénalisant la détention et l’usage d’actifs financiers qui aggravent le changement climatique et la destruction des écosystèmes, ainsi qu’en renchérissant le crédit pour les entreprises dont la comptabilité carbone contrevient à l’accord de Paris",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "c4b1c03e9cdcf1bb9c3a71ad27bb60784ee7dbe6a4c8941b4e6b56333d95f881",
+        "tiree": false
+      },
+      {
+        "id": "eco-011",
+        "citation": "Conditionner les aides publiques versées aux entreprises à l’adoption des objectifs écologiques et sociaux définis par le Plan ; exiger le remboursement des aides en cas de non-respect des contreparties",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "c551e3fbae24c48e9149679d411c03e4f64179c8e382518b542f7a5cb7fbe682",
+        "tiree": false
+      },
+      {
+        "id": "eco-023",
+        "citation": "Faire l’inventaire et l’évaluation des accords de libre-échange déjà appliqués",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "c601381394f0ce9fd5c0ee4309ee87f0e2f9dda0cc55c2a020519805757681b7",
+        "tiree": false
+      },
+      {
+        "id": "eco-163",
+        "citation": "En parallèle, nous introduirons des obligations pour la commande privée d’habillement des entreprises.",
+        "url": "https://melenchon2027.fr/plans-investissement/textile/",
+        "empreinte": "c70d8a8233372a91c36feda5678f3b8ddd2232eb1a2d85be538d43003d34591b",
+        "tiree": false
+      },
+      {
+        "id": "eco-136",
+        "citation": "d’interrompre cette subvention au-dessus de 2 SMIC, où les exonérations ne sont plus qu’un effet d’aubaine sans aucun effet sur l’emploi",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "page": 14,
+        "empreinte": "c8875a17dd67c86895f2179c5a085e5d9fee34600c396546a1e309794dff22b4",
+        "tiree": false
+      },
+      {
+        "id": "eco-176",
+        "citation": "Réduire le prix des billets de train en mettant fin notamment à la gestion algorithmique des prix",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "c893edb1d6c666d9cecb6c19df2d6f06a56fbf1ab9ed2f320aced5889fd0af61",
+        "tiree": false
+      },
+      {
+        "id": "eco-089",
+        "citation": "Socialiser certaines banques de détail et les intégrer au pôle public bancaire, en vue de financer les très petites entreprises (TPE) sur des critères sociaux et écologiques",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "cfdd16937fc8568726132382a8ce53a9fc3eedc285397665c4e9fe1fe2764fbb",
+        "tiree": false
+      },
+      {
+        "id": "eco-178",
+        "citation": "Nous reviendrons sur les coupes budgétaires subies depuis 2026",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "page": 10,
+        "empreinte": "d0795a42ec4f8f74e506dd772e1c5ba6871c7c7104ec18fa8d48bae1074bb1e5",
+        "tiree": false
+      },
+      {
+        "id": "eco-144",
+        "citation": "Toute l’activité de financement sera rendue publique.",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 15,
+        "empreinte": "d158f2e173ddaa9b471c4386cfe8be54f5c2162cb8db401f2f6010d485b08a9d",
+        "tiree": false
+      },
+      {
+        "id": "eco-156",
+        "citation": "nous irons plus loin en fixant une cible d’au moins 85 % de contenu européen pour les véhicules bénéficiant d’aides publiques, complétée par des exigences spécifiques sur les batteries, les moteurs électriques, l’électronique de puissance, les logiciels embarqués et les matériaux stratégiques",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "d48be977ab9cd47409ea6612f66118a6654eb8a35e18f075d30e9973cdee2452",
+        "tiree": false
+      },
+      {
+        "id": "eco-040",
+        "citation": "Garantir l’accès de l’ESS au financement et aux marchés publics",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "d5195e0cedd0eab68180a4d669a8982090f3a07050f7287ed0d0021eb12845a6",
+        "tiree": false
+      },
+      {
+        "id": "eco-141",
+        "citation": "par la création d’un plan d’épargne de long terme (Livret B), adossé à un fonds public de production",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 14,
+        "empreinte": "d6d49789dff27816b10e31e91be758cf6c05081367d589c5494d9e35952c9f49",
+        "tiree": false
+      },
+      {
+        "id": "eco-099",
+        "citation": "Mettre fin à la cotation continue des entreprises en Bourse",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "d78d2192a0af9e6b52c2c9c076a2ca99d53dcd58985186e486155743a3a131d7",
+        "tiree": false
+      },
+      {
+        "id": "eco-184",
+        "citation": "des prêts dont les conditions de taux, de durée et de frais varieront en fonction de l’adéquation des projets aux objectifs du plan et des besoins de l’emprunteur. Les conditions seront plus favorables pour les TPE et PME, les coopératives, les entreprises de l’économie sociale et solidaire (ESS), les collectivités locales et organismes publics",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 12,
+        "empreinte": "d79cf4c1ba97c30d0b5c6c5d335f472532f5a374bca9b8d84e42b3977cedfbd2",
+        "tiree": false
+      },
+      {
+        "id": "eco-035",
+        "citation": "Décréter un moratoire sur les partenariats public-privé (PPP), auditer ceux en cours et abroger les dispositions législatives les permettant",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "d94354de592e15089a352dcf5d7fadda53cdaca52d0049c45bbc4746c37542e7",
+        "tiree": false
+      },
+      {
+        "id": "eco-164",
+        "citation": "Nous nous appuierons plutôt sur l’impact écologique réel des entreprises pour mettre en place un système de bonus-malus efficace et juste.",
+        "url": "https://melenchon2027.fr/plans-investissement/textile/",
+        "empreinte": "da140796cf8afa8911c9d7a6b2c182771e15fd32b8788d1286f775698776e1e3",
+        "tiree": false
+      },
+      {
+        "id": "eco-087",
+        "citation": "Créer un pôle public bancaire et de l’assurance",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "dcab59ca37a9fb7615d0199c4f33a4398f4683c8056d05c899ba3c05db43b8b1",
+        "tiree": false
+      },
+      {
+        "id": "eco-008",
+        "citation": "Réformer et investir les comités stratégiques de filières (CSF) pour en faire de réels lieux d’élaboration de la planification écologique dans le domaine industriel",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "e1e1fbc685880d75ffce97136301fe91ae7646869de6cd88351cbb7229749a98",
+        "tiree": false
+      },
+      {
+        "id": "eco-094",
+        "citation": "Garantir un euro numérique 100 % public qui respecte la vie privée des usagers et ne remplace pas l’argent liquide",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "e25cfadca16d3cb631d7e43d383a655bc84f7ea69082de81e9407af0bed6bbdb",
+        "tiree": false
+      },
+      {
+        "id": "eco-160",
+        "citation": "France 2030 consacre aujourd’hui seulement 10 millions d’euros par an aux projets de production et à la recherche dans la filière lin et chanvre, y compris pour les autres usages que le textile. Nous porterons ce montant à 60 millions d’euros par an et mettrons à disposition en parallèle des prêts du pôle public bancaire.",
+        "url": "https://melenchon2027.fr/plans-investissement/textile/",
+        "empreinte": "e38041ac0b5f35c2ce3dcf2cb2b8b091ed16db7aa21bdd97af765e194c88c0b2",
+        "tiree": false
+      },
+      {
+        "id": "eco-080",
+        "citation": "taxer les rachats d’action",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "e41b378ca125402da8e4d052c0c320bc18160045304246d44fbe9b0895c4fc7f",
+        "tiree": false
+      },
+      {
+        "id": "eco-165",
+        "citation": "Nous proposons donc de créer une plateforme nationale du vêtement français qui offrira aux fabricants un outil puissant de commercialisation, une facilitation de la gestion des stocks et assurera la lisibilité pour les clients.",
+        "url": "https://melenchon2027.fr/plans-investissement/textile/",
+        "empreinte": "e43c356bdcaad441c8ea85fcd28dc127df091e90eb3a700b1c497b817d359929",
+        "tiree": false
+      },
+      {
+        "id": "eco-054",
+        "citation": "Introduire une garantie d’impôt de 2 % sur le patrimoine des centimillionaires, dite « taxe Zucman »",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "e53e6306ff1d4f78d4849c327f10efa85906b577490f289f2374a4406b015b65",
+        "tiree": false
+      },
+      {
+        "id": "eco-077",
+        "citation": "Contrôler les mouvements de capitaux",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "e6c97c051bbfd06d64681255c616830b0b7e0f10df2db7c3e691b4ace7e27297",
+        "tiree": false
+      },
+      {
+        "id": "eco-038",
+        "citation": "Créer un droit de préemption pour permettre aux salariés de reprendre leur entreprise sous la forme d’une coopérative",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "e7d206d55b4d689ab6ecd186d4a6ef662de6dc60110bd7e106c4c33458b74dbc",
+        "tiree": false
+      },
+      {
+        "id": "eco-090",
+        "citation": "Réaliser un audit du coût économique, social et écologique des banques et de la finance",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "e7d890db3ba2b22a5e6511f23916cdeed6b82150d8ccf3371299ab6fe01bdc92",
+        "tiree": false
+      },
+      {
+        "id": "eco-081",
+        "citation": "Réguler la « finance de l’ombre » (le secteur financier non-bancaire) aussi strictement que les banques",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "e858cca1fe820a470d78fb7e95d4d064d2a2425dca16617fa4f92d0d74561978",
+        "tiree": false
+      },
+      {
+        "id": "eco-169",
+        "citation": "plafonnant les marges des raffineurs qui ont été multipliées par 7,5 depuis le début du conflit au Proche-Orient",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "e9818a3c0357f3b691ef2ad54359110da430672cf2b2846c1c679fc11c50e424",
+        "tiree": false
+      },
+      {
+        "id": "eco-041",
+        "citation": "Donner la priorité aux structures non lucratives de l’ESS sur le secteur privé classique pour certaines activités essentielles : petite enfance, aide aux personnes âgées, restauration collective",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "eacf6ad1cb5dbf4630986351566f30b18d60defa686db9fd119b2d5431846c2d",
+        "tiree": false
+      },
+      {
+        "id": "eco-135",
+        "citation": "le renforcement de la taxe Gafam (3,9 milliards)",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "page": 14,
+        "empreinte": "ead8c6f350f967dad1a040c0981e66b2ac4298f3cdeb9223033a96a4e08b249a",
+        "tiree": false
+      },
+      {
+        "id": "eco-095",
+        "citation": "limiter la dépendance de l’économie française aux systèmes de paiement étrangers",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "eb420df0ccc149218c148f56f77c6471285d193f8e9d60aefda994d22701fa67",
+        "tiree": false
+      },
+      {
+        "id": "eco-114",
+        "citation": "Permettre aux TPE-PME l’accès à des facilités de trésorerie via un droit à l’escompte à taux zéro par le pôle public bancaire",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "ec3cc893c1a14f7dc6e1bfd2f14ed621602fed989a71cd917d5154209a2ff1de",
+        "tiree": false
+      },
+      {
+        "id": "eco-124",
+        "citation": "Instituer un « domaine public commun » pour financer la création nouvelle, constitué d’une redevance sur l’usage commercial des œuvres tombées dans le domaine public",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "ee1f8317cc90653e724268cdb8275bd9632492f305752297175df8d9e14351a6",
+        "tiree": false
+      },
+      {
+        "id": "eco-091",
+        "citation": "Créer des banques de désinvestissement afin de regrouper les actifs écologiquement nocifs et absorber les pertes économiques liées à l’arrêt des activités polluantes",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "f10cbfa7e4aaf194d284d377126a88dd7cd72dd59c4c6a75825bc2669db794f1",
+        "tiree": false
+      },
+      {
+        "id": "eco-126",
+        "citation": "en créant une taxe sur les transferts",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "f1be7eb870d8172e1d8578b2680cf712f86ba6ebad89399375823db16bf6e14d",
+        "tiree": false
+      },
+      {
+        "id": "eco-073",
+        "citation": "Créer une mission spéciale dressant le bilan des faveurs fiscales, des privatisations et des abandons de fleurons comme Alstom, Alcatel, EADS depuis trois décennies, permettre les poursuites judiciaires des responsables de ces cessions",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "f3228e08bbe921c5762060cd89422da4db3d0b7d9c6182cda08e339f1b18728a",
+        "tiree": false
+      },
+      {
+        "id": "eco-133",
+        "citation": "Étendre au numérique et à l’IA le champ des domaines sensibles dans lesquels l’État a le droit de siéger au conseil d’administration des entreprises et de disposer d’un droit de veto sur la vente d’actifs à des fonds étrangers (actions spécifiques)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "f386b788b247aac47f6ce8e3505acb52e334f9ecb124cc8e7310ba731799c661",
+        "tiree": false
+      },
+      {
+        "id": "eco-013",
+        "citation": "Produire en France l’acier décarboné dont nous avons besoin pour la bifurcation écologique, notamment en nationalisant ArcelorMittal France",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "f492ab444f397a0a6e7dc6425825b6904a14c9741f62f7563cb1afc48fd8e7e3",
+        "tiree": false
+      },
+      {
+        "id": "eco-062",
+        "citation": "pour les niches restantes, transformer les réductions d’impôt en crédits d’impôt afin que chacun puisse bénéficier de ces incitations financières à égalité, quels que soient ses revenus",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "f61abee996772baa2a62e8c2c435c8cc8846112cae9e00ebd96b4a83e362c6ef",
+        "tiree": false
+      },
+      {
+        "id": "eco-060",
+        "citation": "Instaurer une « TVA grand luxe » visant des produits de consommation ostentatoires et incompatibles avec l’impératif de sobriété (yachts, jets privés, palaces, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "f62771903f9a361b74fe4b53d40a4da51aeff01868464a7321c700a8e00fd587",
+        "tiree": false
+      },
+      {
+        "id": "eco-017",
+        "citation": "Relocaliser 80 principes actifs nécessaires pour des médicaments stratégiques en 5 ans en priorisant les antibiotiques, antidouleurs, antiépileptiques et spécialités de réanimation",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "f639d1c95ead8d73185aa3d1da064c1a726c6c40fbcefa852bc5b391c20e1f14",
+        "tiree": false
+      },
+      {
+        "id": "eco-143",
+        "citation": "que ses moyens globaux soient sensiblement augmentés, permettant d’injecter en moyenne non plus 100 Md€ mais 200 Md€ par an dans l’économie",
+        "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/DP-POLE-PUBLIC-BANCAIRE_ST.pdf",
+        "page": 14,
+        "empreinte": "f6b778089a593d49cb400bd99347305ca3e52c992034704501b5968261db0524",
+        "tiree": false
+      },
+      {
+        "id": "eco-151",
+        "citation": "Une politique sérieuse de réindustrialisation implique de fixer un prix national de l’électricité, émancipé du marché européen libéralisé.",
+        "url": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+        "empreinte": "f82544763bb0254d73005d8c042bebbf4c71160327ca88f30217ecb325e3fae7",
+        "tiree": false
+      },
+      {
+        "id": "eco-106",
+        "citation": "Mettre fin à l’émission de titres de dette souveraine indexés sur l’inflation (soit les obligations assimilables du Trésor indexées sur l’inflation française, OATi), qui ne servent qu’à enrichir les créanciers de l’État et pèsent sur nos comptes publics",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+        "empreinte": "fba57c277836f9af132f0f2b7a2e4dd3b11062ba0cfdece059513f2eec111f5e",
+        "tiree": false
+      },
+      {
+        "id": "eco-020",
+        "citation": "Structurer une filière textile autour du lin pour garantir une offre de vêtements français accessibles et développer massivement le réemploi",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+        "empreinte": "feebd538dbbb9d3461fddeaa3b2bf5e4f9862ccfa5ae60fcf9bb572ed9fdd864",
+        "tiree": false
+      }
+    ]
   }
 ]
