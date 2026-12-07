@@ -1572,5 +1572,37 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "pcf-sante",
+    "parti": "pcf",
+    "theme": "sante",
+    "graine": "pcf-sante-2026-12-07",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-07",
+    "extraits": [
+      {
+        "id": "san-239",
+        "citation": "Fabien Roussel propose un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "2489e68371f04252a8f62c2d1500a02ced2e6717661379e47ebfc9844a4957fe",
+        "tiree": true
+      },
+      {
+        "id": "san-241",
+        "citation": "une Sécurité sociale universelle financée par les cotisations et gérée par les assurés sociaux",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "8728723a44982805782d1c2001c20adf8c6f17cb2cb77b667b20e2ff28909ac0",
+        "tiree": true
+      },
+      {
+        "id": "san-240",
+        "citation": "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "e8758aed25e922be092ecbf3918823f357e2fcf39f267a787f53d76bcd907d16",
+        "tiree": true
+      }
+    ]
   }
 ]

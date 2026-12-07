@@ -1242,5 +1242,105 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "san-239",
+    "theme": "sante",
+    "texte_neutre": "Lancer un plan de développement de l'hôpital public avec la création de 100 000 emplois.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel propose un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Un plan de développement de l'hôpital public serait lancé. Il prévoit de créer 100 000 emplois dans les hôpitaux publics.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-240",
+    "theme": "sante",
+    "texte_neutre": "Réformer la Sécurité sociale pour qu'elle rembourse la totalité des soins prescrits.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "L'Assurance maladie rembourse déjà une partie des soins. Le reste est payé par une complémentaire santé (mutuelle) ou par le patient. Avec cette réforme, la Sécurité sociale paierait la totalité des soins prescrits.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2026-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-241",
+    "theme": "sante",
+    "texte_neutre": "Mettre en place une Sécurité sociale couvrant toute la population, financée par les cotisations et gérée par les assurés sociaux.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "une Sécurité sociale universelle financée par les cotisations et gérée par les assurés sociaux",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "La Sécurité sociale, qui rembourse notamment les soins et verse les retraites, couvrirait toute la population. Elle serait financée par les cotisations et gérée par les assurés sociaux eux-mêmes.",
+    "sources": [
+      "src-ministere-du-travail-de-la-sante-et-des-2024-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
