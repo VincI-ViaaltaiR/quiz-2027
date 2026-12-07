@@ -1078,5 +1078,169 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "san-222",
+    "theme": "sante",
+    "texte_neutre": "Ne pas dérembourser les soins de façon générale et ne pas augmenter la part des frais qui reste à payer par les patients.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Non. Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      }
+    ],
+    "explication": "Dérembourser un soin, c'est quand l'Assurance maladie arrête de le rembourser. La mesure exclut les grands déremboursements. Elle exclut aussi toute hausse de la part que le patient paie lui-même après la Sécurité sociale, ce qu'on appelle le reste à charge.",
+    "sources": [
+      "src-drees-etudes-et-resultats-n-1265-2023-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-227",
+    "theme": "sante",
+    "texte_neutre": "Donner plus d'autonomie aux hôpitaux publics pour recruter eux-mêmes leurs médecins, investir plus facilement et plus vite, et rémunérer au mérite.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut rendre les hôpitaux publics plus libres : recruter eux-mêmes leurs médecins, investir plus facilement et plus rapidement, mettre en place une rémunération au mérite.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      }
+    ],
+    "explication": "Chaque hôpital public aurait plus de liberté pour se gérer. Il choisirait et recruterait lui-même ses médecins, déciderait plus vite de ses investissements, par exemple dans des équipements ou des bâtiments, et pourrait fixer une partie des salaires selon le mérite de chacun.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-228",
+    "theme": "sante",
+    "texte_neutre": "Lancer un plan d'investissement pour les bâtiments, les équipements, la protection contre les cyberattaques, la recherche et les conditions de travail des soignants.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Un plan d’investissement portera sur les bâtiments, les équipements, la protection contre les cyberattaques, la recherche et les conditions de travail des soignants.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      }
+    ],
+    "explication": "Des fonds seraient réservés aux hôpitaux pour rénover ou construire des bâtiments, acheter du matériel, se protéger des attaques informatiques et financer la recherche. Une part servirait à améliorer les conditions de travail des soignants.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-231",
+    "theme": "sante",
+    "texte_neutre": "Accorder une prime aux médicaments dont les principes actifs sont fabriqués dans l'Union européenne.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut accorder une prime aux médicaments dont les principes actifs sont fabriqués dans l’Union européenne",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      }
+    ],
+    "explication": "Le principe actif est la substance qui soigne dans un médicament. Une prime irait aux médicaments dont cette substance est produite dans l'Union européenne. Le but est d'y ramener la fabrication et de moins dépendre de pays extérieurs.",
+    "sources": [
+      "src-ansm-2020-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-237",
+    "theme": "sante",
+    "texte_neutre": "Fournir aux soignants des outils d'intelligence artificielle évalués scientifiquement et toujours sous contrôle humain.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Les soignants disposeront d’outils d’intelligence artificielle évalués scientifiquement, toujours sous contrôle humain.",
+        "url": "https://www.edouardphilippe.fr/programme/sante"
+      }
+    ],
+    "explication": "Les médecins et les infirmiers disposeraient de logiciels d'intelligence artificielle, par exemple pour aider à lire une radio ou à poser un diagnostic. Ces outils seraient d'abord testés par des études scientifiques, et la décision finale resterait toujours à un soignant.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-07",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

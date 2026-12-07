@@ -1211,5 +1211,366 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-sante",
+    "parti": "horizons",
+    "theme": "sante",
+    "graine": "horizons-sante-2026-12-07",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-07",
+    "extraits": [
+      {
+        "id": "san-228",
+        "citation": "Un plan d’investissement portera sur les bâtiments, les équipements, la protection contre les cyberattaques, la recherche et les conditions de travail des soignants.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "007f42c9e2c6195f1079bf0d89c385bb2ec9297f874873e0a91a1a28e00e0438",
+        "tiree": true
+      },
+      {
+        "id": "san-231",
+        "citation": "Édouard Philippe veut accorder une prime aux médicaments dont les principes actifs sont fabriqués dans l’Union européenne",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "05154ce910fb07fb988e7bb9b415e4525abac06be146b3d19b2a22dcf0ec388f",
+        "tiree": true
+      },
+      {
+        "id": "san-227",
+        "citation": "Édouard Philippe veut rendre les hôpitaux publics plus libres : recruter eux-mêmes leurs médecins, investir plus facilement et plus rapidement, mettre en place une rémunération au mérite.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "0c6610aeeacc1aaab76dc486a8e0c8afe2458f956bdfe128228d80a0be72b822",
+        "tiree": true
+      },
+      {
+        "id": "san-222",
+        "citation": "Non. Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "0c82a3681e730842377333f42175cdcc6c60c7e8ce97886620421fce8635ba4f",
+        "tiree": true
+      },
+      {
+        "id": "san-237",
+        "citation": "Les soignants disposeront d’outils d’intelligence artificielle évalués scientifiquement, toujours sous contrôle humain.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "0ee32463e83294099894c183fe5c438cf97bc1beb666195a1269e187962b129e",
+        "tiree": true
+      },
+      {
+        "id": "san-198",
+        "citation": "Édouard Philippe veut garantir à chaque personne âgée ou en situation de handicap une équipe de soins traitante, coordonnée par son médecin traitant, avec son infirmière et son pharmacien référent.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "21358dba17ae62c387025fcbe72f6621748096fab1a28d484cf18bf8a7486963",
+        "tiree": false
+      },
+      {
+        "id": "san-204",
+        "citation": "Les professionnels de santé scolaire seront rattachés au ministère de la Santé et travailleront en coopération étroite avec l’Éducation nationale.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "294f557742948263279c21defc34b929f004e7efc4818351f40418e99fe337fc",
+        "tiree": false
+      },
+      {
+        "id": "san-197",
+        "citation": "Une équipe de soins primaires pluriprofessionnelle pour chaque Français.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "2cd5d57b89a9759a1357570a368b77495ed4a76b160443ee484a016114be0488",
+        "tiree": false
+      },
+      {
+        "id": "san-203",
+        "citation": "deux fois plus de maisons des femmes, pour en avoir une par département",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "3239076883ec68e17e12a24b814e9bb4fd86effb7268807749fef821efa4b3be",
+        "tiree": false
+      },
+      {
+        "id": "san-236",
+        "citation": "Dans un délai d’un an, tous les résultats d’analyses, examens d’imagerie et comptes rendus médicaux seront versés automatiquement dans Mon espace santé, dans le respect du secret médical.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "38efe4fe5f21c3978a5b2e659a2e232bedc8da3691815b2486939581a3fbdbf4",
+        "tiree": false
+      },
+      {
+        "id": "san-209",
+        "citation": "Chaque médecin traitant pourra s’appuyer sur une infirmière spécialisée en santé mentale et sur l’avis rapide d’un psychiatre grâce à la télé-expertise.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "3b914e829dc104cd5cef8ca59c72c1cd1b522103fbaf5152f6331957fa304477",
+        "tiree": false
+      },
+      {
+        "id": "san-223",
+        "citation": "Les traitements seront remboursés selon ce qu’ils apportent réellement aux patients : les médicaments innovants arriveront plus vite, et les plus anciens seront réévalués plus régulièrement.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "3c2f5ef6ca052ffd89311565aaa27c40fc13332bf60d812b10cee9c7b393742a",
+        "tiree": false
+      },
+      {
+        "id": "san-213",
+        "citation": "Le contrôle parental sera renforcé, pour imposer des limites de temps et reprendre la main lorsque l’enfant veut accéder à un nouveau site.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "3f8b01ee2069789eb8ee3168e51c4d541b8cce510c08ab2c5b82d6f69c6d4b6a",
+        "tiree": false
+      },
+      {
+        "id": "san-226",
+        "citation": "Édouard Philippe veut rendre les hôpitaux publics plus libres : recruter eux-mêmes leurs médecins, investir plus facilement et plus rapidement",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "458a6dbb99306e5c302943ff0b122697c12b295a21211352fdd72dd7410a21d1",
+        "tiree": false
+      },
+      {
+        "id": "san-208",
+        "citation": "Chaque enfant aura un bilan de santé mentale à l’école, à six et à douze ans.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "5178d766b6c3dd4d1c66a58fdc1e6bba860851cbf4acb5260afc0d1b561a1688",
+        "tiree": false
+      },
+      {
+        "id": "san-191",
+        "citation": "Édouard Philippe veut former 14 000 médecins par an pendant le quinquennat, notamment plus de généralistes, de psychiatres et de pédiatres.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "5540c213a3cd077a17ea54484ab874a7e196b8c77be25712342eeb25ce844698",
+        "tiree": false
+      },
+      {
+        "id": "san-233",
+        "citation": "L’accès aux traitements innovants sera accéléré, avec des délais garantis.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "5ab6df9f6f09eddf9cb2bb0f6385e6d59d1d4c3d0026852170b4f2ae88b86a8c",
+        "tiree": false
+      },
+      {
+        "id": "san-205",
+        "citation": "Il y aura davantage d’infirmiers scolaires",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "6213faa71b253831f40155b2577f98c3f202781880c7e449390c01d9666f77cd",
+        "tiree": false
+      },
+      {
+        "id": "san-202",
+        "citation": "au moins un centre mobile de dépistage du cancer du sein par région",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "62b5b4b255fb7996af8ed1da0266c2cc8ac3984014e0024e6ec107057fde2dcf",
+        "tiree": false
+      },
+      {
+        "id": "san-192",
+        "citation": "Il veut aussi recruter 20 000 assistants médicaux",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "63c1a353b63e1f48d1e1359e5c453eca2b2ff51bd5c0435a481ed7e089b1f428",
+        "tiree": false
+      },
+      {
+        "id": "san-207",
+        "citation": "les étudiants en médecine pourront effectuer leur service national obligatoire sous forme de service sanitaire dans les écoles",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "65490b69a5c936946efc7d571cac0312eb16ba2307f674f1182c7de3e34b0d7c",
+        "tiree": false
+      },
+      {
+        "id": "san-224",
+        "citation": "Que changera Édouard Philippe pour les arrêts de travail ? Édouard Philippe veut appliquer le même système dans le public et dans le privé.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "6baaeeed6782f19ef3fc8dff4e36e5a3b6b3fecf921d051eca25a9276a01df8f",
+        "tiree": false
+      },
+      {
+        "id": "san-196",
+        "citation": "Dès le début du quinquennat, un plan de dépistage de l’hypertension sera lancé dans les pharmacies, avec une orientation rapide vers un médecin.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "6cc31c93be88a97eae4800e401d5759e244b2114ad1b545c19ad7ce888619745",
+        "tiree": false
+      },
+      {
+        "id": "san-195",
+        "citation": "Les infirmiers et les pharmaciens auront-ils plus de missions avec Édouard Philippe ? Oui. Édouard Philippe veut leur confier une partie du suivi des maladies chroniques, de la prévention et du renouvellement de certains traitements.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "6e7c9aa03650063345054612b8fbfa3dc3e91c8505a04bb0cf66d14abb1a0b39",
+        "tiree": false
+      },
+      {
+        "id": "san-225",
+        "citation": "Un employeur qui soupçonne un abus pourra le signaler simplement, ce qui entraînera un contrôle systématique.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "7c12ab5046264872d79eb5454f26b6c6cea7d0c81a65cb6c319b936a6102f2a7",
+        "tiree": false
+      },
+      {
+        "id": "san-201",
+        "citation": "Édouard Philippe veut faire de la santé des femmes une priorité nationale de prévention : des bilans de santé personnalisés aux grandes étapes de la vie",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "7c7cfa4a123a3efc78f280fde47c4e5ddd87fed97db0fb0e187f063d12b08654",
+        "tiree": false
+      },
+      {
+        "id": "san-217",
+        "citation": "Il sera très ferme avec les consommateurs, parce que chaque achat finance le narcotrafic : il propose une amende proportionnelle à leurs revenus.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "7ef1615ba6224ddf31d93c527b9b1a2bc7fee4ee08a6da52f4b7875a5cd25055",
+        "tiree": false
+      },
+      {
+        "id": "san-211",
+        "citation": "beaucoup plus de psychiatres et de pédopsychiatres seront formés",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "829d1bccd8bad5dcf9fad195ffc9e8b0bc52eca7ef835769b19a609aa53e4efa",
+        "tiree": false
+      },
+      {
+        "id": "san-200",
+        "citation": "Comment fonctionnera l’obligation de vaccination contre les papillomavirus ? La vaccination se fait entre 11 et 14 ans, et elle est déjà proposée gratuitement au collège, en classe de 5ᵉ. Les modalités précises de l’obligation seront fixées avec les autorités de santé.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "84391a879b3b2fa0ba04b9e451155acbc2293f5774773292a3aeabb1976bfc12",
+        "tiree": false
+      },
+      {
+        "id": "san-212",
+        "citation": "Édouard Philippe veut une « loi Évin des écrans » pour protéger nos enfants de la dépendance aux algorithmes. Elle donnera aux parents des repères clairs : pas d’écran avant trois ans, pas de téléphone avant onze ans, un téléphone sans internet à partir de onze ans, un téléphone connecté sans réseaux sociaux à partir de treize ans et un accès à des réseaux sociaux sûrs à partir de quinze ans.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "8976043fb7810083edc4f6fc38097156a5fbc15f138f3ece8ff1a0798953d312",
+        "tiree": false
+      },
+      {
+        "id": "san-206",
+        "citation": "des infirmiers en pratique avancée seront formés à la santé scolaire",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "912e1338a322c97d8caa84c037da2215f7ffa3b41a1f7bf2fc02a36d3aa380c6",
+        "tiree": false
+      },
+      {
+        "id": "san-234",
+        "citation": "Le nombre d’agences et d’opérateurs sanitaires, 19 aujourd’hui, sera divisé par deux.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "940b9afc0b32595584fa62f704437b135621306e84947d341fe3592037c7f2de",
+        "tiree": false
+      },
+      {
+        "id": "san-189",
+        "citation": "Chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes dans les zones les plus touchées par le manque de soignants, à proximité de son lieu d’exercice.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "96f67315b471adc49642bd2e8c9014265b4335d47ac6766aa2c2d621a6c319d1",
+        "tiree": false
+      },
+      {
+        "id": "san-190",
+        "citation": "Édouard Philippe donnera un an aux médecins pour construire, par la négociation, une méthode de meilleure répartition du temps médical sur le territoire. Cette négociation se fera territoire par territoire, avec leurs représentants, les élus locaux, l’État et l’Assurance maladie. En cas d’échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d’un confrère, comme dans d’autres professions de santé.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "98a358dcc03d857485d70a26aa64f31e0f6262fd9bb0e81aec1081c15d36b44e",
+        "tiree": false
+      },
+      {
+        "id": "san-220",
+        "citation": "Une partie des recettes qui financent aujourd’hui d’autres branches, comme les retraites ou le chômage, qui devront faire des économies, sera réaffectée à l’Assurance maladie.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "9bb4c6cc92af0decc42cb0d57f7e2074596dcca1fc4b0d95bba5765247798375",
+        "tiree": false
+      },
+      {
+        "id": "san-235",
+        "citation": "Édouard Philippe veut mettre à la disposition de chaque Français un assistant médical personnel fondé sur l’intelligence artificielle, gratuit, universel, souverain et hébergé en France, qui ne remplacera jamais la décision du médecin.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "a5391c4d6d45f80efe182f00a6814b35e73d030e361aa3f88839852480cffb05",
+        "tiree": false
+      },
+      {
+        "id": "san-215",
+        "citation": "Pour les stupéfiants, il veut changer de braquet dans la prévention en s’inspirant de l’exemple islandais : impliquer localement les parents, les écoles et les associations et s’appuyer sur les données.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "a73289a291b1825bb7242bfc273ee3ba228b95776940ff0a2a36062f5fc2b4d7",
+        "tiree": false
+      },
+      {
+        "id": "san-216",
+        "citation": "Édouard Philippe veut-il dépénaliser le cannabis ? Non, ni dépénalisation ni légalisation.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "aea7890f0ce2228ee0c25fef2dcb575d2cd8ded0a9b97c4f7353537d9fd4955e",
+        "tiree": false
+      },
+      {
+        "id": "san-193",
+        "citation": "10 000 infirmiers en pratique avancée recrutés",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "bfdd75419dcd35af29546c67e6fb34887f6689007c03b3b5cd2f4117e9936d1e",
+        "tiree": false
+      },
+      {
+        "id": "san-230",
+        "citation": "un tiers de la rémunération sera lié à des indicateurs de qualité",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "c312f251ae3452f40573daab256c3993bfacb439bf7803273c8e21fc7ebd7680",
+        "tiree": false
+      },
+      {
+        "id": "san-238",
+        "citation": "Les élèves auront accès à des tiers de confiance, à des conseils et à une meilleure détection en matière de santé mentale.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "ccbdc0d5d2edbc212bf6dd6f394e8f1628e8de98fdbc7c425f7cdf9e2fd5917b",
+        "tiree": false
+      },
+      {
+        "id": "san-218",
+        "citation": "rendre obligatoire le Nutri-Score",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "ceb018b43fe6230859b218e0d32b6bde48d2b6845c79a2106153697a730ff078",
+        "tiree": false
+      },
+      {
+        "id": "san-194",
+        "citation": "Les professionnels de santé seront formés là où l’on aura besoin qu’ils exercent demain, avec les doyens des facultés de santé, car les CHU ne peuvent pas accueillir seuls tous les étudiants supplémentaires.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "e0a9fc430fabd502c0155b458c19f1b6424c9569711e09dc6300cdff1b267ebc",
+        "tiree": false
+      },
+      {
+        "id": "san-210",
+        "citation": "Chaque région aura des centres d’intervention précoce pour les adolescents",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "e6b5b8e4c1e59feed5f8cfc8175c8ac6677eeae0c33d602560a338e252612e5c",
+        "tiree": false
+      },
+      {
+        "id": "san-221",
+        "citation": "Une partie des recettes qui financent aujourd’hui d’autres branches, comme les retraites ou le chômage, qui devront faire des économies, sera réaffectée à l’Assurance maladie. Ensuite, ses recettes et ses dépenses progresseront au même rythme que la richesse nationale.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "e7be609bcce875961b9c705ef1dea6f9fafab456df1a77f0f521accd46558f53",
+        "tiree": false
+      },
+      {
+        "id": "san-229",
+        "citation": "Les résultats de chaque hôpital et de chaque clinique privée seront publiés en ligne (attente aux urgences, infections contractées à l’hôpital, mortalité des nouveau-nés)",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "ea461786c353bee9058e3d0db6f21dd9ce9f61a96ed52ed317177553b9721467",
+        "tiree": false
+      },
+      {
+        "id": "san-199",
+        "citation": "Édouard Philippe veut rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d’Ehpad",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "f68a6b0407098f1b836af71fdfad8a1f43af14624674c1fe64cb214d427e4d2e",
+        "tiree": false
+      },
+      {
+        "id": "san-214",
+        "citation": "Édouard Philippe vise une génération sans tabac à l’horizon 2032, avec moins d’un fumeur sur vingt à dix-sept ans, grâce à un programme national de lutte contre le tabac.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "fa8d3632af323011afc50d0e8b684fb50c0cccfe101189afb7989d79c302dd46",
+        "tiree": false
+      },
+      {
+        "id": "san-219",
+        "citation": "Édouard Philippe rétablira l’équilibre de l’Assurance maladie sans nouvel impôt.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "fad9c80c97bfed48957f8dbb6b7fcedf59f48149ad847ad5fb2d89e641aa5aff",
+        "tiree": false
+      },
+      {
+        "id": "san-232",
+        "citation": "simplifier massivement les essais cliniques, sans rien céder sur la sécurité des patients",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "fd3a0a1a5bf04ee2dba13258faf988e4985e02ae055e4552476321e331d77b20",
+        "tiree": false
+      }
+    ]
   }
 ]

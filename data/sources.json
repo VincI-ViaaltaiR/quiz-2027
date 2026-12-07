@@ -525,5 +525,27 @@
     "date": "2026-06-16",
     "citation": "Ce déficit a doublé depuis deux ans : passant de 10,8 milliards en 2023 à 16,3 milliards en 2024 puis à 21,6 milliards en 2025.",
     "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-drees-etudes-et-resultats-n-1265-2023-05",
+    "titre": "Dépenses de santé et restes à charge pour les patients : comment expliquer les disparités entre départements ?",
+    "auteur": "DREES (Études et Résultats n° 1265)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/depenses-de-sante-et-restes-charge-pour-les",
+    "date": "2023-05-05",
+    "citation": "L’assurance maladie obligatoire (AMO) prend en charge en moyenne 82 % des dépenses de santé en France en 2018. Les 18 % restants correspondent au reste à charge après assurance maladie obligatoire (RAC AMO), qui s’élève en moyenne à 490 euros par patient.",
+    "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-ansm-2020-01",
+    "titre": "Médicaments génériques",
+    "auteur": "ANSM",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://ansm.sante.fr/qui-sommes-nous/notre-perimetre/les-medicaments/p/medicaments-generiques",
+    "date": "2020-01-01",
+    "citation": "Le principe actif ou substance active, est le composant du médicament responsable de l'effet thérapeutique.",
+    "verifie_le": "2026-12-07"
   }
 ]
