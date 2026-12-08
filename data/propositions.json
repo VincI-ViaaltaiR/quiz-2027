@@ -2344,5 +2344,145 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eco-327",
+    "theme": "economie",
+    "texte_neutre": "Baisser de plus de 25 milliards d'euros le coût du travail par un seuil « zéro cotisation » et moins de cotisations patronales n'ouvrant pas de droits.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Plus de 25 milliards d’euros d’allègements porteront sur le coût du travail, en combinant la mise en place du seuil « zéro cotisation », tel que présenté dans Travail gagnant , et une baisse directe des cotisations patronales non contributives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20
+      }
+    ],
+    "explication": "Le coût du travail, c'est ce que l'employeur paie pour un salarié : le salaire et les cotisations. Il baisserait de plus de 25 milliards d'euros. Pour cela, un seuil « zéro cotisation » serait créé et l'employeur paierait moins de cotisations qui n'ouvrent pas de droits personnels au salarié, contrairement à celles qui financent sa retraite ou son chômage.",
+    "sources": [
+      "src-insee-2023-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-355",
+    "theme": "economie",
+    "texte_neutre": "Simplifier le prêt à taux zéro pour acheter un logement et l'ouvrir dans toutes les communes.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "le PTZ sera simplifié et ouvert partout",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 4
+      }
+    ],
+    "explication": "Le prêt à taux zéro existe déjà. Il aide à acheter un logement, sous conditions de ressources : l'acheteur ne paie pas d'intérêts sur cette partie de son emprunt. La mesure rendrait ce prêt plus simple et permettrait de l'utiliser quelle que soit la commune.",
+    "sources": [
+      "src-service-public-gouv-fr-dila-2026-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-367",
+    "theme": "economie",
+    "texte_neutre": "Supprimer la taille minimale des terrains à bâtir et les restrictions à la construction dans les jardins, sauf contraintes d'urbanisme objectives.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Le minimum parcellaire et les restrictions empêchant la construction dans les jardins seront supprimés lorsqu’ils ne sont pas justifiés par des contraintes d’urbanisme objectives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 20
+      }
+    ],
+    "explication": "Depuis la loi ALUR de 2014, les plans locaux d'urbanisme ne peuvent déjà plus fixer de surface minimale pour qu'un terrain soit constructible. La mesure supprimerait toute exigence de taille minimale ainsi que les règles qui limitent la construction dans les jardins. Seules resteraient les contraintes d'urbanisme objectives.",
+    "sources": [
+      "src-assemblee-nationale-2016-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-370",
+    "theme": "economie",
+    "texte_neutre": "Viser la vente aux locataires du parc social de 10 % des maisons individuelles HLM (environ 864 000), soit près de 86 000 logements.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous engagerons un programme d’accession à la propriété pour les locataires du parc social, en visant les pavillons individuels. La France compte environ 864 000 pavillons HLM. Nous fixerons un objectif de vente de 10 % de ce parc, soit près de 86 000 logements.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 23
+      }
+    ],
+    "explication": "Les organismes HLM peuvent déjà vendre des logements à leurs locataires. La mesure fixerait un objectif : vendre 10 % des maisons individuelles HLM, soit près de 86 000 logements. Selon ses auteurs, le parc social compte environ 864 000 maisons de ce type.",
+    "sources": [
+      "src-service-public-gouv-fr-dila-2026-09-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

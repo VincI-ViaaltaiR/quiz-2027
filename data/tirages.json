@@ -4019,5 +4019,728 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-economie",
+    "parti": "lr",
+    "theme": "economie",
+    "graine": "lr-economie-2026-12-08",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-08",
+    "extraits": [
+      {
+        "id": "eco-327",
+        "citation": "Plus de 25 milliards d’euros d’allègements porteront sur le coût du travail, en combinant la mise en place du seuil « zéro cotisation », tel que présenté dans Travail gagnant , et une baisse directe des cotisations patronales non contributives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20,
+        "empreinte": "014c43d0315b7fc22bb5537cf0fbd52f141bff8e9fdf305c4fae0b6e2c0a2e5f",
+        "tiree": true
+      },
+      {
+        "id": "eco-367",
+        "citation": "Le minimum parcellaire et les restrictions empêchant la construction dans les jardins seront supprimés lorsqu’ils ne sont pas justifiés par des contraintes d’urbanisme objectives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 20,
+        "empreinte": "01b2b676d9a0731e0d268cbf3dde1802b4ed23fb83783106d9ae1fb94e4cc693",
+        "tiree": true
+      },
+      {
+        "id": "eco-370",
+        "citation": "Nous engagerons un programme d’accession à la propriété pour les locataires du parc social, en visant les pavillons individuels. La France compte environ 864 000 pavillons HLM. Nous fixerons un objectif de vente de 10 % de ce parc, soit près de 86 000 logements.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 23,
+        "empreinte": "072ce19fe55712f63d0d53ba8038811677894102cb434a1c3b27e98b5d235947",
+        "tiree": true
+      },
+      {
+        "id": "eco-342",
+        "citation": "Une autre priorité de notre action portera sur la réutilisation des friches industrielles, estimées entre 160 000 et 200 000 hectares. Leur recensement systématique dans un registre national placé sous l’autorité des préfets permettra d’accélérer leur dépollution et leur remise en service. Une fois les conditions de dépollution fixées par arrêté préfectoral, ces sites seront reconnus comme répondant à un motif impératif d’intérêt public majeur, ouvrant la voie à des procédures simplifiées et sécurisées, tout en limitant strictement les recours dilatoires.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 27,
+        "empreinte": "07974a2063faf89cc730ba649d80adf8252112f39a1d99b486826286b3eac243",
+        "tiree": true
+      },
+      {
+        "id": "eco-355",
+        "citation": "le PTZ sera simplifié et ouvert partout",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 4,
+        "empreinte": "09505a3e04cd7a7f55964fe35c36f03c5eb57acd5407790af0cef49305902958",
+        "tiree": true
+      },
+      {
+        "id": "eco-333",
+        "citation": "Nous garantirons strictement la stabilité de ce nouveau cadre fiscal pendant toute la durée du quinquennat, soit au moins 5 ans.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 21,
+        "empreinte": "0df88baaf22a6f211038bcc5c1638323e9ec9b74fa92ee6140406746b9009a62",
+        "tiree": false
+      },
+      {
+        "id": "eco-388",
+        "citation": "Le refus d’une solution adaptée entraînera la sortie définitive du dispositif DALO.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 43,
+        "empreinte": "10293ce2fb8a509fce85c2e1860a984b13c61264fdd9f7f382b982d8f135d774",
+        "tiree": false
+      },
+      {
+        "id": "eco-348",
+        "citation": "Fusionner 12 dispositifs pour les remplacer par un Revenu familial (RF) de 240 euros versé chaque mois à tous, dès le premier enfant, de la naissance jusqu’à 18 ans",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 11,
+        "empreinte": "16c94987b0c1072668380faabc760a14d00a50fe33c11f25596ce24a2fb6000c",
+        "tiree": false
+      },
+      {
+        "id": "eco-372",
+        "citation": "Nous instaurerons une durée de conventionnement fixe au terme de laquelle le bailleur pourra déconventionner et céder le logement. En contrepartie, chaque logement sorti du parc devra être remplacé par un logement neuf.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 24,
+        "empreinte": "17fd45ddef5a49d09d379f950bf39ebcdfc19520c0164579e7c4dbd5e6ee7440",
+        "tiree": false
+      },
+      {
+        "id": "eco-345",
+        "citation": "nous proposons un dispositif simple : les droits de mutation sont calculés à la date de la transmission mais leur exigibilité est automatique différée, qu’il s’agisse d’entreprises individuelles ou de titres de sociétés exerçant une activité économique réelle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 34,
+        "empreinte": "232b8c149b53b76609a6a5c3a221701ddbf981ee4ab9853c7e17b318c34ed405",
+        "tiree": false
+      },
+      {
+        "id": "eco-377",
+        "citation": "Son principe central : permettre à tout bailleur d’amortir la valeur de son bien. Le taux sera fixé à 4 % de la valeur du bâti, au-delà des 3,5 % préconisés par le rapport Daubresse-Cosson et jamais appliqués",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 33,
+        "empreinte": "25648dc1e87f3e25dd5cf49dd85d6f86c36b097e07126d588641266c7235b9d8",
+        "tiree": false
+      },
+      {
+        "id": "eco-336",
+        "citation": "Nous imposerons une discipline budgétaire renforcée aux gestionnaires de réseaux et mettrons un terme aux investissements non prioritaires, en particulier ceux liés au raccordement de nouvelles capacités intermittentes. Cette inflexion permettra de stabiliser le prochain tarif et d’engager une baisse comprise entre 5 et 10 % à moyen terme.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 23,
+        "empreinte": "27136a16a561efedfca02f5bcce3bf07b4c74482a862e1d709a4472df8cbd214",
+        "tiree": false
+      },
+      {
+        "id": "eco-321",
+        "citation": "Dès le lendemain de l’élection, les cinquante règles qui pénalisent le plus la production seront supprimées ou strictement recentrées afin de redonner sans délai des marges de manœuvre aux entreprises.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 11,
+        "empreinte": "2986ec6c5a78e70e533a0c4d4395e644b6c726bc0ecd4e0b1808059d79909aab",
+        "tiree": false
+      },
+      {
+        "id": "eco-339",
+        "citation": "Enfin, la commande publique sera plus mobilisée comme levier industriel, en s’appuyant sur des critères mieux adaptés à une politique stratégique des achats, tout en restant compatibles avec le droit européen.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 25,
+        "empreinte": "2dba2e8d900a930d5e6307cdf0e4ba3f219a03940dc5e21bd2ce2c41a0c5bf44",
+        "tiree": false
+      },
+      {
+        "id": "eco-322",
+        "citation": "Toute règle nouvelle ayant un impact économique sera soumise à une évaluation préalable opposable : étude d’impact indépendante, test PME systématique, et mesure chiffrée de son coût pour les entreprises.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 14,
+        "empreinte": "305269e8d1d5743d7d66e307a933a334c249ea2b1151a3b28c9d1291c7979665",
+        "tiree": false
+      },
+      {
+        "id": "eco-397",
+        "citation": "Donner les moyens de la taille, c’est aussi combler le trou de financement qui condamne nos pépites à être rachetées ou à stagner. Entre l’amorçage, aujourd’hui bien couvert, et les très grandes levées, réservées à quelques-uns, manque le financement des tickets intermédiaires - de l’ordre de 5 à 50 millions d’euros - qui permet à une ETI technologique de changer d’échelle sans céder le contrôle à des fonds étrangers. Nous comblerons ce trou en dédiant à l’IA un compartiment de la BPI, organisé en fonds de fonds pour entraîner l’investissement privé.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 18,
+        "empreinte": "3494f5567c86d9dbca2bb6803b1abbe7bec98baf6c766a797c80f18b1ee8e15e",
+        "tiree": false
+      },
+      {
+        "id": "eco-362",
+        "citation": "Une consignation financière sera exigée dès l’introduction du recours. Elle sera restituée si le recours n’est pas jugé abusif ; conservée et assortie de sanctions dans le cas contraire",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 13,
+        "empreinte": "35f3945c96c7ba456ac91604d6038205ec69d87ed1a6bfe6e3ffafe294bf9fec",
+        "tiree": false
+      },
+      {
+        "id": "eco-346",
+        "citation": "Nous engagerons une réforme ciblée des produits d’épargne afin de favoriser l’investissement en fonds propres dans les entreprises françaises, en particulier industrielles.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 36,
+        "empreinte": "36f91c0d136ba5957298ac96a0a65fe8ec38530b8de09b05dedace10328cac11",
+        "tiree": false
+      },
+      {
+        "id": "eco-373",
+        "citation": "Les dispositifs d’encadrement des loyers issus de la loi ELAN seront supprimés",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 31,
+        "empreinte": "37c29f50769a5b03461fd192a0635231b6129aee188b0dccc6c32e189393b7d6",
+        "tiree": false
+      },
+      {
+        "id": "eco-382",
+        "citation": "Enfin, l’accès au logement social sera désormais limité aux ménages dont les ressources sont inférieures ou égales au cinquième décile, soit environ 25 000 euros annuels pour une personne seule.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 41,
+        "empreinte": "37c797db6601200cd8f76c704e122d78378e9b71c8e5f0a45885cc9e47c1efef",
+        "tiree": false
+      },
+      {
+        "id": "eco-330",
+        "citation": "Forfait social (2,8 milliards d’euros) : maintien à 20 % sur la participation légale obligatoire et exonération de l’intéressement, de la part supra-légale de la participation et de l’épargne retraite individuelle",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20,
+        "empreinte": "38498aa9a85ececb62939ca05f5a44e75f1c3e8b9101ed29b9e741ac0a83b123",
+        "tiree": false
+      },
+      {
+        "id": "eco-360",
+        "citation": "Les services devront se prononcer dans des délais communs. Passé ce délai, leur silence vaudra accord.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 13,
+        "empreinte": "389d16f2df18cb292f9898f6e1abf0bc59daa74139fe2a0cf971fe25d8b88bea",
+        "tiree": false
+      },
+      {
+        "id": "eco-375",
+        "citation": "Le loyer sera librement fixé entre le bailleur et le locataire lors de la signature du bail, comme dans la majorité des marchés européens.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 32,
+        "empreinte": "3a20b6be46bf79967db122dc22df65034c452bca5f25d315d0d9e59d37a9da59",
+        "tiree": false
+      },
+      {
+        "id": "eco-365",
+        "citation": "L’autorisation préalable de changement de destination sera suspendue pour les bâtiments existants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 19,
+        "empreinte": "3c7a910abc5c897498c7522fd96445ad3d432ab99a0e26179ba1f405da85add8",
+        "tiree": false
+      },
+      {
+        "id": "eco-404",
+        "citation": "À quoi s’ajoutent, par les achats publics et la lutte contre la fraude, des économies nettes de l’ordre de 15 milliards d’euros par an à terme, intégralement affectées à la réduction du déficit.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 26,
+        "empreinte": "411335de9ad5123a36acbcaf69137bdd70dc3e3eff737b68212c424f58919014",
+        "tiree": false
+      },
+      {
+        "id": "eco-383",
+        "citation": "Nous ramènerons le contingent préfectoral sur le parc Action Logement à 5 %, correspondant aux seuls agents de l’État. Les 25 points actuellement fléchés vers les publics DALO et prioritaires seront supprimés, restituant ainsi environ 40 000 attributions par an à la mission première d’Action Logement : loger les salariés.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 41,
+        "empreinte": "44e2abcf699c6fe15c43238d5a118af7eaf36eeb1a70fc3724a0c194d5f74c1f",
+        "tiree": false
+      },
+      {
+        "id": "eco-374",
+        "citation": "Les mécanismes de plafonnement prévus par la loi de 1989 seront abrogés",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 31,
+        "empreinte": "4620e0daba4066b4de86214720b15eb2928591de01ce33b136aa5ebae28ce7b7",
+        "tiree": false
+      },
+      {
+        "id": "eco-381",
+        "citation": "Les logements sociaux seront prioritairement attribués aux personnes exerçant une activité professionnelle, françaises ou étrangères en situation régulière. Parmi ces ménages actifs, les familles avec enfants bénéficieront d’une priorité renforcée.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 41,
+        "empreinte": "485adcd1b81567752babdb79982e8ef0d929cbedb7a314ab99baaca1b08659f0",
+        "tiree": false
+      },
+      {
+        "id": "eco-334",
+        "citation": "Le Versement Nucléaire Universel, entré en vigueur en 2026, ne garantit ni des prix stables pour les industriels ni une couverture satisfaisante des coûts pour EDF. Nous lui substituerons un dispositif contractuel de long terme, inspiré d’Exeltium, reposant sur un contrat conclu entre EDF et les fournisseurs alternatifs volontaires. Ce contrat sécurisera sur quinze ans jusqu’à 30 TWh annuels d’électricité nucléaire à un prix négocié, directement indexé sur les coûts économiques réels du parc rénové",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 22,
+        "empreinte": "4889413fbf8f503386c457d0ae1e1f51ebc58c9579b5306bf95bba921fd0f8e4",
+        "tiree": false
+      },
+      {
+        "id": "eco-358",
+        "citation": "La conformité technique aux normes en vigueur sur l’environnement, la sécurité ou l’accessibilité relèvera de la responsabilité du maître d’ouvrage, qui en attestera. Les services de l’État contrôleront en cours de chantier et à l’achèvement, non plus en amont de la décision.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 12,
+        "empreinte": "48c94fcc28104a1aebc373f1b1ce8aabbb48f9701caa89562602f499e1986413",
+        "tiree": false
+      },
+      {
+        "id": "eco-376",
+        "citation": "Nous créerons un véritable statut du bailleur privé, applicable à l’ensemble des revenus locatifs, nu comme meublé, ancien comme neuf.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 33,
+        "empreinte": "496ccfde51274fb9e0ea3dd3a00788212e2847b642ea9db93f8c15b8c095d703",
+        "tiree": false
+      },
+      {
+        "id": "eco-394",
+        "citation": "Nous lancerons un programme « Retour au pays » ciblé sur les meilleurs Français de la tech installés à l’étranger. Nous les identifierons, les contacterons directement, et leur proposerons un dispositif de retour ambitieux : exonération totale d’impôt sur le revenu pendant cinq ans",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 14,
+        "empreinte": "4eb73db47513ac067e59e97e54ad03f37137d5fd2a27159eeef527db70ceeb1b",
+        "tiree": false
+      },
+      {
+        "id": "eco-319",
+        "citation": "Concrètement, les 30 milliards d’euros seront redonnés pour moitié aux salariés, sous forme de pouvoir d’achat supplémentaire (environ 500 euros par an au niveau du salaire médian), et pour moitié aux entreprises, par une baisse du coût du travail dès la première heure.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 16,
+        "empreinte": "4ebf7b37cfbb22bc824af53596db37cd3b19c635ab13c89de381b56c8f41cb7a",
+        "tiree": false
+      },
+      {
+        "id": "eco-318",
+        "citation": "nous proposons d’instaurer un seuil « zéro cotisation ». Fixé à 1 623 heures par an, soit l’équivalent de deux jours de travail supplémentaires rémunérés, ce seuil pose une règle simple et lisible. Au-delà, les heures travaillées sont exonérées de cotisations sociales, salariales comme patronales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 11,
+        "empreinte": "543ce1efebaae9fd04cabcc4200d65e15c3c99a2f8d33d2020eead54f3d4c922",
+        "tiree": false
+      },
+      {
+        "id": "eco-324",
+        "citation": "Pour empêcher durablement la reconstitution des contraintes, la France se dotera d’une autorité indépendante de contrôle préalable, dotée d’un pouvoir de veto, capable de bloquer les règles excessives, inutiles ou disproportionnées.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 14,
+        "empreinte": "55f10c8a411b65d592ae46e35f666a87ffc8e5516071fc6358e66c8f0850dbf0",
+        "tiree": false
+      },
+      {
+        "id": "eco-340",
+        "citation": "Nous créerons un Fonds France Production, intégralement financé, doté de 600 millions d’euros par an, exclusivement dédié à la modernisation de l’outil industriel.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 26,
+        "empreinte": "571d0ab9e8f508c6757fa9c04f0de0b1489bff8a9b37bd63e6288e32848e84a0",
+        "tiree": false
+      },
+      {
+        "id": "eco-389",
+        "citation": "Les organismes HLM bénéficient d’une exonération d’impôt sur les sociétés représentant 350 millions d’euros par an. En 2017, la Cour des comptes a recommandé sa suppression pour trois raisons : elle est déconnectée de l’effort de construction, bénéficie autant aux bailleurs qui ne construisent pas ; elle n’est plus justifiée au regard de la situation financière du secteur, qui disposait en 2022 de 17 milliards d’euros de fonds propres ; elle est mal ciblée, les organismes logeant les ménages les plus modestes n’en bénéficiant pas davantage. Nous supprimerons progressivement cette exonération sur cinq ans, pour une économie de 350 millions d’euros. Ces économies seront intégralement redistribuées aux bailleurs vertueux, ceux qui construisent et rénovent, sous forme d’aides à la pierre via le Fonds national des aides à la pierre.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 45,
+        "empreinte": "5a0e8173ea934621d7ca1a3d91aadc0e6a44a96ce0a62d97443ef26e1612e162",
+        "tiree": false
+      },
+      {
+        "id": "eco-344",
+        "citation": "Enfin, les financements publics seront concentrés sur sept secteurs stratégiques, essentiels à notre souveraineté et à notre croissance.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 33,
+        "empreinte": "5ebb35402c665b4e14736fcaff7764fd5db39c374e5433888f8a7269a619ff4e",
+        "tiree": false
+      },
+      {
+        "id": "eco-402",
+        "citation": "Notre projet économique prévoit un levier puissant et simple, le sur-amortissement de 100 % sur trois ans des investissements productifs (cf. Produire plus). Les entreprises qui investissent dans l’IA, la robotique et les capacités de calcul en bénéficieront pleinement, sans qu’il soit besoin d’empiler un nouveau régime dérogatoire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 20,
+        "empreinte": "61adfab0b6048aec92ba63454dfe28d145c08b90dbd55670cf997f5d37d0bd7e",
+        "tiree": false
+      },
+      {
+        "id": "eco-326",
+        "citation": "La charge de la preuve reposera essentiellement sur les administrations et non plus sur les entreprises.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 17,
+        "empreinte": "6942646954f767817af67dd0887bf4bdfd0727385ec5f2030bee4b9b7c1bbbcd",
+        "tiree": false
+      },
+      {
+        "id": "eco-380",
+        "citation": "Enfin, nous plafonnerons la concentration du logement social, les territoires dépassant 30 % de logements sociaux ne bénéficieront plus d’aides publiques ni d’avantages fiscaux pour de nouvelles opérations.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 39,
+        "empreinte": "71e9961fe95ab506a5b7919fc71a51941bad61f0d5a39ca79fc43779cb09882c",
+        "tiree": false
+      },
+      {
+        "id": "eco-357",
+        "citation": "Les obligations de compatibilité avec les documents supérieurs (SRADET, PCAET, SCoT) seront supprimées ou fortement allégées.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 11,
+        "empreinte": "75f12b5b085de1aa4425129d802a87ab0cbedc6b13024c050ffbf486c68433f4",
+        "tiree": false
+      },
+      {
+        "id": "eco-353",
+        "citation": "Supprimer le plafond de 500 000 euros qui limite aujourd’hui le crédit d’impôt famille (CIF) dont bénéficient les entreprises finançant des places en crèche pour leurs salariés",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 21,
+        "empreinte": "776265ea7983890d5d8ea328a784bde06913e678959def1dc476684bba4c6862",
+        "tiree": false
+      },
+      {
+        "id": "eco-400",
+        "citation": "La BPI et la Caisse des dépôts co-investiront, aux côtés de capitaux privés majoritairement européens, dans nos opérateurs souverains - OVH, Scaleway, Outscale, Data4 et leurs partenaires - afin qu’ils atteignent la masse critique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 19,
+        "empreinte": "78190961d3ab5df671c862f16242d0dca247a3725b5bd783585ea6adfbc98c91",
+        "tiree": false
+      },
+      {
+        "id": "eco-351",
+        "citation": "Faciliter la mobilité résidentielle des familles, en imposant aux banques commerciales de permettre le transfert des prêts immobiliers d’un bien sur l’autre.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 17,
+        "empreinte": "7953aa013b1646ec2c732e79520874b5de07ff21f0536a5e0af88330550d5ee1",
+        "tiree": false
+      },
+      {
+        "id": "eco-341",
+        "citation": "L’extension des sites existants doit être facilitée. Permettre aux PME et ETI industrielles d’accéder plus rapidement aux terrains contigus à leurs implantations actuelles constitue un levier simple et efficace.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 27,
+        "empreinte": "7a78082ea0b113c22033bb431ee4a510e8bd6f24ff72cbd6ed7431630c1f418d",
+        "tiree": false
+      },
+      {
+        "id": "eco-359",
+        "citation": "Dès les premiers mois suivant l’élection, nous adopterons une loi d’urgence, dans l’esprit de la loi « Notre-Dame », pour diviser les délais par deux.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 13,
+        "empreinte": "7c425a9b30112d70f0d158baba8af70a4ff7ec092e1a7842d6ca66dab87c9ac3",
+        "tiree": false
+      },
+      {
+        "id": "eco-320",
+        "citation": "Seuil de 50 salariés Relèvement du seuil à 100 salariés pour toutes les obligations",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "7e5dc7a3b5972ddca5a3d650ba6b614347a8b54ad30bf5056c90bf5ed9292587",
+        "tiree": false
+      },
+      {
+        "id": "eco-395",
+        "citation": "La contribution patronale sur les actions gratuites est ainsi passée de 20 à 30 % en 2025, payée par l’entreprise dès l’attribution, avant même que le salarié ait touché le moindre gain. Nous supprimerons totalement cette contribution patronale, pour tous les dispositifs d’actionnariat salarié, actions gratuites, BSPCE et stock-options, et pour toutes les entreprises, sans condition de taille ni d’âge.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 14,
+        "empreinte": "7ed04bf77e1f7cee3e0d83b40ef3dff56207f790395e4f466d2c89cc1e07741b",
+        "tiree": false
+      },
+      {
+        "id": "eco-378",
+        "citation": "Pour les bailleurs dont le patrimoine est ancien et déjà amorti économiquement, nous ouvrirons sur option l’accès au prélèvement forfaitaire unique à 30 %, en contrepartie de l’absence d’amortissement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 33,
+        "empreinte": "8100e00d77320650fa403e39e43cfa5371305897f76bae88d7263f6e61cd037c",
+        "tiree": false
+      },
+      {
+        "id": "eco-352",
+        "citation": "Encourager la transmission du patrimoine immobilier aux jeunes générations grâce à un choc de transmission limité à trois ans : relèvement temporaire du plafond des dons familiaux exonérés à 150 000 euros pour les bénéficiaires de moins de 30 ans et à 100 000 euros pour ceux de moins de 40 ans - contre 31 865 euros aujourd’hui pour les seuls dons en numéraire -, applicable également aux donations et successions portant sur le patrimoine immobilier.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 17,
+        "empreinte": "8526588f5f1e2a0ace42be665e36bd78c07c2da6adba39a949e18acc7fdb9728",
+        "tiree": false
+      },
+      {
+        "id": "eco-338",
+        "citation": "À effectifs constants, au moins 50 % des contrôles des administrations compétentes (Direction générale de la concurrence, de la consommation et de la répression des fraudes - DGCCRF, Directions régionales de l’environnement, de l’aménagement et du logement - DREAL, Office français de la biodiversité - OFB, services sanitaires et vétérinaires, douanes, etc.) seront désormais consacrés aux produits importés, afin de rééquilibrer l’effort de contrôle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 24,
+        "empreinte": "89c5b94c28bacf7592e4a17d39475558ab9eded1cebb6607a8ac6ffbcdead6a0",
+        "tiree": false
+      },
+      {
+        "id": "eco-385",
+        "citation": "Le supplément de loyer de solidarité sera réformé pour en faire un outil effectif au service de la mobilité. Aujourd’hui, il ne se déclenche qu’au-delà de 20 % de dépassement des plafonds de ressources, ne concerne que 2 % des locataires et ne représente que 0,6 % des loyers du parc social. Il sera désormais déclenché dès le premier euro de dépassement",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 42,
+        "empreinte": "8bdbc3eef1afdf946d430f30995e28a7494bc19b30a915e4f4c1486c80c6a546",
+        "tiree": false
+      },
+      {
+        "id": "eco-398",
+        "citation": "Nous fixons d’abord une cible intermédiaire crédible : porter la capacité réellement souveraine à environ 1 gigawatt d’ici 2030, soit un quasi-triplement, par la montée en puissance des opérateurs existants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 19,
+        "empreinte": "91cf89f3aa303f075ddec3b6971ba52d3dcd21f8f3bb9f3d042b280f6d1ba955",
+        "tiree": false
+      },
+      {
+        "id": "eco-332",
+        "citation": "Dès l’entame du quinquennat, nous réduirons de 40 milliards d’euros notre handicap fiscal évalué à 67 milliards d’euros, soit une baisse de 60 %.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 21,
+        "empreinte": "9ff99595c21f9e00d76ae84f7e9a9c1bf9c86ca5c7d81b13f2ee5da369fec14c",
+        "tiree": false
+      },
+      {
+        "id": "eco-401",
+        "citation": "Nous lancerons un programme national d’équipement des ETI et des grandes PME afin de diffuser rapidement les outils d’IA, notamment agentique, dans l’économie réelle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 20,
+        "empreinte": "a9f11d6d9c571f5e7206f0c61efdcaae3f24f9c6731c885ce5f403cc08f903ad",
+        "tiree": false
+      },
+      {
+        "id": "eco-325",
+        "citation": "L’erreur non intentionnelle ne constituera plus une faute sauf pour un socle de règles strictement limité. Seule l’intention frauduleuse justifiera la sanction.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 17,
+        "empreinte": "aff2e126311e8d0205e7b3adf0f5ceb41082a63872814795bb72b7b1770d7c2f",
+        "tiree": false
+      },
+      {
+        "id": "eco-331",
+        "citation": "Cotisation foncière des entreprises (CFE) - composante industrielle (1,9 milliard d’euros) : exonération de la part industrielle afin de mettre fin à la taxation de l’outil productif fondée sur les immobilisations",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20,
+        "empreinte": "b14c431f30b4f1c38c94a7f9949a7e92915357074b400726f43c3bc21007d602",
+        "tiree": false
+      },
+      {
+        "id": "eco-391",
+        "citation": "Nous ne renouvellerons pas le programme après le NPNRU en 2030. Les engagements seront tenus, mais aucun « ANRU 3 » ne sera lancé",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 46,
+        "empreinte": "b7254faf970a6f12c22f65c3d0ab4d1c55248b20fd5012cbf0ff740ae716c7e5",
+        "tiree": false
+      },
+      {
+        "id": "eco-335",
+        "citation": "nous rendrons crédible un objectif de baisse pouvant atteindre 10 % du prix moyen de fourniture pour l’industrie.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 22,
+        "empreinte": "b864e5546f4a8c008c6912892abf3f8fcd660416a1c3f153edae63fbe060459e",
+        "tiree": false
+      },
+      {
+        "id": "eco-406",
+        "citation": "Nous adosserons enfin à ce dispositif une interface unique d’accès aux appels d’offres européens, elle-même outillée par l’IA.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 32,
+        "empreinte": "b9d4d97f1a44395e2d7da52ceb0b33b138718cedb02f4221e18a8dd27ca39207",
+        "tiree": false
+      },
+      {
+        "id": "eco-364",
+        "citation": "Nous instaurerons un moratoire normatif de dix ans sur les règles applicables à la construction de logements.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 16,
+        "empreinte": "ba62d9c23d3e71322f16516c49447dd277d8a617cba6a38d983ed5cf17f0fd15",
+        "tiree": false
+      },
+      {
+        "id": "eco-379",
+        "citation": "Nous rendrons le permis de diviser obligatoire dans toutes les communes situées en zone tendue ou comportant un quartier prioritaire, et nous allongerons le délai d’instruction de 15 jours à un mois pour le rendre praticable.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 35,
+        "empreinte": "bbfe8051c23492c53e99e135dc936250624c43723656c09348129c81866859e8",
+        "tiree": false
+      },
+      {
+        "id": "eco-328",
+        "citation": "Contribution sociale de solidarité des sociétés (C3S, 5,3 milliards d’euros) : suppression intégrale d’un impôt particulièrement nocif",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20,
+        "empreinte": "bddc5af3270b2d2fcf62d4db373c5f2d86ec18e0f214a901d4fdd05fab4f3d0a",
+        "tiree": false
+      },
+      {
+        "id": "eco-347",
+        "citation": "nous mettrons en place un étage de retraite fondé sur l’épargne individuelle, complémentaire et volontaire, venant compléter et renforcer notre système actuel de retraite par répartition sans s’y substituer. Un compte d’épargne retraite sera ouvert pour chaque actif.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 36,
+        "empreinte": "c06df9a2e0a8e3ba31f74a5a18e60e8bb4833baa47c29998e166b9feaf25f3dd",
+        "tiree": false
+      },
+      {
+        "id": "eco-354",
+        "citation": "Relever de 2 421 euros à 7 000 euros par an le plafond d’exonération de cotisations sociales et d’impôt sur le revenu applicable à la participation financière versée par l’employeur à chaque salarié pour la garde de son enfant.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 21,
+        "empreinte": "c2a71e3a061c2e7eee1f11a7acc8f6b55105fd2bff9807b7c3aeca8971d33820",
+        "tiree": false
+      },
+      {
+        "id": "eco-386",
+        "citation": "Nous garantirons le maintien du loyer au mètre carré d’origine pour tout locataire acceptant un relogement adapté à sa situation.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 42,
+        "empreinte": "c2f4a83e4348b759186bfab71767873df326de881e25c6b50aea2f9814fd681c",
+        "tiree": false
+      },
+      {
+        "id": "eco-349",
+        "citation": "Notre proposition consiste à rendre explicite et compréhensible le soutien financier aux familles nombreuses par le doublement automatique du Revenu familial (cf. proposition 1) accordé pour le troisième enfant mineur à charge.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 13,
+        "empreinte": "c675ccaf0642e98d79474d0bf7a43eb94432ccee68f1440d10baf15ebcbe49d9",
+        "tiree": false
+      },
+      {
+        "id": "eco-350",
+        "citation": "Réduire l’impôt sur le revenu des ménages qui achètent leur résidence principale grâce à la déduction d’une quote-part des intérêts d’emprunt : 50 % des intérêts annuels lorsque le foyer fiscal compte un enfant mineur, 75 % s’il en compte deux, et 100 % s’il en compte trois ou plus. La réduction d’impôt annuelle est plafonnée à 400 euros, majorés de 400 euros additionnels par enfant mineur à charge.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 17,
+        "empreinte": "c9bedc4a23e263174ae27f492bcacb2b74c419fb2b679cfe9b8f0c4d78857fc0",
+        "tiree": false
+      },
+      {
+        "id": "eco-371",
+        "citation": "Après dix ans d’occupation, le locataire pourra demander à acheter le logement qu’il occupe avec une décote de 20 %. Le bailleur social ne pourra s’y opposer que dans des cas limités.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 23,
+        "empreinte": "cb1337d08fd3b3f25a4bc4088aa19e0c7f58723d079b7fb01329ea7996d8c752",
+        "tiree": false
+      },
+      {
+        "id": "eco-337",
+        "citation": "Cette exigence de réciprocité sera rendue effective par un changement de doctrine des contrôles, ceux-ci seront réalisés prioritairement sur le marché, au point de vente, là où le risque apparaît réellement. Toute non-conformité entraînera une remontée de responsabilité jusqu’à l’importateur ou au responsable de la mise sur le marché.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 24,
+        "empreinte": "cb84753b1a1d36c29dff41cb87c32acba4990d48005adc4c2da7fa2544831d1f",
+        "tiree": false
+      },
+      {
+        "id": "eco-369",
+        "citation": "Enfin, nous renforcerons et encouragerons les dispositifs d’accession progressive, notamment le prêt social location-accession (PSLA), qui permet à des ménages modestes d’accéder progressivement à la propriété et demeure insuffisamment mobilisé malgré ses avantages (TVA réduite, exonération temporaire de taxe foncière). Les bailleurs sociaux devront ainsi systématiquement informer leurs locataires de cette possibilité et développer leur offre de logements en PSLA.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 23,
+        "empreinte": "cd6f4ab556ce711bf25947770afab08873e1653ee5774dceb666be29c8d6458f",
+        "tiree": false
+      },
+      {
+        "id": "eco-368",
+        "citation": "Pour réduire le coût d’entrée dans la propriété, nous déploierons massivement le bail réel solidaire (BRS), qui dissocie le foncier du bâti.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 22,
+        "empreinte": "d48958501f2f44583226e7de7599f753806cb59688c727e7a76b7583e60ad9fb",
+        "tiree": false
+      },
+      {
+        "id": "eco-392",
+        "citation": "Les étudiants dont les parents appartiennent aux deux derniers déciles de revenus (plus de 45 000 euros par unité de consommation) seront exclus de l’APL.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 47,
+        "empreinte": "d6582d5fbaa875aae402ddd49ffce7fccadf1e16f9b54986d7b93c2b5ee40b9d",
+        "tiree": false
+      },
+      {
+        "id": "eco-356",
+        "citation": "Les quotas de 20 % et 25 % seront supprimés pour redonner aux maires la liberté de construire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 8,
+        "empreinte": "d70069942d3fa4eed4e612114db2632098f9ed289654034f5a850178060a639c",
+        "tiree": false
+      },
+      {
+        "id": "eco-396",
+        "citation": "Lorsqu’un salarié ou un dirigeant prend un risque réel sur son capital et conserve ses titres, son gain doit être imposé comme une plus-value, et non requalifié en salaire déguisé. Un rescrit rapide, fondé sur le rapport de l’expert-comptable, validera le multiple de performance retenu",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 15,
+        "empreinte": "ddc0ac56f237a0e8face63490d36d4c608e1200e4cdad1c625b73fcfbb555d49",
+        "tiree": false
+      },
+      {
+        "id": "eco-363",
+        "citation": "Chaque logement neuf donnera lieu au versement automatique d’une fraction forfaitaire de TVA de 9 000 euros à la commune concernée, afin de compenser le financement des équipements publics nécessaires - écoles, voirie, réseaux.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 15,
+        "empreinte": "e0bbc2178b4241ca905b332f61163eef4741b769988ac08855862303b28065f9",
+        "tiree": false
+      },
+      {
+        "id": "eco-323",
+        "citation": "La règle du « un pour un » sera strictement appliquée en valeur, afin de garantir une baisse nette, mesurable et vérifiable des contraintes. Toute règle nouvelle imposant 1 euro de coût devra entraîner la suppression de 1 euro de coût de règles existantes.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 14,
+        "empreinte": "e3d7edce8f2bcb47efc76b7057ccfd4e46ff38da015ea366da3b649e1dbb4ef0",
+        "tiree": false
+      },
+      {
+        "id": "eco-384",
+        "citation": "Tous les locataires feront l’objet d’un réexamen de leur situation tous les cinq ans. Lorsque les revenus d’un ménage dépasseront durablement les plafonds, le maintien dans les lieux ne sera plus automatique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 42,
+        "empreinte": "e3ebaca86255e7f4488723944b1abda81bb72da9e5351ec3c3ae4beadf45455c",
+        "tiree": false
+      },
+      {
+        "id": "eco-399",
+        "citation": "Le premier verrou à lever est le délai de raccordement électrique : nous en ferons une priorité absolue, avec un objectif de dix-huit mois, au sein d’un guichet unique rassemblant urbanisme, raccordement et autorisations environnementales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 19,
+        "empreinte": "e3f6d1f8303c8679ef9df2693671310c9ba31d5ce0a15cc055e4c6bcdc493579",
+        "tiree": false
+      },
+      {
+        "id": "eco-366",
+        "citation": "Dans les zones détendues seulement donc, la division parcellaire pourra être facilitée lorsque les règles du PLU le permettent, afin d’autoriser un logement supplémentaire sur une parcelle existante.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 20,
+        "empreinte": "e8e64bc4f53eca30e15583d7054368138c95e89afda572cc9c8d8dfb8bc6ee45",
+        "tiree": false
+      },
+      {
+        "id": "eco-405",
+        "citation": "La DGFiP, laboratoire d’IA, cible par datamining 56 % des contrôles des professionnels et a recouvré 2,5 milliards d’euros ; en portant ce ciblage vers 80 %, un gain de recettes de 1 milliard d’euros par an est crédible, sans impôt nouveau.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 27,
+        "empreinte": "f0817fbf9c5d7ba1a84b5bbc16a7ebcc7ec7b06839e60fa1dabba4c1270284d7",
+        "tiree": false
+      },
+      {
+        "id": "eco-329",
+        "citation": "Cotisation sur la valeur ajoutée des entreprises (CVAE, 4,3 milliards d’euros) : suppression définitive d’un impôt pénalisant l’investissement et les entreprises à forte intensité capitalistique",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20,
+        "empreinte": "f13acfb5f4ee4fdb7ae8f97b10bcddb5fa0fc51d25e9615abd9c2ce6a3c45027",
+        "tiree": false
+      },
+      {
+        "id": "eco-387",
+        "citation": "Notre objectif est l’extinction progressive du DALO.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 43,
+        "empreinte": "f35090f547a1a197a3d03bca3976e3d23695fcf019ef40f1646d39eaf55f22da",
+        "tiree": false
+      },
+      {
+        "id": "eco-403",
+        "citation": "De l’autre, 125 000 départs à la retraite ne seront pas remplacés - moins d’un départ en retraite sur cinq, sans aucun licenciement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 26,
+        "empreinte": "f5b4307d9b418372fa282733a68c73486c3c35fa17e43ab4926e191e7afbef14",
+        "tiree": false
+      },
+      {
+        "id": "eco-390",
+        "citation": "Interdire la vente à perte : mettre fin à la subvention cachée payée par les accédants",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 45,
+        "empreinte": "f649d2da957bf6a8e90d8356a1935e6579cdb5879f639d995677f317b3c8d08c",
+        "tiree": false
+      },
+      {
+        "id": "eco-393",
+        "citation": "Les bailleurs pourront céder une partie de leurs actifs à des foncières dédiées qui associeront des investisseurs institutionnels de long terme via des titres subordonnés à durée indéterminée (TSDI), assimilés à des quasi-fonds propres.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 47,
+        "empreinte": "f6cb6183d727ccfa56bf5df343bc552781ccff4d44dcef273d8485f1629a133b",
+        "tiree": false
+      },
+      {
+        "id": "eco-343",
+        "citation": "Le Crédit d’Impôt Recherche (CIR) sera sanctuarisé, il est un levier majeur de localisation de la recherche-développement (R&D) en France, notamment pour les PME et les ETI industrielles. Nous lutterons plus activement contre ses dérives, en renforçant les contrôles et en recentrant l’effort sur les dépenses réellement innovantes.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 32,
+        "empreinte": "f959ed683511c857fb0cb6e4307ca3f1af772c927deb4896f63576f2cb66c2c3",
+        "tiree": false
+      },
+      {
+        "id": "eco-361",
+        "citation": "L’intérêt à agir sera strictement limité aux personnes justifiant d’un impact direct et significatif du projet sur leurs conditions de vie.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 13,
+        "empreinte": "fb7e6d77cf8a6678ff3b0188bc189b7a7cee7e8d60053b4c8cb039509babcb2a",
+        "tiree": false
+      }
+    ]
   }
 ]

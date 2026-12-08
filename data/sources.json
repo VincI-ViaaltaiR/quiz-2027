@@ -789,5 +789,49 @@
     "date": "2026-11-20",
     "citation": "Le score environnemental doit être égal ou supérieur à 60 points.",
     "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-insee-2023-06",
+    "titre": "Coût du travail (définition)",
+    "auteur": "INSEE",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c2219",
+    "date": "2023-06-07",
+    "citation": "Le coût du travail comprend l'ensemble des dépenses encourues par les employeurs pour l'emploi de salariés.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-service-public-gouv-fr-dila-2026-09",
+    "titre": "Prêt à taux zéro (PTZ) pour devenir propriétaire",
+    "auteur": "Service-Public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10871",
+    "date": "2026-09-15",
+    "citation": "Vous devez rembourser le montant qui vous est prêté, mais vous n'avez pas à payer d'intérêts",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-assemblee-nationale-2016-01",
+    "titre": "Question écrite n° 57732 (14e législature), réponse du ministère",
+    "auteur": "Assemblée nationale",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE57732",
+    "date": "2016-01-05",
+    "citation": "La loi pour l’accès au logement et un urbanisme rénové (ALUR) a supprimé la possibilité de fixer des coefficients d’occupation des sols (COS) ou des superficies minimales des terrains constructibles dans les règlements des plans locaux d’urbanisme (PLU).",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-service-public-gouv-fr-dila-2026-09-b",
+    "titre": "Peut-on acheter son logement social ?",
+    "auteur": "Service-Public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31126",
+    "date": "2026-09-11",
+    "citation": "Le locataire peut demander à acheter le logement social qu'il habite depuis au moins 2 ans.",
+    "verifie_le": "2026-12-08"
   }
 ]
