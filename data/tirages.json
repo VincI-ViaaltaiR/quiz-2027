@@ -3692,5 +3692,160 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "place-publique-economie",
+    "parti": "place-publique",
+    "theme": "economie",
+    "graine": "place-publique-economie-2026-12-08",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-08",
+    "extraits": [
+      {
+        "id": "eco-294",
+        "citation": "Les flottes de véhicules des administrations de l’État passeront à l’électrique avec des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 16,
+        "empreinte": "014a36bcaf153682cf1622590e631cdf9df3d9dff6ade0a5f461b22fc7f90a82",
+        "tiree": true
+      },
+      {
+        "id": "eco-283",
+        "citation": "Nous mobiliserons également l’épargne des Français : le plafond du livret A sera doublé",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 9,
+        "empreinte": "11a48d519b9cbaac292b2812ba760aec4a1710b0008fecba157d9a5dfd555a6f",
+        "tiree": true
+      },
+      {
+        "id": "eco-292",
+        "citation": "en renforçant notamment le mécanisme d’ajustement carbone aux frontières (MACF) et le devoir de vigilance",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "177294edc986b710c5ff26b2f0db8893ce009b343a91c526ca6342ea90cd35eb",
+        "tiree": true
+      },
+      {
+        "id": "eco-277",
+        "citation": "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 7,
+        "empreinte": "2ee87c7be1cb97e0ecf5aabc8dc4f2d7388e57e3551bd9b0d79f3130fefb402b",
+        "tiree": true
+      },
+      {
+        "id": "eco-281",
+        "citation": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 8,
+        "empreinte": "3c70ea8bcd9ac8d5c0b36776f2b29124522fa4b2d3ec0de20c8b9f6f4df2e79d",
+        "tiree": true
+      },
+      {
+        "id": "eco-282",
+        "citation": "nous augmenterons la taxe sur les billets d’avion",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 8,
+        "empreinte": "3cd3773dce399b9d0a9f4682e3895ae041d1619cd7d0759ef29c6996ec6f0706",
+        "tiree": false
+      },
+      {
+        "id": "eco-290",
+        "citation": "Industrie : nous soutiendrons la production nationale de batteries et négocierons avec les constructeurs un plan de développement industriel adossé à la commande publique, pour structurer des filières françaises fortes dans la production de pompes à chaleur, la mobilité électrique, la décarbonation de l’industrie.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "497c0681786a688daac986a637409f8037c90811e7f47a87cc7b84f33bf68c8f",
+        "tiree": false
+      },
+      {
+        "id": "eco-288",
+        "citation": "Pour profiter au mieux de la production d’énergie solaire, nous multiplierons les heures creuses en journée pour les consommateurs et les TPE bénéficiant du TRVE (tarif réglementé de vente d’électricité).",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "74876296e37d31d9c1e1b0df4e4452746056e5b1de9d35a38ead73e1df5b72b2",
+        "tiree": false
+      },
+      {
+        "id": "eco-289",
+        "citation": "Industrie : nous soutiendrons la production nationale de batteries",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "80bce9eb8237143b665e1070032c1514b8361ef9b5bb19ad95caad8966c08861",
+        "tiree": false
+      },
+      {
+        "id": "eco-291",
+        "citation": "Commerce international : nous mettrons fin au dumping social, environnemental et sanitaire qui détruit nos entreprises, notre environnement et notre santé, en renforçant notamment le mécanisme d’ajustement carbone aux frontières (MACF)",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "8fbb3a6136d19cf094405832aa01ee47d00fb03adb37b91f596ca00ed67e692e",
+        "tiree": false
+      },
+      {
+        "id": "eco-287",
+        "citation": "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité, et nous garantirons que son prix n’augmente pas plus vite que l’inflation.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12,
+        "empreinte": "9929bb51b61980fbdd6b74f664438cf22158646795e4323661061d6832dfb516",
+        "tiree": false
+      },
+      {
+        "id": "eco-284",
+        "citation": "le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 9,
+        "empreinte": "9bac7ea4e8d8df86c7750b8016cd0e27e076019f61a534d33f2da7c469633c3d",
+        "tiree": false
+      },
+      {
+        "id": "eco-285",
+        "citation": "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 10,
+        "empreinte": "9e0992aab585dbbfe5bce28a410fe332537e7b0a5b4d53851f54bc2da4d5601d",
+        "tiree": false
+      },
+      {
+        "id": "eco-280",
+        "citation": "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 8,
+        "empreinte": "b5a59de8002156e8ee4bae763505e35844475197e109630f9060fe68f6436972",
+        "tiree": false
+      },
+      {
+        "id": "eco-286",
+        "citation": "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12,
+        "empreinte": "c54a14781db789dae2e4b7cce82d82fd34629265d7aeee29f749706317c69832",
+        "tiree": false
+      },
+      {
+        "id": "eco-293",
+        "citation": "en imposant des mesures miroirs dans les accords commerciaux",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "e56952b67a8c2bb6d3b8b8c6f0e0fcbc6079975f200bb90a3bd192f4d5d70b07",
+        "tiree": false
+      },
+      {
+        "id": "eco-279",
+        "citation": "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines, dont le produit sera affecté à un fonds dédié exclusivement au financement de mesures d’investissement dans la transition climatique. Cette contribution concernera une infime minorité de foyers, tout en haut de l’échelle des patrimoines, et rapportera 50 milliards d’euros.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 8,
+        "empreinte": "f1bceff65b8ea872adb582a34dd3a1514fc6d0d301c95120edd60e254e291c75",
+        "tiree": false
+      },
+      {
+        "id": "eco-278",
+        "citation": "Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l’horizon 2032.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 7,
+        "empreinte": "f85076624f418dbd050ba9975381d06e8af71a287d595e2d767197e8aa8470e3",
+        "tiree": false
+      }
+    ]
   }
 ]
