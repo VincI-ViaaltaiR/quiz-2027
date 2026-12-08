@@ -2175,5 +2175,174 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eco-297",
+    "theme": "economie",
+    "texte_neutre": "Plafonner le prix du gazole et de l'essence sans plomb à 1,60 € le litre.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "plafonner le prix du gazole et du sans-plomb à 1,60€ le litre",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Le litre de gazole ou de sans plomb ne pourrait pas être vendu plus de 1,60 € à la pompe. Une grande partie du prix payé à la pompe correspond déjà à des taxes, l'accise sur les énergies et la TVA.",
+    "sources": [
+      "src-assemblee-nationale-2025-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-298",
+    "theme": "economie",
+    "texte_neutre": "Limiter les marges des raffineurs de carburant, à commencer par TotalEnergies.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "limiter les marges des raffineurs, à commencer par TotalEnergies",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Les raffineurs transforment le pétrole brut en essence et en gazole. Leur marge est l'écart entre ce que leur coûte le pétrole et le prix auquel ils vendent le carburant. Elle serait plafonnée, en commençant par TotalEnergies, qui possède plusieurs raffineries en France.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-2019-04",
+      "src-ministere-de-la-transition-ecologique-dg-2019-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-299",
+    "theme": "economie",
+    "texte_neutre": "Baisser de 30 % les prix du gaz et de l'électricité.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Diminution de 30 % des prix du gaz et de l’électricité",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Les prix du gaz et de l'électricité baisseraient de 30 %, soit près d'un tiers. Pour l'électricité, il existe déjà un tarif réglementé, fixé par les pouvoirs publics.",
+    "sources": [
+      "src-commission-de-regulation-de-l-energie-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-302",
+    "theme": "economie",
+    "texte_neutre": "Doubler la production industrielle.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Doublement de la production industrielle",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "La production industrielle, c'est l'ensemble de ce que fabriquent les usines du pays : objets du quotidien, machines, matériaux, énergie. L'objectif serait de la rendre deux fois plus importante.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-308",
+    "theme": "economie",
+    "texte_neutre": "Réserver toutes les aides publiques de l'État aux véhicules fabriqués en France, sans aucune aide pour ceux produits à l'étranger.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "100% des aides publiques de l'État soient réservées aux véhicules produits en France et qu'aucune n'aille à ceux fabriqués à l'étranger",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Seuls les véhicules fabriqués en France donneraient droit à une aide de l'État, quelle que soit leur marque. Un modèle produit à l'étranger n'y aurait plus droit. Les aides à l'achat d'une voiture électrique tiennent déjà compte de la pollution causée par sa fabrication.",
+    "sources": [
+      "src-service-public-fr-dila-premier-ministre-2026-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

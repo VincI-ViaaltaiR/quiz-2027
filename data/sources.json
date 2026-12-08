@@ -734,5 +734,60 @@
     "date": "2017-03-27",
     "citation": "Le plan comporte les mesures de vigilance raisonnable propres à identifier les risques et à prévenir les atteintes graves envers les droits humains et les libertés fondamentales, la santé et la sécurité des personnes ainsi que l'environnement",
     "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-assemblee-nationale-2025-05",
+    "titre": "Question écrite n° 5303 : Méthodologie de calcul du prix des carburants à la pompe en France (réponse du ministère de l'Industrie et de l'Énergie)",
+    "auteur": "Assemblée nationale",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://questions.assemblee-nationale.fr/q17/17-5303QE.htm",
+    "date": "2025-05-20",
+    "citation": "La fiscalité applicable aux produits pétroliers repose, d'une part, sur une accise (ex-TICPE) et, d'autre part, sur la TVA. [...] Ces deux taxes ont représenté en moyenne 54 % du prix TTC du gazole et du sp95-e10 en France en 2024.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-2019-04",
+    "titre": "La chaîne pétrolière",
+    "auteur": "Ministère de la Transition écologique",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/chaine-petroliere",
+    "date": "2019-04-01",
+    "citation": "Total, qui opère quatre des sept raffineries en activité que compte la métropole",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-dg-2019-07",
+    "titre": "Prix des produits pétroliers",
+    "auteur": "Ministère de la Transition écologique (DGEC)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/prix-produits-petroliers",
+    "date": "2019-07-05",
+    "citation": "la marge brute de raffinage sur Brent, qui représente la différence entre la valorisation d'un panier représentatif",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-commission-de-regulation-de-l-energie-2026-07",
+    "titre": "La CRE propose une évolution du niveau moyen des tarifs réglementés de vente de l'électricité de + 2,5 % TTC au 1er août 2026",
+    "auteur": "Commission de régulation de l'énergie",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.cre.fr/actualites/toute-lactualite/la-cre-propose-une-evolution-du-niveau-moyen-des-tarifs-reglementes-de-vente-de-lelectricite-de-25-ttc-au-1er-aout-2026.html",
+    "date": "2026-07-16",
+    "citation": "a pour mission de proposer aux ministres de l'Energie et de l'Economie les évolutions des tarifs réglementés",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-service-public-fr-dila-premier-ministre-2026-11",
+    "titre": "Prime « coup de pouce Véhicules particuliers électriques »",
+    "auteur": "Service-public.fr (DILA, Premier ministre)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34014",
+    "date": "2026-11-20",
+    "citation": "Le score environnemental doit être égal ou supérieur à 60 points.",
+    "verifie_le": "2026-12-08"
   }
 ]

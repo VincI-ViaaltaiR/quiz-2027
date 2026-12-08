@@ -3847,5 +3847,177 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "pcf-economie",
+    "parti": "pcf",
+    "theme": "economie",
+    "graine": "pcf-economie-2026-12-08",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-08",
+    "extraits": [
+      {
+        "id": "eco-302",
+        "citation": "Doublement de la production industrielle",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "01dc9b2842c2ea44656da606508b30abc98037a42f50f864fa65489ed6c287fb",
+        "tiree": true
+      },
+      {
+        "id": "eco-308",
+        "citation": "100% des aides publiques de l'État soient réservées aux véhicules produits en France et qu'aucune n'aille à ceux fabriqués à l'étranger",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "0d969ff687f56c3ea94ba80542dc244bb448248a6d4b42871896d1047c4011ad",
+        "tiree": true
+      },
+      {
+        "id": "eco-298",
+        "citation": "limiter les marges des raffineurs, à commencer par TotalEnergies",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "149e5f4216cd3f58f223b5baf5f52933fe0f34bde15a4933fcd90c42108e769b",
+        "tiree": true
+      },
+      {
+        "id": "eco-297",
+        "citation": "plafonner le prix du gazole et du sans-plomb à 1,60€ le litre",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "14f602cdc7a62fcb9072e67ea15b225c1cd7ed4419a2e9ee935b80f87d0d9582",
+        "tiree": true
+      },
+      {
+        "id": "eco-299",
+        "citation": "Diminution de 30 % des prix du gaz et de l’électricité",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "193083bb37ca155fb651a073796a11d9c84a920f63dcba430e15a7ee8e573e87",
+        "tiree": true
+      },
+      {
+        "id": "eco-312",
+        "citation": "deux millions de logements seraient produits en cinq ans",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "294e839cc5d2917f28c3734af3d3f2a795f66c710c14be29d55015278eb84ce4",
+        "tiree": false
+      },
+      {
+        "id": "eco-304",
+        "citation": "l'interdiction de délocaliser pour les entreprises qui reçoivent de l'argent public",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "384fac64b80b447cb8049ef3d0a844ba2d44bcd5aef3a79568b2cec7f367a1fe",
+        "tiree": false
+      },
+      {
+        "id": "eco-295",
+        "citation": "la nationalisation de TotalEnergies",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "3b50392d9a14e73f82c4cefae169e098c2de1ae5cdc6848d8489d6c361e780a9",
+        "tiree": false
+      },
+      {
+        "id": "eco-314",
+        "citation": "retour de 15 milliards d'euros par an d'aides de l'État à la construction",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "3d61603b50beea32b5c66e7b2219611944140d9fe6abd16161d7fccd4f54bfd7",
+        "tiree": false
+      },
+      {
+        "id": "eco-306",
+        "citation": "la nationalisation des banques et des industries stratégiques",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "459a6b7c66ec0597017904c166e118b30510670812e428cc55f926694b2174ae",
+        "tiree": false
+      },
+      {
+        "id": "eco-296",
+        "citation": "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie, qui produirait et fournirait l'énergie selon les besoins des Français et du pays, et non pour faire des profits.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "5abf825e9de56956deb53ccbb6eae5038b07170bc0893c644de32a148fa692a4",
+        "tiree": false
+      },
+      {
+        "id": "eco-315",
+        "citation": "une « loi SRU 2 » pour mieux répartir les logements sociaux sur le territoire",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "66ca090f8b6a31d7632886e8d8d220d44b69f7adb66220bee3e7493e56e0cd8f",
+        "tiree": false
+      },
+      {
+        "id": "eco-307",
+        "citation": "la vente d'un million de véhicules électriques populaires produits en France, à moins de 10 000€ à l'achat ou moins de 100€ par mois, destinés aux catégories populaires et moyennes",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "6cfd1565569b4fa519754f677bc41fba8d9dd87516bf87bdb36aa68b570182e3",
+        "tiree": false
+      },
+      {
+        "id": "eco-316",
+        "citation": "une contribution des revenus financiers des entreprises égale à celle des salaires",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "6dfcb2221b2778171374f954f740a2d483e3ad5ef423db29fd995d037b7f685a",
+        "tiree": false
+      },
+      {
+        "id": "eco-301",
+        "citation": "baisser la TVA sur l'énergie",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "74f3e9a3e6e4aaafae25f94bf22a37148489b07c4ee1d6f335fc093229edc51c",
+        "tiree": false
+      },
+      {
+        "id": "eco-309",
+        "citation": "remettre sur le marché un million de logements inoccupés",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "768d6649900e7b3261f6dab31bd48c6e3b0423a6b3d0ec3f4e709c1a0592bb0f",
+        "tiree": false
+      },
+      {
+        "id": "eco-317",
+        "citation": "la fin des exonérations de cotisations",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "79ecb136ecd93b873f38ee196acbd7c58b0b040b0700ec78c850c6b108e15d85",
+        "tiree": false
+      },
+      {
+        "id": "eco-311",
+        "citation": "encadrant les locations touristiques de type Airbnb : dans les villes concernées, il faudrait créer autant de surface de logement que celle louée aux touristes",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "a23a5c54a45b087fa719f29d1645a0fc72750e42ec505e7ceb9348ae43967888",
+        "tiree": false
+      },
+      {
+        "id": "eco-300",
+        "citation": "sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "a6c08dedbfd1a50bef5873035e801bd68514ffff483f5e36059bf9524b702ed7",
+        "tiree": false
+      },
+      {
+        "id": "eco-305",
+        "citation": "un fonds public de 500 milliards d'euros sur cinq ans, alimenté par des prêts à taux zéro",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "b2512e706cdeeb24d8616fecb6c89f921dbf4199000b5b852bdd0228592164cf",
+        "tiree": false
+      },
+      {
+        "id": "eco-303",
+        "citation": "le retour en France des productions essentielles",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "cae8dbf2bc319af0127bab7d4124a868c54fae599af8ec859834f2e41acbe11c",
+        "tiree": false
+      },
+      {
+        "id": "eco-310",
+        "citation": "appliquant la loi qui permet de réquisitionner les logements vides",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "d2c2ac706e56b7ad9a25af3deaad518df50558633a13c31dd93676f7af416642",
+        "tiree": false
+      },
+      {
+        "id": "eco-313",
+        "citation": "dont 200 000 logements sociaux par an",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "fc197ef4e2bcfa54c290b308a2605051502b1f3571a22ef2a44d8a720aacfd2d",
+        "tiree": false
+      }
+    ]
   }
 ]
