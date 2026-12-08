@@ -4793,5 +4793,828 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-economie",
+    "parti": "dlf",
+    "theme": "economie",
+    "graine": "dlf-economie-2026-12-08",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-08",
+    "extraits": [
+      {
+        "id": "eco-429",
+        "citation": "TVA à zéro sur une liste de 50 produits de première nécessité",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "03f43277a8fc6d42d67e30c0fde5860c1735f962b7bdb93992d45f5b5f165687",
+        "tiree": true
+      },
+      {
+        "id": "eco-450",
+        "citation": "2,2 % de notre PIB est actuellement consacré à la recherche contre 3,2 % pour l’Allemagne. L’objectif sera de passer la barre des 3 % dès 2029.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "05b2b97016227350b71c16d5d5cf43fe8974b9cbdb349cb8dab2397185bc63b3",
+        "tiree": true
+      },
+      {
+        "id": "eco-512",
+        "citation": "Renationaliser les autoroutes (qui réalisent des bénéfices de l’ordre de 4 milliards d’euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "0746ed7aa66bad1692df4ec9fdf621d8565af07210947c6b5675cdc4a91836f6",
+        "tiree": true
+      },
+      {
+        "id": "eco-522",
+        "citation": "Sanctuariser le dispositif Malraux d’exonération fiscale pour les propriétaires d’immeubles anciens faisant l’objet d’une restauration complète en déplafonnant la déduction fiscale.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "0939cdf540b75e65061323613f4fb240264eeedb7df43c4a90555a24bb58f0e3",
+        "tiree": true
+      },
+      {
+        "id": "eco-501",
+        "citation": "Exonérer temporairement, au moyen d’une prise en charge par l’État, de taxe foncière pour les familles nombreuses durant les années qui suivent l’achat de leur résidence principale.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "11f95f330ee332f61a1e57c047822d3aa82f5761b366e8744eb68d291fc51fed",
+        "tiree": true
+      },
+      {
+        "id": "eco-498",
+        "citation": "En rétablissant la réduction sur les droits de succession qui existait au profit des héritiers ayant élevé trois enfants ou plus.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "1340f9278b95d9cf82183b0c7adf8527659fa93886f909ffd9254ee5c2c5dcd9",
+        "tiree": false
+      },
+      {
+        "id": "eco-464",
+        "citation": "Mettre en place une garantie universelle des loyers impayés pour sécuriser les propriétaires et encourager la mise en location, financée par les locataires à hauteur de 1% du loyer chaque mois.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "1431e4d7f6aa7983dfb666e1a366f2609d30f623df419f3873b11e0d2606bb63",
+        "tiree": false
+      },
+      {
+        "id": "eco-493",
+        "citation": "Revaloriser immédiatement les allocations familiales et les indexer sur l’inflation.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "180f94290c8860a65a7344ded4b81abb4b1e850a4faa568a72ee268e97a3ea85",
+        "tiree": false
+      },
+      {
+        "id": "eco-408",
+        "citation": "Sortant du marché européen de fixation du prix de l’électricité.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "18b1a9937dcba23a3c474048530aae3eaf1a1bbaf87bd23114de08115aefc3bf",
+        "tiree": false
+      },
+      {
+        "id": "eco-459",
+        "citation": "Encourager la transmission des biens immobiliers en augmentant le plafond des donations exonérées de droits de 100 000 euros supplémentaires par enfant ou petit-enfant",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "193aae84abd12859cdeaf15ec659f2b16bfabc837082a24c62e453ed5a823799",
+        "tiree": false
+      },
+      {
+        "id": "eco-449",
+        "citation": "Rebâtir un État stratège pour créer de nouvelles filières industrielles (Canadairs français, trains à hydrogène, IA française…)",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "1d46d6841ee4dbf4420e084c1864b822a4699fab4dc0544f0ec5ab09110e2db6",
+        "tiree": false
+      },
+      {
+        "id": "eco-448",
+        "citation": "Un grand emprunt national offrant un avantage fiscal aux Français permettra de reprendre le contrôle de notre dette",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "1eda3cf18714511c14d59cc295f2ddea53cded0dd16459006dafb4b6fefe78b2",
+        "tiree": false
+      },
+      {
+        "id": "eco-438",
+        "citation": "Mettre fin au scandale de la fraude sociale avec les millions de cartes Vitale excédentaires et les retraites payées à des morts à l’étranger pour économiser 20 milliards d’euros.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "23aa88c52360809b7f42c5777e377f23ea173d1edde3a8d4ab1c5476482b5b95",
+        "tiree": false
+      },
+      {
+        "id": "eco-458",
+        "citation": "Réintroduire l’Aide Personnalisée au Logement (APL) « Accession » en se fondant sur les critères de revenus afin de faciliter l’accès à la propriété pour tous et sur tout le territoire.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "27898532189f141d8743c6e66351b0ca95d53e8830952446ef43ae967dba36f8",
+        "tiree": false
+      },
+      {
+        "id": "eco-477",
+        "citation": "Adapter la loi Solidarité et renouvellement urbain (SRU) en incluant les logements en accession sociale dans le quota des logements sociaux.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "27d3b5e80cda2cb59ee6140e0be6182e09b985278587f87e787ad58300946fa2",
+        "tiree": false
+      },
+      {
+        "id": "eco-413",
+        "citation": "plafonnement des marges des raffineurs",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "28d121e67b116128165870c2bcbc052d7e428a1b6c8de874b145cf8f5bb63483",
+        "tiree": false
+      },
+      {
+        "id": "eco-410",
+        "citation": "Fixant un tarif réglementé national (un tarif de 11 centimes d’euro/ kWh, soit 110 € le MWh, sera garanti contractuellement).",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "2a6b6008917f32502b22795f55a1436c83f27ce8ada962a2eafd02ad0daf032c",
+        "tiree": false
+      },
+      {
+        "id": "eco-470",
+        "citation": "Revoir les modifications apportées à la directive européenne sur la performance énergétique des bâtiments (EPBD) qui durcissent les normes appliquées aux logements et renchérissent les coûts.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "2a85eb6261546d712a45a30a74d4107008556e6673ef01308c0f609550357add",
+        "tiree": false
+      },
+      {
+        "id": "eco-421",
+        "citation": "Mettre en place un étiquetage obligatoire sur les marchandises pour indiquer précisément dans quel pays elles sont fabriquées et la part du « fabriqué en France »",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "2d73efc18441c08c00c13b73478a3c1cf3bad3f290163b0705bf076e904b6b82",
+        "tiree": false
+      },
+      {
+        "id": "eco-444",
+        "citation": "Créant une taxe sur l’exploitation des données personnelles",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "2e02f73327c9ebf8ad5397eff1e8845954ef51836a49ef1ad3a72b3daceae6a1",
+        "tiree": false
+      },
+      {
+        "id": "eco-476",
+        "citation": "Encourager la mobilité dans le secteur social en permettant de louer un nouvel appartement au même prix au m2 que le précédent",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "2fd54ab3fb4ba1e46d35fa124cf78d98a4aa42af5076ae0a5f1a36ea18e44236",
+        "tiree": false
+      },
+      {
+        "id": "eco-426",
+        "citation": "Adopter un « BUY French ACT » à la manière des États-Unis : introduire une préférence nationale dans les marchés publics (à noter que le montant total de la commande publique est de 200 milliards d’euros chaque année). La commande publique sera réservée aux entreprises qui produisent le bien en question en France, sous réserve que son prix ne soit pas supérieur de 50 % au produit étranger.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "305e826ef65d7b84a5dd9ed31a0f1e904c92f38cbb5ae63b38353ad6dbd860c0",
+        "tiree": false
+      },
+      {
+        "id": "eco-480",
+        "citation": "Exiger que les locataires de logements sociaux devenant propriétaires d’un logement de taille similaire quittent leur logement social dans un délai d’un an.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "30a9146696c16e24084f034dbd58fc78fa3f6c5fb0db104082f0f5cf1a9d8b04",
+        "tiree": false
+      },
+      {
+        "id": "eco-422",
+        "citation": "étendre le label « Origine France garantie » à tous les produits, y compris industriels multicomposants, dès lors que plus de 75 % de la valeur ajoutée a été obtenue sur notre territoire",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "30acf4cc99e3f1356f71c986e6ddb34b5a6d59d68133b2bcd0313ec175f8f98e",
+        "tiree": false
+      },
+      {
+        "id": "eco-505",
+        "citation": "Permettant à tout Français résidant à l’étranger de posséder un compte courant dans l’établissement bancaire français de son choix, avec l’instauration d’un préavis de droit au compte, sans refus possible de ce dernier et sans majoration des frais d’entrée ou de gestion en raison de son statut de non-résident.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "33b2c5fd6eb31a845ac9fc7ca91ba1e8f61e6f28049a7b778960899422efeff1",
+        "tiree": false
+      },
+      {
+        "id": "eco-409",
+        "citation": "Rétablissant le monopole de production et de distribution d’EDF.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "341906c9302e18172e798879d3db26b8cb98cab444954bdb8953533663b0bbda",
+        "tiree": false
+      },
+      {
+        "id": "eco-455",
+        "citation": "Créer un Prêt Accession à la Propriété (PAP) à taux d’intérêt préférentiel et de longue durée pour aider les classes moyennes à acheter leur premier logement.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "3dd5c6bbb552cad81a3ee4fc4fa3630fb80eb0e9716f46d6deb114b52aa8a74c",
+        "tiree": false
+      },
+      {
+        "id": "eco-509",
+        "citation": "Rétablir l’autorisation pour la création de surfaces commerciales supérieures à 1000 m²",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "411668642c154939127bc0d8f4d12a873a8b5caf14ec613dcaf168e0428989b2",
+        "tiree": false
+      },
+      {
+        "id": "eco-473",
+        "citation": "Mettre en place un permis de construire à destinations multiples, délivré en une seule fois, permettant à un bâtiment de changer d’usage au fil du temps et d’accroître l’offre de logements.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "41a00f4fbc651497cc3a92bc7974f9cefad73f979f84d263fd47c788d3ab9c5c",
+        "tiree": false
+      },
+      {
+        "id": "eco-445",
+        "citation": "Créant une taxe antidumping",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "42ed14efac5ddf6be51a861feec103831b8214f47e246e18f1bced7ef2836300",
+        "tiree": false
+      },
+      {
+        "id": "eco-520",
+        "citation": "Rétablir le complément de ressources, allocation qui était versée jusqu’en 2019 aux personnes en situation de handicap lourd.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "43cdaffaf8f01c0f118c9f33062c180c2ebfb8ecc6651b3c8df3839bf3c25fd0",
+        "tiree": false
+      },
+      {
+        "id": "eco-415",
+        "citation": "nous réautoriserons les importations de gaz russe",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "452c10b3a8a49524d66a7ec898c9d5a1147d5419653200f16affe74ebc89c0f8",
+        "tiree": false
+      },
+      {
+        "id": "eco-435",
+        "citation": "Nous favoriserons la cogestion en réduisant l’impôt sur les sociétés pour toute entreprise qui attribuera un pourcentage des sièges aux salariés, avec voix délibérative, dans les instances de décision ou de contrôle",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "45b0392ce128a93dd86e6b33c11b65ec3b017ed03eb42392561df6ff6d2b8ca4",
+        "tiree": false
+      },
+      {
+        "id": "eco-428",
+        "citation": "établir un système d’actions préférentielles pour protéger nos entreprises stratégiques des prises de contrôle étrangères",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "48454ee82f8db12ab5ce89b97008da271e98b829a60e287db9c5754720e3da4d",
+        "tiree": false
+      },
+      {
+        "id": "eco-518",
+        "citation": "Revaloriser l’Allocation aux Adultes Handicapés (AAH) d’environ 300 euros pour les personnes en situation de handicap lourd, afin de l’aligner sur le seuil de pauvreté fixé à environ 1 337 €.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "493584a5310e21b780deba71a90a502405251f9d4e93fe5a96f19b21695ddb66",
+        "tiree": false
+      },
+      {
+        "id": "eco-499",
+        "citation": "Accorder la priorité d’attribution des logements sociaux aux familles avec enfants, selon des critères de stabilité et d’ancienneté en France.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "4a7a7fab3e80801ef80061fe0dc430ddc6e68666b2317111a2efb243eb349f03",
+        "tiree": false
+      },
+      {
+        "id": "eco-430",
+        "citation": "réduire les frais bancaires, notamment les frais cachés",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "4aeb05a5a0a9c9f191294a05c69ef369e87fa814392cc36ea4de32aaf775d215",
+        "tiree": false
+      },
+      {
+        "id": "eco-497",
+        "citation": "En réévaluant puis en indexant sur l’inflation l’abattement successoral en ligne directe, bloqué depuis de nombreuses années à 100 000 € pour chaque enfant.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "4cad06ef01b731ed41594a772c08690877ff182970a94ad56a74da638aae8e7b",
+        "tiree": false
+      },
+      {
+        "id": "eco-504",
+        "citation": "Supprimer l’imposition CSG / CRDS sur les revenus de source française des Français hors UE",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "50b2e220b0d81942ae246e92fee4abb2ec3901f1ff77dc24ea258b3fd79b9673",
+        "tiree": false
+      },
+      {
+        "id": "eco-456",
+        "citation": "Généraliser un dispositif de location-accession pour permettre aux revenus les plus modestes de devenir propriétaires",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "516e2c471a5b420128916a7fab45b6197aa16383cbc528da4b2310a619d223a3",
+        "tiree": false
+      },
+      {
+        "id": "eco-416",
+        "citation": "Diviser par 2 l’ensemble des normes administratives qui entravent la bonne marche des entreprises",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "52d4f992d4fa6b86f4a060dd64d19a48ed98dfd9f5f2f2512a299bc2e62fbfff",
+        "tiree": false
+      },
+      {
+        "id": "eco-447",
+        "citation": "réviser le fonctionnement des lois bancaires et financières (1973, 1984, traités de Maastricht et de Lisbonne de 1992 et 2008) pour emprunter directement auprès de la Banque de France, redevenue autonome",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "535de01ba05ee2500db0b3c07f759dbc99c216924b913980a38ea82c559562ff",
+        "tiree": false
+      },
+      {
+        "id": "eco-514",
+        "citation": "financer l’entretien du réseau par une taxe sur les camions étrangers empruntant le réseau autoroutier français",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "54275388b6ea7a178624f8fe535193d51419a51322d1c432f8774ec2d7fb7b87",
+        "tiree": false
+      },
+      {
+        "id": "eco-443",
+        "citation": "Imposant le bénéfice consolidé des multinationales au prorata du chiffre d’affaires réalisé dans le pays",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "55c2e18be9f2808efae05235e3e56898047832c98c7b5ff57bed89adcd6e8535",
+        "tiree": false
+      },
+      {
+        "id": "eco-411",
+        "citation": "Baisser de 40 centimes le prix des carburants",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "57c96026b5dfd9d3d3b636efe9c47562915c7391a2ee5e92e155ff178e078acb",
+        "tiree": false
+      },
+      {
+        "id": "eco-423",
+        "citation": "renégocier tous les accords de libre-échange à l’occasion de la sortie de l’UE",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "591b2c2022494773f842f4bc72e8d7b6389cfaa8fcbccb6378f3b32ced32ef73",
+        "tiree": false
+      },
+      {
+        "id": "eco-451",
+        "citation": "Élargir les conditions d’accès du Prêt à Taux Zéro (PTZ)",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "5ad4a2debeb6903cd2243aade8941b09a948909a26b699ad66a5b644fdc3cdf4",
+        "tiree": false
+      },
+      {
+        "id": "eco-407",
+        "citation": "Diviser par 2 le prix de l’électricité dès la première année",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "5e83a785fdf368ee00ba52f955bf6304b6908a7fa8f617ac31c742f9541153e6",
+        "tiree": false
+      },
+      {
+        "id": "eco-490",
+        "citation": "Aider à la relocalisation ou l’implantation industrielle des secteurs critiques (semi-conducteurs, supercalculateurs, puces quantiques, etc.) par le fonds national « Produire en France »",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "62c01af783234084a6a305ee98874436a2ad828db240a32456573ed69930aa6e",
+        "tiree": false
+      },
+      {
+        "id": "eco-469",
+        "citation": "Réformer intégralement la loi Climat et Résilience pour mettre fin à l’objectif de Zéro Artificialisation Nette (ZAN) afin de déverrouiller le marché des maisons individuelles en excluant leur terrain du calcul de l’artificialisation.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "63240d460b07d3b8c5daefb91081479999512b917a3a4c04e935f7bd637874bb",
+        "tiree": false
+      },
+      {
+        "id": "eco-431",
+        "citation": "Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "6712a2a06562e843f5f82346d2e33de902a2ad5182e21004c4646c0988f58484",
+        "tiree": false
+      },
+      {
+        "id": "eco-420",
+        "citation": "Accorder un crédit d’impôt production pour les entreprises qui réinvestissent leurs bénéfices sur le sol français.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "68b64cc8e6c0cd5ed01bf6ab70dec5eea27a1c7223cab84405eece2c003acc25",
+        "tiree": false
+      },
+      {
+        "id": "eco-472",
+        "citation": "Permettre la conversion de bureaux inutilisés en logements lorsque le plan d’urbanisme local ne le permet pas.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "6bb0e597f322772ada43ef01c062fd7f572897661c1e70ff2f074ca59d84e2bd",
+        "tiree": false
+      },
+      {
+        "id": "eco-516",
+        "citation": "Supprimer la taxe sur les véhicules de société produits en France.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "72df9cd5ade2dde5bd2b8b23d005faca38f958c6837389b95639b3d1fd1fef8a",
+        "tiree": false
+      },
+      {
+        "id": "eco-454",
+        "citation": "Prolonger significativement la période de différé de remboursement, même pour les ménages à revenus moyens.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "753c9177ebbcab58b9996aff2f024709619bd9a4511ef6904dc40124260abf93",
+        "tiree": false
+      },
+      {
+        "id": "eco-463",
+        "citation": "Abandonner l’interdiction de location de logements sur la base du DPE",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "793055e4201c373b2605915d73a1cdcfb38462407b9fc6f42b5fd429541f0492",
+        "tiree": false
+      },
+      {
+        "id": "eco-441",
+        "citation": "Supprimer les subventions aux associations clientélistes et immigrationnistes, contraires à l’intérêt général",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "799823fdeb73ce16c6f004ced3d679f9d56a5edcea2375a5bb4c91e8d118d3b5",
+        "tiree": false
+      },
+      {
+        "id": "eco-502",
+        "citation": "accorder un avantage fiscal aux propriétaires qui louent à des familles avec enfants",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "7c21cf0399d3eb86beceb889e44bb02e507259e016ffd1e966cf3a5734cede04",
+        "tiree": false
+      },
+      {
+        "id": "eco-492",
+        "citation": "Rendre obligatoire une domiciliation fiscale en France des agences des géants du numérique opérant sur notre territoire pour une facturation locale",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "802479dec01776bb1ec5c3884ba6df402144dc58b4c871caec61c30ab8002bd9",
+        "tiree": false
+      },
+      {
+        "id": "eco-521",
+        "citation": "Créer un fonds de sauvegarde du patrimoine rural pour sauver nos églises et chapelles menacées de disparition, ouvrant droit à une déduction fiscale de 66% dans la limite de 7500€ pour les dons aux communes de moins de 1 000 habitants.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "80e5def2b07b38df133f0d840ae8f897539ed7774bba781761254252bfa9e4f2",
+        "tiree": false
+      },
+      {
+        "id": "eco-511",
+        "citation": "Reprendre le contrôle sur les opérateurs en imposant de lourdes pénalités financières à ceux qui ne respectent pas leurs engagements d’implantation et de bon fonctionnement des réseaux.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "83dc18357fa1920520a4c7585a73a858613d6a188bbf3399332a8dfbada2307a",
+        "tiree": false
+      },
+      {
+        "id": "eco-495",
+        "citation": "En rétablissant l’exonération d’impôt sur le revenu sur les compléments de retraite versés aux personnes ayant élevé trois enfants ou plus.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "843ac50f8170783fb9f10d6750ebd9d12544d7fe3934c1e0fbd7beeb85530387",
+        "tiree": false
+      },
+      {
+        "id": "eco-425",
+        "citation": "imposer des droits de douane compensateurs pour limiter les importations déloyales",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "862b27b3fbc53e06a137130a3086044a35dfd7be2e896f0c2a528bd54a37b29a",
+        "tiree": false
+      },
+      {
+        "id": "eco-457",
+        "citation": "Réformer le Prêt Social Location-Accession (PSLA) en doublant la décote sur la valeur du prix de vente par année de location d’un logement social (actuellement à 1%).",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "8c8972d44209eab6741a4d14d0809044579d9adc03315095b8a13cd3c22ab32a",
+        "tiree": false
+      },
+      {
+        "id": "eco-433",
+        "citation": "baisser le taux d’IS de 1 % pour 5 % d’actionnariat salarié supplémentaire, dans une limite de 10 points de baisse d’IS",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "9617363a6b9b03690621b66026b220a74181cfa1722aa2fd292ea3bed8cfc2cc",
+        "tiree": false
+      },
+      {
+        "id": "eco-475",
+        "citation": "Rétablir un avantage fiscal type Pinel pour relancer le marché du neuf.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "96eef808d4f2c5f97986339c01ad602e17243eb375fc433fd8a77240771beb49",
+        "tiree": false
+      },
+      {
+        "id": "eco-460",
+        "citation": "réduisant de 15 à 10 ans le délai minimum entre deux donations",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "9876b53aa65eb6b54fd37661a4e6ec416ae58b02405a9733d617274f06269060",
+        "tiree": false
+      },
+      {
+        "id": "eco-465",
+        "citation": "Maintenir et indexer sur l’inflation le niveau des aides personnalisées au logement (APL)",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "98ce8143225ca28b006ddfa22e7f20b567a1028a45db1732ba2c4bd86c574ef1",
+        "tiree": false
+      },
+      {
+        "id": "eco-446",
+        "citation": "Rapatrier le pouvoir monétaire, bancaire et financier en France (actuellement à Francfort et à la BCE)",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "9a847e84c55dfd416c2389499a93826c19f0662dc7fb653b50056f3a11c4ab1f",
+        "tiree": false
+      },
+      {
+        "id": "eco-481",
+        "citation": "Confier la présidence de la commission d’attribution des logements sociaux au maire ou au président de la communauté de communes sous le contrôle de légalité de la préfecture.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "9ae3f6ccdceb8c423534b5a6711c20c67c0e30b7e1e5816fbec5bc2a00042bb1",
+        "tiree": false
+      },
+      {
+        "id": "eco-417",
+        "citation": "zéro taxe et zéro norme supplémentaire pour les TPE/PME",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "9b58b006d307478a602c61bcfafda55115c81eb1fc89b20cfe14b8641bffda6f",
+        "tiree": false
+      },
+      {
+        "id": "eco-484",
+        "citation": "Remettre en place les primes à l’aménagement du territoire pour l’implantation d’entreprises dans les zones économiques fragiles.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "9bc1052d01404da0a3fccfa9044b85733a25c6a1d114066e75ba9df4e7121190",
+        "tiree": false
+      },
+      {
+        "id": "eco-437",
+        "citation": "Mettre fin aux aides à l’Ukraine",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "a114f8fb3dbf45826057663e64a0673267f8f5959308a84e50bd937e95381b37",
+        "tiree": false
+      },
+      {
+        "id": "eco-466",
+        "citation": "Réguler les locations de tourisme type Airbnb en harmonisant l’abattement fiscal par rapport aux locations standards",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "a26cbd732db54a2d174d978200ffea469c65ecbf176f7db5b39c2f950f1f34c1",
+        "tiree": false
+      },
+      {
+        "id": "eco-479",
+        "citation": "Autoriser les communes à construire directement du logement social, sur des terrains municipaux.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "a35913531a8fe01c13753fc08ff34613a8ae9bf2de61f9a2c516947c48d8e4d4",
+        "tiree": false
+      },
+      {
+        "id": "eco-489",
+        "citation": "Protection contre les rachats étrangers hostiles par extension, entre autres, des prérogatives du Service de l’Information Stratégique et de la Sécurité Économiques (SISSE).",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "a3e5c1f4dd95694443f8cec798df59bfecd65e81b94201550c5f36e9be20b671",
+        "tiree": false
+      },
+      {
+        "id": "eco-427",
+        "citation": "Élargir le décret « Montebourg » à tous les secteurs",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "a5add92b03ed431bfdca015ae0f784b3cbe5e933e539b8bec2f6bf959a9ec5df",
+        "tiree": false
+      },
+      {
+        "id": "eco-478",
+        "citation": "Conditionner la construction de nouveaux logements sociaux dans les communes : si plus de 50% des résidences principales dans une commune sont des logements sociaux, la construction de nouveaux logements sociaux ne sera possible que s’ils sont destinés à la location-accession sociale pour les Français à revenus modestes.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "a76d8e7e1fc593e6cf6afdd4e7ef39a2e038c0d675166e2f6435f696e098c950",
+        "tiree": false
+      },
+      {
+        "id": "eco-500",
+        "citation": "Créer un prêt à taux zéro renforcé pour les jeunes couples avec enfants.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "aa85560155ccb32e9e74a69175b54dcc218eaa3be569e0c68b274cbcfa6e2679",
+        "tiree": false
+      },
+      {
+        "id": "eco-487",
+        "citation": "Créer un label « IA Made in France » pour les entreprises développant des solutions numériques sans dépendance critique aux GAMAM et autres acteurs étrangers",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "ab61df596936f536714a5658ac577d3b50fc79b866156356e7397ad944752283",
+        "tiree": false
+      },
+      {
+        "id": "eco-412",
+        "citation": "suppression des certificats d’économies d’énergie (CEE)",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "ac8ffe5adab2a378fd6ac9943a44a4bd2284165d49634525af48db61a81d7d2c",
+        "tiree": false
+      },
+      {
+        "id": "eco-424",
+        "citation": "contrôler aux frontières les produits entrants afin de vérifier s’ils respectent les normes sanitaires, environnementales et sociales applicables sur le territoire français",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "add523b638aca3867a1f1b21a0d4da166883d5fdd1b8fcb297a5980b0ca0eedd",
+        "tiree": false
+      },
+      {
+        "id": "eco-453",
+        "citation": "Augmenter la part du PTZ dans l’emprunt global.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "ae105461c56328b34bec71875046955eaed1500c562b62d15e7aed86c426eaf7",
+        "tiree": false
+      },
+      {
+        "id": "eco-461",
+        "citation": "Exclure la résidence principale de l’Impôt sur la Fortune Immobilière (IFI).",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "af6eb7a9ccdfad85c4fb6e56ec92221b3552f07c9192fc3cc1ff4223ef1a649e",
+        "tiree": false
+      },
+      {
+        "id": "eco-491",
+        "citation": "Autoriser une extraction « décomplexée » des terres rares et matières premières sur nos territoires, et dans nos fonds marins pour nos nouvelles industries électroniques",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "b05212046b1a32626f05cc96330c41b7be3682b7669aed5a3e6f63c37c30defc",
+        "tiree": false
+      },
+      {
+        "id": "eco-494",
+        "citation": "Rétablir l’universalité des allocations familiales.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "b167d604e41a830d760706dae6ae272d3be7ea3355d5f881920d5074c4c46b12",
+        "tiree": false
+      },
+      {
+        "id": "eco-439",
+        "citation": "Supprimer les aides de l’État à l’installation des éoliennes et des panneaux solaires en annulant le décret sur la PPE3",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "b2f6c5e188c259125139e869a98c87d2260e66bf1043b343a027ba323713f1e3",
+        "tiree": false
+      },
+      {
+        "id": "eco-471",
+        "citation": "Autoriser les propriétaires bailleurs à passer du régime micro-foncier au régime réel sans engagement",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "b322c5cf3ff0833a912e3710e16eefb2779ca13028f1deb5f6526c30c3849365",
+        "tiree": false
+      },
+      {
+        "id": "eco-496",
+        "citation": "En revalorisant le quotient familial à 3 000 € par demi-part.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "b6bbb622ae008531e9bb3a4c54a53467029cca299568b1f1c6db52a069dda2cf",
+        "tiree": false
+      },
+      {
+        "id": "eco-488",
+        "citation": "Appliquer des grilles obligatoires dans les appels d’offres publics et privés intégrant des critères de souveraineté technologique et de protection des données",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "ba73619b50e3e592b3e343f08eb1327a71e8b464b3847ff0ba19b355b0b692ff",
+        "tiree": false
+      },
+      {
+        "id": "eco-513",
+        "citation": "stopper les hausses des péages, les supprimer à l’horizon 2030",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "baf08e9538ec9ccee7cdacaa9bf427a956da0ba68d59220b5c536f7c0393f4f8",
+        "tiree": false
+      },
+      {
+        "id": "eco-436",
+        "citation": "Garantir les revenus de l’épargne populaire en instaurant un taux supérieur à l’inflation pour le Livret A.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "bc92f5f1c65cc65e25a0f5c3db6c64b1e2e6d7bdcb5c4c135db68c13fe463011",
+        "tiree": false
+      },
+      {
+        "id": "eco-462",
+        "citation": "Ramener à 10 ans l’impôt sur les plus-values immobilières et les prélèvements sociaux",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "bfe3b577cb4aec5818383698b0fc60d6484c09512a19d61e5aa2fc92e0131cfe",
+        "tiree": false
+      },
+      {
+        "id": "eco-508",
+        "citation": "Augmenter la Taxe sur les grandes surfaces commerciales (TASCOM) et reverser le produit fiscal à un fond d’aide à l’installation de commerces de proximité en zone rurale.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "c474226bde83db7e0cd66c66da09c2b3606ac8212d14eadfdeec2cd5eb9d07f1",
+        "tiree": false
+      },
+      {
+        "id": "eco-419",
+        "citation": "Créer un grand fonds d’investissement et de relocalisation doté de 4 milliards d’euros par an et piloté par la Caisse des dépôts et consignations, qui favoriserait l’investissement productif, la robotisation, l’emploi et la recherche dans les zones périphériques et rurales notamment.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "c7235028af58b754bf4c9d0d6939d3c17e9aa31ce0795af42233089828d1b05b",
+        "tiree": false
+      },
+      {
+        "id": "eco-414",
+        "citation": "Réduire de 20 % le prix du gaz en rétablissant un monopole public de distribution",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "c7743763e71c9307c1fa3a17c5f6947b02f8c26aa14ab0532ec5dde1b83d8432",
+        "tiree": false
+      },
+      {
+        "id": "eco-474",
+        "citation": "Inciter à la construction d’immeubles intergénérationnels afin de permettre la cohabitation « gagnante-gagnante » entre seniors et jeunes ménages.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "c7efa0f6fb60c170e8faa2b6d9e417518bc6551c455685cc819b245fd53dfcd4",
+        "tiree": false
+      },
+      {
+        "id": "eco-432",
+        "citation": "exonérer de 90 % la valeur des titres d’une entreprise transmise (75 % actuellement)",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "c9f4919ed99cd9cfe27c706c466a96dd2376fc1600e6950a86b970d633fd9df2",
+        "tiree": false
+      },
+      {
+        "id": "eco-452",
+        "citation": "Augmenter le plafond de 100 000 euros.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "cd7eaa34bd815d9d0e124e39a9258ad4a07ea64949a6aced1e81dc5629c8d4a6",
+        "tiree": false
+      },
+      {
+        "id": "eco-510",
+        "citation": "Garantir l’accès à la téléphonie mobile (suppression des zones blanches) et au très haut débit sur l’ensemble du territoire sans aucune exception.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "d0ea31b69562f71bf432d14bbbcb3cc7304e976a39d649e03187676bfb1e7f26",
+        "tiree": false
+      },
+      {
+        "id": "eco-418",
+        "citation": "Baisser les impôts de production",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "d2cfa9242ffedd363bc1c7b07bc4d619bcbac92d328d72c4666a236d5c05e5ae",
+        "tiree": false
+      },
+      {
+        "id": "eco-482",
+        "citation": "Instaurer un mécanisme « Maison à 1 euro » pour les biens abandonnés et dégradés dans les zones en fort recul démographique pour redynamiser les territoires.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "d2de1b9d50d7f79f4e54a5aca6d25c49f9bdb034b45be738b31b480296d4c7e5",
+        "tiree": false
+      },
+      {
+        "id": "eco-517",
+        "citation": "Mettre en place des droits de douane élevés sur les importations de véhicules extra-européens",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "d46669d418198dc9bc7e11f78c113dcc53e814b23f0228f77c100b2aa336c6b4",
+        "tiree": false
+      },
+      {
+        "id": "eco-519",
+        "citation": "Accorder une part fiscale complète à tout foyer ayant un enfant en situation de handicap, dès la première personne à charge.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "d84929022c5366f77a51adc0d1ee5bba868ed40c2458e6922c67ea4d86824e30",
+        "tiree": false
+      },
+      {
+        "id": "eco-440",
+        "citation": "Supprimer progressivement les agences d’État : ADEME, ARS…",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "e04c79dc3d3bf666c81cdfa03082a2ece18d3115ed0374fc257178f5ee8b7967",
+        "tiree": false
+      },
+      {
+        "id": "eco-486",
+        "citation": "Créer un Fonds Souverain IA doté de plusieurs milliards d’euros (dans l’esprit des fonds nationaux norvégiens), financé par l’État, la BPI et des investisseurs privés.",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "e2faf1ef4c9481b71f5e03e463f13316fede601afb3ca8b305b5e08226fa5b03",
+        "tiree": false
+      },
+      {
+        "id": "eco-442",
+        "citation": "Renforcer le pôle financier de Bercy de lutte contre la fraude fiscale, principalement les carrousels sur la TVA",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "e4017e25d9736b03de265c7797271f025b952c7c1c36201f065cd660489d502b",
+        "tiree": false
+      },
+      {
+        "id": "eco-467",
+        "citation": "donnant davantage de pouvoirs aux maires pour encadrer les biens saisonniers dans leur commune",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "ebda1ccf27e9fde9dec60e8794a7e659e02a918635b24d2b0c6f9653360a12d2",
+        "tiree": false
+      },
+      {
+        "id": "eco-515",
+        "citation": "Supprimer la TVA sur la TICPE (suppression de la taxe sur la taxe)",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "ebe151b32ecbcb8eb2ef59db726c136f73a29794b94b4d3fa26436d43a07b4e3",
+        "tiree": false
+      },
+      {
+        "id": "eco-507",
+        "citation": "Créant un droit au crédit immobilier, permettant aux Français de l’Étranger d’acquérir un bien immobilier en France, sans majoration du taux d’intérêt et en utilisant l’hypothèque du bien comme garantie bancaire",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "ecfe6a9c43507a486d203ca7bc30af795aedc1dd0b5b4a2aebe166ee353942ce",
+        "tiree": false
+      },
+      {
+        "id": "eco-506",
+        "citation": "Simplifiant les procédures administratives imposées aux établissements bancaires pour la gestion des Français non-résidents, pour les ouvertures de compte et les opérations les plus courantes.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "eddaa18e79ad1c7ef0d21d9d3dc61848073586e5ae4734542d17c9e2d61e86c5",
+        "tiree": false
+      },
+      {
+        "id": "eco-503",
+        "citation": "Permettre à tout Français résidant à l’étranger de posséder un domicile en France, de manière permanente, à usage exclusivement personnel et non locatif, sans être assujetti à une majoration fiscale",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "eed54a7ad1cd95b0638dd2c4ba76b1604071b4cabd40c62c0cc876d4621d053d",
+        "tiree": false
+      },
+      {
+        "id": "eco-483",
+        "citation": "Un fonds national d’aide à la réhabilitation du million de logements inoccupés dans les zones rurales permettra d’aider les communes à racheter les biens.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "ef22b6ab295d87ba8b5cc1c61eb90650d88bba1a5d526ac2d05386e204c41d4b",
+        "tiree": false
+      },
+      {
+        "id": "eco-485",
+        "citation": "réduisant la TVA sur les travaux d’aménagement visant à faciliter le maintien à domicile",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "f809745974b8703d03fa88572a58c1b7e9ed11d9984952c0d87ac3db05df97da",
+        "tiree": false
+      },
+      {
+        "id": "eco-434",
+        "citation": "exonérer les sommes versées au titre de la participation du forfait social",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "fcdb87c9d5748df695fdc39c6f04059a6e5057479bc41aac65beed76a4a8461a",
+        "tiree": false
+      },
+      {
+        "id": "eco-468",
+        "citation": "Développer une offre de logement abordable pour les étudiants en valorisant le foncier des établissements publics et des collectivités locales.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "fe56ab99c64d1518e22d9897e3aa8fc4e3cd6e58c3db88f81bdd6d0c4d6127c7",
+        "tiree": false
+      }
+    ]
   }
 ]

@@ -888,5 +888,93 @@
     "date": "2025-10-02",
     "citation": "dans une unité d’enseignement externalisée (UEE) au sein d’une école ou d’un établissement scolaire",
     "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-direction-generale-des-finances-publique-2025-11",
+    "titre": "TVA - Liquidation - Taux réduits - Produits destinés à l'alimentation humaine",
+    "auteur": "Direction générale des finances publiques (BOFiP-Impôts, BOI-TVA-LIQ-30-10-10)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://bofip.impots.gouv.fr/bofip/2033-PGP.html",
+    "date": "2025-11-19",
+    "citation": "les livraisons portant sur les denrées alimentaires destinées à la consommation humaine",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-service-public-gouv-fr-dila-2026-09-c",
+    "titre": "Taxe foncière",
+    "auteur": "Service-public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F59",
+    "date": "2026-09-25",
+    "citation": "La taxe foncière est établie au nom de celui qui est propriétaire au 1er janvier",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-direction-generale-des-finances-publique-2021-08",
+    "titre": "Un message sur mon avis de taxe foncière mentionne le transfert de la part départementale",
+    "auteur": "Direction générale des finances publiques (impots.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.impots.gouv.fr/particulier/questions/un-message-sur-mon-avis-de-taxe-fonciere-mentionne-le-transfert-de-la-part",
+    "date": "2021-08-06",
+    "citation": "la part départementale de la taxe foncière sur les propriétés bâties a été transférée à la commune.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-ministere-des-solidarites-solidarites-go-2023-02",
+    "titre": "Carte familles nombreuses",
+    "auteur": "Ministère des Solidarités (solidarites.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://solidarites.gouv.fr/carte-familles-nombreuses",
+    "date": "2023-02-10",
+    "citation": "compte au minimum trois enfants de moins de 18 ans dont elle assure la garde totale ou alternée.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-ec-2026-07",
+    "titre": "Les péages et autoroutes en France",
+    "auteur": "Ministère de la Transition écologique (ecologie.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/peages-autoroutes-france",
+    "date": "2026-07-29",
+    "citation": "chargées de construire, entretenir et exploiter près de 9 200 km d'autoroutes en France métropolitaine",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-direction-generale-des-finances-publique-2026-04",
+    "titre": "Immeubles spéciaux",
+    "auteur": "Direction générale des finances publiques (impots.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.impots.gouv.fr/particulier/immeubles-speciaux-0",
+    "date": "2026-04-08",
+    "citation": "Vous êtes propriétaire d'un logement ancien situé dans certaines zones protégées.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-insee-2026-04",
+    "titre": "Effort de recherche dans l'Union européenne - Données annuelles de 2000 à 2024",
+    "auteur": "Insee",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.insee.fr/fr/statistiques/2411616",
+    "date": "2026-04-10",
+    "citation": "Lecture : en 2024, l’effort de recherche s’élève à 2.18 % du produit intérieur brut (PIB) en France et à 2.13 % du PIB dans l’ensemble de l’Union européenne à 27 pays.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-eurostat-commission-europeenne-2025-12",
+    "titre": "EU spending on R&D exceeded €403 billion in 2024",
+    "auteur": "Eurostat (Commission européenne)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251204-2",
+    "date": "2025-12-04",
+    "citation": "In 2024, 6 EU countries registered an R&D intensity equal to or higher than 3%, the EU target set by the European Council",
+    "verifie_le": "2026-12-08"
   }
 ]

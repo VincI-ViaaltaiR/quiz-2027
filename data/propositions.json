@@ -2658,5 +2658,178 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eco-429",
+    "theme": "economie",
+    "texte_neutre": "Supprimer la TVA sur une liste de 50 produits de première nécessité.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "TVA à zéro sur une liste de 50 produits de première nécessité",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+      }
+    ],
+    "explication": "La TVA est la taxe comprise dans le prix de ce qu'on achète. Beaucoup de produits courants, comme la plupart des aliments, bénéficient déjà d'un taux réduit. Pour les 50 produits de la liste, la TVA tomberait à zéro.",
+    "sources": [
+      "src-direction-generale-des-finances-publique-2025-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-450",
+    "theme": "economie",
+    "texte_neutre": "Faire passer les dépenses de recherche de 2,2 % à 3 % du PIB d'ici 2029.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "2,2 % de notre PIB est actuellement consacré à la recherche contre 3,2 % pour l’Allemagne. L’objectif sera de passer la barre des 3 % dès 2029.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+      }
+    ],
+    "explication": "Il s'agit de toutes les sommes consacrées à la recherche en France, par l'État, les universités et les entreprises. Elles passeraient de 2,2 % à 3 % de la richesse produite chaque année dans le pays (le PIB) d'ici 2029. L'Union européenne vise ce niveau de 3 % en moyenne pour l'ensemble de ses pays.",
+    "sources": [
+      "src-insee-2026-04",
+      "src-eurostat-commission-europeenne-2025-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-501",
+    "theme": "economie",
+    "texte_neutre": "Exonérer de taxe foncière, aux frais de l'État, les familles nombreuses pendant les années qui suivent l'achat de leur résidence principale.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Exonérer temporairement, au moyen d’une prise en charge par l’État, de taxe foncière pour les familles nombreuses durant les années qui suivent l’achat de leur résidence principale.",
+        "url": "https://www.debout-la-france.fr/projet/famille/"
+      }
+    ],
+    "explication": "La taxe foncière est payée chaque année par les propriétaires et finance surtout les communes. Les familles nombreuses, en général celles qui ont au moins trois enfants, n'en paieraient plus pendant quelques années après l'achat de leur logement. L'État rembourserait aux communes l'argent qu'elles ne toucheraient plus.",
+    "sources": [
+      "src-service-public-gouv-fr-dila-2026-09-c",
+      "src-direction-generale-des-finances-publique-2021-08",
+      "src-ministere-des-solidarites-solidarites-go-2023-02"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-512",
+    "theme": "economie",
+    "texte_neutre": "Remettre la gestion des autoroutes à l'État sans indemniser les sociétés qui les exploitent (environ 4 milliards d'euros de bénéfices par an).",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Renationaliser les autoroutes (qui réalisent des bénéfices de l’ordre de 4 milliards d’euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/"
+      }
+    ],
+    "explication": "Des sociétés privées gèrent une grande partie des autoroutes et encaissent les péages, dans le cadre de contrats appelés concessions. L'État reprendrait cette gestion sans leur verser de compensation. Selon les auteurs de la mesure, ces sociétés font environ 4 milliards d'euros de bénéfices par an.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-ec-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-522",
+    "theme": "economie",
+    "texte_neutre": "Maintenir l'avantage fiscal Malraux pour les propriétaires qui restaurent entièrement un immeuble ancien, en supprimant le plafond de la déduction.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Sanctuariser le dispositif Malraux d’exonération fiscale pour les propriétaires d’immeubles anciens faisant l’objet d’une restauration complète en déplafonnant la déduction fiscale.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/"
+      }
+    ],
+    "explication": "Le dispositif Malraux réduit l'impôt des propriétaires qui restaurent un immeuble ancien dans certains quartiers historiques protégés, puis le louent. Il serait maintenu, et pour une restauration complète de l'immeuble, l'avantage ne serait plus plafonné.",
+    "sources": [
+      "src-direction-generale-des-finances-publique-2026-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
