@@ -1836,5 +1836,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eco-232",
+    "theme": "economie",
+    "texte_neutre": "Baisser de 50 milliards d'euros les impôts payés par les entreprises sur leur production, en supprimant autant d'aides publiques jugées inefficaces.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe propose de baisser de 50 milliards d’euros les impôts de production, en supprimant autant d’aides publiques improductives.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      }
+    ],
+    "explication": "Les impôts de production sont payés par les entreprises quels que soient leurs bénéfices, par exemple sur leur chiffre d'affaires ou leurs locaux. Ils baisseraient de 50 milliards d'euros. Pour compenser, l'État supprimerait le même montant d'aides publiques, celles que les auteurs de la mesure jugent inefficaces.",
+    "sources": [
+      "src-insee-2021-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-236",
+    "theme": "economie",
+    "texte_neutre": "Remplacer l'obligation d'obtenir une autorisation par une déclaration pour de nombreuses démarches administratives.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "passer d’un régime d’autorisation à un régime de déclaration pour de nombreuses procédures",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      }
+    ],
+    "explication": "Pour de nombreuses démarches, il ne faudrait plus attendre l'accord de l'administration avant d'agir. Il suffirait de la prévenir en déposant une déclaration.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-249",
+    "theme": "economie",
+    "texte_neutre": "Construire 4 millions de logements en dix ans, soit 400 000 par an.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut construire 4 millions de logements en dix ans, soit 400 000 par an contre 274 000 mises en chantier en 2025",
+        "url": "https://www.edouardphilippe.fr/programme/logement"
+      }
+    ],
+    "explication": "La mesure fixe un objectif de construction : 400 000 nouveaux logements chaque année pendant dix ans, soit 4 millions au total.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-262",
+    "theme": "economie",
+    "texte_neutre": "Regrouper les bailleurs sociaux dans des sociétés d'intérêt général possédant chacune 100 000 logements.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut regrouper les bailleurs sociaux dans des foncières d’intérêt général de 100 000 logements.",
+        "url": "https://www.edouardphilippe.fr/programme/logement"
+      }
+    ],
+    "explication": "Les bailleurs sociaux sont les organismes qui possèdent et louent les logements sociaux, comme les HLM. Une loi oblige déjà les plus petits à se regrouper. Ici, ils seraient réunis dans de grandes structures possédant chacune 100 000 logements.",
+    "sources": [
+      "src-legifrance-2021-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eco-269",
+    "theme": "economie",
+    "texte_neutre": "Lancer un plan de transmission et de modernisation des fermes, avec un régime fiscal renforcé, inspiré du pacte Dutreil, permettant de défiscaliser leur transmission.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut lancer un grand plan de transmission et de modernisation des exploitations agricoles avec un super Dutreil agricole permettant de défiscaliser les transmissions.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
+      }
+    ],
+    "explication": "Le pacte Dutreil est un dispositif fiscal qui allège l'impôt à payer quand une entreprise familiale est donnée ou léguée. Un régime renforcé du même type allègerait l'impôt sur la transmission des fermes. Il ferait partie d'un plan plus large pour aider à transmettre et à moderniser les exploitations.",
+    "sources": [
+      "src-assemblee-nationale-2019-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-07",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

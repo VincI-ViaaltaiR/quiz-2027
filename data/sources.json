@@ -646,5 +646,38 @@
     "date": "2019-02-11",
     "citation": "le contrat et le prix associé seront proposés par les agriculteurs, en prenant en compte les coûts de production.",
     "verifie_le": "2026-12-07"
+  },
+  {
+    "id": "src-insee-2021-09",
+    "titre": "Définition - Impôts sur la production et les importations",
+    "auteur": "INSEE",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c2089",
+    "date": "2021-09-10",
+    "citation": "Ces impôts sont dus quel que soit le montant des bénéfices obtenus.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-legifrance-2021-01",
+    "titre": "Code de la construction et de l'habitation - Article L423-2",
+    "auteur": "Légifrance",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037668119",
+    "date": "2021-01-01",
+    "citation": "Les organismes mentionnés à l'article L. 411-2 qui gèrent moins de 12 000 logements sociaux appartiennent à un groupe",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-assemblee-nationale-2019-04",
+    "titre": "Question écrite n° 13065 - Coût des transmissions d'entreprises (réponse ministérielle)",
+    "auteur": "Assemblée nationale",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE13065",
+    "date": "2019-04-02",
+    "citation": "le dispositif « Dutreil » exonère de droits de mutations à titre gratuit, à hauteur de 75 % de leur valeur",
+    "verifie_le": "2026-12-08"
   }
 ]

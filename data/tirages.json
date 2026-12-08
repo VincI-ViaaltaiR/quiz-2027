@@ -3310,5 +3310,387 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-economie",
+    "parti": "horizons",
+    "theme": "economie",
+    "graine": "horizons-economie-2026-12-07",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-07",
+    "extraits": [
+      {
+        "id": "eco-269",
+        "citation": "Édouard Philippe veut lancer un grand plan de transmission et de modernisation des exploitations agricoles avec un super Dutreil agricole permettant de défiscaliser les transmissions.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "01266d44a6ea0c387f354611d9989cc307b63aed34c6f965e78b49f9c0048463",
+        "tiree": true
+      },
+      {
+        "id": "eco-262",
+        "citation": "Édouard Philippe veut regrouper les bailleurs sociaux dans des foncières d’intérêt général de 100 000 logements.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "0761c38e67517d813f3f7701edfc0a1255c6a5de9e8356a869af056483f7b66d",
+        "tiree": true
+      },
+      {
+        "id": "eco-232",
+        "citation": "Édouard Philippe propose de baisser de 50 milliards d’euros les impôts de production, en supprimant autant d’aides publiques improductives.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "0e3d7b6175815f46f58dc5531dba5b0fed3be8bb80fb955e0badcf05c0556b74",
+        "tiree": true
+      },
+      {
+        "id": "eco-236",
+        "citation": "passer d’un régime d’autorisation à un régime de déclaration pour de nombreuses procédures",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "105d42906f3ffc1a668bdf5206ae3062e1e91cf6e22298ffd1b9d209b535bda0",
+        "tiree": true
+      },
+      {
+        "id": "eco-249",
+        "citation": "Édouard Philippe veut construire 4 millions de logements en dix ans, soit 400 000 par an contre 274 000 mises en chantier en 2025",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "14ed48e6f315922f57f12d59f72289dbe850dc40358f7d70fd2229cf8104c308",
+        "tiree": true
+      },
+      {
+        "id": "eco-240",
+        "citation": "des fonds de capitalisation pour diriger l’épargne vers nos entreprises",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "166dd564c927e72b1870be8545e4c33f10a9ca3419d9d4ae9850e32c7d205c24",
+        "tiree": false
+      },
+      {
+        "id": "eco-267",
+        "citation": "Édouard Philippe veut ouvrir aux acteurs nationaux et européens de l’IA un accès préférentiel à notre énergie décarbonée, avec des règles de raccordement inspirées des AI Growth Zones britanniques.",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "18e1c8141ac1ad3969b637404cce9f007a6d9b8bf3c2d5a530e052ac326385e8",
+        "tiree": false
+      },
+      {
+        "id": "eco-237",
+        "citation": "diviser par deux les délais pour les projets",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "18f8bfa260d609bdfe72c77a1cef2698c20757788c8ac6ad031bd7afef8a3093",
+        "tiree": false
+      },
+      {
+        "id": "eco-276",
+        "citation": "C’est quoi le plan Horizon 2050 d’Édouard Philippe ? C’est le plan d’investissement qui succédera à France 2030, avec un principe : un euro public pour un euro privé.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "1d535fe61711dda82d38259854fb1cc8e2a259395b0f12c51cac8d5bc40cc7d0",
+        "tiree": false
+      },
+      {
+        "id": "eco-234",
+        "citation": "de supprimer le code français des marchés publics dès l’entrée en vigueur du futur règlement européen, sans y ajouter de règles nationales",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "1f8d5c2af8d87aef5f9cf285ed4db7eac3e136f0e5191d842a2efc30b4bf2295",
+        "tiree": false
+      },
+      {
+        "id": "eco-228",
+        "citation": "Édouard Philippe propose de réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat. Dans les fonctions de bureau, un fonctionnaire sur trois partant à la retraite ne sera pas remplacé, grâce aux gains de productivité générés par l’IA.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "28a40879f525dc813d2c9882f044472cf814fc6da0ba0586335445aabb7b8cd7",
+        "tiree": false
+      },
+      {
+        "id": "eco-253",
+        "citation": "Édouard Philippe veut pérenniser la défiscalisation des donations aux enfants et petits-enfants pour un premier achat.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "2d2717b2e250c62ac556c7a5d50e693224adc64d187d585b51027cc2398f93c3",
+        "tiree": false
+      },
+      {
+        "id": "eco-235",
+        "citation": "Il veut adopter une loi annuelle de suppression de normes",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "2e436ddf107e923089e61ef20e92e19260a31d6569b5cd9f5d7265847bb09df2",
+        "tiree": false
+      },
+      {
+        "id": "eco-273",
+        "citation": "Édouard Philippe veut une loi de programmation économique pour les outre-mer, pour encourager l’apprentissage, la lutte contre le chômage et l’attractivité économique des territoires.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "362409565bc104a571b0e15f61998e9bf69fbc768a3a195f7d17aa02c79620d4",
+        "tiree": false
+      },
+      {
+        "id": "eco-250",
+        "citation": "Édouard Philippe veut supprimer les « frais de notaire » pour le premier achat des moins de 35 ans, en exonérant de droits de mutation l’achat de la première résidence principale.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "3b2dfc83d529fc6454aa8a92944b61ad4458940e00b3fb1dc4514fd6499ba0b2",
+        "tiree": false
+      },
+      {
+        "id": "eco-254",
+        "citation": "Il veut aussi inciter les seniors propriétaires à vendre la nue-propriété de leur habitation à des investisseurs privés ou publics.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "3bdbe2dd42495eade00d1bd8821935adae27a240e6aaa7869b55389f98134da7",
+        "tiree": false
+      },
+      {
+        "id": "eco-224",
+        "citation": "C’est quoi la règle d’or proposée par Édouard Philippe ? C’est une règle inscrite dans la Constitution qui contraindra les décideurs publics à suivre une trajectoire de rétablissement des comptes publics. Édouard Philippe veut la faire adopter par référendum dès le début du quinquennat, pour que les Français décident eux-mêmes de rompre avec la facilité budgétaire.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "3cdeb688468b2aa920440f631dfa69c147cd8d2809c53d288928ca8fb298af72",
+        "tiree": false
+      },
+      {
+        "id": "eco-274",
+        "citation": "Il propose un « Buy European Tech Act » et des achats technologiques groupés entre États membres, pour faire grandir nos propres entreprises.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "4b17a5da449c0369525177baed6e889c7c2f332217a929b45e55b6e2af85e677",
+        "tiree": false
+      },
+      {
+        "id": "eco-263",
+        "citation": "Édouard Philippe va-t-il supprimer la réduction de loyer de solidarité (RLS) ? Oui, intégralement.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "5c87d7d77931e67074cdaaec4109af9d6a04bfd23b3b512404d26d1a2d5031df",
+        "tiree": false
+      },
+      {
+        "id": "eco-256",
+        "citation": "Édouard Philippe va-t-il supprimer l’IFI pour les logements loués ? Oui, pour les logements mis en location de longue durée. Édouard Philippe veut supprimer l’impôt sur la fortune immobilière (IFI) sur ces logements, dans le cadre d’un alignement de la fiscalité locative sur celle du capital.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "5f45a0718cc28190ec69d90ed05e442546c95f20bb369061d6d23519c4154627",
+        "tiree": false
+      },
+      {
+        "id": "eco-252",
+        "citation": "créer un prêt à taux zéro « famille » : les parents auront droit à un nouveau prêt à taux zéro à la naissance de chaque enfant",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "67ea546debf1fb6858010429d55744345acda4d68085762f56db1bd9b23042b0",
+        "tiree": false
+      },
+      {
+        "id": "eco-272",
+        "citation": "Édouard Philippe veut construire une nouvelle piste sur Grande-Terre plutôt que d’allonger celle de Petite-Terre, ce qui priverait l’île de tout accès aérien pendant les travaux.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "763886b0795bad15c36f15aea7efbb4449ccbe091f95411aee09810fb82f50b4",
+        "tiree": false
+      },
+      {
+        "id": "eco-245",
+        "citation": "Il propose aussi d’imposer aux entreprises chinoises, dans les secteurs stratégiques, des transferts de technologie, des quotas de production et des coentreprises, comme la Chine l’a longtemps fait avec les entreprises européennes qui s’y installaient.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "77eac78d21a2d914bb4e67db71a42787b5d2b835a53b1ee4b4aacc7d2e48397e",
+        "tiree": false
+      },
+      {
+        "id": "eco-244",
+        "citation": "Édouard Philippe veut un prix du carbone aux frontières européennes, qui fera payer leurs émissions aux produits importés, notamment chinois.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "78104796fc7bc2344fd7f37109be05551d7d6b5d3e5a16e911b2d8ff5af409d3",
+        "tiree": false
+      },
+      {
+        "id": "eco-238",
+        "citation": "une préférence européenne massive dans l’industrie",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "821bce77b7baa7d38ff0574847ef9386b7f1ab4579f05eeaa5aadc8cd91c90fb",
+        "tiree": false
+      },
+      {
+        "id": "eco-246",
+        "citation": "Édouard Philippe veut créer une allocation familiale unique de 350 € dès le premier enfant. Elle remplacera des aides aujourd’hui trop complexes et trop éparpillées, accordées souvent à partir du deuxième ou troisième enfant, et elle sera dégressive avec le revenu.",
+        "url": "https://www.edouardphilippe.fr/programme/famille",
+        "empreinte": "87bdd7cc019c73cf3b694e9c33633b0f8f447d77f94c345c5b89e732a899c4c1",
+        "tiree": false
+      },
+      {
+        "id": "eco-233",
+        "citation": "Édouard Philippe s’engage à un moratoire normatif et fiscal : aucune nouvelle norme",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "898fcd2811f6f9cc9a621309b3ace3a7bbbadf99246fdfa72c60211d319fabf0",
+        "tiree": false
+      },
+      {
+        "id": "eco-241",
+        "citation": "Édouard Philippe défend le maintien du pacte Dutreil, qui facilite la transmission des entreprises familiales.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "8cfdc8f90a40d904d8e2a26d0d6c3dd83e819784e41b0a05c2145b1363bc3ae0",
+        "tiree": false
+      },
+      {
+        "id": "eco-226",
+        "citation": "Édouard Philippe fait porter l’effort pour moitié sur les dépenses sociales (retraites, chômage, arrêts maladie), pour un quart sur l’État et les collectivités.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "8d9917e0d664971a2e49508563dc3ba7e8973de13ae127adc4840e94ff1b0c9b",
+        "tiree": false
+      },
+      {
+        "id": "eco-266",
+        "citation": "Pour cesser de concentrer les difficultés, Édouard Philippe veut mettre en place des incitations fiscales à construire du logement privé dans les communes qui ont plus de 40 % de logements sociaux.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "8ea186bc802f1b949a8167f600a3cf723c92cb10f242ffc1fd170d592f042d4d",
+        "tiree": false
+      },
+      {
+        "id": "eco-265",
+        "citation": "Les locataires qui ont des revenus très élevés par rapport à leur loyer paieront-ils plus cher dans le logement social ? Oui. Édouard Philippe veut un réexamen annuel de la situation des locataires et l’application systématique de surloyers en cas de dépassement des plafonds.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "8f9f46991b5320f816c60200592d1941a02ce2448f4e0e96a55f933647713f4d",
+        "tiree": false
+      },
+      {
+        "id": "eco-251",
+        "citation": "Édouard Philippe veut pérenniser le prêt à taux zéro",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "915cf0d1cdab3187cc10f22220340a28eddfca9e79e3df12929fd28244a28f91",
+        "tiree": false
+      },
+      {
+        "id": "eco-268",
+        "citation": "Édouard Philippe veut zéro surtransposition agricole : aucune règle française ne viendra plus s’ajouter à celles de l’Union européenne.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "945b3d71fa5bc57fc7d9454fdf9233e8c6bf83978a99ed680cb9b237c8c441ec",
+        "tiree": false
+      },
+      {
+        "id": "eco-259",
+        "citation": "Édouard Philippe veut un moratoire de cinq ans sur l’ensemble des normes relatives à la construction et à l’habitation des logements.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "949d34ae37fad66a567f536452802789a3c477cc3dd8c3f183d243931212c84f",
+        "tiree": false
+      },
+      {
+        "id": "eco-242",
+        "citation": "Édouard Philippe veut doubler les plafonds de donation du vivant aux enfants et aux petits-enfants pendant les trois premières années du quinquennat.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "94ae090f02374a36a35b2773484b00b2b13f75afc495f5b43984d886f8f6bd29",
+        "tiree": false
+      },
+      {
+        "id": "eco-229",
+        "citation": "Édouard Philippe veut fusionner, supprimer ou privatiser une trentaine d’agences et d’opérateurs de l’État qui font doublon",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "988766fce23144f6d1516c36fbe59f38184e0bdb8beeb57c057e6a7901b18e50",
+        "tiree": false
+      },
+      {
+        "id": "eco-227",
+        "citation": "Édouard Philippe s’engage à ne créer aucun nouvel impôt pendant tout le quinquennat",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "9d216dac9ba6b7a9c2694693628d2cdef15468e0aaa2b6d755f0f93760d0509a",
+        "tiree": false
+      },
+      {
+        "id": "eco-264",
+        "citation": "Édouard Philippe veut simplifier la vente des logements sociaux à leurs occupants par les bailleurs.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "a1fdacfec66f4fca34e9cbc9c65d60539da55ab68d892fc7a510cbb90fb66e3b",
+        "tiree": false
+      },
+      {
+        "id": "eco-271",
+        "citation": "de faire jouer la concurrence sur les mobilités, pour les liaisons vers l’extérieur comme pour les transports en commun",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "a32beb8c90b0bfceb646bf8609e0806fcc7b234b9ae918dc08a61264d8e1e769",
+        "tiree": false
+      },
+      {
+        "id": "eco-255",
+        "citation": "Il propose un prélèvement forfaitaire unique sur les revenus de la location longue durée, dans le neuf comme dans l’ancien, après déduction des charges et d’un amortissement accéléré par rapport au « Jeanbrun ».",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "a4d438bf69e31ef19b21c95a98b6701b5c89c2b937d8d24363250ac57e24a7e6",
+        "tiree": false
+      },
+      {
+        "id": "eco-270",
+        "citation": "Il propose de moderniser l’octroi de mer, une taxe dont personne ne connaît le coût réel sur les produits achetés",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "aa0c2a12d68b999715e0f763aa82ca15354042672019c949b380033effae28ee",
+        "tiree": false
+      },
+      {
+        "id": "eco-257",
+        "citation": "Il propose de réduire drastiquement la durée des procédures d’impayés",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "ad17f52b010381952ea60137d97b0b290a5ae29a3db1fdbeae21318ab4d5b16d",
+        "tiree": false
+      },
+      {
+        "id": "eco-258",
+        "citation": "de sanctionner plus durement les mauvais payeurs",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "b551d96d2596e8100075984627475a7fa73051ffe510cb1a6cf6ebbdd45199a7",
+        "tiree": false
+      },
+      {
+        "id": "eco-248",
+        "citation": "Les familles plus aisées qui travaillent auront droit à 3 000 € de réduction d’impôt par an.",
+        "url": "https://www.edouardphilippe.fr/programme/famille",
+        "empreinte": "b57fa309d3c84077b51148b3bc1c16c1b36bfdf23ece2a409cf3253f8b2942a6",
+        "tiree": false
+      },
+      {
+        "id": "eco-260",
+        "citation": "Que sont les « zones d’accélération du logement » ? Ce sont des zones où les normes seront simplifiées et la fiscalité allégée pour construire plus vite. Édouard Philippe veut les créer près des grands sites industriels de demain (EPR), près des futurs RER métropolitains et là où le tourisme explose et nécessite de nombreux saisonniers.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "c357b303e4cae571ea516084a2c430c3541e8d115081262afefa1165208f38b6",
+        "tiree": false
+      },
+      {
+        "id": "eco-261",
+        "citation": "Édouard Philippe veut soutenir les maires qui construisent : la TVA sur les logements neufs construits dans leur commune lui reviendra.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "cd2fc6d7c5f8147009215980f998a576b002c81a19f707f5697540675c58e2a2",
+        "tiree": false
+      },
+      {
+        "id": "eco-231",
+        "citation": "en finir avec la surtransposition, cette habitude française d’ajouter des règles à celles de l’Union européenne",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "e88521aefed7d70efd70459f6e0fe58cc9548d27ac5f4d06372ae2d2b8b940d3",
+        "tiree": false
+      },
+      {
+        "id": "eco-275",
+        "citation": "En France, il créera des « zones d’accélération de l’IA » avec des raccordements facilités, des permis accélérés et des normes supprimées pour faciliter l’installation d’infrastructures numériques.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "ecd8579ff81371ca9331462a7cc78998037451645b1a5784b1340de85f163b90",
+        "tiree": false
+      },
+      {
+        "id": "eco-225",
+        "citation": "Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d’économies.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "f605aa78b1e5743850d569f19d596c62d57f8e441b380aa460269b5f6a97109b",
+        "tiree": false
+      },
+      {
+        "id": "eco-230",
+        "citation": "avec par exemple la privatisation de France Travail",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "f735f4dd0483a9aa977044fb400b013b43de71f851a799525c26a8bdbbcd76ad",
+        "tiree": false
+      },
+      {
+        "id": "eco-247",
+        "citation": "Pendant les trois premières années de l’enfant, Édouard Philippe veut supprimer l’impôt sur le revenu des ménages des classes moyennes, du 4e au 6e décile et au début du 7e.",
+        "url": "https://www.edouardphilippe.fr/programme/famille",
+        "empreinte": "f86f00d1c06bb9ca87be6d75662c6afaaa666d130c9a234c6ae0d9a7bc52a9df",
+        "tiree": false
+      },
+      {
+        "id": "eco-239",
+        "citation": "C’est quoi le « livret capital France » d’Édouard Philippe ? C’est un livret d’épargne qu’Édouard Philippe veut créer pour mobiliser l’épargne qui dort sur les comptes des Français et la diriger vers nos champions technologiques.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "f9685f51d0c33697c22024b84e5fec49a29035c981b949a5f6b13a7423908d52",
+        "tiree": false
+      },
+      {
+        "id": "eco-243",
+        "citation": "Il veut enfin créer un cadre pluriannuel de partage de la valeur agricole, en supprimant l’obligation de négociations commerciales annuelles qui joue en défaveur des agriculteurs, au profit d’accords-cadres pluriannuels plus souples et responsabilisants.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "ffcc2331c414af6356dc0e7910179e21018a51d541fd4013f64ddc2210af6ff5",
+        "tiree": false
+      }
+    ]
   }
 ]
