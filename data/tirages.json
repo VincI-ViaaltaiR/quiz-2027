@@ -4742,5 +4742,56 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-sante",
+    "parti": "lr",
+    "theme": "sante",
+    "graine": "lr-sante-2026-12-08",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-08",
+    "extraits": [
+      {
+        "id": "san-261",
+        "citation": "Héberger les données sensibles (État, santé, secteurs vitaux) en Europe, à la norme SecNumCloud, hors d’atteinte des lois extraterritoriales",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 5,
+        "empreinte": "7bae91415769e3d6e82c4a535ca93938969327ca6b29d4111fbb5f4ed49b7449",
+        "tiree": true
+      },
+      {
+        "id": "san-262",
+        "citation": "Aux régions reviendront ainsi l’enseignement professionnel et l’orientation, aux départements la santé scolaire, pour bâtir un véritable bloc de compétences autour de la santé de l’enfant.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24,
+        "empreinte": "7eb71607eed2b7d413bb4cd2417addb1166a39524836103c3ceae7b88b30c9fc",
+        "tiree": true
+      },
+      {
+        "id": "san-260",
+        "citation": "Des IA médicales françaises entraînées sur nos propres données de santé",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 4,
+        "empreinte": "805d28f521e0893336551c950225022e84d8d72ec9965c4243905cb64bf55645",
+        "tiree": true
+      },
+      {
+        "id": "san-263",
+        "citation": "les unités d’enseignement du secteur médico-social seront progressivement réinstallées dans les murs de l’école, pour que les deux mondes cessent de s’ignorer.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "c51eb506b3d974cadc0b51d5f9ed7404ed02196f5fad4effc44a43a66fb8103c",
+        "tiree": true
+      },
+      {
+        "id": "san-264",
+        "citation": "Pour certains enfants, une journée entière en classe ordinaire n’est pas une chance : c’est une épreuve, parfois une souffrance. Leur offrir un établissement conçu pour eux n’est pas les mettre à l’écart de l’école, c’est leur donner l’école qui leur convient, avec des professionnels formés et un projet qui les fait progresser. Nous créerons ces places, en priorité là où des familles doivent aujourd’hui envoyer leur enfant en Belgique faute de solution en France.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "d2adcd7e86a0c9faae821fd00618482270133c826eab7e2850852455e3a345de",
+        "tiree": true
+      }
+    ]
   }
 ]

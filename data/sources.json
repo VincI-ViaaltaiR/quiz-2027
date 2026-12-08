@@ -833,5 +833,60 @@
     "date": "2026-09-11",
     "citation": "Le locataire peut demander à acheter le logement social qu'il habite depuis au moins 2 ans.",
     "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-cnil-2024-01",
+    "titre": "Plateforme des données de santé : missions et enjeux",
+    "auteur": "CNIL",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://cnil.fr/fr/plateforme-des-donnees-de-sante-missions-et-enjeux",
+    "date": "2024-01-31",
+    "citation": "réunir, organiser et mettre à disposition des données, issues notamment du système national des données de santé (SNDS)",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-cnil-2024-07",
+    "titre": "Cloud : les risques d'une certification européenne permettant l'accès des autorités étrangères aux données sensibles",
+    "auteur": "CNIL",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.cnil.fr/fr/cloud-les-risques-dune-certification-europeenne-permettant-lacces-des-autorites-etrangeres",
+    "date": "2024-07-19",
+    "citation": "la certification SecNumCloud de l'Agence nationale de la sécurité des systèmes d'information (ANSSI) comprend ce critère et permet ainsi une protection des données contre les accès par des autorités étrangères.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-senat-delegation-aux-collectivites-terri-2024-12",
+    "titre": "Étude d'options : une démarche novatrice, des pistes pour réformer la santé scolaire (rapport d'information n° 225)",
+    "auteur": "Sénat, Délégation aux collectivités territoriales",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-225/r24-225_mono.html",
+    "date": "2024-12-20",
+    "citation": "Compétence établie en matière sociale et médico-sociale via la gestion de la PMI",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-senat-delegation-aux-collectivites-terri-2024-12-b",
+    "titre": "Étude d'options : une démarche novatrice, des pistes pour réformer la santé scolaire (rapport d'information n° 225)",
+    "auteur": "Sénat, Délégation aux collectivités territoriales",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-225/r24-2255.html",
+    "date": "2024-12-20",
+    "citation": "les médecins de l'éducation nationale, les infirmiers de l'éducation nationale",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-mon-parcours-handicap-etat-cnsa-2025-10",
+    "titre": "Comment s'effectue la scolarisation en établissement médico-social (EMS) ?",
+    "auteur": "Mon Parcours Handicap (État / CNSA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.monparcourshandicap.gouv.fr/scolarite/comment-seffectue-la-scolarisation-en-etablissement-medico-social",
+    "date": "2025-10-02",
+    "citation": "dans une unité d’enseignement externalisée (UEE) au sein d’une école ou d’un établissement scolaire",
+    "verifie_le": "2026-12-08"
   }
 ]

@@ -2484,5 +2484,179 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "san-260",
+    "theme": "sante",
+    "texte_neutre": "Développer des intelligences artificielles médicales françaises entraînées sur les données de santé françaises.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Des IA médicales françaises entraînées sur nos propres données de santé",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 4
+      }
+    ],
+    "explication": "L'idée est de concevoir en France des outils d'intelligence artificielle pour la médecine, par exemple pour aider au diagnostic. Ils apprendraient à partir des données de santé des patients français, qu'une plateforme publique, le Health Data Hub, rassemble déjà en partie.",
+    "sources": [
+      "src-cnil-2024-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-261",
+    "theme": "sante",
+    "texte_neutre": "Héberger en Europe les données sensibles (État, santé, secteurs vitaux) sous le label de sécurité SecNumCloud, à l'abri des lois étrangères.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Héberger les données sensibles (État, santé, secteurs vitaux) en Europe, à la norme SecNumCloud, hors d’atteinte des lois extraterritoriales",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 5
+      }
+    ],
+    "explication": "SecNumCloud est une qualification délivrée par l'Agence nationale de la sécurité des systèmes d'information aux hébergeurs qui respectent des règles de sécurité strictes. Les données de l'État, de santé et des secteurs vitaux devraient être stockées en Europe chez ces hébergeurs, pour qu'aucun pays étranger ne puisse en exiger l'accès au nom de ses propres lois.",
+    "sources": [
+      "src-cnil-2024-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-262",
+    "theme": "sante",
+    "texte_neutre": "Confier aux régions l'enseignement professionnel et l'orientation, et aux départements la santé scolaire, pour regrouper les missions liées à la santé de l'enfant.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Aux régions reviendront ainsi l’enseignement professionnel et l’orientation, aux départements la santé scolaire, pour bâtir un véritable bloc de compétences autour de la santé de l’enfant.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24
+      }
+    ],
+    "explication": "Les départements s'occupent déjà de la protection maternelle et infantile, qui suit les jeunes enfants. Ils prendraient aussi en charge les médecins et infirmiers scolaires, aujourd'hui rattachés à l'Éducation nationale. Les régions, elles, piloteraient les lycées professionnels et l'orientation des élèves.",
+    "sources": [
+      "src-senat-delegation-aux-collectivites-terri-2024-12",
+      "src-senat-delegation-aux-collectivites-terri-2024-12-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-263",
+    "theme": "sante",
+    "texte_neutre": "Réinstaller peu à peu dans les écoles les classes du secteur médico-social.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "les unités d’enseignement du secteur médico-social seront progressivement réinstallées dans les murs de l’école, pour que les deux mondes cessent de s’ignorer.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29
+      }
+    ],
+    "explication": "Certains enfants handicapés vont dans des établissements spécialisés, comme les instituts médico-éducatifs, où ils ont classe sur place. Ces classes seraient déplacées petit à petit dans les écoles ordinaires, comme cela se fait déjà dans certains cas, pour que ces enfants côtoient les autres élèves.",
+    "sources": [
+      "src-mon-parcours-handicap-etat-cnsa-2025-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-264",
+    "theme": "sante",
+    "texte_neutre": "Créer des places en établissement adapté aux enfants pour qui une journée entière en classe ordinaire est trop éprouvante, d'abord là où, faute de solution en France, des familles envoient leur enfant en Belgique.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Pour certains enfants, une journée entière en classe ordinaire n’est pas une chance : c’est une épreuve, parfois une souffrance. Leur offrir un établissement conçu pour eux n’est pas les mettre à l’écart de l’école, c’est leur donner l’école qui leur convient, avec des professionnels formés et un projet qui les fait progresser. Nous créerons ces places, en priorité là où des familles doivent aujourd’hui envoyer leur enfant en Belgique faute de solution en France.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29
+      }
+    ],
+    "explication": "Certains enfants ne supportent pas une journée entière dans une classe ordinaire. La mesure ouvrirait pour eux des places dans des établissements adaptés, en commençant par les endroits où des familles envoient leur enfant en Belgique faute de solution en France.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
