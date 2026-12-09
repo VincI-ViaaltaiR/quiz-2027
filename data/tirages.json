@@ -6600,5 +6600,128 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-travail",
+    "parti": "renaissance",
+    "theme": "travail",
+    "graine": "renaissance-travail-2026-12-09",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-09",
+    "extraits": [
+      {
+        "id": "trv-155",
+        "citation": "Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA d'ici 2030, à tous les niveaux de qualification, dans les PME et les ETI comme dans les grands groupes.",
+        "url": "https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia",
+        "empreinte": "0120b45c379b3493a5dd4a270c65d73c9c0e696801cc20d4011e4940e69e39ac",
+        "tiree": true
+      },
+      {
+        "id": "trv-145",
+        "citation": "Gabriel Attal veut que l'employeur et le salarié puissent adapter plus facilement les horaires à la situation personnelle, en maintenant le nombre d'heures mensuelles et le bon fonctionnement de l'entreprise.",
+        "url": "https://attalpresident.fr/programme/mesures/horaires-adaptes-vie-de-famille",
+        "empreinte": "1715a0f53e6455a04a5b8b8ff705716dd58ea868e79dc7ec14fe8029d22a0617",
+        "tiree": true
+      },
+      {
+        "id": "trv-141",
+        "citation": "Gabriel Attal veut introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition.",
+        "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+        "empreinte": "4881ba07bce8555b9943cd6148cf33a8609f32f95f37926a381a06ca3566238b",
+        "tiree": true
+      },
+      {
+        "id": "trv-144",
+        "citation": "Le salaire médian s'établit aujourd'hui à 2 200 € nets par mois. Gabriel Attal propose une hausse de 250 € nets mensuels à ce niveau de rémunération, dès le début 2027. Elle passe par la suppression de cotisations qui pèsent sur le travail, sans négociation salariale ni contrainte nouvelle sur les entreprises.",
+        "url": "https://attalpresident.fr/programme/mesures/droit-au-brut",
+        "empreinte": "4c80e8968bc24052997cb0da9f61dc3ddef0eb482f4aab0a2d78617e3f3df442",
+        "tiree": true
+      },
+      {
+        "id": "trv-147",
+        "citation": "Gabriel Attal veut rendre obligatoire le fléchage de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite. La moitié reste immédiatement disponible pour le salarié.",
+        "url": "https://attalpresident.fr/programme/mesures/interessement-vers-epargne-retraite",
+        "empreinte": "4e92441e5ea8628f57754631c93eb198139acbd9ab2bcbf2d67ce0def7789d2c",
+        "tiree": true
+      },
+      {
+        "id": "trv-153",
+        "citation": "Gabriel Attal veut créer un statut Auto-TPE pour faciliter l'embauche du premier salarié.",
+        "url": "https://attalpresident.fr/programme/mesures/statut-auto-tpe",
+        "empreinte": "548f8731952c8a1d35dccb6959f95c2d5d826043485541df1115dca00c41bf81",
+        "tiree": false
+      },
+      {
+        "id": "trv-149",
+        "citation": "La réforme de l'assurance chômage engagée par Gabriel Attal lorsqu'il était Premier ministre n’a jamais été mise en oeuvre, interrompue par la dissolution. Gabriel Attal veut la reprendre dès le début du mandat, avec deux objectifs : remettre les Français en emploi et dégager 5 milliards d'euros d'économies.",
+        "url": "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards",
+        "empreinte": "63339db1fbf9316d199bc2634e4b3c20745a164dcdf6ebe9b2824c701095458f",
+        "tiree": false
+      },
+      {
+        "id": "trv-151",
+        "citation": "Les mêmes règles s'appliquent à tous, dans un système universel qui remplace l'empilement actuel.",
+        "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+        "empreinte": "6a3d63564c690f23dd58dd9c0830aa727ab581344e4e0fafb13e6f90f2b7285a",
+        "tiree": false
+      },
+      {
+        "id": "trv-148",
+        "citation": "Gabriel Attal veut lancer dès 2027 un plan de formation et de reconversion vers les métiers de la géoénergie.",
+        "url": "https://attalpresident.fr/programme/mesures/reconversion-geoenergie",
+        "empreinte": "8eda8aceba7acc74edd14ff1bd4665589223da2ddb3e01ec419f1d4c15890abc",
+        "tiree": false
+      },
+      {
+        "id": "trv-150",
+        "citation": "Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation.",
+        "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+        "empreinte": "a41ab1891530c7c28002490e26d01f62a0fadb13f0346e95e088a65c4b0c4e91",
+        "tiree": false
+      },
+      {
+        "id": "trv-143",
+        "citation": "Gabriel Attal se fixe un objectif chiffré : diviser par deux le nombre d'accidents du travail en dix ans.",
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-accidents-du-travail",
+        "empreinte": "a93dc9f17d76537ce7b49d0df49c127e34a83f630e118cef233eecdd8815b2f6",
+        "tiree": false
+      },
+      {
+        "id": "trv-140",
+        "citation": "Gabriel Attal veut un accompagnement financier direct pour les professionnels dépendants de leur véhicule, en priorité dans les territoires ruraux, où l'on ne peut pas travailler sans rouler.",
+        "url": "https://attalpresident.fr/programme/mesures/aide-professionnels-vehicule",
+        "empreinte": "ca5c5d67223172efe29559c9fee07205a854505aeb7b09438aa46c85de5f9e08",
+        "tiree": false
+      },
+      {
+        "id": "trv-154",
+        "citation": "Gabriel Attal propose de supprimer le plafond d'heures supplémentaires fixé par le Code du travail.",
+        "url": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires",
+        "empreinte": "d95205cab35cd50857a5b333836c2f08737314aa2ef95079a26daa7b002ecaf9",
+        "tiree": false
+      },
+      {
+        "id": "trv-146",
+        "citation": "Gabriel Attal veut étendre l'intéressement aux petites structures.",
+        "url": "https://attalpresident.fr/programme/mesures/interessement-petites-structures",
+        "empreinte": "ec0d0d6170087daa00ff3268efbb3e98f71785df0afcb30ef8d0e4e9b2974648",
+        "tiree": false
+      },
+      {
+        "id": "trv-152",
+        "citation": "Gabriel Attal veut encourager, là où c'est possible, la semaine en quatre jours, en maintenant le nombre d'heures mensuelles et le bon fonctionnement de l'entreprise.",
+        "url": "https://attalpresident.fr/programme/mesures/semaine-quatre-jours",
+        "empreinte": "f114d96a1172cbe45fa06e4ad6939ac1ec47c0dd0b70b386810315474b3d8526",
+        "tiree": false
+      },
+      {
+        "id": "trv-142",
+        "citation": "Gabriel Attal veut repartir de zéro et remplacer le Code du travail par une Constitution du travail d'une cinquantaine de pages, écrite par le Gouvernement, des experts et les partenaires sociaux.",
+        "url": "https://attalpresident.fr/programme/mesures/constitution-du-travail",
+        "empreinte": "f57e58ed8cfa483486dc55a35e32009ffde932dfa4517e1daecced4ee10700db",
+        "tiree": false
+      }
+    ]
   }
 ]

@@ -2963,5 +2963,172 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "trv-141",
+    "theme": "travail",
+    "texte_neutre": "Ajouter au système de retraite par répartition une part de retraite par capitalisation, c'est-à-dire financée par une épargne placée.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition.",
+        "url": "https://attalpresident.fr/programme/mesures/capitalisation-startups"
+      }
+    ],
+    "explication": "Une partie de la retraite viendrait d'une épargne placée, et son montant dépendrait de ce que rapportent ces placements. Des plans d'épargne retraite existent déjà, certains ouverts par le salarié lui-même, d'autres mis en place par l'entreprise.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-144",
+    "theme": "travail",
+    "texte_neutre": "Augmenter de 250 € net par mois les salaires au niveau médian (2 200 € net) dès début 2027, en supprimant des cotisations sur les salaires.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Le salaire médian s'établit aujourd'hui à 2 200 € nets par mois. Gabriel Attal propose une hausse de 250 € nets mensuels à ce niveau de rémunération, dès le début 2027. Elle passe par la suppression de cotisations qui pèsent sur le travail, sans négociation salariale ni contrainte nouvelle sur les entreprises.",
+        "url": "https://attalpresident.fr/programme/mesures/droit-au-brut"
+      }
+    ],
+    "explication": "Les cotisations sont prélevées sur le salaire brut ; celles du salarié financent surtout sa retraite. En supprimant une partie des cotisations, la mesure augmenterait de 250 € net par mois, dès début 2027, le salaire médian, qu'elle situe à 2 200 € net : la moitié des salariés gagnent plus, l'autre moitié moins.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-01",
+      "src-insee-2025-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-145",
+    "theme": "travail",
+    "texte_neutre": "Permettre à l'employeur et au salarié d'adapter plus facilement les horaires à la vie personnelle, sans changer le nombre d'heures par mois ni gêner l'entreprise.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut que l'employeur et le salarié puissent adapter plus facilement les horaires à la situation personnelle, en maintenant le nombre d'heures mensuelles et le bon fonctionnement de l'entreprise.",
+        "url": "https://attalpresident.fr/programme/mesures/horaires-adaptes-vie-de-famille"
+      }
+    ],
+    "explication": "L'employeur et le salarié pourraient s'entendre plus facilement pour aménager les horaires selon la vie personnelle. Deux conditions : le nombre d'heures travaillées dans le mois reste le même, et l'organisation de l'entreprise n'en souffre pas.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-147",
+    "theme": "travail",
+    "texte_neutre": "Obliger à placer la moitié des primes d'intéressement et de participation sur un plan d'épargne retraite, l'autre moitié restant disponible tout de suite.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut rendre obligatoire le fléchage de 50 % de l'intéressement et de la participation vers des plans d'épargne retraite. La moitié reste immédiatement disponible pour le salarié.",
+        "url": "https://attalpresident.fr/programme/mesures/interessement-vers-epargne-retraite"
+      }
+    ],
+    "explication": "L'intéressement et la participation sont des primes versées aux salariés selon les résultats de leur entreprise. Le salarié peut déjà choisir de les placer sur un plan d'épargne. La moitié irait obligatoirement sur un plan d'épargne retraite, bloquée en principe jusqu'à la retraite, et il pourrait toucher l'autre moitié tout de suite.",
+    "sources": [
+      "src-service-public-gouv-fr-dila-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-155",
+    "theme": "travail",
+    "texte_neutre": "Former 20 millions de salariés à l'intelligence artificielle d'ici 2030, à tous les niveaux de qualification et dans les entreprises de toutes tailles.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal fixe un objectif national d'urgence : former 20 millions de salariés à l'IA d'ici 2030, à tous les niveaux de qualification, dans les PME et les ETI comme dans les grands groupes.",
+        "url": "https://attalpresident.fr/programme/mesures/vingt-millions-salaries-ia"
+      }
+    ],
+    "explication": "La mesure prévoit de former 20 millions de salariés à l'intelligence artificielle d'ici 2030. Ces formations concerneraient tous les niveaux de qualification, dans les petites comme dans les grandes entreprises.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

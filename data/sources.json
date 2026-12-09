@@ -998,5 +998,49 @@
     "date": "2016-08-10",
     "citation": "Toutefois, lorsque les travaux sont exécutés dans des locaux habités, les agents de contrôle de l'inspection du travail mentionnés à l'article L. 8112-1 ne peuvent y pénétrer qu'après avoir reçu l'autorisation des personnes qui les occupent.",
     "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-service-public-gouv-fr-dila-2026-07",
+    "titre": "Participation",
+    "auteur": "Service-public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2141",
+    "date": "2026-07-21",
+    "citation": "le salarié peut demander à percevoir immédiatement la somme ou à la placer",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-10",
+    "titre": "Plan d'épargne retraite (PER)",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982",
+    "date": "2026-10-12",
+    "citation": "Le PER individuel est ouvert à tous. [...] Le PER d'entreprise obligatoire (appelé aussi PERO) est un plan ouvert à tous les salariés d'une entreprise",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-01",
+    "titre": "Cotisations salariales - Salarié du secteur privé",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F2302?profil=tout",
+    "date": "2026-01-01",
+    "citation": "En plus des cotisations sociales versées par l'employeur, les cotisations salariales sont déduites du salaire brut du salarié.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-insee-2025-10",
+    "titre": "Les salaires dans le secteur privé en 2024 (Insee Première n° 2079)",
+    "auteur": "Insee",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.insee.fr/fr/statistiques/8657156",
+    "date": "2025-10-23",
+    "citation": "En 2024, la moitié des salariés du secteur privé perçoit moins de 2 190 euros net par mois en EQTP",
+    "verifie_le": "2026-12-09"
   }
 ]
