@@ -6723,5 +6723,219 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-travail",
+    "parti": "horizons",
+    "theme": "travail",
+    "graine": "horizons-travail-2026-12-09",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-09",
+    "extraits": [
+      {
+        "id": "trv-172",
+        "citation": "Édouard Philippe s’engage à sauver nos retraites sans hausse des cotisations.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "10debf9b23edb8e950ddfe5af2dd93c4300cf4c5133080a9ef84be6df5d1dcd4",
+        "tiree": true
+      },
+      {
+        "id": "trv-165",
+        "citation": "Édouard Philippe propose un temps partiel parental : après un congé parental, le parent pourra travailler à 80 % tout en étant payé 100 % pendant deux mois.",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "1257a46b33892270fc8e22f7700c45230d1f03bcc146a7201c71b7acb001f4a0",
+        "tiree": true
+      },
+      {
+        "id": "trv-178",
+        "citation": "Édouard Philippe propose de réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat. Dans les fonctions de bureau, un fonctionnaire sur trois partant à la retraite ne sera pas remplacé, grâce aux gains de productivité générés par l’IA.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "1cd3edf316e4325add9a2adf8b70124a06e73e91acc1b5223cb688647e22bac9",
+        "tiree": true
+      },
+      {
+        "id": "trv-176",
+        "citation": "Édouard Philippe veut développer le cumul emploi-retraite",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "26b284a2caa3b527c42ba55fd0b4141dbfe485a3d6df65302e2ecd31d15f39bc",
+        "tiree": true
+      },
+      {
+        "id": "trv-180",
+        "citation": "Édouard Philippe veut permettre le cumul intégral de l’AAH et des revenus du travail pendant un an après la reprise d’un emploi, contre 6 mois aujourd’hui.",
+        "url": "https://www.edouardphilippe.fr/programme/handicap",
+        "empreinte": "467bfe816c76a117c01790008a637912f572fb4ace34e24c693991af1070be54",
+        "tiree": true
+      },
+      {
+        "id": "trv-167",
+        "citation": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "4c3ec396974540aec98794426e9b0317b9cb161ed04c9abd23f96c81a7b6b6cb",
+        "tiree": false
+      },
+      {
+        "id": "trv-175",
+        "citation": "Édouard Philippe veut ouvrir un plan d’épargne retraite à chaque Français, avec un premier versement de 500 € par l’État dès le premier emploi.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "5d6066535ca0be18046702fec6d8426571c57fd00cd26e6755723270a566fe01",
+        "tiree": false
+      },
+      {
+        "id": "trv-159",
+        "citation": "les entreprises ne paieront plus de cotisation patronale au-delà de la 37e heure",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "836b2f4a343f504ba08aa4724cf61bfa08124fa203a8eb21aeaaf1cc4b961b28",
+        "tiree": false
+      },
+      {
+        "id": "trv-157",
+        "citation": "Édouard Philippe veut permettre aux entreprises de fixer librement leur temps de travail, par accord d’entreprise, de la manière la plus adaptée à leur activité, pour sortir des 35 heures.",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "8c99fd49d04e79fea19032d23c70b5609bb7eeeab9d5758ab77debd0bce16f0e",
+        "tiree": false
+      },
+      {
+        "id": "trv-162",
+        "citation": "Que changera Édouard Philippe pour les arrêts de travail ? Édouard Philippe veut appliquer le même système dans le public et dans le privé. Un employeur qui soupçonne un abus pourra le signaler simplement, ce qui entraînera un contrôle systématique.",
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "empreinte": "911a1dc63158ff5d1543d81b1ed98e10b8643488094d84bc1c0a14c587a87925",
+        "tiree": false
+      },
+      {
+        "id": "trv-168",
+        "citation": "Édouard Philippe maintient leur âge de départ actuel : 55 ans pour les personnes en situation de handicap, 60 ans en cas d’incapacité permanente et 62 ans en cas d’invalidité.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "918b357c803c8947e4a2ad7745128eed97ed1233b4c70da7b2f40b3699e4e8f1",
+        "tiree": false
+      },
+      {
+        "id": "trv-181",
+        "citation": "Le SMIC mahorais atteint 87,5 % du niveau national : il veut accélérer la convergence jusqu’à l’égalité, de façon maîtrisée et financée, en accompagnant les petites entreprises qui craignent la hausse du coût du travail.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "927b820ea15adde1253cf6343c87931c5d073cc48fe1688ff6b2b86bba6e2a3c",
+        "tiree": false
+      },
+      {
+        "id": "trv-184",
+        "citation": "Édouard Philippe veut une loi de programmation économique pour les outre-mer, pour encourager l’apprentissage, la lutte contre le chômage et l’attractivité économique des territoires.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "a81ee51c3c0b00bc3caa0fd0b7359f7078ce8f145480a1aa573479d8384818d0",
+        "tiree": false
+      },
+      {
+        "id": "trv-179",
+        "citation": "diminuer de 30 % le nombre d’allocataires du RSA en intensifiant le suivi individuel, en améliorant l’insertion dans les métiers en tension et en luttant contre les abus.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "a988485ac8b8cef49f0eec9a285da0eeeb4516dd2cfb447f273494926ddfbfa7",
+        "tiree": false
+      },
+      {
+        "id": "trv-161",
+        "citation": "Édouard Philippe veut instaurer trois jours de carence pour tout le monde, dans le privé comme dans le public, pour limiter les abus et mettre fin à « l’open bar » des arrêts maladie.",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "a9aea4a49578e97c42a545c4d87bade818b5ad305345b9462d670068ff851183",
+        "tiree": false
+      },
+      {
+        "id": "trv-182",
+        "citation": "Avec Édouard Philippe, le SMIC et les retraites de Mayotte rejoindront-ils ceux de l’Hexagone ? Oui, c’est l’objectif.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "af1eb5b0e28d81ac5f97ebc89c66db5b15aafce13156bbfb778016565b68eb55",
+        "tiree": false
+      },
+      {
+        "id": "trv-173",
+        "citation": "Édouard Philippe exclut toute baisse des pensions.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "af77033dff458aea1640ae761aa777d6f487db711fcd423910ec23cead31e631",
+        "tiree": false
+      },
+      {
+        "id": "trv-163",
+        "citation": "Édouard Philippe veut créer une période incompressible de 3 à 6 mois entre un arrêt maladie et une rupture conventionnelle.",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "b1aa8aa963a2e10c3e5b51c2ae55c94f77d672467d92dd47341ee211a9f07dfd",
+        "tiree": false
+      },
+      {
+        "id": "trv-174",
+        "citation": "Édouard Philippe veut généraliser à tous les salariés la retraite par capitalisation collective, qui existe et fonctionne déjà très bien pour les fonctionnaires",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "bc6c58d8b00c817a4f820e1c20276c95de0c11ae9d37645fbceae0dcf2c03392",
+        "tiree": false
+      },
+      {
+        "id": "trv-169",
+        "citation": "Édouard Philippe maintient les départs anticipés pour carrières longues. Ceux qui ont commencé à travailler tôt pourront toujours partir avant les autres.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "c138c53f651427567d2c1b9862a8cd0ccb14a1e34d92b06bf677cf1a8251e078",
+        "tiree": false
+      },
+      {
+        "id": "trv-183",
+        "citation": "Édouard Philippe va-t-il toucher à la surrémunération des fonctionnaires outre-mer ? Non. Édouard Philippe l’a dit clairement : la question de la surrémunération ne sera pas abordée lors du prochain quinquennat.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "c144740045d40f083917a903aa01e945158f1927959b144f79eb62acef4521a0",
+        "tiree": false
+      },
+      {
+        "id": "trv-177",
+        "citation": "Il veut aussi développer la retraite progressive",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "cf213de5e05ae12a01327d2db5e97a3bd6f6e4905ad89b4f3f953aa3f6ae9302",
+        "tiree": false
+      },
+      {
+        "id": "trv-170",
+        "citation": "Édouard Philippe veut que la définition des critères de pénibilité soit négociée avec les partenaires sociaux, qui connaissent le mieux la réalité des métiers.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "d39f6cc91b6ba9aa2408637d54a8d914f6fb97f1071b5cae6c690844559f9d0c",
+        "tiree": false
+      },
+      {
+        "id": "trv-156",
+        "citation": "Édouard Philippe veut réduire l’écart entre le salaire brut et le salaire net pour que les Français aient plus de pouvoir d’achat. Pour cela, il veut baisser la dépense sociale : une partie des économies réalisées sur les retraites, l’assurance chômage et les arrêts maladie sera redistribuée en pouvoir d’achat pour les salariés.",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "daf79c6fc6ce3cdb057e71015262343a1b4ae9c8594b812594e1e376439a7345",
+        "tiree": false
+      },
+      {
+        "id": "trv-160",
+        "citation": "Édouard Philippe propose de limiter l’indemnisation chômage à 12 mois au maximum, contre 18 mois aujourd’hui, comme en Allemagne. Les plus de 50 ans ne seront pas concernés.",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "dbdccaa64c589e5ea5ffec9a8a268ed7024e47259e43a0ff98474f6a10efa526",
+        "tiree": false
+      },
+      {
+        "id": "trv-171",
+        "citation": "Confier la gestion du système de retraites aux partenaires sociaux une fois les retraites revenues à l’équilibre.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "e72d2fffd155e697bbe1934aa9752b60eeb2557b6af85eeadda8c56f7eb0600c",
+        "tiree": false
+      },
+      {
+        "id": "trv-166",
+        "citation": "Édouard Philippe propose de porter l’âge de départ à 65 ans en moins de dix ans.",
+        "url": "https://www.edouardphilippe.fr/programme/retraites",
+        "empreinte": "ef9485f8d17455f2f478289acf847e06795bd9e81f1b60b23cc7c41945ea34c6",
+        "tiree": false
+      },
+      {
+        "id": "trv-158",
+        "citation": "Les heures travaillées au-delà de 35 heures seront exonérées d’impôt et de cotisations salariales",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "fabc24ec249ffde2229f8306e3f1ff1c8bea532bdd5941765de8474045d2bb1b",
+        "tiree": false
+      },
+      {
+        "id": "trv-164",
+        "citation": "Il propose d’adapter l’enseignement, le recrutement et la formation continue à l’intelligence artificielle, avec notamment un véritable droit à la reconversion pour les salariés dont le métier est menacé.",
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "empreinte": "fb4014a4015f8fd05a127355e95074173c070848dc0980944505098ed6196d77",
+        "tiree": false
+      }
+    ]
   }
 ]

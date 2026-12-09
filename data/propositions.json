@@ -3130,5 +3130,138 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "trv-165",
+    "theme": "travail",
+    "texte_neutre": "Permettre à un parent, après un congé parental, de travailler à 80 % en étant payé à 100 % pendant deux mois.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe propose un temps partiel parental : après un congé parental, le parent pourra travailler à 80 % tout en étant payé 100 % pendant deux mois.",
+        "url": "https://www.edouardphilippe.fr/programme/travail"
+      }
+    ],
+    "explication": "Après un congé parental, un parent pourrait reprendre le travail à 80 % tout en gardant son salaire complet pendant deux mois.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-176",
+    "theme": "travail",
+    "texte_neutre": "Faciliter le cumul d'une pension de retraite avec un revenu d'activité.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut développer le cumul emploi-retraite",
+        "url": "https://www.edouardphilippe.fr/programme/retraites"
+      }
+    ],
+    "explication": "Le cumul emploi-retraite permet déjà de toucher sa pension tout en travaillant, sous certaines conditions. La mesure assouplirait ces conditions pour que les retraités qui veulent garder une activité puissent le faire plus facilement.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2026-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-178",
+    "theme": "travail",
+    "texte_neutre": "Supprimer 250 000 postes de fonctionnaires en cinq ans, sans remplacer un retraité sur trois dans les emplois de bureau, en s'appuyant sur l'intelligence artificielle.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe propose de réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat. Dans les fonctions de bureau, un fonctionnaire sur trois partant à la retraite ne sera pas remplacé, grâce aux gains de productivité générés par l’IA.",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      }
+    ],
+    "explication": "Le nombre de fonctionnaires baisserait de 250 000 en cinq ans. Dans les emplois de bureau, un départ à la retraite sur trois ne serait pas remplacé, et des outils d'intelligence artificielle prendraient en charge une partie du travail.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-180",
+    "theme": "travail",
+    "texte_neutre": "Permettre de cumuler entièrement l'allocation aux adultes handicapés et les revenus du travail pendant un an après une reprise d'emploi, contre six mois aujourd'hui.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut permettre le cumul intégral de l’AAH et des revenus du travail pendant un an après la reprise d’un emploi, contre 6 mois aujourd’hui.",
+        "url": "https://www.edouardphilippe.fr/programme/handicap"
+      }
+    ],
+    "explication": "L'allocation aux adultes handicapés est versée aux personnes handicapées qui ont peu de ressources. Elle baisse normalement quand leurs revenus augmentent. Une personne qui reprend un emploi garderait son allocation complète en plus de son salaire pendant un an, au lieu de six mois.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2026-09",
+      "src-service-public-fr-direction-de-l-informa-2026-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
