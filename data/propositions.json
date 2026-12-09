@@ -3438,5 +3438,182 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "trv-243",
+    "theme": "travail",
+    "texte_neutre": "Rétablir l'indexation automatique des salaires sur la hausse des prix, supprimée au début des années 1980.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel propose de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980 : les salaires augmenteraient automatiquement au rythme de la hausse des prix.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Les salaires augmenteraient automatiquement quand les prix montent, pour que le pouvoir d'achat ne recule pas avec l'inflation. Ce système a existé en France jusqu'au début des années 1980. Le SMIC, lui, est déjà revalorisé automatiquement en fonction des prix ; les autres salaires se négocient entre employeurs et salariés.",
+    "sources": [
+      "src-assemblee-nationale-commission-des-affai-2026-10",
+      "src-ministere-du-travail-code-du-travail-num-2008-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-244",
+    "theme": "travail",
+    "texte_neutre": "Exclure tout gel des pensions de retraite et les augmenter au même rythme que les prix.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel refuse tout gel des pensions et demande qu'elles augmentent au même rythme que les prix.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "La loi prévoit déjà que les pensions de retraite de base suivent la hausse des prix, mais le gouvernement et le Parlement peuvent y déroger, par exemple en les gelant une année. La mesure interdirait ces gels et garantirait une hausse au même rythme que les prix.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2025-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-245",
+    "theme": "travail",
+    "texte_neutre": "Porter le SMIC à 2 200 € brut par mois, contre 1 867 € depuis le 1er juin 2026, soit environ 333 € de plus.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Le SMIC est le salaire minimum : un employeur ne peut pas payer un salarié moins que ce montant. Il passerait à 2 200 € brut par mois, soit environ 333 € de plus qu'au 1er juin 2026. Le brut est le salaire avant les cotisations : ce que le salarié touche réellement est plus bas.",
+    "sources": [
+      "src-service-public-fr-dila-2026-05",
+      "src-service-public-fr-dila-2026-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-246",
+    "theme": "travail",
+    "texte_neutre": "Abroger entièrement la réforme des retraites de 2023 et ramener l'âge de départ de 64 à 60 ans, à taux plein.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "La réforme de 2023 fait passer peu à peu l'âge légal de départ de 62 à 64 ans. La loi de financement de la Sécurité sociale pour 2026 a suspendu ce relèvement. La mesure supprimerait toute la réforme et fixerait l'âge de départ à 60 ans, sans décote, c'est-à-dire sans la baisse de pension appliquée quand on part trop tôt.",
+    "sources": [
+      "src-legifrance-2023-04",
+      "src-service-public-fr-dila-2026-07",
+      "src-l-assurance-retraite-2025-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-247",
+    "theme": "travail",
+    "texte_neutre": "Mener une politique industrielle de long terme pilotée par l'État et donner aux salariés de nouveaux pouvoirs d'intervention.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Il propose une nouvelle ère industrielle fondée sur une stratégie de l'État à long terme et de nouveaux pouvoirs d’intervention des salariés",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "L'État définirait et conduirait lui-même une stratégie pour l'industrie, pensée sur le long terme. Les salariés auraient aussi de nouveaux moyens d'intervenir dans la vie de leur entreprise.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

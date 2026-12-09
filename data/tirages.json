@@ -7423,5 +7423,58 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "pcf-travail",
+    "parti": "pcf",
+    "theme": "travail",
+    "graine": "pcf-travail-2026-12-09",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-09",
+    "extraits": [
+      {
+        "id": "trv-247",
+        "citation": "Il propose une nouvelle ère industrielle fondée sur une stratégie de l'État à long terme et de nouveaux pouvoirs d’intervention des salariés",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "12420c70654256b4d87d3b0f16d9ee30bd46274b818817a6d6d80c996f6f24df",
+        "tiree": true
+      },
+      {
+        "id": "trv-245",
+        "citation": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "2ab3837b690214f5f89e0e5831c7e9ca9be21be8be75fe261f9ae33b61e201df",
+        "tiree": true
+      },
+      {
+        "id": "trv-246",
+        "citation": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "30bdc224245b9b366b1ad38b2242f80654f387fba9e20fb32601379654c582c6",
+        "tiree": true
+      },
+      {
+        "id": "trv-243",
+        "citation": "Fabien Roussel propose de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980 : les salaires augmenteraient automatiquement au rythme de la hausse des prix.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "5e8e15241a79416e3cc672c60901960aa3438a0bd03b193555f568e5bed5a382",
+        "tiree": true
+      },
+      {
+        "id": "trv-244",
+        "citation": "Fabien Roussel refuse tout gel des pensions et demande qu'elles augmentent au même rythme que les prix.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "85812bfdabec1144b1a9494fc23e18ab149f1103fd6336982d0a52953ea9ab50",
+        "tiree": true
+      },
+      {
+        "id": "trv-248",
+        "citation": "Fabien Roussel veut contraindre les entreprises à payer les femmes autant que les hommes en un an. L'État devra montrer l'exemple dans la fonction publique.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "cdfdedbe0e44310e742ded867e3c04d1dd8eada0c119b7e63d1ecb967a8faebc",
+        "tiree": false
+      }
+    ]
   }
 ]

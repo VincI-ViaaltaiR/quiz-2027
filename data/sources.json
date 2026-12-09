@@ -1141,5 +1141,104 @@
     "date": "2026-02-26",
     "citation": "9 accidents du travail mortels en lien possible avec la chaleur ont été notifiés par la Direction Générale du Travail. Six de ces accidents du travail mortels sont survenus dans le cadre d'une activité professionnelle de construction et travaux ou d'agriculture.",
     "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2025-12",
+    "titre": "Pensions de retraite de base : quelle revalorisation au 1er janvier 2026 ?",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17919",
+    "date": "2025-12-24",
+    "citation": "Ces pensions ont été revalorisées le 1er janvier 2026 selon la règle légale d’indexation sur l’inflation.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-05",
+    "titre": "Salaire minimum",
+    "auteur": "Service-public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18916",
+    "date": "2026-05-18",
+    "citation": "Le Smic mensuel brut pour un temps plein s’élèvera à 1 867,02 €,",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-12",
+    "titre": "Smic (salaire minimum interprofessionnel de croissance)",
+    "auteur": "Service-public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2300",
+    "date": "2026-12-01",
+    "citation": "Le Smic correspond au salaire horaire minimum légal sur la base de la durée du travail de 35 heures hebdomadaires",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-legifrance-2023-04",
+    "titre": "LOI n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023",
+    "auteur": "Légifrance",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047445077",
+    "date": "2023-04-14",
+    "citation": "Au premier alinéa, le mot : « soixante-deux » est remplacé par le mot : « soixante-quatre »",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-07",
+    "titre": "Réforme des retraites",
+    "auteur": "Service-public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18997",
+    "date": "2026-07-15",
+    "citation": "La réforme des retraites de 2023 prévoyait de relever progressivement l'âge légal de départ à la retraite à 64 ans. Elle a été suspendue jusqu'en 2028 dans le cadre de la loi de financement de la Sécurité sociale pour 2026.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-l-assurance-retraite-2025-06",
+    "titre": "La décote : quels effets ?",
+    "auteur": "L'Assurance retraite",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/actif/2025/la-decote-quels-effets.html",
+    "date": "2025-06-23",
+    "citation": "La décote est une réduction du taux de calcul de votre retraite de base",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-insee-2024-03",
+    "titre": "Salaire minimum de croissance",
+    "auteur": "INSEE",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.insee.fr/fr/metadonnees/definition/c1006",
+    "date": "2024-03-08",
+    "citation": "La garantie du pouvoir d’achat des salariés rémunérés au Smic est assurée par l’indexation du Smic horaire sur l’évolution des prix à la consommation hors tabac des ménages du premier quintile de la distribution des niveaux de vie.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-des-affai-2026-10",
+    "titre": "Rapport fait au nom de la commission des affaires sociales sur la proposition de loi visant l'augmentation des salaires et des pensions",
+    "auteur": "Assemblée nationale, commission des affaires sociales",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B3350.raw",
+    "date": "2026-10-19",
+    "citation": "C'est le « tournant de la rigueur » de 1982-1983 qui y a mis fin.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-ministere-du-travail-code-du-travail-num-2008-05",
+    "titre": "Code du travail, article L3231-4",
+    "auteur": "Ministère du Travail (Code du travail numérique, reprise de Légifrance)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l3231-4",
+    "date": "2008-05-01",
+    "citation": "La garantie du pouvoir d'achat des salariés prévue au 1° de l'article L. 3231-2 est assurée par l'indexation du salaire minimum de croissance sur l'évolution de l'indice national des prix à la consommation institué comme référence par voie réglementaire.",
+    "verifie_le": "2026-12-09"
   }
 ]
