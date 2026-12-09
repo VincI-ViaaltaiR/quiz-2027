@@ -3403,5 +3403,40 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "trv-242",
+    "theme": "travail",
+    "texte_neutre": "Ouvrir des discussions avec les syndicats et le patronat pour adapter les conditions de travail aux chaleurs extrêmes.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14
+      }
+    ],
+    "explication": "Les syndicats et les représentants des employeurs négocieraient des règles pour travailler lors des fortes chaleurs. Ces discussions pourraient par exemple porter sur les horaires, les pauses ou l'arrêt de certaines tâches. Les métiers exercés en extérieur, comme le bâtiment ou l'agriculture, sont les plus exposés.",
+    "sources": [
+      "src-sante-publique-france-2026-02"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

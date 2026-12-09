@@ -7404,5 +7404,24 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "place-publique-travail",
+    "parti": "place-publique",
+    "theme": "travail",
+    "graine": "place-publique-travail-2026-12-09",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-09",
+    "extraits": [
+      {
+        "id": "trv-242",
+        "citation": "nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14,
+        "empreinte": "2a54b70488301ced81d69b5d8ecf315a36e54cc7ca7ce9c3f7f1dcc68af4cf7c",
+        "tiree": true
+      }
+    ]
   }
 ]

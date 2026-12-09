@@ -1130,5 +1130,16 @@
     "date": "2019-01-01",
     "citation": "Les contrats d'apprentissage conclus dans les entreprises de moins de deux cent cinquante salariés afin de préparer un diplôme ou un titre à finalité professionnelle équivalant au plus au baccalauréat ouvrent droit à une aide versée à l'employeur par l'Etat.",
     "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-sante-publique-france-2026-02",
+    "titre": "Chaleur et santé. Bilan de l'été 2025.",
+    "auteur": "Santé publique France",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.santepubliquefrance.fr/index.php/climat/fortes-chaleurs-canicule/bulletin-national/chaleur-et-sante-bilan-de-lete-2025",
+    "date": "2026-02-26",
+    "citation": "9 accidents du travail mortels en lien possible avec la chaleur ont été notifiés par la Direction Générale du Travail. Six de ces accidents du travail mortels sont survenus dans le cadre d'une activité professionnelle de construction et travaux ou d'agriculture.",
+    "verifie_le": "2026-12-09"
   }
 ]
