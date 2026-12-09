@@ -1240,5 +1240,60 @@
     "date": "2008-05-01",
     "citation": "La garantie du pouvoir d'achat des salariés prévue au 1° de l'article L. 3231-2 est assurée par l'indexation du salaire minimum de croissance sur l'évolution de l'indice national des prix à la consommation institué comme référence par voie réglementaire.",
     "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-06",
+    "titre": "Heures supplémentaires d'un salarié du secteur privé",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2391",
+    "date": "2026-06-08",
+    "citation": "Les heures supplémentaires effectuées sont exonérées des cotisations salariales",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-08",
+    "titre": "Validation des acquis de l'expérience (VAE)",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11135",
+    "date": "2026-08-13",
+    "citation": "La VAE est un moyen de faire reconnaître son expérience professionnelle ou extraprofessionnelle",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-06-b",
+    "titre": "Volontariat international en entreprise (VIE)",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/f10040",
+    "date": "2026-06-05",
+    "citation": "Une mission VIE dure entre 6 et 24 mois.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-06-c",
+    "titre": "Volontariat international en administration (VIA)",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13279",
+    "date": "2026-06-05",
+    "citation": "Une mission VIA est un service civique effectué pour des services de l'État français à l'étranger.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-service-public-fr-dila-fiche-publiee-sur-2025-09",
+    "titre": "Salarié détaché à l'étranger ou expatrié : quels effets sur la retraite ?",
+    "auteur": "Service-Public.fr (DILA), fiche publiée sur Justice.fr (ministère de la Justice)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.justice.fr/fiche/salarie-detache-etranger-expatrie-effets-retraite",
+    "date": "2025-09-01",
+    "citation": "Les périodes d’activité accomplies dans un pays ou un territoire ayant signé une convention de sécurité sociale avec la France sont prises en compte comme si elles avaient été accomplies en France.",
+    "verifie_le": "2026-12-09"
   }
 ]

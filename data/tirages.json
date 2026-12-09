@@ -7476,5 +7476,282 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "dlf-travail",
+    "parti": "dlf",
+    "theme": "travail",
+    "graine": "dlf-travail-2026-12-09",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-09",
+    "extraits": [
+      {
+        "id": "trv-257",
+        "citation": "Défiscaliser les heures supplémentaires : au-delà de 1 607 h/an pour un temps plein, chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an. Cette défiscalisation concernera les cotisations salariales (le net sera égal au brut).",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "04675c94265f2133cd3234522bc756d2c20ab6b87da3caea81fe788ed78cbbde",
+        "tiree": true
+      },
+      {
+        "id": "trv-271",
+        "citation": "Reconnaître pleinement le rôle essentiel des aidants, en particulier en créant une validation officielle de compétences permettant leur valorisation dans le monde professionnel.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "080ca3e02b10fe675e07f969494fc449d183fc1ecf9959a1cb7ccf683ad71c78",
+        "tiree": true
+      },
+      {
+        "id": "trv-268",
+        "citation": "Récompenser les entreprises qui favorisent les horaires compatibles avec la vie de famille par des allègements de charges ciblés.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "0b77ddc6d3d403e6647bf235d24f2b35d80f5545e22a3b1985c19d04511a77e9",
+        "tiree": true
+      },
+      {
+        "id": "trv-277",
+        "citation": "Mettre en avant aussi bien dans nos entreprises que dans nos établissements d’enseignement supérieur, le service civique du Volontariat International en Entreprise ou en Administration, permettant aux jeunes diplômés d’acquérir des compétences à l’international pour une durée allant de 12 à 36 mois (contre 6 à 24 mois actuellement).",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "0fa86dcaad09e2f059940a1ab4737a5e5bfeb4a14a8cf8e9123ef35767c0f07a",
+        "tiree": true
+      },
+      {
+        "id": "trv-281",
+        "citation": "Dans les pays ayant une convention bilatérale de retraite avec la France (via l’Assurance Pension à l’Étranger), ces droits seraient reconnus et intégrés automatiquement.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "2bd0ff851bfce5a446f6a26c342cda60bbad80d2034dfd4af82d93061e74e828",
+        "tiree": true
+      },
+      {
+        "id": "trv-274",
+        "citation": "Mettre en place un droit à la formation suite à un congé maternité ou congé parental pour faciliter les évolutions professionnelles.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "2c390c18d0c0383b32759849e15f101749b8c3fe2318b9d33ab6c2cf407fbe57",
+        "tiree": false
+      },
+      {
+        "id": "trv-272",
+        "citation": "Créer un label « F-H », permettant un allégement de cotisations pour les entreprises respectant l’égalité salariale",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "313848df1a7988f7ea5efd01769c0593ecb414540837306aadfe5b4c8d87c198",
+        "tiree": false
+      },
+      {
+        "id": "trv-273",
+        "citation": "remplacer l’index de l’égalité professionnelle par un score d’égalité salariale à poste égal, plus juste pour les hommes et plus valorisant pour les femmes.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "36e84d76ebcdd1cc05d6e43f6a3d73c024cf9e62be179822c259fd0176fc7870",
+        "tiree": false
+      },
+      {
+        "id": "trv-251",
+        "citation": "Augmenter le SMIC à 1600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises. Cette réduction sera dégressive afin d’éviter les effets de seuil et concernera 2,5 millions de salariés.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "4f29ace5353e30d55ee642fa670033ad16cf016473bad3a70eef1e78c774935d",
+        "tiree": false
+      },
+      {
+        "id": "trv-270",
+        "citation": "Debout la France défendra fermement le maintien intégral des pensions de réversion.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "542f5dfde9d0e9346e8a32fdb7ad46529ad91b6cd5a4e20bd28fb8b8e9c03a72",
+        "tiree": false
+      },
+      {
+        "id": "trv-278",
+        "citation": "Faciliter l’expatriation d’employés français par nos entreprises françaises pour une durée déterminée, par un système d’accords bilatéraux facilitant l’obtention de permis de travail à travers le monde, ainsi que par une série d’incitations fiscales et administratives simplifiant le processus d’expatriation et de retour en France.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "55d6301f8d1da7ac508a944ba46aeb907e3286c3d771183776387676904e1bbb",
+        "tiree": false
+      },
+      {
+        "id": "trv-269",
+        "citation": "Doper l’apprentissage en valorisant les filières professionnelles et en simplifiant l’accès aux entreprises.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "55f71251c40e503fcac11c503ccc491855e4a967d7bdddb8b2119ee58470dea7",
+        "tiree": false
+      },
+      {
+        "id": "trv-258",
+        "citation": "instaurer un label attractif pour les entreprises qui souhaitent faire participer leur personnel à un niveau significatif",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "5779e1845f88864b3e0e5a79c1b9b731119db0dbb47305c8f8e111ada625e76d",
+        "tiree": false
+      },
+      {
+        "id": "trv-252",
+        "citation": "Réindexer les pensions de retraite et les traitements des fonctionnaires sur l’inflation",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "57916dae5ce72a6dd3178bd36a067f021e19e0488dcb33699f957b7f7e6bed39",
+        "tiree": false
+      },
+      {
+        "id": "trv-254",
+        "citation": "L’âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "6e6a3448f2819e575053bf6fa188483f41c7cd64e98dadc7294676e5bf9e5d2d",
+        "tiree": false
+      },
+      {
+        "id": "trv-282",
+        "citation": "Campagnes d’information dans les consulats pour aider les expatriés à mieux comprendre leurs droits et cotiser volontairement s’ils le souhaitent.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "74d0b50f02c5602c83ebaff23372c22daddcc03fc077fa80ff3231dacc9e6f1a",
+        "tiree": false
+      },
+      {
+        "id": "trv-250",
+        "citation": "Doter chaque nouveau-né français d’un capital de 10 000 euros qui sera bloqué jusqu’à sa retraite et qui sera géré par un fonds public de capitalisation français, inspiré du modèle du fonds souverain norvégien. À 60 ans, le bénéficiaire disposerait ainsi d’un socle de retraite par capitalisation, qui viendrait en complément de la retraite par répartition.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "79a326510cf8596bb74ae94d96a76dfaf6187367d068042640fa7a4aebc3da9b",
+        "tiree": false
+      },
+      {
+        "id": "trv-260",
+        "citation": "renforcer les droits à la retraite des aidants",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "8d2aeb4979e4005dad9732cb6f08fe7ba58775f40e4f95754d239272a9cf87f7",
+        "tiree": false
+      },
+      {
+        "id": "trv-253",
+        "citation": "Rétablir la possibilité du cumul emploi-retraite entre 62 et 67 ans.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "967082722a78db42c13cdcd54073a752b09754a68b7a213c2f49375df79f7293",
+        "tiree": false
+      },
+      {
+        "id": "trv-263",
+        "citation": "Exonérer de cotisations patronales les entreprises recrutant un salarié reconnu travailleur handicapé avec un taux d’incapacité permanente supérieur à 50 %, pendant les deux premières années d’embauche.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "9b3d6e018d1d27b27231f8831edc7d213954d00b2074d754fc4420efb5b2593c",
+        "tiree": false
+      },
+      {
+        "id": "trv-275",
+        "citation": "Créer un congé parental rémunéré à 75% du SMIC pour une durée de trois ans, réparti entre père et mère (au minimum 9 mois pour chacun des 2 parents). Utilisable une seule fois par couple pour un seul enfant (2e ou 3e).",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "a36d5733727e1b149857a171fae986e54276ac6cd2115a2e3c52121ed0d1d51b",
+        "tiree": false
+      },
+      {
+        "id": "trv-284",
+        "citation": "Renforcer la formation aux métiers du patrimoine : architectes, artisans, alternance pour les métiers du bâti ancien, formations courtes pour auto-restaurateurs.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "a65d5ba5e7fd59a46914c66f2ade9b3d532d82a34a2756f051a761814543f7c8",
+        "tiree": false
+      },
+      {
+        "id": "trv-265",
+        "citation": "Autoriser le transfert des droits du Compte Personnel de Formation (CPF) au sein des familles. Lorsqu’un CPF n’est pas utilisé, il pourrait, dans certaines situations, être transféré à un proche, par exemple à un enfant en situation de handicap, afin de financer une formation et de simplifier les démarches.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "b724d4aef220deefa898e78c2a20b912fa6fb34bc4d0bc2042f71f6c08123cdc",
+        "tiree": false
+      },
+      {
+        "id": "trv-249",
+        "citation": "Abroger la directive dite « travailleurs détachés » qui légalise le travail low-cost et la concurrence déloyale des pays européens de l’Est et du Sud.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "c90aeb2c46e4a01317f1103c2f77e3d1e57f266071020ed9d45a76c2e044e11f",
+        "tiree": false
+      },
+      {
+        "id": "trv-261",
+        "citation": "Mettre en place une véritable politique de soutien aux aidants dans l’entreprise, afin qu’aider un proche ne conduise pas à devoir renoncer à son emploi.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "cebe4b129e187a7dbebedcf7b849c99b5bb7afab1b6bd4eeaa46458c897a0162",
+        "tiree": false
+      },
+      {
+        "id": "trv-255",
+        "citation": "Exonérer de charges patronales : Le premier emploi en CDI d’un jeune de moins de 26 ans pendant trois mois",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "d46091c3eea8fc468698dd5bac5365131d7b4171dc755b60b992c0788fb150b7",
+        "tiree": false
+      },
+      {
+        "id": "trv-262",
+        "citation": "Renforcer les contrôles et les incitations afin que les entreprises et les administrations respectent effectivement le quota légal de 6 % de personnes en situation de handicap, prévu par la loi de 1987.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "d8bfea74473e4ff0f52434f97c12f64e3b8886fd6d4818ae1bd38318d509c7f4",
+        "tiree": false
+      },
+      {
+        "id": "trv-280",
+        "citation": "Pour ceux ayant travaillé dans l’UE, création d’un guichet unique pour centraliser et convertir les cotisations étrangères en droits retraite français.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "dfd5c77e56a08f9fab94c4eda22c986aa5251c52be551024d433ed79cc0aef27",
+        "tiree": false
+      },
+      {
+        "id": "trv-259",
+        "citation": "Avoir zéro jeune sans formation d’avenir en proposant à chaque jeune sans diplôme une formation qualifiante intensive aux métiers manuels, aux métiers du numérique ou aux métiers des secteurs en demande, assortie d’un emploi à la clé dans les secteurs en pénurie de main-d’œuvre",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "e6e60b83de7408a2a2efe7a2298641eb678ad9f1606bd719d5edd7ecd66f6c73",
+        "tiree": false
+      },
+      {
+        "id": "trv-256",
+        "citation": "Le CDI d’un chômeur de longue durée (5 ans) pour insérer les personnes en extrême difficulté sociale pendant deux ans",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "e73d94700e32cc12c9cb024866cd4e2a4616fd40b09bcf552e2ace19206cde1f",
+        "tiree": false
+      },
+      {
+        "id": "trv-266",
+        "citation": "Développer une véritable politique d’accompagnement des personnes en situation de handicap auprès de France Travail.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "e8562b661766243869ccbe95f9403bedd601e3b9833eb091ecd79f988438ad00",
+        "tiree": false
+      },
+      {
+        "id": "trv-279",
+        "citation": "Pour les expatriés hors UE, mise en place d’un minimum vieillesse spécifique, tout en facilitant l’achat de trimestres.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "e8d58bb996142fc408ce016467a241e1110887579657e814e5981f2a98582929",
+        "tiree": false
+      },
+      {
+        "id": "trv-264",
+        "citation": "Doubler le nombre d’apprentis en situation de handicap, aujourd’hui estimé à environ 4 000, soit près de 1 % des apprentis.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "e8dc8da4649a34411969b7aa30a33277b42abb668cd8a5bc6512b2fa388f2f32",
+        "tiree": false
+      },
+      {
+        "id": "trv-285",
+        "citation": "Utiliser les chantiers de restauration comme outils de réinsertion et d’apprentissage pour jeunes non qualifiés et chômeurs de longue durée, dans le cadre d’un contrat de travail universel.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "ec39f21462a17e457c3507da180683e3ba426dd0e5a33e049d9e34feda269ec7",
+        "tiree": false
+      },
+      {
+        "id": "trv-267",
+        "citation": "Encourager les entreprises à offrir deux jours de télétravail par semaine aux parents d’enfants de moins de 3 ans, pour plus de souplesse et moins de stress.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "f3daa521a2154bb3e74c4293e029de397e5c93bf829024179f2a9bb528e817fd",
+        "tiree": false
+      },
+      {
+        "id": "trv-283",
+        "citation": "Incitations fiscales pour les Français de l’étranger cotisant volontairement à la Caisse des Français de l’Étranger (CFE).",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "f9f12656928939a638ac19d704f41abe34b14ebcd65cbf1d32089d67d9102865",
+        "tiree": false
+      },
+      {
+        "id": "trv-286",
+        "citation": "Maintien et clarification du régime des intermittents.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "fd9b7096f492d1d8ec6c34583616a18dbcde78974106bfda6ca4c6834421a4c0",
+        "tiree": false
+      },
+      {
+        "id": "trv-276",
+        "citation": "Assouplir la validation des trimestres de cotisation vieillesse pour les femmes de commerçants, artisans et agriculteurs qui ont œuvré à l’activité de leur conjoint, et ainsi permettre de mieux assurer leur protection.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "fddb0308571131b74ba7096a5690caeda5bed0b6342cde8d800d623c7d56ccef",
+        "tiree": false
+      }
+    ]
   }
 ]

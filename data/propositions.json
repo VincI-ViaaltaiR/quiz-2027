@@ -3615,5 +3615,174 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "trv-257",
+    "theme": "travail",
+    "texte_neutre": "Supprimer les cotisations salariales sur les heures supplémentaires au-delà de 1 607 heures par an pour un temps plein, dans la limite de 300 heures par an.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Défiscaliser les heures supplémentaires : au-delà de 1 607 h/an pour un temps plein, chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an. Cette défiscalisation concernera les cotisations salariales (le net sera égal au brut).",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+      }
+    ],
+    "explication": "Un temps plein correspond à 1 607 heures de travail par an. Au-delà, le salarié ne paierait plus de cotisations sur sa paie pour ses heures supplémentaires, jusqu'à 300 heures par an. Il toucherait donc plus en net. Ces heures bénéficient déjà d'une réduction de cotisations ; la mesure irait jusqu'à les supprimer.",
+    "sources": [
+      "src-service-public-fr-dila-2026-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-268",
+    "theme": "travail",
+    "texte_neutre": "Baisser les cotisations sociales des entreprises qui proposent des horaires compatibles avec la vie de famille.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Récompenser les entreprises qui favorisent les horaires compatibles avec la vie de famille par des allègements de charges ciblés.",
+        "url": "https://www.debout-la-france.fr/projet/famille/"
+      }
+    ],
+    "explication": "Les cotisations sociales sont les sommes que l'employeur verse en plus des salaires pour financer la protection sociale. Les entreprises qui proposent à leurs salariés des horaires compatibles avec la vie de famille en paieraient moins.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-271",
+    "theme": "travail",
+    "texte_neutre": "Créer une validation officielle des compétences des aidants, qui s'occupent d'un proche dépendant, pour les faire reconnaître par les employeurs.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Reconnaître pleinement le rôle essentiel des aidants, en particulier en créant une validation officielle de compétences permettant leur valorisation dans le monde professionnel.",
+        "url": "https://www.debout-la-france.fr/projet/famille/"
+      }
+    ],
+    "explication": "Les aidants s'occupent d'un proche âgé, malade ou handicapé, souvent sans être payés. Un titre officiel reconnaîtrait ce qu'ils ont appris, et ils pourraient le faire valoir auprès d'un employeur. Il existe déjà une validation des acquis de l'expérience, qui permet d'obtenir un diplôme grâce à son expérience ; celle-ci serait propre aux aidants.",
+    "sources": [
+      "src-service-public-fr-dila-2026-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-277",
+    "theme": "travail",
+    "texte_neutre": "Promouvoir le volontariat international en entreprise ou en administration, mission à l'étranger pour jeunes diplômés, et allonger sa durée de 6-24 à 12-36 mois.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Mettre en avant aussi bien dans nos entreprises que dans nos établissements d’enseignement supérieur, le service civique du Volontariat International en Entreprise ou en Administration, permettant aux jeunes diplômés d’acquérir des compétences à l’international pour une durée allant de 12 à 36 mois (contre 6 à 24 mois actuellement).",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/"
+      }
+    ],
+    "explication": "Le volontariat international permet à un jeune diplômé de partir en mission à l'étranger, pour une entreprise française ou pour un service de l'État comme une ambassade. Les missions, qui durent de 6 à 24 mois, pourraient durer de 12 à 36 mois, et l'État ferait mieux connaître ce dispositif.",
+    "sources": [
+      "src-service-public-fr-dila-2026-06-b",
+      "src-service-public-fr-dila-2026-06-c"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-281",
+    "theme": "travail",
+    "texte_neutre": "Reconnaître et intégrer automatiquement les droits à la retraite acquis dans les pays liés à la France par un accord sur les retraites.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Dans les pays ayant une convention bilatérale de retraite avec la France (via l’Assurance Pension à l’Étranger), ces droits seraient reconnus et intégrés automatiquement.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/"
+      }
+    ],
+    "explication": "La France a signé avec plusieurs pays des accords pour que les années travaillées là-bas comptent aussi pour la retraite. Avec cette mesure, les droits acquis dans ces pays seraient repris automatiquement dans le calcul de la retraite, sans démarche de la personne.",
+    "sources": [
+      "src-service-public-fr-dila-fiche-publiee-sur-2025-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
