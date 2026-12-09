@@ -3263,5 +3263,145 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "trv-188",
+    "theme": "travail",
+    "texte_neutre": "Verser une allocation de base de 300 € par mois aux adultes de moins de 65 ans en situation régulière, sans emploi ni revenu.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Une personne adulte de moins de 65 ans, sans activité et sans revenu, en situation régulière, perçoit un « RIA Socle » de 300 euros par mois.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 23
+      }
+    ],
+    "explication": "Un dispositif proche existe déjà : le revenu de solidarité active (RSA). Ici, tout adulte de moins de 65 ans sans emploi ni revenu, et en situation régulière, toucherait 300 € par mois. « En situation régulière » veut dire que les étrangers sans titre de séjour valable n'y auraient pas droit.",
+    "sources": [
+      "src-legifrance-2017-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-189",
+    "theme": "travail",
+    "texte_neutre": "Ajouter 250 € par mois à l'allocation de base des personnes sans revenu qui se forment ou cherchent un emploi au moins 15 heures par semaine.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Si elle s’investit dans une formation ou une recherche active d’emploi, justifiant d’au moins quinze heures d’activité hebdomadaires, son RIA est complété par un « RIA Insertion » de 250 euros par mois.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 23
+      }
+    ],
+    "explication": "Les personnes sans revenu toucheraient 250 € de plus par mois en plus de leur allocation de base. Pour cela, elles devraient suivre une formation ou chercher un emploi au moins 15 heures par semaine.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-207",
+    "theme": "travail",
+    "texte_neutre": "Relever de 11 à 50 salariés le seuil qui oblige une entreprise à avoir un comité social et économique (représentants élus du personnel), sauf accord d'entreprise.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Comité social et économique (CSE) dès 11 salariés Relèvement du seuil à 50 salariés (suppression du CSE « réduit » des 11-49 salariés) sauf accord d’entreprise",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10
+      }
+    ],
+    "explication": "Le comité social et économique existe déjà. Ses membres sont des salariés élus qui représentent le personnel face à la direction. Les entreprises de 11 à 49 salariés ne seraient plus obligées d'en avoir un, sauf si un accord signé dans l'entreprise le prévoit.",
+    "sources": [
+      "src-ministere-du-travail-code-travail-gouv-f-2018-01",
+      "src-ministere-du-travail-code-travail-gouv-f-2018-01-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-217",
+    "theme": "travail",
+    "texte_neutre": "Recentrer en cinq ans les aides à l'apprentissage sur le bac+2 et moins dans certaines filières du supérieur, notamment sciences humaines et sociales et commerce.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Les aides publiques (aides à l’embauche et NPEC) seront pilotées de manière stratégique, en ciblant prioritairement les niveaux de qualification, les publics et les filières pour lesquels l’apprentissage conditionne réellement l’accès à l’emploi ou répond à un besoin avéré en compétences. Cela se traduira par plusieurs évolutions : • Dans certaines filières de l’enseignement supérieur, notamment en sciences humaines, sociales et en commerce, les aides seront progressivement réorientées, sur la durée du quinquennat, vers les niveaux Bac+2 et infra, où leur effet sur l’insertion professionnelle est le plus fort",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 30
+      }
+    ],
+    "explication": "Les entreprises qui embauchent un apprenti reçoivent déjà une aide de l'État. Dans certaines filières de l'enseignement supérieur, comme les sciences humaines et sociales ou le commerce, ces aides iraient en priorité aux formations de niveau bac+2 ou moins. Le changement se ferait progressivement, sur cinq ans.",
+    "sources": [
+      "src-legifrance-journal-officiel-2026-03",
+      "src-ministere-du-travail-code-travail-gouv-f-2019-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

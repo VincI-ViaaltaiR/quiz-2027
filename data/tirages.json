@@ -6937,5 +6937,472 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-travail",
+    "parti": "lr",
+    "theme": "travail",
+    "graine": "lr-travail-2026-12-09",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-09",
+    "extraits": [
+      {
+        "id": "trv-204",
+        "citation": "Plus de 25 milliards d’euros d’allègements porteront sur le coût du travail, en combinant la mise en place du seuil « zéro cotisation », tel que présenté dans Travail gagnant, et une baisse directe des cotisations patronales non contributives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20,
+        "empreinte": "021981d885163a82e45c4ed21d26608d08ed7af9e6b40385a73d3a3a38d54748",
+        "tiree": true
+      },
+      {
+        "id": "trv-207",
+        "citation": "Comité social et économique (CSE) dès 11 salariés Relèvement du seuil à 50 salariés (suppression du CSE « réduit » des 11-49 salariés) sauf accord d’entreprise",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "0343e6a6fda910d8ba9e9004e97c2e45c02701248406897f928d6fbe6bde7b2a",
+        "tiree": true
+      },
+      {
+        "id": "trv-189",
+        "citation": "Si elle s’investit dans une formation ou une recherche active d’emploi, justifiant d’au moins quinze heures d’activité hebdomadaires, son RIA est complété par un « RIA Insertion » de 250 euros par mois.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 23,
+        "empreinte": "0a3f71d55f50e8bf7170ab9b9bc13b45950a79371e3fc8191b141fc86bb54fca",
+        "tiree": true
+      },
+      {
+        "id": "trv-188",
+        "citation": "Une personne adulte de moins de 65 ans, sans activité et sans revenu, en situation régulière, perçoit un « RIA Socle » de 300 euros par mois.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 23,
+        "empreinte": "1abc2d9a270384240cd83443a5a01321507dd231e12cfed2acd16994067212cc",
+        "tiree": true
+      },
+      {
+        "id": "trv-217",
+        "citation": "Les aides publiques (aides à l’embauche et NPEC) seront pilotées de manière stratégique, en ciblant prioritairement les niveaux de qualification, les publics et les filières pour lesquels l’apprentissage conditionne réellement l’accès à l’emploi ou répond à un besoin avéré en compétences. Cela se traduira par plusieurs évolutions : • Dans certaines filières de l’enseignement supérieur, notamment en sciences humaines, sociales et en commerce, les aides seront progressivement réorientées, sur la durée du quinquennat, vers les niveaux Bac+2 et infra, où leur effet sur l’insertion professionnelle est le plus fort",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 30,
+        "empreinte": "21a408703d5fac5a502767011d892b3eca5172b504296c969d1606e661afa0b2",
+        "tiree": true
+      },
+      {
+        "id": "trv-200",
+        "citation": "Plafonner et rendre dégressive l’allocation chômage des salariés qui choisissent d’alterner emploi et chômage.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 15,
+        "empreinte": "2601a46bf29cd015b0fe3f2471d7cd22fa7b10816b165ab9ddc68b03a1cb07b4",
+        "tiree": false
+      },
+      {
+        "id": "trv-227",
+        "citation": "Pour les publics qui n’ont pas d’employeur en mesure de cofinancer - demandeurs d’emploi en reconversion, salariés de TPE -, un abondement ciblé du CPF se justifie pleinement, financé par les économies de la réforme de la formation professionnelle, de l’ordre du milliard d’euros.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 12,
+        "empreinte": "27c90b54c3400eb473c528f87f502c68b591f8a1425562b01b27671400741ccd",
+        "tiree": false
+      },
+      {
+        "id": "trv-213",
+        "citation": "L’office du juge sera recentré sur le contrôle du respect du socle fondamental et sur l’application de l’accord, sans pouvoir réécrire la règle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 13,
+        "empreinte": "2ff09ebd6c5cfc2703bc9539b11fa8819c0ba40097131ae85edf199960ad111b",
+        "tiree": false
+      },
+      {
+        "id": "trv-240",
+        "citation": "La réunion dans un contrat unique des heures que l’État et les communes paient aujourd’hui séparément, permettra de proposer un temps complet à chaque AESH qui le souhaite.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "39eedb32bd315c05072b27a1762410c06e50379b5a55a2d2e1990179fe563fb7",
+        "tiree": false
+      },
+      {
+        "id": "trv-197",
+        "citation": "Les refus d’offres raisonnables doivent être mieux encadrés : un premier refus peut être admis lorsqu’une offre est manifestement inadaptée, un deuxième toléré dans des conditions proches, mais le refus d’une troisième offre raisonnable doit mettre fin à l’indemnisation.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 32,
+        "empreinte": "3c5a12040beed4b5d6bdf8f03ff871743cfb41dcf0aa42c981d56b3eb01b295a",
+        "tiree": false
+      },
+      {
+        "id": "trv-195",
+        "citation": "un plafond national pourrait s’appliquer, hors handicap, dépendance et vieillesse. Le total des aides ne pourrait pas dépasser 70 % du SMIC net par adulte.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 29,
+        "empreinte": "40bf9c2b9ebd48a6d00557a36adb5ad995317e1633a9cc77fede44ff64848294",
+        "tiree": false
+      },
+      {
+        "id": "trv-221",
+        "citation": "L’accès à un revenu pour les jeunes reposera désormais sur un principe clair d’engagement dans l’emploi ou dans une formation certifiante.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 31,
+        "empreinte": "41d807eff66353e7746e49306ad3112cac065f17017fb954c05c82406c97e105",
+        "tiree": false
+      },
+      {
+        "id": "trv-201",
+        "citation": "d’allonger la période minimale de rechargement des droits à 9 ou 12 mois",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 33,
+        "empreinte": "444dd4c8117ca08dca962f32983add80a7d28ae6c4d56d51fb14edb1fc04462d",
+        "tiree": false
+      },
+      {
+        "id": "trv-190",
+        "citation": "Si elle reprend une activité, son allocation devient un complément de rémunération, calculé en additionnant RIA Socle et RIA Insertion et en déduisant 30 % de son salaire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 24,
+        "empreinte": "478faadd0f1ea8c65c5b71d2a051d2b9bc5daab8406c97b4ad6d574a7da4f253",
+        "tiree": false
+      },
+      {
+        "id": "trv-191",
+        "citation": "nous proposons d’assouplir le travail à temps partiel en supprimant l’obligation d’un minimum légal de 24 heures hebdomadaires, sauf accord collectif.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 24,
+        "empreinte": "4a47c3c7ec14350233bc7f0c38e6a8d4e6745542bc8726d89dd22c802d974a88",
+        "tiree": false
+      },
+      {
+        "id": "trv-220",
+        "citation": "Dans l’industrie, où les besoins en compétences sont particulièrement aigus, les aides publiques seront sanctuarisées, y compris jusqu’au niveau Master, afin de soutenir l’attractivité de ces métiers.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 31,
+        "empreinte": "4ae4f92ca7de846a82e40fc39180400d8147a7d0a670ecd6e719e493f6603b5c",
+        "tiree": false
+      },
+      {
+        "id": "trv-193",
+        "citation": "Après l’âge légal, un cumul emploi-retraite rénové se substitue aux dispositifs existants, dont la surcote. Il prévoit une exonération de cotisations sociales hors CSG-CRDS, un cumul partiel entre revenu d’activité et pension, celle-ci étant minorée de 30 % du revenu d’activité, et la suppression du délai de carence de six mois pour conserver un emploi chez le même employeur.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 13,
+        "empreinte": "4d3a13bae2c6ed23cf2aaee2856a00a9d50f42654c1886994e976fed8fcf5764",
+        "tiree": false
+      },
+      {
+        "id": "trv-223",
+        "citation": "L’alimentation de ce compte d’épargne retraite individuel, dont les modalités seront précisées dans le cadre des propositions relatives à notre système de retraite, reposera notamment sur le redéploiement progressif de flux existants, tels que l’intéressement, la participation et l’épargne volontaire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 37,
+        "empreinte": "59e938f7d3f36da4636344c6107f21d1226a0522f6f2bc80b2bf001c6bed0f9e",
+        "tiree": false
+      },
+      {
+        "id": "trv-206",
+        "citation": "Obligation de sécurité Transformation de l'obligation de sécurité de résultat en obligation de moyens",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "5e81aad7988986e974fcef0cab5509c728204ac814385e2f883b7e79b45a3143",
+        "tiree": false
+      },
+      {
+        "id": "trv-199",
+        "citation": "Aligner l’indemnisation des travailleurs frontaliers sur des salaires français équivalents",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 15,
+        "empreinte": "6600a8337a9ed7175b4ac51a1efacfab6f8ff6f97ffb57a10b2eff6553b10c09",
+        "tiree": false
+      },
+      {
+        "id": "trv-205",
+        "citation": "Seuil de 50 salariés Relèvement du seuil à 100 salariés pour toutes les obligations",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "6b2d0f196c7d8054879314527cf67100706b5c6963af336ec8c8154d84d2d76c",
+        "tiree": false
+      },
+      {
+        "id": "trv-241",
+        "citation": "L’apprentissage sera ouvert dès la classe de quatrième, à quatorze ans",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 18,
+        "empreinte": "70cd690d522e69da3f43021583cf02e134b5ee649d5eeed366c7af6530684ea2",
+        "tiree": false
+      },
+      {
+        "id": "trv-219",
+        "citation": "Cette meilleure allocation des moyens permettra également de relancer et de développer le pré-apprentissage pour ces jeunes éloignés de l’emploi, avec une aide à l’embauche à 6 000 euros",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 31,
+        "empreinte": "791ca25181aae82e416142ad795ab812c83e29f9b328791b3e7665454b5da736",
+        "tiree": false
+      },
+      {
+        "id": "trv-202",
+        "citation": "Il est nécessaire d’associer pleinement l’Unédic, les partenaires sociaux et les régions à la définition de l’accompagnement assuré par France Travail, et au partage des données.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 34,
+        "empreinte": "79843549215be409a3e9908f89a6e6a545001b0c80835f60c2b5ba4c7d245999",
+        "tiree": false
+      },
+      {
+        "id": "trv-215",
+        "citation": "Forfait social (2,8 milliards d’euros) : maintien à 20 % sur la participation légale obligatoire et exonération de l’intéressement, de la part supra-légale de la participation et de l’épargne retraite individuelle",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 20,
+        "empreinte": "7d9cc35f645dd608c7b440defbbbd1ae29874b8cb744130bc28687523f085660",
+        "tiree": false
+      },
+      {
+        "id": "trv-214",
+        "citation": "L’inspection du travail, par exemple, doit conseiller en amont et proposer des aménagements de sécurité, plutôt que constater et sanctionner après coup.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 17,
+        "empreinte": "863b58a68e556d42ae1feac29cd26e13d2672a13575ea9ef622b4c3c2f3392be",
+        "tiree": false
+      },
+      {
+        "id": "trv-235",
+        "citation": "Nous fixerons un objectif chiffré, exigeant mais tenable : gagner, grâce à l’IA, l’équivalent de 250 000 emplois publics à l’horizon 2032. Nous le partagerons à parts égales : d’un côté, 125 000 agents remis sur le terrain, redéployés du back‑office vers le contact, le soin, l’enquête et le contrôle. Un service public plus efficace, à effectif constant et sans baisse de dépense. De l’autre, 125 000 départs à la retraite ne seront pas remplacés - moins d’un départ en retraite sur cinq, sans aucun licenciement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 26,
+        "empreinte": "86c359afe1edb85b395a300a623ce63fb14a60fdca548c1e7b27f87b2b2e5d9c",
+        "tiree": false
+      },
+      {
+        "id": "trv-208",
+        "citation": "Base de données économiques, sociales et environnementales (BDESE) Suppression de l'obligation en dessous de 250 salariés (retour au droit européen)",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "8d84f2b35eb3bcafca6763aa963239ba47ecf7280ed8bd89d33dd826eea43a8b",
+        "tiree": false
+      },
+      {
+        "id": "trv-194",
+        "citation": "Nous proposons la création d’un Compte social unique (CSU), sur le modèle du compte fiscal. Chaque adulte disposerait d’un CSU retraçant l’ensemble des aides perçues, quelle qu’en soit l’origine, et permettant de construire un revenu social de référence.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 29,
+        "empreinte": "8d9340fb161b6b0d699c90f0b22424cde42d735e6710359b67eb8f7a7e5cf7d8",
+        "tiree": false
+      },
+      {
+        "id": "trv-216",
+        "citation": "la gouvernance actuelle de France Compétences, qui n’a de paritaire que le nom, ne donne pas aux entreprises un rôle réel dans le pilotage stratégique de la formation professionnelle. Nous corrigerons cette anomalie. Elles prendront pleinement part à la définition des orientations stratégiques de la formation professionnelle initiale. La gouvernance sera strictement partagée entre l’État et les partenaires sociaux afin d’assurer une allocation des ressources conforme aux besoins réels de l’économie.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 29,
+        "empreinte": "8dc8dfd6831de4a38fb9f081a4a7618531adf3709656ae2af21a053b8e13f85e",
+        "tiree": false
+      },
+      {
+        "id": "trv-210",
+        "citation": "Pour le reste, le Code du travail deviendra supplétif et ne s’appliquera qu’en l’absence d’accord collectif. Ainsi, en dehors de ces 50 principes, l’accord collectif pourra déroger aux milliers de règles du Code. Il deviendra la règle prioritaire dans l’entreprise, à défaut dans la branche, et fixera les règles applicables aux relations individuelles et collectives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 13,
+        "empreinte": "94ec8bec12d8a82a98986cdb7255cdc785eaff8f882c571848e2ffd85bd49706",
+        "tiree": false
+      },
+      {
+        "id": "trv-224",
+        "citation": "Le congé maternité resterait organisé selon les règles actuelles, en termes de durée et d’indemnisation. À son issue, nous proposons d’étendre le congé de naissance jusqu’aux six mois de l’enfant. Ce congé serait ouvert à l’un ou l’autre parent, selon leur choix. Il resterait facultatif : personne n’est obligé d’en bénéficier. Le parent qui y recourt serait indemnisé à 70 % de sa rémunération antérieure, dans la limite du plafond de la Sécurité sociale, et conserverait son contrat de travail.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 18,
+        "empreinte": "9880b13034c3e267700dececb6cf409cbaabcbf06ac30f7e30f9f42c112bf576",
+        "tiree": false
+      },
+      {
+        "id": "trv-222",
+        "citation": "nous mettrons en place un étage de retraite fondé sur l’épargne individuelle, complémentaire et volontaire, venant compléter et renforcer notre système actuel de retraite par répartition sans s’y substituer. Un compte d’épargne retraite sera ouvert pour chaque actif.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 36,
+        "empreinte": "a4880ae64f06b44377c56f58340f2a78d8b6465d006a563d465132dbd96cde8d",
+        "tiree": false
+      },
+      {
+        "id": "trv-230",
+        "citation": "La formation sera anticipée - engagée avant même le licenciement lorsque les signaux l’annoncent - et modulaire, pour réactualiser les compétences en semaines plutôt qu’en mois.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "b1cc4a0a65c3e043ec59dd0509f03418d39c0403f946c435fa4b7d5750b07462",
+        "tiree": false
+      },
+      {
+        "id": "trv-192",
+        "citation": "Pour les salariés ayant tous leurs trimestres mais n’ayant pas encore atteint l’âge légal de départ, et ne relevant d’aucun dispositif spécifique existant (carrières longues, pénibilité, bonification pour enfants, etc.), nous proposons une exonération totale de cotisations retraite et chômage.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 26,
+        "empreinte": "b4993dd94fafdd36821f1f4e20cfe13d4661e42a1a0ca15a4a5bb4f344825f02",
+        "tiree": false
+      },
+      {
+        "id": "trv-198",
+        "citation": "Limiter à six mois et plafonner l’indemnisation des ruptures conventionnelles",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 15,
+        "empreinte": "b9e8cb3ecfbed57d2f249a15ae9559fa612d3a6784bfa695f243d616e741d12e",
+        "tiree": false
+      },
+      {
+        "id": "trv-196",
+        "citation": "La mise en œuvre des règles sur l’indemnisation du chômage de juin 2024, jamais appliquées, constitue une première étape nécessaire. Elle réduit la durée maximale d’indemnisation, adapte les droits en fonction de la conjoncture et renforce les obligations de recherche d’emploi.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 15,
+        "empreinte": "ba3999f7160257b985bf0bfe5d9cd3aa03450f15a28d13a073e8fa4a1b4b0474",
+        "tiree": false
+      },
+      {
+        "id": "trv-186",
+        "citation": "La mesure s’accompagne d’une annualisation du temps de travail, offrant davantage de souplesse aux entreprises.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 21,
+        "empreinte": "bc2a920fbcba5424b03fada391d3accca568d095a49330420c248666b8ab30ff",
+        "tiree": false
+      },
+      {
+        "id": "trv-225",
+        "citation": "Relever de 2 421 euros à 7 000 euros par an le plafond d’exonération de cotisations sociales et d’impôt sur le revenu applicable à la participation financière versée par l’employeur à chaque salarié pour la garde de son enfant.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 21,
+        "empreinte": "bed7511801bd46a4ad9e6cf5d89c1e66ed9c9d6d9b8724d47e8a2d529c2b94da",
+        "tiree": false
+      },
+      {
+        "id": "trv-233",
+        "citation": "Nous supprimerons totalement cette contribution patronale, pour tous les dispositifs d’actionnariat salarié, actions gratuites, BSPCE et stock-options, et pour toutes les entreprises, sans condition de taille ni d’âge.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 15,
+        "empreinte": "c07b9cb6bd02ce724a56b2d4f5f95922153458dce28ea2d88447eabf7c7466c2",
+        "tiree": false
+      },
+      {
+        "id": "trv-185",
+        "citation": "nous proposons d’instaurer un seuil « zéro cotisation ». Fixé à 1 623 heures par an, soit l’équivalent de deux jours de travail supplémentaires rémunérés, ce seuil pose une règle simple et lisible. Au-delà, les heures travaillées sont exonérées de cotisations sociales, salariales comme patronales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 11,
+        "empreinte": "c26063da2985db3b4aba538bd2e42d046581ff2ca46e28ac909ed932d929b98d",
+        "tiree": false
+      },
+      {
+        "id": "trv-239",
+        "citation": "Les AESH sont devenus le deuxième métier de l’Éducation nationale, et nous les avons laissés à temps partiel, mal payés, souvent sans formation. Nous leur donnerons un employeur unique, l’État, sur la totalité du temps de l’enfant, classe et périscolaire réunis : un seul contrat, un seul bulletin de paie, une carrière et une formation qualifiante.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 28,
+        "empreinte": "c2cfe7fbd004aae84f7288ed223d41588d9fbb4bd8afef4956f79b9e5c959a53",
+        "tiree": false
+      },
+      {
+        "id": "trv-231",
+        "citation": "Le refus d’une offre correspondant aux qualifications acquises entraînera la suspension des indemnités : l’exigence est la contrepartie de la protection.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "c676e0bc2bb33f68d2748522627a07f858a52114e131ae1f2e6dc8d97204b8e8",
+        "tiree": false
+      },
+      {
+        "id": "trv-237",
+        "citation": "Des contrats de mission, mieux rémunérés et d’une durée de cinq ans renouvelables, permettront d’affecter les professeurs selon leurs aptitudes, sur des postes à profil et dans les territoires à besoins éducatifs particuliers, comme sur les missions de coordination, de tutorat ou de formation des pairs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 9,
+        "empreinte": "c8d0f8a82e76e2dcdae276fd0594a1a9a0b10ba33a5018a229cd2107e37a04d8",
+        "tiree": false
+      },
+      {
+        "id": "trv-238",
+        "citation": "Là où une discipline est rare ou un poste difficile à pourvoir, une indemnité spécifique viendra attirer et retenir les professeurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 10,
+        "empreinte": "cddbcbb53eb8f4cab84eefe6e6ec5dc6f7a7aefe7c107f37c9acd7d7230ec564",
+        "tiree": false
+      },
+      {
+        "id": "trv-187",
+        "citation": "nous proposons la création d’un Revenu d’incitation à l’activité (RIA), en remplacement de trois dispositifs existants : le RSA, la prime d’activité et l’allocation de solidarité spécifique (ASS).",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 23,
+        "empreinte": "cf28db1e803ae2fb7c2ba417eb7f992bc8efbd08f3a5ea11f26dc3382e5b79d5",
+        "tiree": false
+      },
+      {
+        "id": "trv-203",
+        "citation": "les 30 milliards d’euros seront redonnés pour moitié aux salariés, sous forme de pouvoir d’achat supplémentaire (environ 500 euros par an au niveau du salaire médian)",
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "page": 16,
+        "empreinte": "d1e0e8504b18530f974b0678beda6ce57b2552958090020061386f01ecd17e30",
+        "tiree": false
+      },
+      {
+        "id": "trv-232",
+        "citation": "nous créerons un Observatoire de l’emploi face à l’IA. Sa mission : mesurer en temps réel la destruction créatrice à l’œuvre, métier par métier et bassin d’emploi par bassin d’emploi, et déclencher l’alerte en cas d’accélération brutale",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "d2bc02dd52ae47e0890432563a91c62dacb385fe04fe9a8e97b08a0808e04b58",
+        "tiree": false
+      },
+      {
+        "id": "trv-228",
+        "citation": "L’objectif est de former, en deux années, plusieurs millions d’actifs avec un socle minimum de vingt heures utilement structurées.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 12,
+        "empreinte": "d301bc0a8c2dffcfa192db641ab3e96052dacdd89289b266c3d634adba40a02f",
+        "tiree": false
+      },
+      {
+        "id": "trv-234",
+        "citation": "Nous proposons de traiter les dirigeants salariés pour ce qu’ils sont : des co-entrepreneurs. Nous leur proposons un statut d’indépendant en quasi-EURL, avec organisation libre de la vie au travail (horaires, rythmes, localisation), accès facilité aux stock-options et dispositifs de défiscalisation, et accompagnement vers une assurance chômage d’indépendant de type GSC garantissant la pleine portabilité des droits acquis.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 24,
+        "empreinte": "d39fcf84fb5e9baa602eeff614db012ba5b6ecb89a43870f870fbeca88a6e55a",
+        "tiree": false
+      },
+      {
+        "id": "trv-229",
+        "citation": "La France consacre aujourd’hui à peine 0,2 % de son PIB à la formation des actifs en transition. C’est trois à quatre fois moins que les pays européens les plus performants. Nous triplerons progressivement cet effort sur le quinquennat, par le redéploiement des dispositifs existants et les économies dégagées par la réforme de la formation professionnelle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "d9854a3bed7671a8bdf04c1f65da861c240843b311f24d2d0d9648da9bd6722d",
+        "tiree": false
+      },
+      {
+        "id": "trv-218",
+        "citation": "Les aides destinées aux jeunes NEETs (ni en emploi, ni en études, ni en formation), qui sont les publics les plus fragiles, seront renforcées.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 31,
+        "empreinte": "e1b6d57616fb82714dacb2be8f654cfb1bd1dc697c13f0df8616e9b35e352066",
+        "tiree": false
+      },
+      {
+        "id": "trv-212",
+        "citation": "La branche se recentrera sur un rôle de cadre et de conseil, et l’extension automatique des accords sera abandonnée, sauf sur quelques thèmes essentiels comme les minima.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 13,
+        "empreinte": "e8abe79f45ecf9e316faa699c20f2252245cfc5791cfeaeb039132c91338727c",
+        "tiree": false
+      },
+      {
+        "id": "trv-211",
+        "citation": "Les accords pourront être conclus par des syndicats majoritaires, par le comité social et économique (CSE) ou par référendum à l’initiative de l’employeur, avec une voie adaptée aux entreprises sans délégué syndical.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 13,
+        "empreinte": "f1390ce1ff90ac1f3952e8b7774d6a6d89540235c6ca7a91e32ae0a72eb51e70",
+        "tiree": false
+      },
+      {
+        "id": "trv-226",
+        "citation": "Pour les salariés qui en prennent l’initiative, un compte personnel de formation rénové - en co-construction avec l’employeur, assorti d’un cofinancement de 20 % de ce dernier - constitue une voie complémentaire utile.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 12,
+        "empreinte": "f68ecad771455d60d03ab09724536d1d01d246025fb2b1f183f9b911ed6836ee",
+        "tiree": false
+      },
+      {
+        "id": "trv-236",
+        "citation": "Mieux payer les professeurs : la fiche de paie, pas les promesses en l’air. 135 euros nets de plus par mois en début de carrière, jusqu’à 300 euros en milieu, sur le traitement des professeurs, pas les primes.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 7,
+        "empreinte": "f7bca6e9f995c26a06d5379ab9b18c691c12895e4ee4ab1b4420703ed1c15f6f",
+        "tiree": false
+      },
+      {
+        "id": "trv-209",
+        "citation": "Le droit du travail sera refondé autour d’un principe clair, la subsidiarité sociale : les relations entre l’employeur et les salariés doivent d’abord se régler au niveau où elles se vivent réellement, dans l’entreprise ou la branche, en fonction des métiers, des contraintes et des équilibres propres à chaque situation. Un socle de 50 principes fondamentaux sera rendu indépassable. Il ne sera pas possible d’y déroger.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 12,
+        "empreinte": "f7d138b4a0417ffba3912db9a8af4ebb41a873ac88872ce757e2e0d2d9409295",
+        "tiree": false
+      }
+    ]
   }
 ]
