@@ -7753,5 +7753,1563 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-education",
+    "parti": "lfi",
+    "theme": "education",
+    "graine": "lfi-education-2026-12-09",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-09",
+    "extraits": [
+      {
+        "id": "edu-099",
+        "citation": "Créer une association sportive et culturelle dans tous les établissements scolaires du premier degré pour rendre gratuite et accessible la pratique de ces activités encadrées par des professionnels",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "015c1dd9500d1e302a86d22f118530ec9fa195febf59d150a80b731e472a0d56",
+        "tiree": true
+      },
+      {
+        "id": "edu-015",
+        "citation": "Rendre accessibles les locaux et les transports scolaires et périscolaires aux élèves en situation de handicap",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "01725e5d45277bd4c33cf460ac64a7a9e956a73011a15f8fcada585988c4a7ae",
+        "tiree": true
+      },
+      {
+        "id": "edu-023",
+        "citation": "Éradiquer l’illettrisme pour les jeunes sortis du système scolaire et les adultes à l’horizon 2032",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "0229805e8a41c6263c905475af15f8f51fe929b30f7e34995842180faa9e3d69",
+        "tiree": true
+      },
+      {
+        "id": "edu-114",
+        "citation": "Instaurer l’obligation de présence d’au moins un restaurant universitaire à proximité de chaque campus",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "03c3cbee26e11d594f74f31b1bcd9c20ff502b178ba80bc2bf8e643125c7b5fe",
+        "tiree": true
+      },
+      {
+        "id": "edu-139",
+        "citation": "Un abaissement progressif du service d’enseignement des enseignant·es-chercheur·ses à 160 heures de TD par an",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "03c78d0a7c38eb7986710fa53c8bdcdb2e654306cff5c6d196df4095cdf68d05",
+        "tiree": true
+      },
+      {
+        "id": "edu-100",
+        "citation": "Mettre en place un plan national pour l’éducation artistique et culturelle, ainsi que pour l’éducation populaire tout au long de la vie, en réorientant les moyens du pass Culture vers des projets collectifs à l’école, en renforçant l’enseignement artistique public et associatif dans tous les domaines et en développant l’éducation aux images et aux nouveaux médias",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "03f94b9e12a93dce44f9257221ce9defa83b685f9c0deb9147b84bd2140e1d78",
+        "tiree": false
+      },
+      {
+        "id": "edu-222",
+        "citation": "Abaisser à dix le nombre maximum d’élèves par classe en unités localisées pour l’inclusion scolaire (ULIS)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "076834f900fe5d95ec5261e944b027e0dc20b8c7ecd84cdd7d2be9c8aaf3da91",
+        "tiree": false
+      },
+      {
+        "id": "edu-146",
+        "citation": "Un mandat unique sera instauré pour les président·es, désigné·es par les seul·es membres élu·es du Conseil d’administration et du Conseil académique en leur sein ; il sera révocable par elles et eux et l’élection sera privilégiée pour les postes à responsabilité",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "07cb331cf42c62e09cbd3e4c52a35ec718882344372c572d59d4241fb0509c24",
+        "tiree": false
+      },
+      {
+        "id": "edu-055",
+        "citation": "Former l’ensemble des personnels scolaires et périscolaires à la prévention et à la détection de toutes les formes de violences contre les enfants et du harcèlement scolaire",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "09b444715466a3ddb7eb37cd0b6c199b21bd945dffc04a2613d4bc28107fc595",
+        "tiree": false
+      },
+      {
+        "id": "edu-090",
+        "citation": "Rétablir l’égalité d’accès aux aides au logement pour l’ensemble des étudiants, y compris étrangers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "0b3c1615515c5fb223287c098aa46bdd1f6e7e1dfe194b359a01a24e942bc275",
+        "tiree": false
+      },
+      {
+        "id": "edu-145",
+        "citation": "Nous reviendrons également sur l’extension abusive des zones à régime restrictif (ZRR), outils de contrôle politique et administratif pour empêcher l’accès à la recherche scientifique, au-delà des secteurs sensibles comme la défense.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "0bf6c1c0561bb18b46496f8eb99b6d552ae5d3a74fe435d1cd0c8eaed38cc22b",
+        "tiree": false
+      },
+      {
+        "id": "edu-190",
+        "citation": "Garantir les petites unités pour les jeunes enfants placés en pouponnière, notamment pour lutter contre « l’hospitalisme » (syndrome dépressif qui touche les très jeunes enfants de moins de 18 mois qui souffrent de carence affective)",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "0c196cf84a3d5d8eb4dcd44aba234f8fcb99616a49028d086d398ebcc06b43e6",
+        "tiree": false
+      },
+      {
+        "id": "edu-089",
+        "citation": "Instaurer la gratuité de l’enseignement supérieur, de la licence au doctorat, quelle que soit la nationalité des étudiants",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "0c266c3b4f654e317870a7472d6aba7a3f9d43edb2c97032ed2484f37a85138d",
+        "tiree": false
+      },
+      {
+        "id": "edu-059",
+        "citation": "rompre la convention entre le Mouvement des entreprises de France (Medef) et l’Éducation nationale",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "0fe48215353355077c80d1eb0686db6ca307ecd3414ca39846dc8d46da4890ca",
+        "tiree": false
+      },
+      {
+        "id": "edu-020",
+        "citation": "Garantir à chaque jeune enfant une place d’accueil adaptée à ses besoins, avec un accompagnement de qualité, des effectifs réduits et un accès à un espace extérieur réellement végétalisé",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "0ffcd2eb45e05c88f8f26e46b55d712124d4e91a0101b987463b001b9e8338fa",
+        "tiree": false
+      },
+      {
+        "id": "edu-184",
+        "citation": "Le renforcement des moyens humains et financiers du numéro 119 Enfance en danger, pour garantir la réactivité, la qualité d’écoute et le suivi des appels",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "105350526418c430d7e6c8d2892d1103f4eec473b83d99ae23295493ab4e74be",
+        "tiree": false
+      },
+      {
+        "id": "edu-057",
+        "citation": "Fournir les moyens réels pour assurer à tous les élèves en collège et lycée les trois séances annuelles d’éducation à la vie affective, relationnelle et à la sexualité (EVARS) prévues par la loi ; ces séances incluront les problématiques liées au consentement, à l’orientation sexuelle, à l’identité de genre et à la lutte contre les LGBTIphobies",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "11097a794d2012ae3bb0df0cd07078634d7f36493e873673a4e546345a4e56e4",
+        "tiree": false
+      },
+      {
+        "id": "edu-102",
+        "citation": "Consacrer l’apprentissage de la natation dans le cadre scolaire en le rendant obligatoire et en remédiant au manque d’infrastructures",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "111c0100797e8cb0c6529cd0fb90405b646e91953869662fcf12cf61800ff0f5",
+        "tiree": false
+      },
+      {
+        "id": "edu-075",
+        "citation": "Protéger les cursus courts dans l’enseignement supérieur et encourager la poursuite d’études après un baccalauréat professionnel ou technologique (actuels brevet de technicien supérieur (BTS) et bachelor universitaire de technologie (BUT) qui seront transformés en licences universitaires de technologie (LUT), licences professionnelles)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "1178e612bd6ca04d72289c6a85a360c6e43e2986da35292be44ce1bc0f0fafe5",
+        "tiree": false
+      },
+      {
+        "id": "edu-092",
+        "citation": "Redonner à l’enseignement supérieur et à la recherche les moyens nécessaires à leur bon fonctionnement en les fondant sur des financements pérennes et en augmentant le budget des universités",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "11937a5acaaf01ad61740fb7471d056225b65c4b4268d6098ee5532bb1d335aa",
+        "tiree": false
+      },
+      {
+        "id": "edu-091",
+        "citation": "Supprimer la contribution de vie étudiante et de campus (CVEC)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "1357ce126c688ba082f3d53c91d6fb60201c4bc63e69b882f3a88ef62d8a931d",
+        "tiree": false
+      },
+      {
+        "id": "edu-026",
+        "citation": "Proposer une formation gratuite aux personnes en situation d’illettrisme",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "141622585c991cff589b2dff2ca5d9ada88dc97594f03e0cbadcd0ab38bbc1ad",
+        "tiree": false
+      },
+      {
+        "id": "edu-077",
+        "citation": "Redonner et développer les moyens humains et financiers de formation aux lycées agricoles publics en les fléchant prioritairement dans les déserts d’enseignement public",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "148e16d5387e90421c1a92b0d13c8f6ac9f75f42d30bb566c6467e4a3d2a85f3",
+        "tiree": false
+      },
+      {
+        "id": "edu-189",
+        "citation": "Recruter davantage de familles d’accueil, revaloriser le métier d’assistant·e familial·e et favoriser ce mode d’accueil",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "14ff29e5681c8dec54317b407f881c9ce06de0c8ffa68da59304be3a9f518967",
+        "tiree": false
+      },
+      {
+        "id": "edu-124",
+        "citation": "Nous mettrons en place un plan de lutte contre toutes les formes de violence et de discrimination dans l’ESR",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "15f8567e54606a55d4efe13cb60aacfd711dc73429ea25e8853283614da02c0b",
+        "tiree": false
+      },
+      {
+        "id": "edu-219",
+        "citation": "Assurer la présence d’accompagnant·es d’élèves en situation de handicap sur le temps périscolaire, rémunéré·es par l’État",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "16396e0561719ac528192ad954ca92d23aa4b42ad1eb4152136aabbf50fa0563",
+        "tiree": false
+      },
+      {
+        "id": "edu-168",
+        "citation": "S’assurer que les stages, apprentissages et alternances soient organisés et cadrés en fonction de leur intérêt pédagogique ou non au sein de chaque formation, et non sous pression du marché du travail",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "1a18229a23de24afff6ae5fadbaa609c9dd04300f4d9584aedc759621e820dbd",
+        "tiree": false
+      },
+      {
+        "id": "edu-187",
+        "citation": "Instaurer des taux et normes d’encadrement fixant un nombre maximal d’enfants par structure et par professionnel·le, un nombre minimal de professionnel·les par structure, des temps d’accompagnement et les formations requises",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "1a2a903d202bca16d596344efb8c8205a02c2c4363aeafaa2449b2dc521f605f",
+        "tiree": false
+      },
+      {
+        "id": "edu-031",
+        "citation": "Reconstituer les viviers de professeurs remplaçants, afin de mettre un terme au scandale des 15 millions d’heures de cours non assurées chaque année par manque d’enseignants",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "1a7a8d02126fe39ebb22f29837b4c782d7ba32a0e75a15746943eb15d9a19cec",
+        "tiree": false
+      },
+      {
+        "id": "edu-098",
+        "citation": "Augmenter drastiquement le nombre de psychologues au sein des universités et renforcer les services de santé pour assurer un accès gratuit aux soins (dentaires, gynécologiques, etc.) à l’ensemble des étudiants",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "1a9add769ddc0c115257e3a920a446df3a36e3d7eb96b7659f38bd245bafbe35",
+        "tiree": false
+      },
+      {
+        "id": "edu-038",
+        "citation": "abroger les contre-réformes du lycée, de la voie professionnelle et du collège",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "1ac7531db9f777da2c7a4697a56f338f8087504ea959e41c3e03597d0c4669fb",
+        "tiree": false
+      },
+      {
+        "id": "edu-157",
+        "citation": "Les fusions d’établissements déjà réalisées ou amorcées seront soumises à référendum, après audit public lorsque la fusion a déjà eu lieu.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "1c0369ef737de21a5899f8a23b624ade9a70df484ea40cf129d64cc14d9502a9",
+        "tiree": false
+      },
+      {
+        "id": "edu-108",
+        "citation": "Nous porterons l’effort de recherche et développement (R&D) à au moins 3 % du PIB, dont 1,5 % pour le secteur public en 2032.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "201d39e469fa8a1963f25e3f49cd23d98d4999e57df6b6fc48a0c87aeda7963d",
+        "tiree": false
+      },
+      {
+        "id": "edu-115",
+        "citation": "Financer les CROUS, outils au service de la vie étudiante, à la hauteur des besoins, y compris dans les territoires ultramarins",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "2089104596db1774baee9f94dcd39dd93d0a5de45abcdcb40eef4d84974f733a",
+        "tiree": false
+      },
+      {
+        "id": "edu-083",
+        "citation": "Développer des universités plus ouvertes sur la société avec des services chargés d’organiser le lien entre les chercheurs et la population, dans un esprit de diffusion des savoirs et de réflexion citoyenne sur leurs usages",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "21ec7794e21b29d227485c8925fe8342e38252e954a31ca34e26c0fab70f8d58",
+        "tiree": false
+      },
+      {
+        "id": "edu-097",
+        "citation": "Lancer un grand plan pour l’immobilier universitaire, incluant la construction, la rénovation et la mise en accessibilité de laboratoires, d’amphithéâtres et lieux de vie sociale, citoyenne et étudiante",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "240891a6e3070539770fea728ea51743a543ad88d24773242f8d52da2b813220",
+        "tiree": false
+      },
+      {
+        "id": "edu-037",
+        "citation": "Rétablir le diplôme national du baccalauréat",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "24a81856ed3899f70428e5c85a211cb57bc352c407c9ad1bc1b23f1bb6c74a23",
+        "tiree": false
+      },
+      {
+        "id": "edu-132",
+        "citation": "Le plafonnement du recours aux non-titulaires à 5 % des effectifs hors doctorant·es et stagiaires",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "24e107e2a6c21bea27524e17a7fee42313f608dfbca19347220eb5c5f08015e2",
+        "tiree": false
+      },
+      {
+        "id": "edu-105",
+        "citation": "Garantir aux étudiants d’écoles d’art les mêmes droits que dans le reste de l’enseignement supérieur",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "26760fbc46ede07b44bc6ae1cdd639b0ed04db82af0b3660d37c6359d05f4be5",
+        "tiree": false
+      },
+      {
+        "id": "edu-029",
+        "citation": "Assurer la gratuité réelle de l’éducation publique, y compris de la cantine, du transport, des activités périscolaires, des manuels et des fournitures",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "28141c9542e1702145b12c6f64f1ffe2c0b06577d0397229b5cc80f9164b3f78",
+        "tiree": false
+      },
+      {
+        "id": "edu-088",
+        "citation": "Favoriser l’accès libre aux revues scientifiques francophones",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "285cf7986191383778d60b69a4f578faecd00f3923a82f33e8efe7b7d9914bb2",
+        "tiree": false
+      },
+      {
+        "id": "edu-013",
+        "citation": "Créer un corps de fonctionnaires pour les personnels d’accompagnement des élèves en situation de handicap (AESH), en recruter davantage pour renforcer les capacités d’accueil et d’accompagnement et mettre fin à la mutualisation",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "28e94526e6675edf86adf5ed0c3b632f169766c64f02b19b5caf2c6d3f8d9abd",
+        "tiree": false
+      },
+      {
+        "id": "edu-056",
+        "citation": "Supprimer les stages obligatoires en classes de troisième et de seconde, sans suivi pédagogique, facteurs de discriminations et sans garantie pour la sécurité des élèves",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "28f7186b49d51333fc9813a7af764514ac8b2c3a49dc3cd38406883e36f49086",
+        "tiree": false
+      },
+      {
+        "id": "edu-192",
+        "citation": "Garantir et financer des séjours de répit de plusieurs mois avec des associations conventionnées pour les jeunes qui en ont besoin et qui souhaitent s’éloigner géographiquement",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "29595155571bb559489e18d2a2d43f461f990105d9d47a3a0689cdd3af90c5d6",
+        "tiree": false
+      },
+      {
+        "id": "edu-162",
+        "citation": "Pour garantir l’équité entre les candidatures, locales ou non, et lutter contre les dérives du localisme, nous ouvrirons un débat avec toute la communauté universitaire pour un recrutement national par le CNU, sur le modèle du CNRS, c’est-à-dire un concours avec une phase d’admissibilité sur dossier, puis des auditions nationales pour l’admission, tout en prenant en compte les besoins des universités en termes de profil.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "29648b626e30bb8e783f34382e21519cfd046149f1815f8b981c3f53701dab4c",
+        "tiree": false
+      },
+      {
+        "id": "edu-118",
+        "citation": "Proposer 8 000 contrats doctoraux supplémentaires par an, avec l’extension du contrat doctoral à 4 ans, et augmenter le nombre de contrats avec des missions d’enseignement",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "2a9a84f9f58017a21d2cd62d3722402fc89be46942b8b2880763301beaceeeb5",
+        "tiree": false
+      },
+      {
+        "id": "edu-087",
+        "citation": "Créer un service public de la publication scientifique pour permettre aux citoyens et aux universités d’accéder gratuitement aux articles des chercheurs sans enrichir les revues et bases de données privées, œuvrer à l’extension de ce principe au niveau international",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "2b59e3c0ab7227938f9c4a006025002856fb5000a449d6dea808ca3f2fcf4d6e",
+        "tiree": false
+      },
+      {
+        "id": "edu-012",
+        "citation": "Étendre le contrôle des antécédents, au moyen d’une attestation d’honorabilité, à toutes les personnes travaillant dans les établissements scolaires",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "2b97e512df96da3b0f0de9d1a81faa22d318c65fd76c2239c7883ea13c3da195",
+        "tiree": false
+      },
+      {
+        "id": "edu-188",
+        "citation": "Ouvrir davantage de places en foyer d’urgence, déployées en petites unités",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "2ba4184d4cdd64cfbd66670ca09e58059af575e424fe1c7e0463cbd863c80b02",
+        "tiree": false
+      },
+      {
+        "id": "edu-197",
+        "citation": "Recrutera davantage de référent·es de l’ASE, notamment pour assurer des astreintes pour soutenir les familles d’accueil et les tiers dignes de confiance",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "2cf0fc16d0ba9f8d8b345940bec611c4194b58a4d4c633fe8bcfca74ddc06e08",
+        "tiree": false
+      },
+      {
+        "id": "edu-220",
+        "citation": "Inciter à l’apprentissage de la langue des signes française au sein des crèches",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "2df75ab9ec1042068f6b7d0809ccfea4ccf5ae3d8ccac70b673ff1ed0e87d4f3",
+        "tiree": false
+      },
+      {
+        "id": "edu-207",
+        "citation": "Abroger les dispositions qui ont affaibli les exigences d’encadrement et de qualification pour s’occuper de jeunes enfants",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "2edb36bd57186ae3d60b9c2bb35f6501c7ff8580c76f533d7e8b6f422a555e9a",
+        "tiree": false
+      },
+      {
+        "id": "edu-110",
+        "citation": "Créer 250 000 places dans les formations de l’ESR public",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "2f0af98cef868b2b98d07c32938f816c374684e092afe679a1d4cef628d6103b",
+        "tiree": false
+      },
+      {
+        "id": "edu-128",
+        "citation": "Une formation obligatoire à l’encadrement doctoral intégrera une sensibilisation aux risques psycho-sociaux, aux violences sexistes et sexuelles, aux violences symboliques et à l’éthique.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "2fcca35cea39d1ea2a3f25f6f03131af21dee851fde1ecc42b2ae4751b152f86",
+        "tiree": false
+      },
+      {
+        "id": "edu-070",
+        "citation": "Augmenter le nombre de classes et de lycées professionnels et agricoles publics",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "304f435c271a5865c33b1b795d894e4e5378abd581e9e4f2543d9ae9f35f173d",
+        "tiree": false
+      },
+      {
+        "id": "edu-005",
+        "citation": "Recentraliser la protection de l’enfance en augmentant significativement ses moyens financiers et humains pour une égalité entre tous les enfants de la République et un accompagnement éducatif de qualité",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "31da1138dc3b9b04498a6c45754b526570258f8f5aa85a3932eb8c4bf3b305f8",
+        "tiree": false
+      },
+      {
+        "id": "edu-201",
+        "citation": "Développant l’éducation à la nutrition de la maternelle au lycée",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "34a84571dc8f14f67a077967bfd68dba9b58a5253c90c9c1c7901d827f19e229",
+        "tiree": false
+      },
+      {
+        "id": "edu-054",
+        "citation": "Renforcer partout les effectifs de la vie scolaire (assistants d’éducation, assistants pédagogiques, conseillers principaux d’éducation) et des personnels sociaux et de santé (médecins et infirmières, psychologues scolaires, assistantes sociales), notamment pour lutter contre le harcèlement",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "366c8b4194685e0d5ac44fb2df8996b216844ab6dbe6633c2ced0f665124e150",
+        "tiree": false
+      },
+      {
+        "id": "edu-151",
+        "citation": "Nous organiserons également la libération progressive de l’université et de la recherche de l’emprise des GAFAM, en soutenant la bifurcation vers les logiciels libres et les solutions souveraines.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "3d2a9c614477a0adf5b0ff8b673aac1275de7dcc5b9ff3ffa8705a39657dd1b1",
+        "tiree": false
+      },
+      {
+        "id": "edu-218",
+        "citation": "former l’intégralité des personnels éducatifs aux enjeux du handicap",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "3e17333630afe4d01aacfc0708c551704b51aff957f033bc7fad5ab9c1cf7480",
+        "tiree": false
+      },
+      {
+        "id": "edu-137",
+        "citation": "Un rattrapage spécifique pour les ATER dont le statut est particulièrement précaire",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "488315f81506f82545273127e5d5bf0b669896a0a955196f90dff6198c7503bf",
+        "tiree": false
+      },
+      {
+        "id": "edu-040",
+        "citation": "Sortir du tout numérique pour un usage raisonné et réfléchi de cet outil",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "48a6372854e1cb5da5d5fa26a1548820887e2f906d272e2acdb7d59fc6e3db78",
+        "tiree": false
+      },
+      {
+        "id": "edu-033",
+        "citation": "Mettre en place une véritable politique d’éducation prioritaire en refondant la carte de l’éducation prioritaire en fonction des besoins",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "4927a621ad1b4e2ea77cc774bf665f1a814e1e35a0b9d5ebdcb70b35b6710253",
+        "tiree": false
+      },
+      {
+        "id": "edu-175",
+        "citation": "La pérennisation des outils existants et la relance des presses universitaires",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "4979891f928f2070daaac4c7c8825862af184bb710da9e10644272648be67e73",
+        "tiree": false
+      },
+      {
+        "id": "edu-131",
+        "citation": "La titularisation de tou·tes les contractuel·les volontaires exerçant des fonctions pérennes – dans tous les corps, CDI de mission et chaires de professeur junior compris",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "4a7798b32d0b0e1bddf47ea775cbb65abff562207d8c671623342370d00e24df",
+        "tiree": false
+      },
+      {
+        "id": "edu-121",
+        "citation": "Les enseignant·es-chercheur·ses seront formé·es à l’enseignement pendant le doctorat et bénéficieront aussi d’une formation continue prise en compte dans leur service, fondée sur les résultats de la recherche et visant la maîtrise critique d’une diversité d’approches pédagogiques.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "4be3df4f87d1e6dfb98d1fc1cf646d75a7beaf0335015b3f4a341dc8daa30ecc",
+        "tiree": false
+      },
+      {
+        "id": "edu-215",
+        "citation": "Renforcer le rôle et les moyens des missions handicaps et inclusions à l’université, permettant de mieux financer les dispositifs d’accompagnement à la scolarité",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "4c15492acb87db8b637f9441e06206baefc70a3932fa4dd721de412c41c146f1",
+        "tiree": false
+      },
+      {
+        "id": "edu-203",
+        "citation": "Garantir la gratuité des crèches publiques",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "4c268cc0866bee683a18c02f148b52f7cc25c81d8626531bc44c85dc6ef62f72",
+        "tiree": false
+      },
+      {
+        "id": "edu-143",
+        "citation": "L’application effective du droit à un congé pour recherche, à hauteur d’une année tous les sept ans",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "4d95453a4adc9ef7e6540e23107a314e2444e0a7b0e697db0151604ff5b1d5e7",
+        "tiree": false
+      },
+      {
+        "id": "edu-206",
+        "citation": "Faire des crèches familiales une partie intégrante du service public de la petite enfance",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "4dd2e40353ada145b8a4ad54654740f71d3013fcb85bc3ab0fcdf5d4b3eeaace",
+        "tiree": false
+      },
+      {
+        "id": "edu-160",
+        "citation": "Nous reconstruirons une carte de formations d’enseignement supérieur cohérente, y compris dans les villes moyennes et des Outre-mer, en renforçant à la fois les réseaux de transports en commun et les antennes universitaires.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "50ea5f26d383d0707c1a5f1508400b77db7919ad3c5fb3ca28bcadeb9eceb5a6",
+        "tiree": false
+      },
+      {
+        "id": "edu-032",
+        "citation": "Étendre la scolarité obligatoire à 18 ans",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "51dc3b96de8556d56ab611b033cffb5d3ccc4ae108a77f9c95808a7c3754b914",
+        "tiree": false
+      },
+      {
+        "id": "edu-008",
+        "citation": "Accompagner socialement et financièrement jusqu’à 25 ans les jeunes sortant de l’aide sociale à l’enfance (ASE)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "533a26cfb82c911f869d12a6e2309f66537c17a116727496800736eb9ec2bcd0",
+        "tiree": false
+      },
+      {
+        "id": "edu-019",
+        "citation": "réorienter les financements vers l’ouverture de places dans le public par l’interdiction des aides publiques aux crèches privées lucratives",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "53de7da887309411be47d9b1f7a2256acc5c88f5a9717803ff6241cbc14cd5b4",
+        "tiree": false
+      },
+      {
+        "id": "edu-101",
+        "citation": "Renforcer la place de l’éducation physique tout au long de la scolarité en améliorant la formation des professeurs des écoles et en garantissant quatre heures hebdomadaires d’éducation physique et sportive (EPS)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "542aff854dd24f0e61aaed9151eafd4de1b836a37cce62d3f5ab55f02c4a3a5a",
+        "tiree": false
+      },
+      {
+        "id": "edu-086",
+        "citation": "Mettre fin aux partenariats universitaires avec des entreprises ou institutions impliquées dans des crimes de guerre, des génocides ou des écocides",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "564507cf28f23414e56aef5cde548d40e8b345d92bc7a8b016ba51023398a4f1",
+        "tiree": false
+      },
+      {
+        "id": "edu-051",
+        "citation": "Abolir les privilèges de l’enseignement privé en interdisant les subventions d’investissement facultatives des collectivités et en abrogeant la loi dite « Carle »",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "5bd717a5242849d3e9a02c95c574b4209a8607ccc0a8da2b2936d3aae48463eb",
+        "tiree": false
+      },
+      {
+        "id": "edu-111",
+        "citation": "établir une plateforme nationale centralisée pour les candidatures, fondée sur une sectorisation sans sélection, pour faciliter la lisibilité des formations disponibles",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "5e611f9fbc8f5c154bb190c167f2d06608beaa5a550a920d52127d67979f83f6",
+        "tiree": false
+      },
+      {
+        "id": "edu-060",
+        "citation": "Adopter un plan pluriannuel de recrutement pour l’ensemble des concours, avec un dispositif de pré-recrutement au métier d’enseignant favorisant l’accès des jeunes de tous les milieux sociaux",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "5eb3215fe90c7be19b6e9edf254d93c4c03e537001ddabbdff352732e157ba99",
+        "tiree": false
+      },
+      {
+        "id": "edu-156",
+        "citation": "Les établissements expérimentaux et « grands établissements » devront redevenir des universités de droit commun.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "5f2e284ab64535ce9665d70b0fbc9415e46bd0449e5ba638999eb66272ab21bd",
+        "tiree": false
+      },
+      {
+        "id": "edu-024",
+        "citation": "Développer les structures d’alphabétisation et les cours de langue française pour les personnes non francophones",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "617af8867171679bc0fc5cd8a82ffecae347ba5f0c24eec1cec305f2d135ee38",
+        "tiree": false
+      },
+      {
+        "id": "edu-171",
+        "citation": "En parallèle, un réseau national de Centres polytechniques professionnels de la formation initiale, du CAP à la licence pro, et de la formation continue sera créé sur tout le territoire, pour associer, coordonner et faire monter en puissance les structures existantes (lycées pro et agricoles, GRETA, AFPA, CNAM, composantes universitaires, etc.).",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "65a18784c23fdfd23d09c56956c153c351b70754d1256acaa9078645b84dd2ab",
+        "tiree": false
+      },
+      {
+        "id": "edu-181",
+        "citation": "L’université et la recherche francophones seront encouragées, par la création d’un Erasmus francophone, l’élaboration de contenus éducatifs et de diplômes communs entre pays francophones.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "68fc55927a71a297715e5dd5cffb70893b60b626017e3d7edb121f64118ea606",
+        "tiree": false
+      },
+      {
+        "id": "edu-126",
+        "citation": "Des formations obligatoires à l’attention des personnels (notamment d’encadrement) ainsi que des étudiant·es",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "6cb6b4e8504cd4eb3aa4931378c841cb5e5239b6a40d89d20825ffa0cd8e69a7",
+        "tiree": false
+      },
+      {
+        "id": "edu-095",
+        "citation": "Réinstaurer le monopole de l’État sur l’attribution des grades et diplômes universitaires",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "6ce19ff69280daf8ed7259e0ce6796d4e49faae1874584cc15863d324fefafe1",
+        "tiree": false
+      },
+      {
+        "id": "edu-021",
+        "citation": "Renforcer la formation initiale et continue des professionnelles, en particulier sur le développement affectif et relationnel de l’enfant, le respect de son intégrité physique et psychique, la prévention des violences, ainsi que l’accompagnement à la parentalité",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "6d98e005989178b6b80e445d1830c975f2d65197dbb59d044cff159388b61f43",
+        "tiree": false
+      },
+      {
+        "id": "edu-049",
+        "citation": "Introduire le droit à la seconde chance en matière d’orientation",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "6e0503f0aedb0e9b23b2db25cd46fb42f0c4e6d3a35b14cf1c47709b8339b189",
+        "tiree": false
+      },
+      {
+        "id": "edu-178",
+        "citation": "l’obligation d’avoir un doctorat pour les postes d’encadrement des politiques scientifiques dans les EPST et les universités",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "6e201a74b8f2b4875599df023503d1e86382bf08f8bc793e16de6e70b9ac9f8b",
+        "tiree": false
+      },
+      {
+        "id": "edu-221",
+        "citation": "Développer en nombre suffisant les supports pédagogiques adaptés aux particularités de ces enfants (enseignement bilingue langue des signes française (LSF), apprentissage du braille, communication alternative et augmentée, etc.)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "70c015f3d29873d7e291e1a81b234f55b952812701c4cd7b44a2b16a49368c81",
+        "tiree": false
+      },
+      {
+        "id": "edu-225",
+        "citation": "reconstituer les réseaux d’aides spécialisées aux élèves en difficulté (RASED)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "71ebefee762a81fc71074988bab5f89e808c04cbf6a939a282844f737b44684b",
+        "tiree": false
+      },
+      {
+        "id": "edu-150",
+        "citation": "L’obtention de subventions publiques par les revues scientifiques sera conditionnée au respect de règles démocratiques dans la constitution et le fonctionnement des comités de revues.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "7748a26d759b2253d9862ee3aac36c8768ed52face95f4485273617f06d3c1de",
+        "tiree": false
+      },
+      {
+        "id": "edu-109",
+        "citation": "Notre première tâche sera d’abolir les plateformes Parcoursup et MonMaster, afin de permettre aux lycéen·nes d’accéder aux formations de la filière de leur choix, et à tou·tes les étudiant·es qui le souhaitent de pouvoir poursuivre en master.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "787f67e905904c429a51a8b8cab6c7df052cf7bea581a6a758c0e2530394305d",
+        "tiree": false
+      },
+      {
+        "id": "edu-173",
+        "citation": "Que des passerelles soient créées entre les filières, allant du CAP au BTS et au niveau licence professionnelle/ingénieur",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "798da9332431ca1aac07240f95b3151f23f0e26fc1a289ba7752478dcccc6fab",
+        "tiree": false
+      },
+      {
+        "id": "edu-136",
+        "citation": "L’indexation des salaires des non-titulaires sur ceux des fonctionnaires à grade équivalent",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "7a3f48102945d63a14c2d6aef922db8ef6444f284eba10f2ecc0e542351e8175",
+        "tiree": false
+      },
+      {
+        "id": "edu-130",
+        "citation": "Pour accompagner la progression des effectifs étudiants et répondre aux besoins de recherche, nous lancerons un plan pluriannuel de recrutement de 40 000 personnels statutaires à minima sur 5 ans.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "7bdb65c5eab2455d7d908b158605f83250f25f9dae95c08af358fd5e50e752d3",
+        "tiree": false
+      },
+      {
+        "id": "edu-007",
+        "citation": "Créer un contrôleur général des lieux de placement, indépendant des pouvoirs publics, pour veiller au respect de plusieurs critères (nombre minimal de professionnels, nombre maximal d’enfants par structure et par professionnel, temps d’accompagnement, formation des professionnels)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "7c152bec5e66b2d9c73f96011b08eaf0188696fd65b02ed9a779748136990f3d",
+        "tiree": false
+      },
+      {
+        "id": "edu-104",
+        "citation": "Donner aux écoles supérieures d’art, tous domaines confondus, les moyens adéquats pour assurer la spécificité de leurs enseignements, revenir sur les récentes fermetures d’établissements, harmoniser les statuts des personnels de l’enseignement artistique",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "7c4cd5ca08467766dae83074570461ccbb45e41421ee8eb8be5fc98574cd9539",
+        "tiree": false
+      },
+      {
+        "id": "edu-039",
+        "citation": "Mettre fin à l’expérimentation de l’uniforme",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "7dcea890219b002c9e541d41f64f8609b6875a8e85ff984dd9c8d0ff581820d2",
+        "tiree": false
+      },
+      {
+        "id": "edu-193",
+        "citation": "Consacrer les logiques associatives contre les logiques lucratives et réduire progressivement le recours à l’intérim",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "7e115017d7b21024ba3c5ff4a07460a88542abed266d6ef65ec7e3e01c9fa80e",
+        "tiree": false
+      },
+      {
+        "id": "edu-036",
+        "citation": "Mettre fin au « pacte enseignant »",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "7eac8f960014daeb52e26835fa76da47af749c081881843dc91b3e4650f83406",
+        "tiree": false
+      },
+      {
+        "id": "edu-080",
+        "citation": "Renforcer le service public de formation continue des adultes en consolidant le rôle des groupements d’établissements publics locaux d’enseignement (Greta), lieux d’accueil de proximité du réseau public unifié de qualification tout au long de la vie",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "7f5475b109f181826d2eb051f6dded58ea8cb5d1e3422631e433c5ecbbb629bc",
+        "tiree": false
+      },
+      {
+        "id": "edu-170",
+        "citation": "Il sera également chargé de remplacer l’organisme certificateur Qualiopi qui a échoué à garantir la qualité des formations et permis à des entreprises commerciales de vendre des formations inadaptées aux besoins des citoyen·nes et des professionnel·les.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "7f816c6ab6d1dea3d7ca967a59ea2b805ea5a552dc980deefd904369eb111851",
+        "tiree": false
+      },
+      {
+        "id": "edu-034",
+        "citation": "Construire un service public national du périscolaire, en lien avec les communes, fondé sur la gratuité, animé par des personnels formés, titulaires de la fonction publique",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "8077655683355637bf45113139142c4b12c243d71f492514467f31424cc3cb69",
+        "tiree": false
+      },
+      {
+        "id": "edu-073",
+        "citation": "Rétablir le baccalauréat professionnel en quatre ans",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "807bf6a2092ffaa575755177f41489bd157b3543f12b2467f5d33c434c83cae1",
+        "tiree": false
+      },
+      {
+        "id": "edu-148",
+        "citation": "Les instances des CROUS seront transformées pour une meilleure représentation des étudiant·es et des personnels",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "81db5fe8f71ac4737512caf3e4b1b715f48e1cd3df9dc8dccd0cbb0df1473ab3",
+        "tiree": false
+      },
+      {
+        "id": "edu-194",
+        "citation": "Réaffirmer les principes historiques de la prévention spécialisée qui définissent l’action des éducateur·ices spécialisé·es en quartiers : l’anonymat (les enfants n’ont pas à donner leur identité à l’éducateur·ice s’ils ne le veulent pas), la libre adhésion (la relation éducative repose sur le choix de l’enfant) et l’absence de mandat nominatif ou thématique (aucune autorité ne peut imposer à l’éducateur·ice une intervention réduite à quelques personnes ou quelques thématiques)",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "822c0b7a50f8b1c75aa14878cb58c8a9bd18fb69e95f90218bb02e3bc8721d8f",
+        "tiree": false
+      },
+      {
+        "id": "edu-224",
+        "citation": "Rouvrir les cursus de formation d’enseignant·es spécialisé·es pour pourvoir les postes nécessaires dans les classes ULIS",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "82fa07af127da0dbfc4f9c79471564fcba30fa79e664d67eeb9f8f61c9dffc05",
+        "tiree": false
+      },
+      {
+        "id": "edu-112",
+        "citation": "Créer une garantie d’autonomie pour tous les jeunes détaché·es du foyer fiscal de leurs parents afin qu’aucun·e ne vive en dessous du seuil de pauvreté (1 337 euros pour une personne seule)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "83910e1a5c8324e212eba1543a8cc74a11dde63d0121028a20c2b1afc975f107",
+        "tiree": false
+      },
+      {
+        "id": "edu-179",
+        "citation": "La participation de l’enseignement secondaire dans des lycées généraux, technologiques et professionnels à des programmes de recherche (y compris en dehors des villes universitaires)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "875e25dbc20c712be4edf5b6ea5af8609e29dc23a3334b57fa9d095fa7d8dcda",
+        "tiree": false
+      },
+      {
+        "id": "edu-052",
+        "citation": "Appliquer un malus au financement public des établissements privés sous contrat contribuant à la ségrégation socio-scolaire",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "87e6dce391c6560f1f8c481b7d4c0fd870d18483d4443ce2bcd85aba4d2cb833",
+        "tiree": false
+      },
+      {
+        "id": "edu-134",
+        "citation": "La revalorisation de la valeur du point d’indice des fonctionnaires de 10 % et l’inscription de son dégel dans la loi",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "8bc03757a4a6795daae64cc1bc65d697f8ca7570ad4ff7f104dd1d3456ea7dfa",
+        "tiree": false
+      },
+      {
+        "id": "edu-041",
+        "citation": "consacrer un droit à la déconnexion des élèves et des personnels",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "8cc87d99c02b63d7f07f456891a71b638121478db27294710d5e85827dbba220",
+        "tiree": false
+      },
+      {
+        "id": "edu-069",
+        "citation": "Créer un statut de « parents d’élèves délégués »",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "8d17e8a99084bcac2a8b33fcff41a5fcd204c1c4c633ee453d59d1a72610c146",
+        "tiree": false
+      },
+      {
+        "id": "edu-043",
+        "citation": "Assurer un égal accès aux diverses options et langues, de l’école élémentaire au lycée",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "8d3d6484ea01d194d756aba43329e68bda768afa4f3f5bdad5784692b3d31b89",
+        "tiree": false
+      },
+      {
+        "id": "edu-046",
+        "citation": "Renforcer l’éducation à l’égalité, contre le sexisme et les discriminations, dans les programmes scolaires",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "8dc0e10e60efe16932c99a190d47ea84e3cdff4398701b73506ad67b66532000",
+        "tiree": false
+      },
+      {
+        "id": "edu-166",
+        "citation": "Supprimer l’obligation de mise en concurrence entre organismes de formation : les formations seront confiées en priorité aux organismes publics (AFPA, GRETA, centres polytechniques professionnels, CNAM, universités)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "8f76bfa2852c70a485ac0f61f14adb180f5c3ff40c9eb40086d9f9440ae39ae5",
+        "tiree": false
+      },
+      {
+        "id": "edu-079",
+        "citation": "Réserver la taxe d’apprentissage aux établissements publics à tous les niveaux",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "900944daeb91958ceae8827b5d9045fac26e1dc7593e00630689339ebe49e854",
+        "tiree": false
+      },
+      {
+        "id": "edu-072",
+        "citation": "Interdire les diplômes privés professionnels",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "902ead2ed4c885752390e809e54ed8abdee3f2982d5b4a85843ceca3fbd3e6ed",
+        "tiree": false
+      },
+      {
+        "id": "edu-169",
+        "citation": "Pour cela, nous créerons un Conseil national de la qualification professionnelle chargé de l’élaboration et de la révision du cadre national des diplômes et des certifications, base de l’établissement de la carte nationale des formations, dans un esprit de complémentarité et de coopération entre les organismes dédiés.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "909b6f9e5ad44faa6b00e151afca4b7ef49211d333296e232bfbb2cc18d52119",
+        "tiree": false
+      },
+      {
+        "id": "edu-048",
+        "citation": "Permettre à toutes les familles d’accéder gratuitement aux dispositifs de type « devoirs faits », de l’école au lycée",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "92bb8773cccbd2b64eacc1cc53976ba3feae18019ee9f05e53c1c93b8eb88d37",
+        "tiree": false
+      },
+      {
+        "id": "edu-094",
+        "citation": "Abroger la loi relative aux libertés et responsabilités des universités (LRU) et celle dite « Fioraso »",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "941a22a5744ba514b905d34cf011bb1642aaed5bf0b35af8a50b5928ac80b668",
+        "tiree": false
+      },
+      {
+        "id": "edu-045",
+        "citation": "investir dans les équipements sportifs scolaires",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "9465e512f91341aa16955e072af808f96e3be3d0c0927e6fb6a9f1107c0ebef8",
+        "tiree": false
+      },
+      {
+        "id": "edu-133",
+        "citation": "La rémunération sera fondée sur des grilles claires et objectives, afin de supprimer les primes et rémunérations au mérite",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "9531881715be4145f48c6560792bd24dbe0178be24b1c520e611fa1d6ab062d4",
+        "tiree": false
+      },
+      {
+        "id": "edu-017",
+        "citation": "Intégrer la prévention et la lutte contre les discours masculinistes à l’ensemble des politiques publiques du numérique, notamment aux séances d’éducation à l’école",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "957b8564d7aacec4afd7b52a19c8452a1cc790449b64b312e806c73a98cc6edf",
+        "tiree": false
+      },
+      {
+        "id": "edu-076",
+        "citation": "Structurer les filières professionnelles qui répondent aux besoins de la bifurcation écologique et agricole et les préserver des lobbys agro-industriels",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "967593345ac7ca8ed2e9ec3f2136e3b755453596743954f8fa2cfa1766a9d8de",
+        "tiree": false
+      },
+      {
+        "id": "edu-042",
+        "citation": "Instaurer une nouvelle version de la carte scolaire pour lutter contre la ségrégation socio-scolaire",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "98ef04a0f17427e31d5d6b1a72a044a8351a51022c5c9f92ad9a8abeb75133ef",
+        "tiree": false
+      },
+      {
+        "id": "edu-142",
+        "citation": "une augmentation progressive du taux horaire pour les vacataires",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "992c7a4b39c68c4c2755b0ae045f0da91099d1bec8e23837493f1d92d7f264db",
+        "tiree": false
+      },
+      {
+        "id": "edu-044",
+        "citation": "Construire et maintenir des écoles, collèges et lycées publics à taille humaine, afin de garantir l’accès à une école publique à moins de 15 minutes du domicile",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "9936a681dd9fcc1ef8d074166ef4299f82d84d4a6a8e67c513d423432a8ccada",
+        "tiree": false
+      },
+      {
+        "id": "edu-066",
+        "citation": "Rénover le bâti scolaire, afin de permettre son adaptation au changement climatique et de garantir la sécurité de chacun face aux risques sanitaires, sociaux et environnementaux (désamiantage, sanitaires propres, végétalisation des espaces notamment)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "9b872919aca2426d050d7e65c65cb5ba6d621caeacad2c469583eee775b145a9",
+        "tiree": false
+      },
+      {
+        "id": "edu-067",
+        "citation": "Permettre aux élèves de participer activement à la vie de l’établissement dès l’école primaire",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "9c9e5d5b034a77eef9301b264325ffbf4caa44e0f9e2e4bf42e2ba93230f5e6e",
+        "tiree": false
+      },
+      {
+        "id": "edu-138",
+        "citation": "Nous organiserons un plan pluriannuel de concours et de promotion.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "9d2c375b6fdd5858087fcb7ddaddac59267deb60a60bb6ab415ee27b03d61b80",
+        "tiree": false
+      },
+      {
+        "id": "edu-129",
+        "citation": "tout congé d’accueil d’un enfant ouvrira le droit effectif à un congé pour recherches ou conversions thématiques (CRCT)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "9da2b66409b24dc038c179da4d2de2d0421eb60322263f533a6401f3b292e7a6",
+        "tiree": false
+      },
+      {
+        "id": "edu-202",
+        "citation": "Nous construirons aussi un véritable service public de la petite enfance pour permettre à chaque enfant de pouvoir grandir dans un environnement stable, sécurisant et adapté à son développement. Il permettra de garantir une offre d’accueil des jeunes enfants cohérente avec les besoins de chaque collectivité, en renforçant les obligations de programmation et les financements permettant de créer les places nécessaires, dans tous les modes d’accueil, publics et non lucratifs.",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "9dfac17c188d2bfc92b0f8f3ed3025dfb9d188c207e7245b7df209a86a11ce47",
+        "tiree": false
+      },
+      {
+        "id": "edu-183",
+        "citation": "Le gouvernement insoumis présentera au Parlement une loi de programmation pluriannuelle, fondée sur les préconisations de la Ciivise, pour la prévention, la prise en charge des victimes et des moyens à la hauteur des besoins.",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "a0819fee29ee16171904d9b9653f00ad351722f70bc399495ac7dea1e2e22d28",
+        "tiree": false
+      },
+      {
+        "id": "edu-180",
+        "citation": "Nous proposerons une alliance universitaire de la Méditerranée, qui permettra des échanges d’étudiant·es, d’enseignant·es et de chercheurs et chercheuses des deux rives.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "a089b8f0360f84a1047352af0eaa0c5b26220fbfd129e07850cac9ebc77deffb",
+        "tiree": false
+      },
+      {
+        "id": "edu-064",
+        "citation": "Mettre fin aux techniques du nouveau management public (indicateurs, contrôle, évaluation permanente) et réaffirmer la liberté pédagogique des enseignants",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "a0a4ee1916c352219ab439aa98fcb642b8c43ba2a8e0a69ebdcfd5f5802dc996",
+        "tiree": false
+      },
+      {
+        "id": "edu-084",
+        "citation": "renforcer les grands instituts publics de recherche (Centre national de la recherche scientifique (CNRS), Institut national de la santé et de la recherche médicale (Inserm), Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE), Institut de recherche pour le développement (IRD), etc.), garants des recherches d’intérêt général",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "a149c9ac7c7f75b4fe50a07fa4a67ebcfc6fb76661a4d7b29d3bf08cb4a83010",
+        "tiree": false
+      },
+      {
+        "id": "edu-209",
+        "citation": "Reconnaître la pénibilité physique et psychologique de leur travail et leur proposer des possibilités d’évolution professionnelle (postes de coordination ou de direction)",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "a1f6e29d802ae4aac2b4556ced2c03e705aa1eb7adb8fde68bad5ddc130c3a1c",
+        "tiree": false
+      },
+      {
+        "id": "edu-119",
+        "citation": "nous réduirons le nombre d’étudiant·es par groupe de travaux dirigés (TD) et soutiendrons les pédagogies de coopération plutôt que de compétition.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "a367790b1a1f2b36060a95c841ea923bc0473710c8f62753c095df581d9d2417",
+        "tiree": false
+      },
+      {
+        "id": "edu-205",
+        "citation": "Réformer les mécanismes de financement (prestation de service unique et prestation d’accueil du jeune enfant) pour en finir avec la course au remplissage des crèches",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "a3a5b0644ab643eb452f968e76e168eb488fb72944b748d93f93898f7d36bf5b",
+        "tiree": false
+      },
+      {
+        "id": "edu-117",
+        "citation": "Réinstaurer un service public national de l’orientation pour rendre aux lycéen·nes le choix de leur orientation",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "a3bb48b4ced60d29b10e6c49e65e5aa279aab0d522e18b91bff9d5b8c81d59e0",
+        "tiree": false
+      },
+      {
+        "id": "edu-062",
+        "citation": "renforcer la formation initiale et continue des personnels, en intégrant notamment une solide formation à la sociologie de l’éducation, aux pédagogies, à toutes les formes de difficultés scolaires, à la psychologie de l’enfant et de l’adolescent ainsi qu’à la lutte contre les discriminations",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "a67d3f04b52534e2b910d6cd4d92d940da8c324db6ac0599a53ff04955cd267c",
+        "tiree": false
+      },
+      {
+        "id": "edu-217",
+        "citation": "Mettre en place des actions de sensibilisation pour lutter contre les discriminations, dans l’Éducation nationale de la maternelle jusqu’au lycée, ainsi que dans l’enseignement supérieur et la formation professionnelle",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "a82e90ccc87d4d01633679baa069a978501223fcccd9fcaee1fd53d81bbb87f2",
+        "tiree": false
+      },
+      {
+        "id": "edu-199",
+        "citation": "Rééquilibrer le poids des enfants au sein des conseils d’administration de leurs établissements scolaires secondaires et réaffirmer l’obligation de comptabiliser leur voix",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "aa038233ea37aec6a3dd08a8cacc38ea8bd8614b4225066e10a7aa9b54bb8300",
+        "tiree": false
+      },
+      {
+        "id": "edu-213",
+        "citation": "Titulariser les actuel·les AESH et assurer une véritable formation initiale et continue",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "ab26cfe9e798606d55bfbfd680773b604281ef25bc38dd4d43c99e7ee85deae2",
+        "tiree": false
+      },
+      {
+        "id": "edu-116",
+        "citation": "Relancer la construction de logements pour les étudiant·es et jeunes travailleur·ses à hauteur de 30 000 par an et favoriser la rénovation de l’existant",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "abb96fa4137d0d4cef832e519a14e939bf4f82b0c6a2aca622bd6f644c028f7c",
+        "tiree": false
+      },
+      {
+        "id": "edu-106",
+        "citation": "Initier la création d’une université francophone des métiers de l’espace en Guyane",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "abde5f7c915b798289d7f96dd4842fdcaf5e926b1640e5bbc118e388ad2b6051",
+        "tiree": false
+      },
+      {
+        "id": "edu-071",
+        "citation": "Rétablir l’encadrement public de la création de centres de formation des apprentis (CFA)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "ac59eae9cc3a8598f9e12284aa1c522edb697c034c74e71761de9aed73482bf8",
+        "tiree": false
+      },
+      {
+        "id": "edu-154",
+        "citation": "renforcerons le contrôle pédagogique de toutes les formations privées existantes",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "ae285fd2b1503abb81e10b3c60a7ba94633d105dfa7628c271ab6fc45bb7719e",
+        "tiree": false
+      },
+      {
+        "id": "edu-127",
+        "citation": "Les modalités d’encadrement doctoral seront ainsi repensées afin de sortir des logiques de dépendance individuelle, en développant des formes d’encadrement ou de suivi collectives.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "ae763618d6c9d517cff82d0e884eaf2a68ee85fea731ffb265025b30d0ed5bb2",
+        "tiree": false
+      },
+      {
+        "id": "edu-176",
+        "citation": "L’ouverture des données de la recherche grâce à un plan national de gestion des données, s’appuyant sur les plateformes existantes, pour garantir la conservation des résultats et des outils développés par la recherche publique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "b0a672d24367e24dfa184d2af14cbd5d70ac81edeee5fe1808179aaeb46bab26",
+        "tiree": false
+      },
+      {
+        "id": "edu-155",
+        "citation": "Les établissements reconnus d’« intérêt général » auront la possibilité de rejoindre le service public d’enseignement supérieur et de la recherche.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "b22ddc1180dc307b099a569bc94c0faea9706c2f337dbd35f13da84e8ed66275",
+        "tiree": false
+      },
+      {
+        "id": "edu-198",
+        "citation": "Nous permettrons également l’accès à la formation initiale en soutenant financièrement l’accueil d’élèves alternants dans les services, et garantirons l’accès à la formation continue des professionnel·les.",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "b250402afdf43e3723544c0dffefd1aeb6da23e96af9096ff1044d4f7e0f121e",
+        "tiree": false
+      },
+      {
+        "id": "edu-223",
+        "citation": "garantir à chaque élève une place dans une structure ULIS, en ouvrant le nombre de structures nécessaires",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "b33dd3dc98700712a4b69dff487eb837cbf3cb40a4b00b6f733e71eebe085e0f",
+        "tiree": false
+      },
+      {
+        "id": "edu-164",
+        "citation": "Un nouvel EPIC sera créé et dédié à l’intelligence artificielle.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "b4e2c34fc68c811acccbdf83c30cbf300e26769a1d49e5892d90d54390df55af",
+        "tiree": false
+      },
+      {
+        "id": "edu-161",
+        "citation": "Intégrer l’ensemble des formations au système universitaire à terme, en alignant par le haut les moyens octroyés (classes préparatoires, écoles post-bac liées aux formations sanitaires et sociales, grandes écoles publiques, etc.), et en respectant les spécificités professionnelles",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "b8233301d690c1c2392f8a1aa7ee9a6e95922e077ee45d7372aedd0bacddde63",
+        "tiree": false
+      },
+      {
+        "id": "edu-196",
+        "citation": "Rémunérera mieux les familles d’accueil, les intégrera pleinement aux équipes éducatives et s’assurera réellement de leur droit au repos",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "b83301ff6582c492ef7b0e01a1cbafe0675ea034067cfa4333addae9057b8965",
+        "tiree": false
+      },
+      {
+        "id": "edu-053",
+        "citation": "Rattraper le gel du point d’indice depuis 2010 et revaloriser les grilles salariales en engageant une négociation avec les organisations syndicales",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "b9600c9f0d80d323354156a8dfc9f9613f2dcd38e740b5499d1b444f9734563b",
+        "tiree": false
+      },
+      {
+        "id": "edu-123",
+        "citation": "Pour les nouveaux parents et les personnes aidantes, nous mettrons en place une procédure accélérée pour obtenir des aménagements de scolarité adaptés à leur situation sans rupture de droit et de statut.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "baa1491e82f3d6365b270977cfe07466b19c8e04fc06ba70627977057e847395",
+        "tiree": false
+      },
+      {
+        "id": "edu-113",
+        "citation": "Instaurer réellement le repas à un euro dans les CROUS pour tous les étudiant·es en garantissant les financements nécessaires à un repas de qualité.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "baf2683d4da9823e1768d7031fddf423ae70f82d561dbeeeb1c98bc03bebfe0e",
+        "tiree": false
+      },
+      {
+        "id": "edu-212",
+        "citation": "Créer un véritable service public d’accompagnement des élèves en situation de handicap, avec un nouveau corps de fonctionnaires de catégorie B et un service de 24h pour un temps plein",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "bceeea227a184c025f14dc87030d699bd939122f63c417834d0f698d99b2e3f7",
+        "tiree": false
+      },
+      {
+        "id": "edu-163",
+        "citation": "Nous réviserons le périmètre des sections CNU, avec par exemple la création d’une section « Économie et société » afin d’assurer le pluralisme dans l’enseignement et la recherche économique et sociale",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "bdf9433aa12eb190134ff09b0abb504582c72514ef46c28d6250f098cb108b37",
+        "tiree": false
+      },
+      {
+        "id": "edu-182",
+        "citation": "Nous renforcerons et développerons les moyens consacrés à l’accueil des étudiant·es et scientifiques réfugié·es en pérennisant et en élargissant le programme PAUSE.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "be23023fd34a856516ae5a14c98b993fc6a4d5b2a2a10a77ab9f21cc74a5b6fd",
+        "tiree": false
+      },
+      {
+        "id": "edu-082",
+        "citation": "Revenir au principe du recrutement sur statut de chercheur ou d’enseignant-chercheur à l’issue du doctorat",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "c1d6cd676fdb8d8660242ae9f903ee02661bbbe3b9ecfd0569dc9866d3334567",
+        "tiree": false
+      },
+      {
+        "id": "edu-210",
+        "citation": "Créer un fonds national de garantie des salaires financé par la CAF",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "c300769d5560510ce10c86a12cbc4baeb4dd50db4e78d25fbdf8ba8c0d1e9fb5",
+        "tiree": false
+      },
+      {
+        "id": "edu-068",
+        "citation": "étendre le droit de réunion et d’association pour les lycéennes et lycéens",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "c40a2ca40af12ea67ebad871610258bf6554af544ed85cee34d246878a569330",
+        "tiree": false
+      },
+      {
+        "id": "edu-006",
+        "citation": "En finir avec tous les lieux de placement indignes (hôtels, campings, Airbnb) en dotant la protection de l’enfance de moyens humains et matériels à la hauteur des besoins par un plan pluriannuel de recrutement et d’ouverture de places en établissements, en familles d’accueil, en structures « hybrides » et en alternatives au placement",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "c47dccd3dc9cd74aeb47bda920e6eedafd2b89f7ee704fbc5daea0d264e68c69",
+        "tiree": false
+      },
+      {
+        "id": "edu-172",
+        "citation": "La mission de validation des acquis de l’expérience (VAE) sera confiée aux Centres polytechniques et aux établissements dispensateurs de diplômes d’État.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "c4905a272c644639af554f77b0528576fa9db377542e4b0a4af9f4ff11b1c073",
+        "tiree": false
+      },
+      {
+        "id": "edu-028",
+        "citation": "Séparer clairement les dispositifs destinés aux personnes en situation d’illettrisme de ceux destinés aux personnes allophones pour orienter chacun vers la formation qui lui correspond",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "c567d76679973d0d03ecb4d217bf2d5017df0dd425220f37f1b9ff0e4e1af20c",
+        "tiree": false
+      },
+      {
+        "id": "edu-135",
+        "citation": "La revalorisation salariale des catégories B et C des personnels BIATSS et ITA, dans le cadre de la renégociation des grilles de la fonction publique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "c695b4855ea280b2041356fec1b0105cb254554c0f869ce510130fe253f58a6f",
+        "tiree": false
+      },
+      {
+        "id": "edu-167",
+        "citation": "Réaffirmer la primauté des qualifications, liées aux grilles de classification et codifiées dans les conventions collectives, par opposition à des « compétences » individuelles aux contours flous et non reconnus, certifiées par des organismes privés contre rémunération",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "c8507211e4c484328ba59eed4bf3192d73461c10ebd48922d09f5036cdfbf951",
+        "tiree": false
+      },
+      {
+        "id": "edu-185",
+        "citation": "L’obligation et le renforcement de la formation des professionnel·les en contact avec des enfants sur le dépistage des violences, le recueil et la prise en considération de la parole et les procédures de signalement",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "ca22cb95cb7a80958c37d2c74f04dcf195a833ae9cf8cf6a483e45d76b2e57b0",
+        "tiree": false
+      },
+      {
+        "id": "edu-149",
+        "citation": "Nous ferons appliquer le principe d’évaluations qualitatives et non plus quantitatives ou bibliométriques dans les recrutements et évolutions de carrières pour assurer l’intégrité scientifique plutôt que la course à la publication.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "ca55cf8776732bd87713adfddeb036232cea1b92625b03d3f3c6c49461697400",
+        "tiree": false
+      },
+      {
+        "id": "edu-216",
+        "citation": "Mettre en œuvre une politique d’accès à une éducation sexuelle adaptée aux personnes en situation de handicap, hors et dans le cadre scolaire",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "cad875fe15a4d242183e983b7c03e7457719c061263b774e22991aa16dcda1a3",
+        "tiree": false
+      },
+      {
+        "id": "edu-165",
+        "citation": "Nous garantirons le droit à la formation à chacun·e, quelle que soit son origine sociale, géographique, ses moyens financiers, son expérience scolaire ou son âge, un droit qui passe d’abord par la généralisation de la gratuité réelle des formations, fournitures et équipements compris.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "cad9485ffdb11e4e1613395ee18b8900b1a047d8d4871096b7f5fb5f7526c18a",
+        "tiree": false
+      },
+      {
+        "id": "edu-200",
+        "citation": "Passant à une alimentation 100 % biologique et locale dans les restaurants scolaires",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "cb57234c80c5dd672c6c318c18c82fdadd239cd63f0c98e9f77a545bd2a00732",
+        "tiree": false
+      },
+      {
+        "id": "edu-158",
+        "citation": "Le retrait des établissements des classements internationaux type Shanghai et la fin des financements dédiés aux stratégies marketing ou à l’obtention de labels et autres « marques »",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "cc12ea6c91163388f004599dff3b4e645aa2f98a39db4eba000459835434b6a9",
+        "tiree": false
+      },
+      {
+        "id": "edu-035",
+        "citation": "Abroger le « choc des savoirs »",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "cc5c7594d995bd1d70bd93f67b3ee9eda765347463f534bd610408a40588cdf4",
+        "tiree": false
+      },
+      {
+        "id": "edu-063",
+        "citation": "Structurer une filière complète des métiers de l’éducation du certificat d’aptitude professionnelle (CAP) à bac + 5",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "ce4c86c36810487c6905ee7aacc20680ad8894548503263b47531df84fe82fc6",
+        "tiree": false
+      },
+      {
+        "id": "edu-120",
+        "citation": "Nous mettrons fin à la généralisation dogmatique de l’approche par compétences, dont l’efficacité n’a jamais été démontrée",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "ce6c8668b8cdb4879e4dd701ddb1de7d7b3a75f6b80e849685dec20b29cb2113",
+        "tiree": false
+      },
+      {
+        "id": "edu-107",
+        "citation": "Investir dans la recherche fondamentale quantique en augmentant le financement des bourses doctorales dédiées et les laboratoires publics de recherches dédiés",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "cf6fd7585ab1841f7981681ef859fc7a808bd81d31a366a777adb4e1a67e3ce4",
+        "tiree": false
+      },
+      {
+        "id": "edu-122",
+        "citation": "Les étudiant·es handicapé·es ont 46 % moins de chance que les étudiant·es valides d’être diplômé·es du supérieur. Nous leur garantirons un meilleur accès aux études : développement de l’accessibilité des documents et des locaux, des enseignements en langue des signes, harmonisation par le haut des aménagements de scolarité.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "d07dc7aea05b0e953e496280dec7041a2b33b85f9fe6a23f30d4530ce1eb998b",
+        "tiree": false
+      },
+      {
+        "id": "edu-140",
+        "citation": "Un abaissement du service des enseignant·es sans obligation de recherche, de 384 à 320 heures équivalent TD par an",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "d0f28974058c5c678ddd0d4f70d31ccdc06160070ef257ad11b421ce2cfa27b1",
+        "tiree": false
+      },
+      {
+        "id": "edu-030",
+        "citation": "Réduire partout les effectifs par classe pour faire mieux que la moyenne européenne de 19 élèves par classe en donnant la priorité aux maternelles et aux classes des actuels réseaux d’éducation prioritaire (REP)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "d24b5ca808431796b575f43b628f661a114c06dce563f13b0c608489a8669642",
+        "tiree": false
+      },
+      {
+        "id": "edu-144",
+        "citation": "Nous abrogerons les lois et dispositifs, qui, sous couvert de lutte contre les discriminations ou de lutte contre l’apologie du terrorisme, ne visent qu’à réprimer des mobilisations étudiantes.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "d28e7ddf59ebf031e398bdae48ec09e1b41703f93cf7a2d449f0f865f0342140",
+        "tiree": false
+      },
+      {
+        "id": "edu-027",
+        "citation": "Mener de grandes campagnes d’information et de sensibilisation à l’illettrisme chaque année",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "d352384467c2ab18fa93ca21959764127dc0f1e9125cc335d5460700b3f0006a",
+        "tiree": false
+      },
+      {
+        "id": "edu-096",
+        "citation": "Interdire le caractère lucratif des écoles privées de l’enseignement supérieur (actionnariat, cotation en Bourse)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "d51428fae45b0b5cf82e14360e5b4e9e10a1c063c861ba918044a9c856f7a56b",
+        "tiree": false
+      },
+      {
+        "id": "edu-177",
+        "citation": "Chaque université aura une mission de partage des savoirs au-delà des effectifs de formation initiale, auprès de tous les publics (reprise d’études, formation continue, temps libre), avec notamment des cours libres assurés volontairement par des enseignant·es-chercheur·ses dans le cadre de leur service.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "d72b02e302b8faa17a6e3a7fdebe43b0b7261cbb70735152d9bb97f4546e215f",
+        "tiree": false
+      },
+      {
+        "id": "edu-147",
+        "citation": "Un rééquilibrage des collèges dans les instances décisionnelles sera engagé pour une meilleure représentativité, avec notamment une augmentation du nombre d’élu·es étudiant·es, en concertation avec les syndicats, et la prime majoritaire sera supprimée",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "d75456d6100ae01e58f22a3e19f8f99b7949824adf0dd5c913c854fb646c1798",
+        "tiree": false
+      },
+      {
+        "id": "edu-009",
+        "citation": "Déployer des campagnes massives de sensibilisation et de prévention des violences et négligences graves faites aux enfants",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "d7aaef991f91501b2b054560b87efe1441f1e82671df51098595634312b10911",
+        "tiree": false
+      },
+      {
+        "id": "edu-025",
+        "citation": "Créer un service public de lutte contre l’illettrisme et l’illectronisme et soutenir les programmes associatifs d’accompagnement",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "daaa4d50cb522098056833161d8a23f24c54c64be18a5f6e7bb47a89da51ae6c",
+        "tiree": false
+      },
+      {
+        "id": "edu-191",
+        "citation": "Ouvrir de nouveaux établissements et financer des projets expérimentaux d’accueil garantissant à tous les enfants d’être accueillis inconditionnellement et dignement",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "dea999b926dae5fe5107677941af82f6771bd5f2f2c42930b2401c8c334521c4",
+        "tiree": false
+      },
+      {
+        "id": "edu-208",
+        "citation": "Donner les moyens aux centres de Protection maternelle infantile (centre de PMI) d’organiser un véritable suivi et accompagnement des établissements d’accueil et des assistantes maternelles (visites régulières, formations)",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "df5470d2bf110791310227e13dde898f113df1d74fbea775f64c25cbb1722de7",
+        "tiree": false
+      },
+      {
+        "id": "edu-047",
+        "citation": "Intégrer l’enjeu écologique dans les programmes de la maternelle au lycée et introduire de nouveaux enseignements pratiques",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "e31a62965602eff0f00b337f2e4e73a9552e0cbdf45ce0da3aed56225dd32e84",
+        "tiree": false
+      },
+      {
+        "id": "edu-011",
+        "citation": "Inscrire dans les emplois du temps des élèves des séances d’information, adaptée à leur âge, sur l’enfance maltraitée, notamment sur les violences intrafamiliales à caractère sexuel et sur les violences commises par des adultes exerçant une fonction d’autorité",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "e3357fb2fd6556ae0ada098275105277a501f7c2355f9b6bbd6e67ab610061fc",
+        "tiree": false
+      },
+      {
+        "id": "edu-016",
+        "citation": "Renforcer les dispositifs d’accompagnement à la scolarité dans l’enseignement supérieur pour en garantir l’accès aux personnes handicapées grâce à la fourniture d’aménagements, y compris pour faciliter la mobilité internationale",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "e5240d41e97bd57d1d0781f730edf46c0d618fa7c42531daf8d157af85ae0265",
+        "tiree": false
+      },
+      {
+        "id": "edu-065",
+        "citation": "Titulariser l’ensemble des personnels contractuels de l’Éducation nationale",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "e74859f1db39a16fe72f7352d226caf8d03de3e95e1e319e9e858bc1b3915189",
+        "tiree": false
+      },
+      {
+        "id": "edu-211",
+        "citation": "Garantissant un accueil inclusif, pour les enfants en situation de handicap ou présentant des besoins spécifiques",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "e8201d5021723a63f7776483e557c259753343016cc46715414de0c3ce31254c",
+        "tiree": false
+      },
+      {
+        "id": "edu-014",
+        "citation": "Décloisonner l’Éducation nationale et le secteur médico-social",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "e84c1d299b4e2b6febf630f275ba719e0d8b6690c99023339a9f1ece6826b653",
+        "tiree": false
+      },
+      {
+        "id": "edu-186",
+        "citation": "Le recrutement en nombre suffisant de médecins scolaires, psychologues scolaires et infiermi·ères scolaires formé·es pour assurer un entretien individuel annuel de dépistage des violences pour tous les enfants, de l’école maternelle jusqu’à la terminale, dans l’ensemble des établissements scolaires",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "e8629bf025855ed836b8bf1bdfc651e9f70a65121f6285f617a13b14d0db6aa3",
+        "tiree": false
+      },
+      {
+        "id": "edu-085",
+        "citation": "Supprimer le crédit impôt recherche au profit de dotations récurrentes à hauteur des besoins des universités et instituts de recherche",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "e8708236ab93c760e7bd940393a50721456d4dda1e1a45635e26d1578b9ba5d0",
+        "tiree": false
+      },
+      {
+        "id": "edu-061",
+        "citation": "Créer des écoles universitaires des métiers de l’éducation",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "e8e665669c3b66f6e06f05623a5c02b2ec625a97bb3c3fc18b44f0039a13a6a5",
+        "tiree": false
+      },
+      {
+        "id": "edu-078",
+        "citation": "Permettre l’accès et la gratuité des places d’internat aux étudiants et apprentis mineurs, sous condition de ressources et pour les plus éloignés des lieux d’apprentissage",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "e8f15d1877f84804fecaae6ccf5a89c15d41e94c0816f9e41b70a849f515fe04",
+        "tiree": false
+      },
+      {
+        "id": "edu-204",
+        "citation": "Planifier l’ouverture progressive de 500 000 places pour l’accueil des jeunes enfants (crèches publiques, associatives, assistantes maternelles, jardins d’enfants) en tenant compte des réalités des enfants et des familles",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "ea57040a3382b25ce9248c6250f03e934a5793e22960942143f2a48fda04ac29",
+        "tiree": false
+      },
+      {
+        "id": "edu-152",
+        "citation": "Nous refuserons que son usage soit imposé aux personnels comme aux étudiant·es.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "eb076e45d03b6284012bc9e889bcb11aabedcce5930407b90a43ebfd527240af",
+        "tiree": false
+      },
+      {
+        "id": "edu-050",
+        "citation": "Renforcer le contrôle et le pilotage publics des établissements privés sous contrat en refusant tout intermédiaire dans le dialogue entre ces derniers et l’État",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "eb64278a1726bac989386a2929f976205fcdbc43ca9ab6e3538cd68cc7b71957",
+        "tiree": false
+      },
+      {
+        "id": "edu-074",
+        "citation": "supprimer les nouvelles périodes de stage pour privilégier les cours en atelier",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "ed4763f3b3a57573fda16d7cff9716633fa6551d46492a42663cb4fd76524181",
+        "tiree": false
+      },
+      {
+        "id": "edu-010",
+        "citation": "faire connaître et renforcer les dispositifs d’alerte et d’accompagnement des parents pour créer une culture protectrice",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "ee0b61af57def70a35a0eb7f9da6aaf76fa2a991836f1cab63a6c2f6d1fe077b",
+        "tiree": false
+      },
+      {
+        "id": "edu-058",
+        "citation": "Interdire toute intervention des fondations « philanthropiques » des entreprises ou associations de défense de leurs intérêts à l’école",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "f07c13bc41e0499376e82f43ba41764a33e0bd52d9ca9904f658842e3cee3082",
+        "tiree": false
+      },
+      {
+        "id": "edu-141",
+        "citation": "Un plafonnement des heures complémentaires, des vacations et des CDD techniques",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "f0ace381572a421af24f95c856273283906562dc938326cc68f2adf8b4c89039",
+        "tiree": false
+      },
+      {
+        "id": "edu-093",
+        "citation": "Supprimer le Haut Conseil de l’évaluation de la recherche et de l’enseignement supérieur (Hcéres)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "f1112de28f2b88b75e70ff4fa254ace889c8e742cbc58ecd08afded0c1d7018b",
+        "tiree": false
+      },
+      {
+        "id": "edu-214",
+        "citation": "Mettre fin à la mutualisation des accompagnements en supprimant les pôles inclusifs d’accompagnement localisés (PIAL) et en s’opposant à la généralisation des pôles d’appuis à la scolarité (PAS) qui contournent le passage par la MDPH et dégradent l’accompagnement des élèves handicapés",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "f3bfe626a0dfc5660cef786408c06e12e4e2cdc3fd8143b51c5060e95c4e6223",
+        "tiree": false
+      },
+      {
+        "id": "edu-018",
+        "citation": "Geler les ouvertures de places du secteur privé lucratif",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "f45bc8e7e9f5a5d49de59ec26e3b909be00b1f7165b9628aef2cfebf77b88003",
+        "tiree": false
+      },
+      {
+        "id": "edu-174",
+        "citation": "Qu’un socle renforcé d’enseignements généraux et disciplinaires soit garanti dans toutes les formations professionnelles pour faciliter les passerelles et former des travailleur·ses qualifié·es et capables d’adaptation",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "f53d6c0a82a692f400fa7bf31f2c97983f3fbd8047f0175af268ee3feba5030b",
+        "tiree": false
+      },
+      {
+        "id": "edu-103",
+        "citation": "Assurer un financement pérenne de la filière des sciences et techniques des activités physiques et sportives (STAPS) pour garantir des conditions d’études et de recherche décentes en formation publique",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "f6d93afc31a8459add0d16b7cdc91f2f1b5cc57478dd82d78dfb63d3bddb8af9",
+        "tiree": false
+      },
+      {
+        "id": "edu-022",
+        "citation": "Fixer des normes d’encadrement plus ambitieuses pour aller vers un ratio moyen d’encadrement de 5 enfants d’âges mélangés par adulte",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "f7756862dd3c178920e317a38bc5305bc386899bc5f7046d7d4860c598a8ea99",
+        "tiree": false
+      },
+      {
+        "id": "edu-153",
+        "citation": "Nous conditionnerons toutes les subventions publiques au privé (qualité pédagogique, transparence financière, mixité sociale)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "fa2e604e68b8652c6d6c5a25a5dceae9dfb004230aa07b38533457c8860fbb51",
+        "tiree": false
+      },
+      {
+        "id": "edu-159",
+        "citation": "La suppression de l’Agence nationale de la recherche (ANR) et des structures liées au Programme d’investissements d’avenir (PIA) qui sont inefficaces et chronophages pour les personnels",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "fb65d82c02a43e5bc858b42950b2a45ffbf8043604a0e34f384d98b4d186a0a5",
+        "tiree": false
+      },
+      {
+        "id": "edu-081",
+        "citation": "Financer des plans généraux de thèmes de recherche sur des secteurs d’avenir",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+        "empreinte": "fc0c663a27d12068c4629fa833915a21eed60978f95f7f9dc8efe09316b88477",
+        "tiree": false
+      },
+      {
+        "id": "edu-195",
+        "citation": "Augmentera les salaires des professionnel·les de la protection de l’enfance",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "fc6439ae09e6f93dec79a181d749720b8b3254dfc9f3e2ffd132f1db1600e775",
+        "tiree": false
+      },
+      {
+        "id": "edu-125",
+        "citation": "Le recrutement de personnels permanent·es formé·es pour les cellules de lutte contre les discriminations et contre les violences sexistes et sexuelles dans tous les établissements",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/",
+        "empreinte": "fdc49b5f316e02f17c3e98de53262df7f2dbbce66c24f9bc488bbbb0ea2376d2",
+        "tiree": false
+      }
+    ]
   }
 ]

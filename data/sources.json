@@ -1295,5 +1295,60 @@
     "date": "2025-09-01",
     "citation": "Les périodes d’activité accomplies dans un pays ou un territoire ayant signé une convention de sécurité sociale avec la France sont prises en compte comme si elles avaient été accomplies en France.",
     "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-agence-nationale-de-lutte-contre-l-illet-2023-01",
+    "titre": "Qu’est-ce que l’illettrisme ?",
+    "auteur": "Agence nationale de lutte contre l'illettrisme (ANLCI)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.anlci.gouv.fr/illettrisme/quest-ce-que-lillettrisme/",
+    "date": "2023-01-01",
+    "citation": "Être confronté à l’illettrisme, c’est avoir de grandes difficultés pour lire, écrire, calculer, utiliser le numérique, dans des situations simples de la vie de tous les jours.",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-ih2ef-institut-des-hautes-etudes-de-l-ed-2025-05",
+    "titre": "Associations dans l'EPLE",
+    "auteur": "IH2EF (Institut des hautes études de l'éducation et de la formation)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ih2ef.gouv.fr/associations-dans-leple",
+    "date": "2025-05-14",
+    "citation": "Obligatoire dans tout EPLE (article L. 552-2 du code de l'éducation)",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-des-finan-2026-07",
+    "titre": "Rapport d'information sur la mise en œuvre des repas CROUS à 1 euro",
+    "auteur": "Assemblée nationale, commission des finances",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B3008.html",
+    "date": "2026-07-02",
+    "citation": "Le repas au tarif très social de 1 euro a été instauré à la rentrée universitaire de septembre 2020",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-senat-commission-des-affaires-sociales-r-2014-04",
+    "titre": "Rapport n° 460 (2013-2014) sur le projet de loi habilitant le Gouvernement à adopter des mesures législatives pour la mise en accessibilité des établissements recevant du public, des transports publics, des bâtiments d'habitation et de la voirie pour les personnes handicapées",
+    "auteur": "Sénat, commission des affaires sociales (rapporteure Claire-Lise Campion)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l13-460/l13-4601.html",
+    "date": "2014-04-16",
+    "citation": "a posé un principe fort : l'obligation de mise en accessibilité du cadre bâti et des transports à l'horizon 2015",
+    "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-assemblee-nationale-reponse-ministeriell-2018-08",
+    "titre": "Question écrite n° 5615 : Mise en place d'un quota d'heures supplémentaires dans l'enseignement supérieur (réponse du ministère)",
+    "auteur": "Assemblée nationale (réponse ministérielle publiée au Journal officiel)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE5615",
+    "date": "2018-08-07",
+    "citation": "quantifie le service d'enseignement de référence d'un enseignant-chercheur à hauteur de 128 heures de cours ou 192 heures de travaux dirigés ou pratiques ou toute combinaison équivalente",
+    "verifie_le": "2026-12-09"
   }
 ]

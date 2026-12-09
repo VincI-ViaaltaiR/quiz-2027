@@ -3784,5 +3784,175 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-015",
+    "theme": "education",
+    "texte_neutre": "Rendre les bâtiments et les transports scolaires et périscolaires accessibles aux élèves en situation de handicap.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Rendre accessibles les locaux et les transports scolaires et périscolaires aux élèves en situation de handicap",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2"
+      }
+    ],
+    "explication": "Une loi impose déjà que les bâtiments publics et les transports soient accessibles aux personnes handicapées. La mesure vise ici les écoles, ainsi que les lieux et les transports des activités périscolaires, c'est-à-dire la cantine, la garderie et les activités avant ou après la classe. Les élèves en situation de handicap devraient pouvoir y entrer, s'y déplacer et les utiliser.",
+    "sources": [
+      "src-senat-commission-des-affaires-sociales-r-2014-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-023",
+    "theme": "education",
+    "texte_neutre": "Faire disparaître d'ici 2032 l'illettrisme chez les jeunes sortis de l'école et chez les adultes.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Éradiquer l’illettrisme pour les jeunes sortis du système scolaire et les adultes à l’horizon 2032",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2"
+      }
+    ],
+    "explication": "On parle d'illettrisme quand une personne est allée à l'école mais ne lit ou n'écrit pas assez bien pour se débrouiller au quotidien, par exemple pour remplir un formulaire. La mesure fixe un objectif à atteindre d'ici 2032, pour les jeunes qui viennent de quitter l'école comme pour les adultes.",
+    "sources": [
+      "src-agence-nationale-de-lutte-contre-l-illet-2023-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-099",
+    "theme": "education",
+    "texte_neutre": "Créer dans chaque école maternelle et élémentaire une association sportive et culturelle qui propose des activités gratuites encadrées par des professionnels.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Créer une association sportive et culturelle dans tous les établissements scolaires du premier degré pour rendre gratuite et accessible la pratique de ces activités encadrées par des professionnels",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3"
+      }
+    ],
+    "explication": "Les collèges et lycées ont déjà une association sportive. L'idée serait étendue aux écoles maternelles et élémentaires, avec aussi des activités culturelles. Les enfants y participeraient gratuitement, avec des animateurs et des intervenants professionnels.",
+    "sources": [
+      "src-ih2ef-institut-des-hautes-etudes-de-l-ed-2025-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-114",
+    "theme": "education",
+    "texte_neutre": "Rendre obligatoire au moins un restaurant universitaire à proximité de chaque campus.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Instaurer l’obligation de présence d’au moins un restaurant universitaire à proximité de chaque campus",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+      }
+    ],
+    "explication": "Les restaurants universitaires, gérés par les CROUS (centres régionaux des œuvres universitaires et scolaires), servent des repas à prix réduit aux étudiants. Chaque campus devrait en avoir au moins un à proximité, pour que les étudiants n'aient pas à se déplacer loin pour manger.",
+    "sources": [
+      "src-assemblee-nationale-commission-des-finan-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-139",
+    "theme": "education",
+    "texte_neutre": "Réduire progressivement les heures de cours des enseignants-chercheurs à 160 heures de travaux dirigés par an.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Un abaissement progressif du service d’enseignement des enseignant·es-chercheur·ses à 160 heures de TD par an",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/esr/"
+      }
+    ],
+    "explication": "À l'université, les enseignants-chercheurs partagent leur temps entre les cours et la recherche. Leur temps de cours est fixé à 192 heures de travaux dirigés par an. Avec cette mesure, il baisserait peu à peu jusqu'à 160 heures.",
+    "sources": [
+      "src-assemblee-nationale-reponse-ministeriell-2018-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-09",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-09",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
