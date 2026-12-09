@@ -2831,5 +2831,137 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "trv-007",
+    "theme": "travail",
+    "texte_neutre": "Protéger les représentants du personnel et les délégués syndicaux contre les licenciements abusifs.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Garantir les droits des représentants du personnel et des délégués syndicaux contre les licenciements abusifs des salariés protégés",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1"
+      }
+    ],
+    "explication": "Les représentants du personnel et les délégués syndicaux sont déjà des salariés protégés : l'inspection du travail doit autoriser leur licenciement. La mesure renforcerait cette protection pour empêcher qu'on les licencie à cause de leur mandat.",
+    "sources": [
+      "src-code-du-travail-legifrance-via-code-trav-2008-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-061",
+    "theme": "travail",
+    "texte_neutre": "Compter tous les accidents et décès du travail dans une statistique nationale unique, y compris fonctionnaires, agriculteurs, marins, indépendants et travailleurs des plateformes.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Mettre en place un décompte national unifié et exhaustif des accidents et des morts du travail, incluant l’ensemble des régimes et statuts professionnels dans les statistiques officielles : fonctionnaires, agriculteurs, marins, travailleurs indépendants et des plateformes, etc.",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1"
+      }
+    ],
+    "explication": "Tous les accidents du travail et les décès liés au travail seraient comptés dans une seule statistique nationale. Elle couvrirait les fonctionnaires, les agriculteurs, les marins, les indépendants et les travailleurs des plateformes, c'est-à-dire les personnes qui trouvent leurs missions par une application, comme les livreurs de repas.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-088",
+    "theme": "travail",
+    "texte_neutre": "Ouvrir un droit à un congé de parentalité pour soutenir un ami.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "à un congé parentalité pour soutenir un ami",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2"
+      }
+    ],
+    "explication": "Une personne aurait le droit de prendre un congé de parentalité pour soutenir un ami. Le texte ne précise ni la durée de ce congé ni qui le paierait.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "trv-106",
+    "theme": "travail",
+    "texte_neutre": "Donner plus de pouvoirs et de moyens à l'inspection du travail pour mieux protéger les salariés à domicile.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "l’élargissement des prérogatives et des moyens de l’inspection du travail pour mieux protéger les salarié·es à domicile",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/"
+      }
+    ],
+    "explication": "Les salariés à domicile travaillent chez des particuliers : aides à domicile, employés de maison, gardes d'enfants. L'inspection du travail contrôle le respect du droit du travail. Elle aurait plus de pouvoirs et de moyens pour vérifier leurs conditions de travail, notamment dans un logement privé, où elle ne peut pas entrer sans l'accord de l'occupant.",
+    "sources": [
+      "src-code-du-travail-legifrance-via-code-trav-2016-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-08",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-08",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

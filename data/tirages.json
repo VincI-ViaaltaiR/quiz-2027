@@ -5616,5 +5616,989 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-travail",
+    "parti": "lfi",
+    "theme": "travail",
+    "graine": "lfi-travail-2026-12-08",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-08",
+    "extraits": [
+      {
+        "id": "trv-088",
+        "citation": "à un congé parentalité pour soutenir un ami",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "0494963227f5a8f2ef6e370c147768ecce9f1bce27be6907484ca76cce4de85d",
+        "tiree": true
+      },
+      {
+        "id": "trv-106",
+        "citation": "l’élargissement des prérogatives et des moyens de l’inspection du travail pour mieux protéger les salarié·es à domicile",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "08b3af13a742478d9be16b1add5af8a9d5dca0b90953a238474249a4c1db6148",
+        "tiree": true
+      },
+      {
+        "id": "trv-046",
+        "citation": "le principe de fin des allocations chômage pour les intérimaires et salariés en contrat à durée déterminée (CDD) qui refusent un CDI",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "0d3f6c8234470146aca086825536815fab609ba2c2d51d6e3f86889b5ce02046",
+        "tiree": true
+      },
+      {
+        "id": "trv-007",
+        "citation": "Garantir les droits des représentants du personnel et des délégués syndicaux contre les licenciements abusifs des salariés protégés",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "0de30f47d70fdec0b380442f27a9e6f3a598780bcc8ffdfbf19135f3ae8c551b",
+        "tiree": true
+      },
+      {
+        "id": "trv-061",
+        "citation": "Mettre en place un décompte national unifié et exhaustif des accidents et des morts du travail, incluant l’ensemble des régimes et statuts professionnels dans les statistiques officielles : fonctionnaires, agriculteurs, marins, travailleurs indépendants et des plateformes, etc.",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "0e0aebbf127962d6e82ed772050ed20dfa768a432fce8106695e65acce17d821",
+        "tiree": true
+      },
+      {
+        "id": "trv-087",
+        "citation": "Étendre la solidarité aux liens extra-familiaux et amicaux en accordant aux salariés le droit à un congé de proche aidant",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "0fdf3c5be640c9a5415642445ed824d507bb888cbfa878cec22ddb30cb9164aa",
+        "tiree": false
+      },
+      {
+        "id": "trv-133",
+        "citation": "Mettre fin au désengagement financier de l’État via le retour à sa mission de traitement administratif des dossiers des travailleur·ses",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "115322da90b492ee53e735e413a3ffb612b6f70a0e6683abd3db74969140e567",
+        "tiree": false
+      },
+      {
+        "id": "trv-035",
+        "citation": "En finir avec la flexibilisation, l’annualisation contrainte, l’intensification et les horaires fractionnés",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "1557775cf5885382acd0f72239f1967354e6e2254eddb2f26e3198d56f96c54a",
+        "tiree": false
+      },
+      {
+        "id": "trv-034",
+        "citation": "Remettre en cause les autorisations de travail le dimanche",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "16ea698d3b7a152ebaf50187f3bf09141ddd74a807c72103f7968dfa9df583ea",
+        "tiree": false
+      },
+      {
+        "id": "trv-033",
+        "citation": "Convoquer une conférence nationale sur le partage du temps de travail et l’impact du progrès technologique",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "1c7e459e85451cd2372cec8ebf6390e0620b764146cddddf73ac0022a0b19430",
+        "tiree": false
+      },
+      {
+        "id": "trv-113",
+        "citation": "Pour les victimes qui le demandent, nous accorderons un droit à un aménagement de poste ou du temps de travail, après avis de la médecine du travail.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "1fa0976024f1ca855a5adb7bf3882d4f0ed74ef5b095ec6d72115932cf20bca2",
+        "tiree": false
+      },
+      {
+        "id": "trv-059",
+        "citation": "Faire du nombre d’accidents du travail un critère de sélection dans l’attribution des marchés publics",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "1faa703bcaee29c358d380c97efcc7e6e7f63a8d350c56927ac616b51f90ae59",
+        "tiree": false
+      },
+      {
+        "id": "trv-062",
+        "citation": "Lutter contre l’impunité des donneurs d’ordres en instaurant une pénalité financière en fonction du niveau d’accidents et de maladies professionnelles",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "203e3af4150a19fc2e26b9ac5b782251ec1ff6ee2f0f726ebd69c0bf85ae8099",
+        "tiree": false
+      },
+      {
+        "id": "trv-016",
+        "citation": "Revaloriser la rémunération des apprentis et des alternants",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "210bccb4740c92fbfac0028a59a33210396e8ee09495fc429fc45077ab331a16",
+        "tiree": false
+      },
+      {
+        "id": "trv-008",
+        "citation": "Instaurer des comités sociaux et économiques de site (centre commercial, zone industrielle)",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "22b71d32b216ca03d609d07adee48f9e902e44c47e4699173d118033393696af",
+        "tiree": false
+      },
+      {
+        "id": "trv-015",
+        "citation": "indexer les salaires sur l’inflation dans le privé comme dans la fonction publique",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "2435500f445244166addae5a86394f7328eb4efb329403d020c9a64d2a45e715",
+        "tiree": false
+      },
+      {
+        "id": "trv-081",
+        "citation": "Donner à chaque salarié le droit à 36 heures de formation par an, librement utilisables dans le domaine de son choix",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "26ae567cab140c269301698049faa9ea2101cb68c73b85c6eaef3b70cf20fe99",
+        "tiree": false
+      },
+      {
+        "id": "trv-019",
+        "citation": "Fixer un salaire maximal autorisé pour limiter l’écart de 1 à 20 entre le salaire le plus bas et le salaire le plus haut dans une entreprise",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "2744d25784aceaf6b0f553be68c4597ca3a5b3d177a21b01bb7fcd4719e8a410",
+        "tiree": false
+      },
+      {
+        "id": "trv-074",
+        "citation": "Interdire au Fonds de réserve pour les retraites d’investir dans des secteurs polluants",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "28163fef6ca9ca8a5dd4bf5f2f5f335e8db5954f8554b8d36000b36cca582ecc",
+        "tiree": false
+      },
+      {
+        "id": "trv-078",
+        "citation": "l’auto-déclaration pour les arrêts de courte durée",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "2828975e38bacc3bba2e8b27fa8a77cefbcc4b26e6f158b242299f41cf26233e",
+        "tiree": false
+      },
+      {
+        "id": "trv-047",
+        "citation": "Empêcher l’État de prélever dans les caisses de l’Union nationale interprofessionnelle pour l’emploi dans l’industrie et le commerce (Unédic)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "2d592ecd751bb7802d932ddf6b4e329fef6b7d1c6acb29bedc6a3584d76f0cda",
+        "tiree": false
+      },
+      {
+        "id": "trv-025",
+        "citation": "rétablir le principe de faveur : un accord d’entreprise doit être plus favorable qu’un accord de branche, lui-même plus favorable que la loi",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "317f2e58ca6643e63217c552c2fc978c7111710a221aef75ed8b4153349e7037",
+        "tiree": false
+      },
+      {
+        "id": "trv-057",
+        "citation": "élargir leurs missions aux enjeux de préservation de l’environnement",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "3189339dcd0727eaf9c70793a5e73959059445ee42acb0ef38cf5e7e2b92dd19",
+        "tiree": false
+      },
+      {
+        "id": "trv-100",
+        "citation": "Le minimum vieillesse, ou allocation de solidarité aux personnes âgées (ASPA), est lui aussi porté au niveau du seuil de pauvreté.",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "343d9f0cf6e12bab92c523447a69dada3a5c011e75bb57002bc42f007b9569a6",
+        "tiree": false
+      },
+      {
+        "id": "trv-058",
+        "citation": "Inscrire l’exposition à tous les produits cancérogènes pointés par le Centre international de recherche sur le cancer (CIRC) dans les facteurs de maladies professionnelles, dont les pesticides",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "359733f580054551672ff15c31d083dfa4b77886e5098ceefec42af83c9fe176",
+        "tiree": false
+      },
+      {
+        "id": "trv-031",
+        "citation": "favoriser leur généralisation par la négociation collective",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "37cb9e55ecc51341ea4b3c15b9e44eeb60bfe7710f35ef5b3b4c07ccd920ca3c",
+        "tiree": false
+      },
+      {
+        "id": "trv-075",
+        "citation": "Supprimer la décote",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "38a711ec04b50874ad67b17b5f68a76b3cbea05a23912b22176e9a11844c47b4",
+        "tiree": false
+      },
+      {
+        "id": "trv-095",
+        "citation": "l’étendre aux autres professions culturelles et événementielles discontinues, comme les « extras » de l’hôtellerie-restauration et les guides-conférenciers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "395d4b7b8130465b57922e5d7e9a01d1ea27d884d6871eab2225f16cf8b2327c",
+        "tiree": false
+      },
+      {
+        "id": "trv-040",
+        "citation": "Élargir la médecine du travail aux chômeurs, avec visite obligatoire au-delà de six mois de chômage",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "3aaab492dcfe44af7f9cd1eec11f8bd6f23ffb03c999e4948a80b4f2e39668b4",
+        "tiree": false
+      },
+      {
+        "id": "trv-115",
+        "citation": "en abaissant le seuil de désignation du ou de la référent·e harcèlement sexuel et agissements sexistes pour les entreprises d’au moins 50 salarié·es (contre un seuil actuellement fixé à 250 salarié·es)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "3e68b2f3355fed1f739b00e5b8537eb6add042281416ab81e368d786edf74d14",
+        "tiree": false
+      },
+      {
+        "id": "trv-053",
+        "citation": "Renforcer la médecine du travail en l’intégrant au service public de santé et en restaurant la visite médicale obligatoire à l’embauche et les visites périodiques dans la carrière, y compris durant les périodes de chômage",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "3fd9ba0c2df49aa1ea4045a0d79784622f8b8276418c4a2e0f9a3c17f8cd44c5",
+        "tiree": false
+      },
+      {
+        "id": "trv-060",
+        "citation": "les interdire aux employeurs récidivistes condamnés",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "40114f33f4018a88331c4391af0d84524f63a5222cd21863a1cd11071b7ec005",
+        "tiree": false
+      },
+      {
+        "id": "trv-107",
+        "citation": "La formation obligatoire de l’ensemble des salarié·es, du personnel encadrant, des ressources humaines, des délégué·es syndicaux et des représentant·es du personnel",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "4183707c9646aa662ba18fa06a2ec34bd8a7d5364402f9247e1145db10eaee8d",
+        "tiree": false
+      },
+      {
+        "id": "trv-128",
+        "citation": "Briser le tabou sur les menstruations en garantissant le droit d’adapter ses horaires et son poste de travail",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "42902ef49ea5aa709fb5fc5b9023e5d31cb3bcd3fb5ff4e8090a07b0396eb61f",
+        "tiree": false
+      },
+      {
+        "id": "trv-003",
+        "citation": "de nouveaux droits de contrôle sur les finances de leur entreprise",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "42c3d1cf66a15048d9cb347bde1ae75892566e310e86e15364cb2bc67b46e209",
+        "tiree": false
+      },
+      {
+        "id": "trv-005",
+        "citation": "instaurer le droit à un vote de défiance à l’égard des dirigeants d’entreprises ou des projets stratégiques",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "4301650d33826c75447737c72d718fc72471e52ec298a38b5916dfbfa89d3c4e",
+        "tiree": false
+      },
+      {
+        "id": "trv-011",
+        "citation": "Développer les coopératives d’activités et d’emploi (CAE), afin de lutter contre l’autoentrepreneuriat subi et de développer des formes de travail en commun",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "4900efd8b8de48def32b8de0a83d9fc40dc1905f38cce9168188f17331b5f16f",
+        "tiree": false
+      },
+      {
+        "id": "trv-126",
+        "citation": "Maintenir le droit au congé maternité après le décès de l’enfant à la naissance",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "4951378168330661b011ed5a3ca0214a424fe65b847a1f0feb849b02ca0ccd53",
+        "tiree": false
+      },
+      {
+        "id": "trv-009",
+        "citation": "Permettre aux salariés des très petites entreprises d’avoir une représentation syndicale extérieure",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "4995300fb9fe3173ac5d5c8c4412ff1c01405c11101231492f41582961e5f0d7",
+        "tiree": false
+      },
+      {
+        "id": "trv-117",
+        "citation": "Nous créerons dans toutes les entreprises une commission de contrôle, en lien avec l’inspection du travail, auprès de laquelle l’employeur devra prouver l’égalité salariale entre les femmes et les hommes.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "4a7dbb19389ff39798d19f114af0a10eabbb9101297db379ce30cf296861cf2c",
+        "tiree": false
+      },
+      {
+        "id": "trv-096",
+        "citation": "Mettre en place de véritables droits sociaux pour les artistes-­auteurs, notamment grâce à un système de continuité de revenus financé par une hausse de cotisation des diffuseurs, d’élections professionnelles adaptées et d’instances de démocratie sociale représentatives de ces professions",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "4b049973ddeda29b544d159ce181c095e3ac16fa287f6cd2ed750376280d1e81",
+        "tiree": false
+      },
+      {
+        "id": "trv-086",
+        "citation": "Revaloriser les métiers et revenus de l’ensemble des professionnelles du grand âge, à domicile comme en institution, en refondant les grilles de rémunération et de qualifications",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "4e64ee004799b54de43555566f5c897fac2e2297d88bc041c781b2ff7b499aa5",
+        "tiree": false
+      },
+      {
+        "id": "trv-030",
+        "citation": "passer aux 32 heures dans les métiers pénibles ou de nuit",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "50b56d59ce20180ab75546e3821b812241b8b1a02f32febd62236d6d9b864b7e",
+        "tiree": false
+      },
+      {
+        "id": "trv-105",
+        "citation": "La mise en place d’une dispense de préavis en cas de rupture conventionnelle ou de démission motivée par une situation de violences",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "54d3fc06b8829ad9bc0b3237490c0513a7b3ebf9bdbb4842e3ae196cedc218a0",
+        "tiree": false
+      },
+      {
+        "id": "trv-093",
+        "citation": "Améliorer le régime des intermittents du spectacle sur la base de l’accord professionnel de 2023",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "55e6c6c872cba7d8bc2427c4d10f1a28499196aa45863c2a8d2a29199b2b7bea",
+        "tiree": false
+      },
+      {
+        "id": "trv-137",
+        "citation": "abaisser le seuil de désignation du ou de la référent·e handicap aux entreprises d’au moins 50 salarié·es (contre un seuil actuellement fixé à 250 salarié·es)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "569fdef34fb514544e521121d36a818f2e8ee77a48d861c0b313dce3dad4ca56",
+        "tiree": false
+      },
+      {
+        "id": "trv-027",
+        "citation": "Titulariser les précaires des trois fonctions publiques",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "57564c797997e1b9f718e75e9a84ce8af67c1aa4f5355f7b059374057920bc23",
+        "tiree": false
+      },
+      {
+        "id": "trv-082",
+        "citation": "Intégrer les périodes de stages et d’apprentissage dans la Sécurité sociale professionnelle (ancienneté, congés, formation, retraite)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "57be33b74bb627c24eb5df1d052f947be8a2ef6161ce3da141f3ab5bba1dc1da",
+        "tiree": false
+      },
+      {
+        "id": "trv-132",
+        "citation": "Renforcer l’accompagnement vers le milieu ordinaire en mettant notamment en place des réunions annuelles de propositions de formations et d’évolution professionnelle",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "58de40a7feed625735fa53bd7a56f44b4e754ea3becfcdffb084d019a0820335",
+        "tiree": false
+      },
+      {
+        "id": "trv-065",
+        "citation": "Cesser la répression des médecins qui prescrivent, à juste titre, des arrêts de travail",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "59c6abd65b480fc854e282afcc952bfb0dc277e4a95b3d3490ab0dbd12cb40eb",
+        "tiree": false
+      },
+      {
+        "id": "trv-089",
+        "citation": "Ouvrir un congé de 7 jours consécutifs pour le décès d’un proche (membre de la famille ou ami)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "5a1b1fd0c3372ac6202ea7162f75d2deae5c9c92826b8221cc928028a6384b3c",
+        "tiree": false
+      },
+      {
+        "id": "trv-139",
+        "citation": "accompagner les TPE / PME à l’adaptation des postes de travail",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "5e91ada04dd9aec22a1c22f9db53760f04b98fe29fa624dee83e22fe2e025449",
+        "tiree": false
+      },
+      {
+        "id": "trv-111",
+        "citation": "En cas de commission des violences sur le lieu du travail, en lien ou à l’occasion de celui-ci, nous garantirons la prise en charge des frais de justice par l’employeur lors de l’engagement d’une procédure.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "5e9e86392b3ed8cb8f44812d524dc3228814adf3c2156b28bcbe32241d72634c",
+        "tiree": false
+      },
+      {
+        "id": "trv-012",
+        "citation": "Revaloriser la valeur du point d’indice des fonctionnaires de 10 %",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "5f205d19a6b22c6d650c770bc076e80d35b8346fbe6874fe3bcf666b606f8897",
+        "tiree": false
+      },
+      {
+        "id": "trv-125",
+        "citation": "Aligner la rémunération des heures complémentaires pour les salarié·es à temps partiel sur la rémunération des heures supplémentaires pour les salarié·es à temps plein",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "6393eab2ee1d27106d8bf212d575224174c067191d1929f670382154543443a1",
+        "tiree": false
+      },
+      {
+        "id": "trv-024",
+        "citation": "Abroger les ordonnances dites « Pénicaud » ainsi que la loi dite « El Khomri »",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "63e019fe3945b0785c5ba0c087879aa5bab886d5eae276ef801b5fabd8d10075",
+        "tiree": false
+      },
+      {
+        "id": "trv-080",
+        "citation": "Garantir le maintien du revenu en cas de reconversion ou de formation",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "65352d4fdb9530191f7e08ce567767604504ecc6dd6e7ce624adc5c4ff72ad94",
+        "tiree": false
+      },
+      {
+        "id": "trv-084",
+        "citation": "en augmentant les indemnités de stage",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "6637898aff79f2faa1af77d68aa7eea3f5abf75b89d97b76276fcf7571e72d7b",
+        "tiree": false
+      },
+      {
+        "id": "trv-002",
+        "citation": "Accorder aux comités d’entreprise un droit de veto suspensif sur les plans de licenciements, les projets de cession, y compris de holdings",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "69bb431912177e4adb87dd3c3aaacf54dd8e5a1ec28abc36c9f66664df64c4b8",
+        "tiree": false
+      },
+      {
+        "id": "trv-097",
+        "citation": "Ouvrir des concertations entre la mission nationale de maîtrise de l’IA, les entreprises françaises du secteur, les syndicats de branche et les représentants des métiers pour développer des modèles d’IA visant à assister les travailleurs dans leurs tâches plutôt qu’à les surveiller ou les remplacer",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "6c5a9c822affe088f3ee390a3d5c9e4b00dcf801853612292cdca492d89abae2",
+        "tiree": false
+      },
+      {
+        "id": "trv-136",
+        "citation": "Assurer la formation des inspecteur·ices du travail sur le handicap",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "6d02c7ba564fa819a637fca188bd6d96759ede15703cb6b5084559a201ca0f37",
+        "tiree": false
+      },
+      {
+        "id": "trv-116",
+        "citation": "en créant un·e référent·e violences conjugales au sein des entreprises de plus de 200 salarié·es et de la fonction publique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "6d6ad9b243780911d618f30f4ea3868619bd2a2fe5e35e048459220b442da9ef",
+        "tiree": false
+      },
+      {
+        "id": "trv-026",
+        "citation": "Transposer dans le droit français la directive européenne sur la présomption de salariat empêchant les plateformes numériques (Uber, Deliveroo, etc.) d’avoir recours aux faux indépendants",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "6eb831c95e8bb41e0d414f183d5352214aded16aa365b24d234446a720c4a89a",
+        "tiree": false
+      },
+      {
+        "id": "trv-083",
+        "citation": "Instaurer un « emploi spécifique jeune » d’une durée de cinq ans dans le secteur non marchand et public pour éliminer le chômage des jeunes",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "6ef94f83415976721a320d5679a3968d195cf8089b0140e7d381f50fc963a99a",
+        "tiree": false
+      },
+      {
+        "id": "trv-073",
+        "citation": "Revenir sur la non-compensation des exonérations de cotisations",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "7439ab550f282caf2d5232a0a78eb1b781943346752c82ddcab4a699b8252478",
+        "tiree": false
+      },
+      {
+        "id": "trv-109",
+        "citation": "l’augmentation des heures de délégation",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "75edccfd3c0cd4be236356f3f1c7f7cc8ece7dd85b0ba67b174931f30303f6ca",
+        "tiree": false
+      },
+      {
+        "id": "trv-102",
+        "citation": "La création d’un congé d’au moins 10 jours pour effectuer des démarches judiciaires, médicales, psychologiques et sociales nécessaires pour sortir d’une situation de violence",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "788f49cac9e89980a86b6cf2eae7cd8950d67d3249ea5344b1389a59e1294213",
+        "tiree": false
+      },
+      {
+        "id": "trv-013",
+        "citation": "inscrire son dégel dans la loi",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "793e697fcc8dc0af976f155f8cf5d29d015e325322f32053dd4e06c0c0296d6b",
+        "tiree": false
+      },
+      {
+        "id": "trv-043",
+        "citation": "Cesser la radiation des chômeurs à la première absence à un rendez-vous et en finir avec la logique de radiation au moindre prétexte",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "7b22af65f5be7c5b6df9f816ab5a7378e714cf54d9de8243f5bddc3301481a1b",
+        "tiree": false
+      },
+      {
+        "id": "trv-114",
+        "citation": "Enfin nous consoliderons le rôle et la formation continue des référent·es en matière de violences sexistes et sexuelles au travail en garantissant la prise en charge par l’employeur des frais de formation.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "7b2b968d408d05c55547b9f9c71c795884357264fb44f118335d0e912de7e78f",
+        "tiree": false
+      },
+      {
+        "id": "trv-022",
+        "citation": "Créer une garantie d’emploi : tout chômeur de longue durée pourra se voir proposer d’être embauché au moins au SMIC revalorisé dans un secteur d’urgence",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "7b315894762db7c99614747a91bfba2cc2d2520d5038716eae6d71ca77ea1d97",
+        "tiree": false
+      },
+      {
+        "id": "trv-004",
+        "citation": "Donner plus de pouvoir aux salariés lors des procédures de redressement et de liquidation d’entreprises",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "8065fbfa065a6d1120320f52eff2ad1d1e5ca17abbe515f610049c6fdecade25",
+        "tiree": false
+      },
+      {
+        "id": "trv-037",
+        "citation": "Instaurer un délégué au travail réel dans les entreprises, chargé de réunir les salariés une fois par mois pour proposer des changements dans l’organisation du travail, auxquels l’employeur devra fournir une réponse justifiée",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "8130907a6775a0a9d97883edc4d856972e828bf0947cbc922bf3ca9583a16eea",
+        "tiree": false
+      },
+      {
+        "id": "trv-064",
+        "citation": "encadrer le télétravail",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "81d45729e54e7416eced358bf8b117ea74affdb2b7405aed2fcfa4233152869f",
+        "tiree": false
+      },
+      {
+        "id": "trv-010",
+        "citation": "Réformer les tribunaux de commerce en assurant une meilleure représentation des salariés dans leur composition",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "823b9077554ecab69d055aa3e6d58eb2ee98fecc9f49e0b6ef3b9ea6fb64af0d",
+        "tiree": false
+      },
+      {
+        "id": "trv-023",
+        "citation": "Instaurer un quota maximal de contrats précaires dans les entreprises : 10 % pour les petites et moyennes entreprises (PME), 5 % pour les grandes entreprises",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "848ebec03755c95eed1c7c3b25d10d40d06626d9046370ea2b8aa1fa6fc73304",
+        "tiree": false
+      },
+      {
+        "id": "trv-120",
+        "citation": "nous réinstituerons les commissions administratives paritaires pour la fonction publique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "857e4f924de00d417b0a3c034045e2ff5b055becd9c0358710846bef2a8fa89d",
+        "tiree": false
+      },
+      {
+        "id": "trv-130",
+        "citation": "Professionnaliser et mieux rémunérer les métiers de l’accessibilité culturelle (interprètes en LSF, audiodescripteur·ices, sous-titreur·ices, traducteur·ices FALC)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "8916a9f25a83eedc292200ee31b9ea35aee4ab9e3442fd4c0e2cbc777e1d3979",
+        "tiree": false
+      },
+      {
+        "id": "trv-135",
+        "citation": "Renforcer la formation professionnelle en développant l’alternance entre travail « dans les murs » et travail « hors les murs »",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "89636d13c78ac9475cfaa9f614ce250f957bd237fadc05419556ca31b4cbe034",
+        "tiree": false
+      },
+      {
+        "id": "trv-131",
+        "citation": "Nous accorderons dans un premier temps le statut de salarié·e aux travailleuses et travailleurs en ESAT en leur donnant les mêmes droits que les salarié·es dont la rémunération, les congés et la protection sociale.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "8a81147d1d8fc3f6c4858c9989d74ceda325bdd1568d62c1464bef4a90395f54",
+        "tiree": false
+      },
+      {
+        "id": "trv-071",
+        "citation": "Comptabiliser le RSA pour valider des trimestres en vue de la retraite",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "8c8b2729e39ffb49d6fc52a07da497d602c80bb35c5506c7760c4a0fd8e5f783",
+        "tiree": false
+      },
+      {
+        "id": "trv-103",
+        "citation": "La protection des victimes contre d’éventuelles mesures de rétorsion (sanctions disciplinaires, licenciement, mesures discriminatoires, mutations forcées, etc.)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "8cca23a7d5596781b1662964210f24cbbbb468a029f180720eb84b9a1f5c8e0b",
+        "tiree": false
+      },
+      {
+        "id": "trv-129",
+        "citation": "en instaurant un arrêt menstruel avec maintien de salaire intégral",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "90305d0ab5b8d0cea1f4619b7abf63d62ff9d4c83e2068934623c0ff5e592e87",
+        "tiree": false
+      },
+      {
+        "id": "trv-048",
+        "citation": "Reconnaître le burn-out comme maladie professionnelle",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "91e050f675d17912c8c71c061d508a748933db5b9979cf21ba112046deb31d76",
+        "tiree": false
+      },
+      {
+        "id": "trv-099",
+        "citation": "Le dispositif prévoira aussi la mise en place d’une échelle mobile des salaires temporaire, avant son installation définitive.",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "9298fe9bdd60deaa2dd7a8ea01213309c4bff5823933baa152266dadacb411cb",
+        "tiree": false
+      },
+      {
+        "id": "trv-054",
+        "citation": "Restaurer les comités d’hygiène, de sécurité et des conditions de travail (CHSCT)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "92b190a3817e6397b29eb3b5463ade89afefdaf9b0b8f4f3236fd178926330b7",
+        "tiree": false
+      },
+      {
+        "id": "trv-122",
+        "citation": "Reconnaître la pénibilité des métiers féminisés : réinstaurer les facteurs de risques supprimés par Emmanuel Macron en 2017",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "96d568c89c4faa4e9cb489626e56348fa8624b93fcd71e4afce5257b37cbbbe9",
+        "tiree": false
+      },
+      {
+        "id": "trv-079",
+        "citation": "Assurer la continuité des droits personnels (à la formation, aux congés, à l’ancienneté) hors du contrat de travail, et les transférer d’un contrat à l’autre",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "992a449868391fa420299bc7339969d5ebd3df87aecf70f5e14c00874d4f83fc",
+        "tiree": false
+      },
+      {
+        "id": "trv-092",
+        "citation": "Répondre à la pénurie de professionnelles qualifiées par l’augmentation des salaires et des moyens globaux dédiés à la petite enfance",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "9bcd27d8ed3a41752693d1f3f31f165415a13bb812ec14c523e6982f52610eed",
+        "tiree": false
+      },
+      {
+        "id": "trv-138",
+        "citation": "Durcir le contrôle du respect des quotas dans les grandes entreprises",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "9c5cb802b43fc6de461a4a63220edf9778a8ca5dc0465d9cf45788ca93a660bb",
+        "tiree": false
+      },
+      {
+        "id": "trv-051",
+        "citation": "Établir des seuils thermiques minimaux et maximaux dans les locaux intérieurs de travail",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "9dae65bc05c9dde9d50dedd3876697780a1849381a95587ab15f7ae5b391ee48",
+        "tiree": false
+      },
+      {
+        "id": "trv-050",
+        "citation": "l’autoriser à interrompre un chantier pour raison climatique",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "9ded18b420b95a1496c41c55ffbfc31c1b4fe2dfcc16853345f029647ade017c",
+        "tiree": false
+      },
+      {
+        "id": "trv-101",
+        "citation": "cette prévention doit être intégrée de manière obligatoire dans le cadre des négociations collectives par entreprise et par branche",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "9df9dfaa2ed0934d3bdd87ea81a3f29088f784a18f1548242f914732e53a4b2d",
+        "tiree": false
+      },
+      {
+        "id": "trv-104",
+        "citation": "l’interdiction de leur licenciement notamment lors de l’exercice d’un droit de retrait",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "9e28f693ce0069bd56c5b874d3131a0c5ddc507e1b8fd38fa5cdb9f3499941d1",
+        "tiree": false
+      },
+      {
+        "id": "trv-018",
+        "citation": "Lutter contre le temps partiel subi en instaurant une durée minimale quotidienne de travail de 3 heures dans les secteurs y recourant massivement",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "9f41f9175964bee11c796c80e96aed52cc9a167513c11d8ad0416fc1474f106b",
+        "tiree": false
+      },
+      {
+        "id": "trv-014",
+        "citation": "Porter immédiatement le SMIC mensuel à 1 700 euros net",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "a56910f51cdd7b3f0f0e4c8ec9a2ce8e3c22d029d4637fb75195fd4800e151b0",
+        "tiree": false
+      },
+      {
+        "id": "trv-069",
+        "citation": "abaisser l’âge de départ jusqu’à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "a5ab7d4af3f6ca6c07084406028b2ba660d536bed16e71716a096b4c969ee151",
+        "tiree": false
+      },
+      {
+        "id": "trv-021",
+        "citation": "Supprimer les stock-options et le versement d’actions gratuites aux dirigeants",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "a5c823dc3ede460f476d73180e3d3277b21df1e920d0accbc416930bf9aa140b",
+        "tiree": false
+      },
+      {
+        "id": "trv-067",
+        "citation": "octroyer un droit de veto aux travailleurs, de la conception au déploiement de l’outil algorithmique",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "abe19e933f59cfa0b15b2c52aab4c37596edc58c614af02baad6599bb119393d",
+        "tiree": false
+      },
+      {
+        "id": "trv-070",
+        "citation": "Porter, a minima, toutes les pensions pour une carrière complète (salarié, indépendant, agriculteur) au niveau du SMIC revalorisé",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "aec8c0074bd01a0bae64fab0de15fd9f8da29c5a30649905096b21b771d7b741",
+        "tiree": false
+      },
+      {
+        "id": "trv-042",
+        "citation": "Supprimer l’obligation d’accepter une prétendue « offre raisonnable d’emploi »",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "b196630f02f72eed6a54a43c21aa45b7f578397060d21212def871de40f4a7c9",
+        "tiree": false
+      },
+      {
+        "id": "trv-028",
+        "citation": "Démarchandiser le travail temporaire en supprimant le caractère lucratif des entreprises d’intérim et en confiant la gestion des besoins temporaires de main-d’œuvre au service public de l’emploi et à des associations à but non lucratif",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "b1bc05d6567e8cd1941f6c1ab9de22ec5e8cf3cb622393f768f1733b20f372db",
+        "tiree": false
+      },
+      {
+        "id": "trv-056",
+        "citation": "rendre leurs avis contraignants",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "b27c436bf3dddded16cd115470e3b60c627d642800a350f15acb855f46041484",
+        "tiree": false
+      },
+      {
+        "id": "trv-127",
+        "citation": "rejoindre les 40 pays qui ont ratifié la convention 183 de l’Organisation internationale du travail, incluant le temps d’allaitement dans le temps de travail",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "b6507cf340aa3ea9b3193383c63f0430678a00cce71f8f7a3e7e393366d9fe61",
+        "tiree": false
+      },
+      {
+        "id": "trv-044",
+        "citation": "Rétablir un régime d’assurance chômage spécifique pour les intermittents de l’emploi et les intérimaires permettant de leur assurer une meilleure couverture chômage entre deux périodes d’emploi",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "b76e62bda9856c76b26f3fc47a17e6b886489afa94c6b5ac63904628160ed381",
+        "tiree": false
+      },
+      {
+        "id": "trv-006",
+        "citation": "Renforcer la représentation des salariés dans les instances de décision des grandes entreprises à hauteur d’un tiers au moins",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "b775bd2587521f5d93bfca8184b22ce7e9fbd0bc1128e656aef03404a8a5c1e1",
+        "tiree": false
+      },
+      {
+        "id": "trv-121",
+        "citation": "Organiser une conférence sociale pour revaloriser en matière de salaires, de conditions de travail et de parcours professionnels les métiers occupés majoritairement par des femmes dans les secteurs du soin et du lien, en s’inspirant de la méthode québécoise de comparaison des emplois de valeur équivalente",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "bac1b4b4307344cf2716502a237f3f60a27f1eb5b3c8c3bfe0012d1f572654dc",
+        "tiree": false
+      },
+      {
+        "id": "trv-041",
+        "citation": "Indemniser les chômeurs dès le premier jour de la fin de contrat",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "c000712f254bb530182bd10f17442e70e671c48d84892162711fd80a098d11e9",
+        "tiree": false
+      },
+      {
+        "id": "trv-066",
+        "citation": "Appliquer le principe de l’humain aux commandes face au management algorithmique : chaque décision, évaluation, recommandation et planification du travail proposée par un algorithme doit être contrôlée et examinée par un humain",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "c00093e44611ddbf5e61c543b9d4c1205e0948007b102a134bd3a4c956e61c33",
+        "tiree": false
+      },
+      {
+        "id": "trv-077",
+        "citation": "la suppression des jours de carence",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "c3ec35166c2e2ac717422b757865e5c17d5391a56bc04a42b55cc5a66e454d4b",
+        "tiree": false
+      },
+      {
+        "id": "trv-118",
+        "citation": "Si l’employeur est en incapacité de la prouver, il devra verser aux salariées une prime compensatoire d’un montant supérieur ou égal à l’inégalité constatée, d’au moins 10 % du salaire brut.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "c436642361b79a4edd5c7bacec581c3bdfd64ce67601ad42c7b853c746ff1c50",
+        "tiree": false
+      },
+      {
+        "id": "trv-052",
+        "citation": "imposer des temps de pause obligatoires par température extrême",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "cacbdbb6fd66bb47d06753ed01fb442597c2655358627c03188b68cf8e4e8b5f",
+        "tiree": false
+      },
+      {
+        "id": "trv-094",
+        "citation": "faciliter l’ouverture des droits, notamment pour les primo-cotisants et personnes en rupture de droits",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "cde033d39a0272dfb8d0e5d6365ce4d6dc3ccd51e280749f3feb8fc777d4a4f1",
+        "tiree": false
+      },
+      {
+        "id": "trv-076",
+        "citation": "Garantir le droit à l’arrêt maladie par l’indemnisation à 100 % du salaire",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "ce533dcadd32af68b9e987f47a064958d4229a669755103913bcd48a8dbc1185",
+        "tiree": false
+      },
+      {
+        "id": "trv-045",
+        "citation": "Abroger la présomption de démission en cas d’abandon de poste",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "d364e4308b9362ce7ecca4073fc6c6892bbcf9a88ade4787acc32b979d25a422",
+        "tiree": false
+      },
+      {
+        "id": "trv-055",
+        "citation": "augmenter leurs moyens",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "d3a426aa7bb71e121a138d6e51ec19c33ab9fab30dbc11e8cd7e91c4b2ec0fc1",
+        "tiree": false
+      },
+      {
+        "id": "trv-134",
+        "citation": "pérenniser le financement de l’insertion professionnelle des personnes en situation de handicap",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/handicap/",
+        "empreinte": "d5461031b4e51d1feb14d42f1d82b0099dc1ca8c56125b0e5b5b21ab78ff10d6",
+        "tiree": false
+      },
+      {
+        "id": "trv-085",
+        "citation": "en négociant avec les branches patronales les postes ouverts aux stages pour en finir avec la pratique des CDD déguisés",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "d77c0c4d69af9d809bd6203b61f7fe21eb605339ba687f8e91675337f6dae009",
+        "tiree": false
+      },
+      {
+        "id": "trv-020",
+        "citation": "Interdire les parachutes dorés et les retraites chapeaux",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "d929190240d060a6146594ad2c4c0c55cf762a77c4c47f4a4140792fdad0e639",
+        "tiree": false
+      },
+      {
+        "id": "trv-017",
+        "citation": "Organiser une conférence sociale nationale sur les salaires et les conditions de travail, déclinée dans chaque branche",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "empreinte": "da041355801890a5235819de19d4f8671189b524d95dc33fc50ae49bb2b2928f",
+        "tiree": false
+      },
+      {
+        "id": "trv-039",
+        "citation": "Abroger la loi dite « France Travail » et l’obligation de réaliser 15 heures d’activité hebdomadaire contre un revenu de remplacement : allocation chômage, allocation de solidarité spécifique (ASS), revenu de solidarité active (RSA)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "ddab62288e436345dea4f291061179367c15f16032af6ff877c4fe3a1bc0f273",
+        "tiree": false
+      },
+      {
+        "id": "trv-123",
+        "citation": "créer de nouveaux critères liés aux contraintes émotionnelles fortes",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "de87cce2a368e4b79e40c2884d5d7eecb8c969cea0d0ad3de852ee54087ad5fe",
+        "tiree": false
+      },
+      {
+        "id": "trv-098",
+        "citation": "La convocation de négociations salariales dans les branches et dans les entreprises",
+        "url": "https://melenchon2027.fr/plans-thematiques/pauvrete/",
+        "empreinte": "decb4451dab3cfb0999917cdc11e648e74d0fc98228590d668c51919c6b49fd1",
+        "tiree": false
+      },
+      {
+        "id": "trv-029",
+        "citation": "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures (en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "e1803c7b558929080f76e30e468969d479c9d904bf3320eb89ba27a4f4d34ffe",
+        "tiree": false
+      },
+      {
+        "id": "trv-110",
+        "citation": "Nous renforcerons également les obligations de prévention de l’employeur sous peine de sanctions, notamment en rendant obligatoire la prise en compte de ce risque dans le Document unique d’évaluation des risques professionnels (DUERP) et en mettant en place un plan de prévention dédié.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "e39e96b4d53728481a57ef883cc63daf95c80e333dc0332afee39ffb5f6d5f73",
+        "tiree": false
+      },
+      {
+        "id": "trv-032",
+        "citation": "Généraliser une sixième semaine de congés payés pour tous les salariés",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "ec45626427170626cbedc3d9794cef965ba294d1e83dff2bc908b0c683f7d2a3",
+        "tiree": false
+      },
+      {
+        "id": "trv-124",
+        "citation": "Encadrer et majorer les horaires de travail décalés dans la journée (6h-8h ou 18h-22h) ou le week-end",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "ed134b109e3b876df2c7f2dab0e1465ccc85d1469106f2905fbd86f540252043",
+        "tiree": false
+      },
+      {
+        "id": "trv-119",
+        "citation": "Nous mettrons également en place un observatoire national sur les inégalités femmes-hommes dans les entreprises privées",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "edb171e15be54624cd88786a28b41fb07402aa069317f37a596f347d434e49fd",
+        "tiree": false
+      },
+      {
+        "id": "trv-036",
+        "citation": "Rétablir le 1er mai comme jour férié chômé payé pour tous les travailleurs",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "eeef36141a13450e25e960cdecd02e3e0bd1d3a3796534bfbd1fff0326d3e924",
+        "tiree": false
+      },
+      {
+        "id": "trv-091",
+        "citation": "Remplacer le congé paternité et le congé maternité actuels par un congé d’accueil de l’enfant, identique et obligatoire pour les deux parents, d’une durée de 20 semaines par parent",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "ef46a29ae27e39d632df1a68bd65d242ab3234c964953ee8a0b17ee935206557",
+        "tiree": false
+      },
+      {
+        "id": "trv-072",
+        "citation": "Supprimer les avantages fiscaux de la retraite par capitalisation pour financer le système par répartition",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "ef57418fae9bb8d62876d5dbd315ca166c62c26e6f1d7c07b38fe9ffd2a442f9",
+        "tiree": false
+      },
+      {
+        "id": "trv-112",
+        "citation": "Les agent·es publics seront informé·es systématiquement de leurs droits à la protection fonctionnelle.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "ef5cbb359a47385eaf90b422f36ad139cacb5a3da18d73591e7565f0fb606332",
+        "tiree": false
+      },
+      {
+        "id": "trv-108",
+        "citation": "La possibilité pour le CSE, dont les membres auront été formé·es à ces questions, de procéder à des enquêtes en cas de signalement de violences sexistes et sexuelles au travail comme la loi le prévoit en cas d’accident du travail ou de maladies professionnelles",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "f39caec9e0193d5f8e79209c4cf4ba779cd59d89a885a06fbd4618ff34ebab6d",
+        "tiree": false
+      },
+      {
+        "id": "trv-063",
+        "citation": "Rendre effectif le droit à la déconnexion",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "f6e2da4eca7b3fed308a62feb1fd9572b0c182ee0f1c912b6157ac1ab05511cd",
+        "tiree": false
+      },
+      {
+        "id": "trv-038",
+        "citation": "Annuler les réformes Macron sur l’éligibilité et les méthodes de calcul du montant et de la durée de l’allocation, de sorte à indemniser les chômeurs en fonction de leurs derniers salaires, grâce à une assurance calculée à partir du premier jour de travail",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "f80747fc3cff1120130786f6c5bdaf4562d9083b5e7143b9362073a0f8967d8a",
+        "tiree": false
+      },
+      {
+        "id": "trv-049",
+        "citation": "Doubler les effectifs de l’inspection du travail",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "f88610b844dd904991ab3df4743141f85d269e710022209c894cba6732c06561",
+        "tiree": false
+      },
+      {
+        "id": "trv-001",
+        "citation": "Créer un droit de préemption pour permettre aux salariés de reprendre leur entreprise sous la forme d’une coopérative",
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre1",
+        "empreinte": "fa82fcfd39c3d2b575dd9a8fe4cf2e0a13f90e9f1bdfdb16e6989e7c0fb85711",
+        "tiree": false
+      },
+      {
+        "id": "trv-090",
+        "citation": "Augmenter les sanctions financières et pénales à l’encontre des entreprises qui ne respectent pas l’égalité salariale femmes/hommes (amendes et refus d’attribution de marchés publics)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "fad589323a5f82ae8b8c8298bcfd784ef334ce1bfa3de868aa2cfde7ca8db92f",
+        "tiree": false
+      },
+      {
+        "id": "trv-068",
+        "citation": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "fb6548e537243367db5fcb52fc4c626f1f4c047f7a6c3d44a5ba80a8cdc9389e",
+        "tiree": false
+      }
+    ]
   }
 ]

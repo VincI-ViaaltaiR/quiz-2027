@@ -976,5 +976,27 @@
     "date": "2025-12-04",
     "citation": "In 2024, 6 EU countries registered an R&D intensity equal to or higher than 3%, the EU target set by the European Council",
     "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-code-du-travail-legifrance-via-code-trav-2008-05",
+    "titre": "Code du travail, article L2411-3",
+    "auteur": "Code du travail (Légifrance, via code.travail.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l2411-3",
+    "date": "2008-05-01",
+    "citation": "Le licenciement d'un délégué syndical ne peut intervenir qu'après autorisation de l'inspecteur du travail.",
+    "verifie_le": "2026-12-08"
+  },
+  {
+    "id": "src-code-du-travail-legifrance-via-code-trav-2016-08",
+    "titre": "Code du travail, article L8113-1",
+    "auteur": "Code du travail (Légifrance, via code.travail.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://code.travail.gouv.fr/code-du-travail/l8113-1",
+    "date": "2016-08-10",
+    "citation": "Toutefois, lorsque les travaux sont exécutés dans des locaux habités, les agents de contrôle de l'inspection du travail mentionnés à l'article L. 8112-1 ne peuvent y pénétrer qu'après avoir reçu l'autorisation des personnes qui les occupent.",
+    "verifie_le": "2026-12-08"
   }
 ]
