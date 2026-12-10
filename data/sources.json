@@ -1372,5 +1372,27 @@
     "date": "2009-06-17",
     "citation": "des collèges pour les départements et des lycées pour les régions depuis les lois de 1983",
     "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-commission-europeenne-reseau-eurydice-2023-12",
+    "titre": "Organisation de l'enseignement primaire (France)",
+    "auteur": "Commission européenne (réseau Eurydice)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://eurydice.eacea.ec.europa.eu/fr/national-education-systems/france/organisation-de-lenseignement-primaire",
+    "date": "2023-12-14",
+    "citation": "Les enfants sont inscrits obligatoirement à l'école élémentaire à la rentrée scolaire de l'année civile au cours de laquelle ils atteignent l'âge de 6 ans",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-senat-2026-10",
+    "titre": "Protéger nos enfants : 25 mesures pour mettre fin aux défaillances systémiques du périscolaire (rapport d'information n° 73, 2026-2027)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r26-073/r26-0731.html",
+    "date": "2026-10-14",
+    "citation": "Aujourd'hui, 9 enfants sur 10 fréquentent un accueil périscolaire, le matin, le midi ou le soir.",
+    "verifie_le": "2026-12-10"
   }
 ]

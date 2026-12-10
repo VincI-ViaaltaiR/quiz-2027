@@ -4118,5 +4118,169 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-273",
+    "theme": "education",
+    "texte_neutre": "Fixer à chaque enfant l'objectif de connaître 2 500 mots à l'entrée au CP, et accompagner ceux qui n'y arrivent pas pour éviter un retard.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "L’objectif pour chaque élève sera de maîtriser 2500 mots en arrivant au CP, et les élèves qui ne l’atteindront pas seront accompagnés pour éviter tout retard.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole"
+      }
+    ],
+    "explication": "Chaque enfant devrait connaître 2 500 mots en entrant au CP, vers 6 ans. Ceux qui n'y arrivent pas recevraient une aide pour rattraper leur écart avant qu'il ne devienne un retard.",
+    "sources": [
+      "src-commission-europeenne-reseau-eurydice-2023-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-276",
+    "theme": "education",
+    "texte_neutre": "Exclure l'intelligence artificielle de l'école avant le collège, sensibiliser à son usage responsable au collège, puis l'intégrer progressivement au lycée, notamment pour le soutien scolaire.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe propose une approche par paliers : zéro IA avant le collège pour bien former les élèves, une sensibilisation à l’usage responsable de l’IA au collège et son inscription progressive dans la pédagogie au lycée, notamment à l’appui du soutien scolaire.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole"
+      }
+    ],
+    "explication": "L'intelligence artificielle ne serait pas utilisée à l'école avant le collège. Au collège, les élèves apprendraient à s'en servir de façon responsable. Au lycée, elle entrerait peu à peu en classe, en particulier pour aider les élèves qui ont besoin de soutien.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-284",
+    "theme": "education",
+    "texte_neutre": "Fermer les formations où la part de diplômés et la part d'anciens élèves trouvant un emploi sont faibles.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "les formations aux faibles taux de diplomation et d’insertion seront fermées",
+        "url": "https://www.edouardphilippe.fr/programme/ecole"
+      }
+    ],
+    "explication": "Une formation fermerait si peu de ses élèves obtiennent le diplôme et si peu de ses anciens élèves trouvent ensuite un emploi.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-295",
+    "theme": "education",
+    "texte_neutre": "Créer une inspection nationale contrôlant tous les lieux accueillant des mineurs au moins tous les trois ans, contre six, et pouvant fermer ceux qui ne protègent pas les enfants.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut créer une Inspection nationale de l’enfance qui contrôlera tous les lieux accueillant des mineurs au moins tous les trois ans, contre tous les six ans aujourd’hui. Elle aura le pouvoir de fermer les établissements qui ne protègent pas les enfants.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance"
+      }
+    ],
+    "explication": "Une inspection nationale serait créée pour contrôler tous les lieux qui accueillent des mineurs, au moins tous les trois ans au lieu de six. Elle pourrait fermer ceux qui ne protègent pas les enfants.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-299",
+    "theme": "education",
+    "texte_neutre": "Rendre obligatoire la présence d'un responsable formé à la protection des enfants pendant chaque temps périscolaire.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "la présence obligatoire d’un responsable formé à la protection des enfants pendant chaque temps périscolaire",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance"
+      }
+    ],
+    "explication": "Le temps périscolaire, c'est l'accueil des enfants avant et après la classe et pendant la pause de midi. À chacun de ces moments, un responsable formé à la protection des enfants devrait être présent.",
+    "sources": [
+      "src-senat-2026-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

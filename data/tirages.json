@@ -9581,5 +9581,282 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-education",
+    "parti": "horizons",
+    "theme": "education",
+    "graine": "horizons-education-2026-12-10",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-10",
+    "extraits": [
+      {
+        "id": "edu-284",
+        "citation": "les formations aux faibles taux de diplomation et d’insertion seront fermées",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "06e1ed0985d02e0753301a682a24706e1b788f64a71ae34cc9808e0277a7584d",
+        "tiree": true
+      },
+      {
+        "id": "edu-295",
+        "citation": "Édouard Philippe veut créer une Inspection nationale de l’enfance qui contrôlera tous les lieux accueillant des mineurs au moins tous les trois ans, contre tous les six ans aujourd’hui. Elle aura le pouvoir de fermer les établissements qui ne protègent pas les enfants.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "249b5e1bf4f03a1fb035641800a649f434f160debee44e72ea841e9aac3f1e7b",
+        "tiree": true
+      },
+      {
+        "id": "edu-299",
+        "citation": "la présence obligatoire d’un responsable formé à la protection des enfants pendant chaque temps périscolaire",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "25cd5dd808320fefdcd0f06fe0f30dfc3003f67466294e5b1e1459f255f5e5a2",
+        "tiree": true
+      },
+      {
+        "id": "edu-276",
+        "citation": "Édouard Philippe propose une approche par paliers : zéro IA avant le collège pour bien former les élèves, une sensibilisation à l’usage responsable de l’IA au collège et son inscription progressive dans la pédagogie au lycée, notamment à l’appui du soutien scolaire.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "25ee0f2480a1060506909b5226af19797b2cc390c9b6c036e6e6db60760fb360",
+        "tiree": true
+      },
+      {
+        "id": "edu-273",
+        "citation": "L’objectif pour chaque élève sera de maîtriser 2500 mots en arrivant au CP, et les élèves qui ne l’atteindront pas seront accompagnés pour éviter tout retard.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "2738235a5f3fee704e607456c23f43433533f5b4997f3f6bf943f81187fdb350",
+        "tiree": true
+      },
+      {
+        "id": "edu-282",
+        "citation": "Les professeurs bénéficieront de temps dédiés pour l’orientation des élèves.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "2af328a721e5d066463a31b57ef10251469b02d12ef2c89e8e5597ec948c1a66",
+        "tiree": false
+      },
+      {
+        "id": "edu-297",
+        "citation": "Il propose aussi de publier le parcours des éducateurs du périscolaire, pour qu’un adulte écarté quelque part ne puisse pas recommencer ailleurs.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "3d1af59e1728584a7be84df7b3735798b26f882c3df0ddefe792c603184007fc",
+        "tiree": false
+      },
+      {
+        "id": "edu-286",
+        "citation": "reconnaître le métier d’accompagnant d’élèves en situation de handicap (AESH), pour une école réellement inclusive.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "442af307665ad200ad7ce80141fc9a59c8f5bc95108817c657c866ec7d99c89f",
+        "tiree": false
+      },
+      {
+        "id": "edu-275",
+        "citation": "Édouard Philippe veut interdire strictement le téléphone portable à l’école primaire, au collège et au lycée. En cas d’usage, il sera confisqué immédiatement et rendu uniquement aux parents.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "547abeab315d84b8441b41bdee831d8a85779ea37a07a79d62cd3479a4a6ef3c",
+        "tiree": false
+      },
+      {
+        "id": "edu-272",
+        "citation": "des tests de décodage seront organisés pour repérer très tôt les élèves en difficulté.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "57aff1cbad2c78710ef4c78a46b97a77ebfa91d0e74061eb98d1f6e3b886c4d8",
+        "tiree": false
+      },
+      {
+        "id": "edu-298",
+        "citation": "un choc de formation des encadrants",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "64999ae3c1a62f811733547fe6d33c7a76e7f4bd3ba720a9d5cef4af83c99857",
+        "tiree": false
+      },
+      {
+        "id": "edu-263",
+        "citation": "Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "71e81ff7e74d4c8eba811b6adbb2af0c9a2ecd742c06a208dd2e559458289bb3",
+        "tiree": false
+      },
+      {
+        "id": "edu-293",
+        "citation": "Édouard Philippe veut rendre imprescriptibles les crimes commis sur des mineurs, pour que leurs auteurs sachent qu’ils ne seront jamais tranquilles ni à l’abri.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "7a8e6a04cf99935c8fb08036597f97483450f7eda251fc2d36a17004d788e64b",
+        "tiree": false
+      },
+      {
+        "id": "edu-291",
+        "citation": "Édouard Philippe veut lancer un plan Marshall pour la garde d’enfants.",
+        "url": "https://www.edouardphilippe.fr/programme/famille",
+        "empreinte": "82890090e3a1657a1dab40336d28cac5d832e33066c937a92dfdff3ec18e3b04",
+        "tiree": false
+      },
+      {
+        "id": "edu-274",
+        "citation": "Recréer des écoles normales pour former les professeurs. Les rendre plus exigeantes sur les savoirs fondamentaux et ouvrir les carrières à des professionnels venus de l’extérieur.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "8767e028b8d7e4ecfb48ce8960c81ba5ec13e35512a89d674424c3884bd995c5",
+        "tiree": false
+      },
+      {
+        "id": "edu-277",
+        "citation": "pour les professeurs, l’IA sera encouragée pour la préparation des cours.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "88df7629a96a4b824c21c16de938fcf3fcf25b00ccc2cf1161922ce7ad4f34a9",
+        "tiree": false
+      },
+      {
+        "id": "edu-294",
+        "citation": "Édouard Philippe veut créer un principe de précaution pénal : toute plainte concernant un enfant déclenchera une mesure de protection immédiate d’éloignement de l’adulte en cause, sans attendre la fin de l’enquête.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "8bc98eb4430d25ccf770a2c37d6b8b5ff10c9e0d71aef24eadd66f0de4c185ce",
+        "tiree": false
+      },
+      {
+        "id": "edu-290",
+        "citation": "Édouard Philippe veut une loi sur l’école inclusive pour organiser enfin la continuité entre l’école et le secteur médico-social.",
+        "url": "https://www.edouardphilippe.fr/programme/handicap",
+        "empreinte": "90351f2cc44ca1f5ff6c2bf68a639b72da3b95409e5bb65e5b8a0e42873e3ff3",
+        "tiree": false
+      },
+      {
+        "id": "edu-278",
+        "citation": "Édouard Philippe veut rendre publiques, auprès des parents et des élus locaux, les évaluations de performance des établissements scolaires.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "91c19c5e808e692d27227f7c198c1110680cd55d3ee327e68ee76bef2b958a08",
+        "tiree": false
+      },
+      {
+        "id": "edu-288",
+        "citation": "Édouard Philippe veut faire passer le nombre d’ingénieurs formés chaque année de 40 000 à 100 000 en cinq ans.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "9d9bda7edacb27710e9e35d7f7d4bb0a6c6dcb53ffe62c812c3ea64d944547d7",
+        "tiree": false
+      },
+      {
+        "id": "edu-296",
+        "citation": "Édouard Philippe veut déployer partout les certificats d’honorabilité, qui permettent de vérifier les antécédents des adultes qui encadrent des enfants.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "a6c29341c2ca325769fba95aa37788f9fc7a61a938e2379dfe4ad5ca67540ffd",
+        "tiree": false
+      },
+      {
+        "id": "edu-269",
+        "citation": "Édouard Philippe veut réduire les effectifs d’élèves par classe en maternelle et en primaire.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "a8626ef7d8e2ef5a1340e66b9f593306d7238fb2384680da9a4cfb07a235609f",
+        "tiree": false
+      },
+      {
+        "id": "edu-268",
+        "citation": "Édouard Philippe veut créer un service public universel du soutien scolaire. Il combinera des brigades d’anciens professeurs et d’étudiants volontaires et un assistant d’intelligence artificielle personnalisé.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "a9ebf7b5a765d23785d3c8a76d482d64649c81d9db9bd07dfe26329cf45f5946",
+        "tiree": false
+      },
+      {
+        "id": "edu-285",
+        "citation": "Il veut systématiser l’intervention des professionnels du handicap à l’école",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "ab1ed9e2840a463f4acb1e75ffa336dba101955557f9f4e9022ae8aecf3e8ca8",
+        "tiree": false
+      },
+      {
+        "id": "edu-300",
+        "citation": "Il veut aussi réécrire la loi d’interdiction des réseaux sociaux aux moins de 15 ans, en confiant ce travail à un groupe transpartisan de parlementaires et de juristes, pour faire adopter la loi et protéger les plus jeunes de l’exposition précoce aux écrans.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "ad916aeec30d66491ae84fe303b5adde9582c7553a800faabeb59c0836369a39",
+        "tiree": false
+      },
+      {
+        "id": "edu-266",
+        "citation": "Il veut aussi réorganiser la fin d’année pour que le mois de juin ne soit plus sacrifié : les notes du mois de juin compteront donc pour le bulletin de l’année suivante, pour maintenir l’engagement des élèves.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "b621eecd66af4c278bba27438695378fd4c59e587a02123a6162d06aa95c169b",
+        "tiree": false
+      },
+      {
+        "id": "edu-283",
+        "citation": "Il assume la sélection à l’université : chaque université décidera de son mode de sélection",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "b8f497a640e5e2339df701c955f0c2e92310f4e181d3451a6a95c62a9179f202",
+        "tiree": false
+      },
+      {
+        "id": "edu-281",
+        "citation": "Édouard Philippe veut créer un service public de l’orientation, pour accompagner chaque élève dans sa découverte des métiers et ses choix dès le collège, grâce à un tutorat personnalisé d’étudiants, de professeurs et d’intervenants extérieurs.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "c1e2c6dd1732ce4236d01fb04be72188b5da9a7a04e157ff028831690817cb72",
+        "tiree": false
+      },
+      {
+        "id": "edu-264",
+        "citation": "Créer un nouveau statut d’école publique autonome",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "c1ea6db6fc6c2da97c7b2ce73ef982eb3c65bea0c3bad1574dbaf1ea694388ee",
+        "tiree": false
+      },
+      {
+        "id": "edu-271",
+        "citation": "l’apprentissage de la lecture sera généralisé dès la maternelle",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "c29abcd2e8a7a6f9f82d997f870ff1ef9ddffc7b05ddf632586dd8cffb41df70",
+        "tiree": false
+      },
+      {
+        "id": "edu-289",
+        "citation": "Édouard Philippe veut adapter la formation continue à l’intelligence artificielle et instaurer un droit à la reconversion pour les salariés dont le métier est menacé.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "cb7caf09f120e261acd6c13cb27cc12a4fbe0714f4ca82dadd8cafa836cd0b30",
+        "tiree": false
+      },
+      {
+        "id": "edu-265",
+        "citation": "Édouard Philippe veut que les établissements qui le souhaitent puissent avancer la rentrée d’une à deux semaines pour les élèves qui en ont besoin.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "cb85d691142beae8d4d7d09409feda95a91a803f6c67e68462abe6993795eb48",
+        "tiree": false
+      },
+      {
+        "id": "edu-267",
+        "citation": "Édouard Philippe veut que les chefs d’établissement puissent adapter les méthodes et les horaires, imposer l’uniforme ou organiser des rites républicains, fixer les règles de discipline et participer au recrutement et à l’évaluation de leur équipe.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "deeea9dddc6a7e46be49588807a2f30dd7c663836545c931893105a22c4e954f",
+        "tiree": false
+      },
+      {
+        "id": "edu-287",
+        "citation": "Édouard Philippe veut que tous les enfants apprennent la natation dès l’école maternelle.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "e0f5df98a8178dac5b37bd04ff10645a96c4429fef1f34cd7006c5266a93db0f",
+        "tiree": false
+      },
+      {
+        "id": "edu-279",
+        "citation": "Édouard Philippe veut créer une « amende de responsabilisation scolaire », inspirée du modèle britannique, pour les parents d’enfants harceleurs, perturbateurs ou absentéistes, et pour les parents violents. Un geste ou une parole violente ou agressive dans l’enceinte de l’école pourra donner lieu à une amende immédiate donnée par le maire, sur proposition de l’équipe éducative.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "e2ee4e9258547b8b0063d541901d5ba057d0dbc0d5432316c09a89a8424adb85",
+        "tiree": false
+      },
+      {
+        "id": "edu-270",
+        "citation": "Édouard Philippe veut concentrer l’école primaire sur lire, écrire et compter.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "eb6b8ae38d09c3a7439673cf4c74f6074d4685d4f149df24f7c140f42afea2a6",
+        "tiree": false
+      },
+      {
+        "id": "edu-292",
+        "citation": "Inspiré de la « Sarah’s law » britannique, le « droit de savoir » proposé par Édouard Philippe permettra aux parents de demander à la police de vérifier qu’une personne en contact avec leur enfant n’a pas d’antécédents.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "ef40af301564641011ea886cee0bac7a700484f9015348b84484f0ef912296f7",
+        "tiree": false
+      },
+      {
+        "id": "edu-280",
+        "citation": "le renforcement de l’écoute, à l’image du 3018, le numéro national contre le harcèlement, dont les moyens doivent être consolidés.",
+        "url": "https://www.edouardphilippe.fr/programme/ecole",
+        "empreinte": "fc05dafd15e3a21f665eeafe2454d91d0edb04d7a329b7b51ee0e0055df641ce",
+        "tiree": false
+      }
+    ]
   }
 ]
