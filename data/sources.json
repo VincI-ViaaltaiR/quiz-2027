@@ -1350,5 +1350,27 @@
     "date": "2018-08-07",
     "citation": "quantifie le service d'enseignement de référence d'un enseignant-chercheur à hauteur de 128 heures de cours ou 192 heures de travaux dirigés ou pratiques ou toute combinaison équivalente",
     "verifie_le": "2026-12-09"
+  },
+  {
+    "id": "src-ministere-de-l-education-nationale-deven-2026-10",
+    "titre": "Reconversion professionnelle : et pourquoi pas l'enseignement ?",
+    "auteur": "Ministère de l'Éducation nationale (devenirenseignant.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.devenirenseignant.gouv.fr/reconversion-professionnelle-et-pourquoi-pas-l-enseignement-73",
+    "date": "2026-10-01",
+    "citation": "Pour être éligible, vous devez uniquement justifier de cinq années d'activités professionnelles",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-senat-2009-06",
+    "titre": "Faire confiance à l'intelligence territoriale, rapport d'information n° 471 (2008-2009)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r08-471/r08-47141.html",
+    "date": "2009-06-17",
+    "citation": "des collèges pour les départements et des lycées pour les régions depuis les lois de 1983",
+    "verifie_le": "2026-12-10"
   }
 ]

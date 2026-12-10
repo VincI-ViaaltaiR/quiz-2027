@@ -3954,5 +3954,169 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-230",
+    "theme": "education",
+    "texte_neutre": "Faire du redoublement une décision courante pour les élèves qui n'ont pas les acquis, au lieu du passage automatique en classe supérieure.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Le redoublement doit redevenir une décision pédagogique ordinaire, là où le passage automatique laisse des élèves avancer sans les acquis.",
+        "url": "https://attalpresident.fr/programme/mesures/retablir-redoublement"
+      }
+    ],
+    "explication": "Un élève qui n'a pas les connaissances attendues en fin d'année referait la même classe. Le redoublement deviendrait une décision courante, et non plus l'exception face au passage automatique en classe supérieure.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-251",
+    "theme": "education",
+    "texte_neutre": "Recruter dans l'Éducation nationale des professionnels du secteur privé qui souhaitent y travailler pendant une partie de leur carrière.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Aller chercher les professionnels du secteur privé qui veulent, à un moment de leur carrière, servir l'Éducation nationale.",
+        "url": "https://attalpresident.fr/programme/mesures/recruter-professeurs-secteur-prive"
+      }
+    ],
+    "explication": "L'Éducation nationale ferait venir des salariés du privé pour quelques années, sans qu'ils y fassent toute leur carrière. Il existe déjà un concours de professeur réservé aux personnes qui ont travaillé avant.",
+    "sources": [
+      "src-ministere-de-l-education-nationale-deven-2026-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-252",
+    "theme": "education",
+    "texte_neutre": "Adapter tous les établissements scolaires au changement climatique en cinq ans.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Donner cinq ans au gouvernement pour adapter au changement climatique l'ensemble des établissements scolaires.",
+        "url": "https://attalpresident.fr/programme/mesures/ecoles-adaptees-changement-climatique"
+      }
+    ],
+    "explication": "Les écoles, collèges et lycées seraient adaptés en cinq ans aux effets du changement climatique, comme les fortes chaleurs. Les collèges appartiennent aux départements et les lycées aux régions.",
+    "sources": [
+      "src-senat-2009-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-254",
+    "theme": "education",
+    "texte_neutre": "Faire signer aux lycéens professionnels, dès la première, un contrat avec une entreprise garantissant une offre d'emploi, d'alternance ou de poursuite d'études après le diplôme.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Dès l'entrée en classe de première, chaque lycéen professionnel signe un contrat avec une entreprise partenaire qui lui garantit, une fois diplômé, une proposition d'emploi, une alternance ou une poursuite d'études.",
+        "url": "https://attalpresident.fr/programme/mesures/contrat-entreprise-lyceen-professionnel"
+      }
+    ],
+    "explication": "Dès la classe de première, chaque élève de lycée professionnel signerait un contrat avec une entreprise. Ce contrat lui garantirait, après le diplôme, une offre d'emploi, une place en alternance (des cours combinés à un travail en entreprise) ou une poursuite d'études.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-257",
+    "theme": "education",
+    "texte_neutre": "Accompagner l'orientation des élèves par des personnes, avec du mentorat, du tutorat et des stages.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Un parcours d'orientation avec de l'humain : du mentorat, du tutorat et des stages.",
+        "url": "https://attalpresident.fr/programme/mesures/parcours-orientation-eleves"
+      }
+    ],
+    "explication": "Pour choisir leur voie, les élèves seraient suivis par des personnes : un mentor ou un tuteur qui les conseille, et des stages pour voir des métiers de près.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
