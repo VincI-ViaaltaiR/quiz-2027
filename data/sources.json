@@ -1526,5 +1526,60 @@
     "date": "2022-10-13",
     "citation": "il revient aux universités, dans le cadre de l'autonomie pédagogique, scientifique, administrative et financière qui leur est conférée par la loi, de répondre aux demandes d'inscription des étudiants en fonction de critères qui leur sont propres.",
     "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-service-public-fr-direction-de-l-informa-2025-10",
+    "titre": "Discipline au collège ou au lycée",
+    "auteur": "Service-public.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1396",
+    "date": "2025-10-01",
+    "citation": "Le conseil peut prononcer les sanctions suivantes : […] Exclusion définitive de l'établissement.",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-eurydice-commission-europeenne-2023-12",
+    "titre": "Organisation du secteur éducatif privé (Eurypedia, France)",
+    "auteur": "Eurydice, Commission européenne",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://eurydice.eacea.ec.europa.eu/fr/eurypedia/france/organisation-du-secteur-educatif-prive",
+    "date": "2023-12-14",
+    "citation": "les enseignants sont rémunérés par l'Etat et salariés de droit public",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-service-public-fr-direction-de-l-informa-2026-06",
+    "titre": "Complément de libre choix de mode de garde (CMG) : emploi direct",
+    "auteur": "Service-public.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39152",
+    "date": "2026-06-26",
+    "citation": "Il s’agit d’une aide versée à ceux qui emploient directement un assistant maternel ou une garde à domicile.",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-ministere-des-solidarites-2026-02",
+    "titre": "Complément de libre choix du mode de garde",
+    "auteur": "Ministère des Solidarités",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://solidarites.gouv.fr/complement-de-libre-choix-du-mode-de-garde",
+    "date": "2026-02-11",
+    "citation": "La part de CMG versée à chaque famille sera calculée en fonction de ses revenus",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-senat-2023-01",
+    "titre": "Échec du système scolaire français (question écrite n° 00564, réponse du ministère de l'éducation nationale et de la jeunesse)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/questions/base/2022/qSEQ220700564.html",
+    "date": "2023-01-05",
+    "citation": "À l'école élémentaire, depuis la rentrée 2018, tous les élèves de CP et de CE1 passent des évaluations nationales, standardisées, dès le mois de septembre",
+    "verifie_le": "2026-12-10"
   }
 ]

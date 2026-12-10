@@ -10943,5 +10943,716 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-education",
+    "parti": "dlf",
+    "theme": "education",
+    "graine": "dlf-education-2026-12-10",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-10",
+    "extraits": [
+      {
+        "id": "edu-470",
+        "citation": "Recréer les écoles normales d’instituteurs et calquer leur fonctionnement sur celui des masters M2E réformés et dont l’accès se fera sur concours dès la licence.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "0579898e9a982cc74407acf62d79ee270da0b724daedc2ce99731bf9a6d55fd0",
+        "tiree": true
+      },
+      {
+        "id": "edu-446",
+        "citation": "Repérer les élèves en difficulté en maternelle et au CP et leur permettre un accompagnement personnalisé.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "058bf9d914ed1573365f534071db17843aebe00e5b64429fb90db4406c172d72",
+        "tiree": true
+      },
+      {
+        "id": "edu-518",
+        "citation": "Mettre en place un vrai « chèque garde d’enfant » universel.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "06c58b757f87e5347618f6024d5ffa90735d29e0f7b554121402f8cada551363",
+        "tiree": true
+      },
+      {
+        "id": "edu-488",
+        "citation": "Accepter les créations de classes demandées par les établissements privés pour répondre à la forte demande des familles.\nSoumettre ces établissements à des inspections régulières afin de garantir le bon respect de nos principes nationaux.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "06f2828126c905a5e479bcfa5a7f7e2eab64ab29928027f1e2f7bf26d9eff527",
+        "tiree": true
+      },
+      {
+        "id": "edu-435",
+        "citation": "Exclusion des élèves harceleurs.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "09b4a01863679b6acea857d0db82d2645cd795a0f550eee9b466dafc3d4c6761",
+        "tiree": true
+      },
+      {
+        "id": "edu-502",
+        "citation": "Faciliter la reconnaissance des diplômes obtenus dans les systèmes éducatifs étrangers, au-delà des accords de Bologne qui n’intègrent qu’un nombre limité de pays",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "11bf5ce0d39958d69deaf641a12814cdf525d122ff9e614e10d50071fd79c1c5",
+        "tiree": false
+      },
+      {
+        "id": "edu-491",
+        "citation": "Augmenter le nombre de bénéficiaires parmi les enfants français scolarisés à l’étranger.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "148537eef96a943e85f7eae390a0537e0462d3f85a792b0bbc43fbd5b8f42b56",
+        "tiree": false
+      },
+      {
+        "id": "edu-505",
+        "citation": "Créer de nouveaux postes d’AESH (accompagnants d’élèves en situation de handicap) pour garantir à une majorité d’élèves une scolarisation complète, stable et durable.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "15f58744dbdbf9b106f2221586711c3a0f2268a6ac5947b590a261884d1aba86",
+        "tiree": false
+      },
+      {
+        "id": "edu-445",
+        "citation": "Revenir à la méthode syllabique d’apprentissage de la lecture.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "16449c17a6b732e8cf3a33db31880555b6cefadfcb51458ae8f74eec69454c3d",
+        "tiree": false
+      },
+      {
+        "id": "edu-442",
+        "citation": "Conditionnement du versement des allocations familiales à l’assiduité scolaire.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "181f9cb9b8700fd41024027dab42c94e3e257f45715c5e7200eed354d92b1eb6",
+        "tiree": false
+      },
+      {
+        "id": "edu-520",
+        "citation": "Créer un véritable « Code de la famille et de l’enfance ».",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "198067f161f3ead8ec563240afb4667ceb4a5d2b8bc07f6b0c56280b07b9bf81",
+        "tiree": false
+      },
+      {
+        "id": "edu-529",
+        "citation": "Intervention d’artistes dans les écoles.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "1a101232884e491133a12b1ea90316810b18e674d7fc7eff62358cb6fb4fd1f8",
+        "tiree": false
+      },
+      {
+        "id": "edu-528",
+        "citation": "Histoire de l’art au collège et lycée, CAPES dédié.",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "1cee3a97df93d1c5304f5a8931d180208e9bcfa43adf1d3ca0d09f5c17385f82",
+        "tiree": false
+      },
+      {
+        "id": "edu-522",
+        "citation": "Lancer un plan national d’éducation au numérique et à l’intelligence artificielle",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "224b2d29a06beef6b4658dd8faf766594569123cecce4a135d4413df0d1b5f41",
+        "tiree": false
+      },
+      {
+        "id": "edu-444",
+        "citation": "Augmenter de 30 % les heures consacrées au français et aux mathématiques.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "22fc31640eca0232d680cc5a1cc906430a9f67506cf1ce14123fe6387c2b4c0a",
+        "tiree": false
+      },
+      {
+        "id": "edu-500",
+        "citation": "Mettre en place un système de facturation transparent, différencié en fonction de la nationalité, avec une facturation majorée, pour les étrangers désirant inscrire leurs enfants dans le système scolaire français.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "231c464edbf7b5d9f256577980d7faa7bb5c18f187fef54189354282923d62a6",
+        "tiree": false
+      },
+      {
+        "id": "edu-532",
+        "citation": "Supprimer les procédures d’exception aux concours des grandes écoles lorsqu’elles violent le principe d’égalité républicaine.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "2acf57229f90205c93a461f3038d6aff06403eb7a6cc5aaed0e4db4b4cedfb2d",
+        "tiree": false
+      },
+      {
+        "id": "edu-504",
+        "citation": "Garantir, autant que faire se peut, la prise en charge des enfants en situation de handicap par l’Éducation nationale dès l’âge de 3 ans, et leur permettre, autant que possible, de participer à l’ensemble des activités sportives, culturelles et pédagogiques de leur établissement.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "2cb3b6d6bcd187a596e857d3b79a6034de8eb64bff80bd8f0a9179e9ee3be915",
+        "tiree": false
+      },
+      {
+        "id": "edu-523",
+        "citation": "Introduire des modules d’enseignement dédiés à la famille, à la responsabilité, au respect, ainsi qu’à la solidarité intergénérationnelle.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "2ccb4a77b52a9031b8bab8cb856d0a7e70d549c54058d927b0ab11baa0d1da4d",
+        "tiree": false
+      },
+      {
+        "id": "edu-456",
+        "citation": "Accroître les moyens des lycées professionnels, qui sont aujourd’hui largement fonctionnels, performants et sources d’emploi.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "3a9c0031cd0e001e6f13343cfb522eee6622459e87eb2ebc24d0078f56adfaef",
+        "tiree": false
+      },
+      {
+        "id": "edu-439",
+        "citation": "Interdiction de l’usage des objets connectés dans l’enceinte des établissements.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "3acef21411de1cbbbcd648693f411f3ea91b8443a3d4a2b1ef3451531ba06d07",
+        "tiree": false
+      },
+      {
+        "id": "edu-507",
+        "citation": "Limiter la mutualisation des AESH à trois élèves par classe et à deux élèves en ULIS, afin que l’accompagnement puisse réellement être adapté aux besoins de chaque enfant.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "3c3185cb8930b1bb234e0a2c0403eb5e1dcc20b905034f36ded832872793cd98",
+        "tiree": false
+      },
+      {
+        "id": "edu-455",
+        "citation": "Enseigner les mathématiques et le français dans toutes les filières, de façon adaptée.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "3d157447da75680f29a86b45a3cd2cd05889def0d0af6c8d9e0c9d43af9f0a1f",
+        "tiree": false
+      },
+      {
+        "id": "edu-509",
+        "citation": "Renforcer les partenariats des universités françaises et des centres français de recherche sur place (IRD, CIRAD…) avec les universités africaines.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "41ac7d54f5227b3e88eadb0f247f0543ee2b36c1033bedb395542fde0560fdad",
+        "tiree": false
+      },
+      {
+        "id": "edu-479",
+        "citation": "Assurer une notation exigeante des épreuves écrites et orales.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "4414c71e2fb946668f61239331746f31c08348e95103ec0a28ed9d0cf621f780",
+        "tiree": false
+      },
+      {
+        "id": "edu-476",
+        "citation": "Reprendre le système d’appréciations globales (avertissement, encouragements, félicitations).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "54182a5d605c99a175c9ae611ebd9d0eb30a6c747526e6b440073e93f878a171",
+        "tiree": false
+      },
+      {
+        "id": "edu-493",
+        "citation": "Permettre à tout enfant français, résidant à l’étranger et n’étant pas inscrit dans un établissement scolaire de langue française :\nD’apprendre la langue française gratuitement via un système d’apprentissage en ligne accessible à tous ou à travers le réseau des Alliances Françaises.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "5630f1e2174c848252eaab101d2b25a384b7f384b3d6dbbb46ab777e7e246757",
+        "tiree": false
+      },
+      {
+        "id": "edu-454",
+        "citation": "Revenir aux filières générales précédentes (S, ES, L).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "57de0f3b9c9a2d7c68e1b45d1371706f5b3fe04e928fd7ed94c2ea31b666285e",
+        "tiree": false
+      },
+      {
+        "id": "edu-458",
+        "citation": "Fournir des programmes nationaux précis sur les thématiques à aborder afin de prévenir l’entrisme idéologique (notamment en histoire-géographie, SES, littérature et langues).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "58a6627f897a05dda2f028841b498493c9f245b2a7b5e81718a2941c17ea8bd2",
+        "tiree": false
+      },
+      {
+        "id": "edu-480",
+        "citation": "Revaloriser la rémunération des corrections.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "5fe62756d303a418ed7b181f1e8f56e57e08258eab620f80b2be56a27ee4b9e0",
+        "tiree": false
+      },
+      {
+        "id": "edu-474",
+        "citation": "Bannir l’écriture inclusive sous peine de sanctions disciplinaires.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "5ff9ef56525c95d4bd419aa57be6b5785d40e3e046bee4cabc3a0c3a1a6e34c3",
+        "tiree": false
+      },
+      {
+        "id": "edu-452",
+        "citation": "Sensibiliser davantage les élèves de collège aux filières d’apprentissage, technologiques et professionnelles.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "61f68b845c1ec5f5b9e233f47a6913e471facaebc9c8d312e9b5d692470c0be3",
+        "tiree": false
+      },
+      {
+        "id": "edu-511",
+        "citation": "Imposer une part prépondérante en français dans toutes les formations diplômantes des universités et grandes écoles françaises.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "62f4054197f9a3749809a10c8a1b08fae1ac55637bb8925089c0fbd4edb35209",
+        "tiree": false
+      },
+      {
+        "id": "edu-506",
+        "citation": "Offrir aux AESH qui le souhaitent la possibilité d’exercer à temps plein, notamment grâce à des missions complémentaires de soutien scolaire auprès des enfants en difficulté.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "6369bc3131945affaf34c7cd77f6d4c22ecf0cba68c85f4c6681150c67e34e25",
+        "tiree": false
+      },
+      {
+        "id": "edu-436",
+        "citation": "Interdiction du port de signes religieux démonstratifs pour tous.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "646d4416a30f94381685bd225b59d1b01a23697357d6f88b14169bf9bb84aa6e",
+        "tiree": false
+      },
+      {
+        "id": "edu-514",
+        "citation": "Assurer une formation obligatoire des enseignants à l’IA",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "68fba6412871fd6591cffbfdeffc5cafa5790117eadcf312d93e9678db8b04ac",
+        "tiree": false
+      },
+      {
+        "id": "edu-525",
+        "citation": "Mettre fin à l’augmentation incontrôlée des frais annexes de scolarité",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "696ef581342376c74e60ffb279c4be3d70f5b8ed65838f9a538176227228467d",
+        "tiree": false
+      },
+      {
+        "id": "edu-440",
+        "citation": "Création d’un corps d’inspection spécialisé dans la lutte contre la délinquance scolaire, chargé des conseils de discipline spéciaux.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "6be41fc58576efb1ccab699ad8d6e517574af3f34471ba609a7c8a1369c5a21c",
+        "tiree": false
+      },
+      {
+        "id": "edu-443",
+        "citation": "Évaluer les académies selon trois critères : la sécurité et le bien-être, les performances scolaires et la gestion administrative.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "6e018f1f681ab4e8b22d26d92ce4977bc6cfd25d0dd7257c6c4b42de80337471",
+        "tiree": false
+      },
+      {
+        "id": "edu-503",
+        "citation": "mettre en place d’un système d’admission parallèle mieux adapté permettant aux jeunes Français de l’Étranger d’intégrer plus facilement l’établissement scolaire de leur choix en France pour y poursuivre leurs études secondaires ou supérieures.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "6e2f6c13260dc7a9fa9c2960c5c836a4a77a46e6ad936246e868efab3e658fa2",
+        "tiree": false
+      },
+      {
+        "id": "edu-450",
+        "citation": "Supprimer les enseignements pluridisciplinaires (EPI).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "6f7870b2f9d3fc476c28ceaad3539275bfe78a3fb32f4bb16bd15b51db41f02e",
+        "tiree": false
+      },
+      {
+        "id": "edu-495",
+        "citation": "Repositionner et mettre en avant l’école française à travers le monde, après une étude approfondie des offres proposées par les autres écoles internationales concurrentes.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "730cc8d9b8cf8c9919ab1a90042d68bbe8689ac958c627d844bd923d2116da95",
+        "tiree": false
+      },
+      {
+        "id": "edu-471",
+        "citation": "Augmenter de 15 % en 4 ans les salaires nets des professeurs.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "74843293427c893063814021f0307ef18ed32094a9c87720fe5969f1317391a7",
+        "tiree": false
+      },
+      {
+        "id": "edu-531",
+        "citation": "Organiser chaque mois une cérémonie de lever du drapeau dans chaque établissement scolaire avec présence obligatoire du personnel et des élèves.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "74fffc53f12f2bb46a16eafe154c6de35e3aaaac7a17789bae91d1d88e7712cf",
+        "tiree": false
+      },
+      {
+        "id": "edu-516",
+        "citation": "Créer un pôle universitaire IA de référence, visant à former les ingénieurs et chercheurs de demain.",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "75e39585ab88e775c0d41325506bf4583d6d7c7517258239b78861d5f145e105",
+        "tiree": false
+      },
+      {
+        "id": "edu-481",
+        "citation": "Réformer le système Parcoursup afin de le rendre équitable et transparent.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "774b8da0b5036d97e65f30b5a01de7153ff3eec4eded88d92f3d35b578f8b421",
+        "tiree": false
+      },
+      {
+        "id": "edu-483",
+        "citation": "Mettre en place une formation au tutorat à destination des professeurs, avec pour objectif d’accompagner personnellement les auditeurs de ces établissements dans leur réorientation",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "79b5b0d3663c315444abf299e1315209e430f940a6cc984c059f7a6bf668e496",
+        "tiree": false
+      },
+      {
+        "id": "edu-484",
+        "citation": "Créer un service national pour l’emploi (SNE) pour les décrocheurs (réservé aux 18-25 ans sans diplôme) sur le modèle du service militaire adapté mis en place outre-mer.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "8152b2012584245b4289bf442c6195b3e23b8087d33567fe0de380b6e52aeb86",
+        "tiree": false
+      },
+      {
+        "id": "edu-501",
+        "citation": "Simplifier l’accès à l’enseignement supérieur français pour les enfants français n’ayant pas étudié dans le réseau AEFE, clairement désavantagés par Parcoursup, la plateforme nationale française d’admission dans l’enseignement supérieur, en leur garantissant ainsi des opportunités équivalentes.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "81bd1fedb57d05e3ce23e5f0858b92722faa9aaeb1465f5003b1ad7fcb3eca0f",
+        "tiree": false
+      },
+      {
+        "id": "edu-521",
+        "citation": "Lancer un plan national de prévention de la maltraitance et du harcèlement scolaire.\nFormer les personnels éducatifs, améliorer la coordination entre l’école, la police et la justice, et garantir une réponse rapide aux signalements.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "82fa1e8668307f3d5f778496fc0f685bced1bc64ae4454b90fc72df8e701523f",
+        "tiree": false
+      },
+      {
+        "id": "edu-466",
+        "citation": "Remettre les bourses au mérite à partir du lycée.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "83f66c02fc1f9645298c31b339c22c29501f2d7a9371ed59a9f79d0b6590055e",
+        "tiree": false
+      },
+      {
+        "id": "edu-459",
+        "citation": "Revenir à l’enseignement des humanités (grec, latin).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "84f1e5783bc652c463ea1968159a79a0c05b8beeef277c32e1dc6a292cae70d1",
+        "tiree": false
+      },
+      {
+        "id": "edu-437",
+        "citation": "Suppression du programme EVARS.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "8afd870e971e2734bb2e2ea907f9a910b3108cf7316f28e5d6e89fabef44c96b",
+        "tiree": false
+      },
+      {
+        "id": "edu-465",
+        "citation": "Mettre en place des internats spécialisés à destination des élèves de très bon niveau, mais également des élèves méritants dont l’environnement est peu propice à l’étude.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "8ce40d5183967d70e05358654ac7b7712ec5fdb791f7c4fbb1d74913221c67aa",
+        "tiree": false
+      },
+      {
+        "id": "edu-494",
+        "citation": "De poursuivre des études en français, en complément d’un cursus scolaire local, via le centre national d’enseignement à distance (CNED), avec un coût rendant ce service accessible à tous.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "8d9036be085fa5341093aba76560c50734b304663ca5918e140b5d065e4c246b",
+        "tiree": false
+      },
+      {
+        "id": "edu-513",
+        "citation": "Promouvoir la communication scientifique en français : ne subventionner aucun colloque se tenant en France ou au sein de la francophonie qui exclurait le français.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "8e5b6385bdfeb0566e232fc97bc9366f1e51c37249ccf4ed4b12c202d2253d46",
+        "tiree": false
+      },
+      {
+        "id": "edu-490",
+        "citation": "Tripler le budget consacré aux bourses.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "9157548d5a33a4c8a993ccb41e86ef281745cf77e2e717d5b08c1b4cdeb2e925",
+        "tiree": false
+      },
+      {
+        "id": "edu-457",
+        "citation": "Revaloriser les filières technologiques en empêchant d’en faire des « voies de garage » pour les élèves perturbateurs ou en difficulté.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "933680c3d5b8a96681dc7887b5526dde2ee76132d3866cc7433be1fcb82d6d44",
+        "tiree": false
+      },
+      {
+        "id": "edu-453",
+        "citation": "Réserver l’accès au lycée à l’obtention du brevet.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "944d3bcf375eb159832ab235bf5a026e6aa1e76b00c5c7883e8158b26313443c",
+        "tiree": false
+      },
+      {
+        "id": "edu-468",
+        "citation": "Former les professeurs à la gestion de classe.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "94b87be2ec84aeeafc74f7b3e3694e63940d88ef36eab400146c9da466420245",
+        "tiree": false
+      },
+      {
+        "id": "edu-512",
+        "citation": "Remettre à sa juste place la langue française, c’est-à-dire la première et prioritaire, dans les écoles maternelles, primaires, secondaires et professionnelles, en accroissant sensiblement les horaires d’étude, les niveaux de formation des maîtres et l’exigence de qualité, l’efficacité de méthodes d’apprentissage éprouvées.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "9829c1d7d3aac6efddc18bb13228160be8b099de89767da9f7be86c15da26dab",
+        "tiree": false
+      },
+      {
+        "id": "edu-486",
+        "citation": "Revoir le nombre de classes ULIS au sein des établissements afin de pouvoir prodiguer une éducation adaptée aux élèves pouvant les intégrer.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "9961e49e6813934e9e31753b9ae969794b0b68bb950000f912f19a1f3f60f31d",
+        "tiree": false
+      },
+      {
+        "id": "edu-515",
+        "citation": "l’intégration d’un cursus IA structuré dès le collège",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "9d5cd69893186e438d6d18acb23fad168e13fe48be0b8c1a6266cd5f1ef72469",
+        "tiree": false
+      },
+      {
+        "id": "edu-499",
+        "citation": "Renforcer et promouvoir les partenariats public-privé afin de permettre aux entreprises françaises de contribuer au financement de l’AEFE dans le monde, en garantissant une transparence complète sur l’utilisation des fonds engagés.\nPar le biais du mécénat, de parrainages ou de conventions de partenariat en leur offrant en retour des déductions d’impôts à hauteur de 80% du montant du don, dans la limite de 1% du chiffre d’affaires (contre 60% et 0.5% actuellement).",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "9ed786c686e6e589b717d89ea1435ad0ae3ccba969e88ac402402f746b2f1471",
+        "tiree": false
+      },
+      {
+        "id": "edu-449",
+        "citation": "Organiser des classes de niveau tout en garantissant leur porosité.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "9fb13482852033b690f5f75563f167d960e3b3427617edee23cc8ada5f8beb0e",
+        "tiree": false
+      },
+      {
+        "id": "edu-464",
+        "citation": "Proposer des classes « préparatoires » entre chaque cycle d’enseignement à destination des élèves trop fragiles pour aborder sereinement le cycle suivant, mais suffisamment préparés pour ne pas nécessiter de redoublement.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "a18fce0cab1afcfeaaf6e6da149f34d57566e0146e9cafe4f2d4e399907c9929",
+        "tiree": false
+      },
+      {
+        "id": "edu-498",
+        "citation": "Réformer l’AEFE pour renforcer la gouvernance locale et démocratique du réseau scolaire à l’étranger",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "a252185cf068f9e4258eee1d2f3c71869af31ade6354d676f1fc3ff8abf77887",
+        "tiree": false
+      },
+      {
+        "id": "edu-530",
+        "citation": "Mettre un terme au regroupement pédagogique excessif, qui entraîne la fermeture mécanique de classes dans les petites communes et allonge de manière démesurée, coûteuse et dangereuse les temps de transport des jeunes enfants.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "a2eaa26b35275a63236ece417e98c468d71aa1d758819d276fcf774b148a88d1",
+        "tiree": false
+      },
+      {
+        "id": "edu-462",
+        "citation": "Supprimer les enseignements des langues d’origine (EILE).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "a6ccb79b070d8228d7282d7433e6d19a0c853696effe88494b29ef9e220e91e9",
+        "tiree": false
+      },
+      {
+        "id": "edu-473",
+        "citation": "Réhabiliter l’effort de mémoire et l’écriture régulière : dictée, poésie, restitution organisée, copie et prise de notes adaptées à l’âge des élèves.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "a7bfb1f4dda031aba21b010897c23506b0f2a645d0e232ee28ae8e5ed6516080",
+        "tiree": false
+      },
+      {
+        "id": "edu-527",
+        "citation": "Renforcer l’enseignement culturel et artistique dès l’école primaire",
+        "url": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+        "empreinte": "a8216dded37cacb968b0260cb3edb8388908f5026b7c547fa52aea243da0b5d2",
+        "tiree": false
+      },
+      {
+        "id": "edu-517",
+        "citation": "Valoriser et protéger des institutions de recherche (CEA, INRIA, CNRS) pour éviter le vol de savoir et leurs fragilisations par des intérêts étrangers y compris intra-européens.",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "ad9d49a223b732ab1e5f61f4c8b6fbf8462b2ab72a7e2b244e1ee3d8cc9cc7ba",
+        "tiree": false
+      },
+      {
+        "id": "edu-482",
+        "citation": "Mettre en place un système de crédit (CPF) permettant l’accès à des établissements de formation pour adultes.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "ae5389ee8678a96191ad9ce8063f2ce9f50600ab185081e8ac5a037ecb9509ff",
+        "tiree": false
+      },
+      {
+        "id": "edu-460",
+        "citation": "Recentrer l’enseignement de l’histoire sur l’histoire de France.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "b96de4e5545b7794220a3d08996ba226e451c01e1d76596d32b4dc83aa668c85",
+        "tiree": false
+      },
+      {
+        "id": "edu-441",
+        "citation": "Création d’établissements dits « d’apaisement civique » et mise à l’écart des élèves problématiques dans ces établissements, par l’intermédiaire d’un conseil de discipline spécial, à l’initiative des parents ou du corps professoral.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "b96e8e0fb07af573a1ea3f2b821f6783b1ca712d77956afdb902cca7d1a48a7b",
+        "tiree": false
+      },
+      {
+        "id": "edu-487",
+        "citation": "Mettre en place des établissements spécialisés et en assumer les coûts.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "ba14b954b878d902b57d554a1d5b26b99fb577b9014208ac7e8287ed9100dd1b",
+        "tiree": false
+      },
+      {
+        "id": "edu-447",
+        "citation": "Recruter davantage de professeurs des écoles issus de formations scientifiques.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "bdb6a76037a7a3b3b02a2c156bdf899ab38ab28699957ad2da3d2790b1bb1f6e",
+        "tiree": false
+      },
+      {
+        "id": "edu-461",
+        "citation": "Fixer un minimum d’œuvres classiques de la littérature française à traiter lors de la scolarité des élèves.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "c0ae7d8cc25284ba1be9de4beabedf1fcef5275f3417e0be43224bcf5906bf19",
+        "tiree": false
+      },
+      {
+        "id": "edu-489",
+        "citation": "Revoir l’affectation des enseignants pour éviter de placer systématiquement les débutants dans les établissements les plus difficiles, et y envoyer des enseignants expérimentés et volontaires pour épauler les équipes pendant une durée limitée, avec une prime importante.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "c0ea7beb0d315a2308c9df1365d40147a501ddff7078feb9ece8904109ca726c",
+        "tiree": false
+      },
+      {
+        "id": "edu-510",
+        "citation": "Renforcer les coopérations entre pays francophones dans les secteurs de demain : éducation supérieure, nouvelles technologies, notamment le numérique, transition énergétique.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "c5d15766404882ba6d1888aeb9835848c63bf701223008bfadb4bce1f5bbffd7",
+        "tiree": false
+      },
+      {
+        "id": "edu-497",
+        "citation": "Redonner aux élus consulaires la possibilité de participer à la mise en place de « plans école » dans chaque pays (l’ouverture de nouveaux établissements scolaires étant pilotée par l’AEFE depuis la réforme de 2014), pour faire un bilan de l’offre d’enseignement français existante, et ajuster au mieux cette offre avec la demande locale.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "c9f59e6cd00272001d6dc2ba8fa33c7da9b2be897d19395135db7772d499df2c",
+        "tiree": false
+      },
+      {
+        "id": "edu-472",
+        "citation": "Revenir à un enseignement explicite de transmission par le professeur et limiter les activités ludiques lorsqu’elles se substituent à l’apprentissage des savoirs.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "cbce9fb3818ca4ea31cff34615d0925e83e568907cb45d397f8eaa25987a08ee",
+        "tiree": false
+      },
+      {
+        "id": "edu-492",
+        "citation": "Revoir le système d’attribution des bourses pour qu’il soit plus juste et destiné aux familles, en garantissant des critères d’attribution stables sur plusieurs années.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "cd9d820708fd8a0c4b07b7042b2e2061c00b41c7455aff996c734c19e3c67a8c",
+        "tiree": false
+      },
+      {
+        "id": "edu-496",
+        "citation": "Préserver la qualité ainsi que la continuité de l’enseignement dans le réseau d’établissements scolaires français à l’étranger, en ayant au minimum 40% de professeurs titulaires de l’Éducation Nationale au sein de l’Agence pour l’Enseignement du Français à l’Etranger (AEFE).",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "cebaf8ab78895ef228c78f9881dd195658351376c6f87817c4dd45ac7e171b68",
+        "tiree": false
+      },
+      {
+        "id": "edu-485",
+        "citation": "Évaluer les élèves souffrant de handicap afin de discerner leurs réelles capacités à intégrer un cursus normal, adapté ou bien spécialisé.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "d00232ed0eed4f2bb97cf4fced591d92fa61dd832a919057c024880e4847b3e3",
+        "tiree": false
+      },
+      {
+        "id": "edu-434",
+        "citation": "Sanction des professeurs ne respectant pas leur devoir de réserve.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "d3a27382570acbaafa737c0d471d1a81099bd0bf74d01218e122e3291be642fd",
+        "tiree": false
+      },
+      {
+        "id": "edu-451",
+        "citation": "Former les élèves au numérique sans empiéter sur l’enseignement des savoirs fondamentaux.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "d6750f8db5f8d998f4b80ced8bad23d9b81bad70f90480b1a49d9eb7a3edeaa3",
+        "tiree": false
+      },
+      {
+        "id": "edu-438",
+        "citation": "Allocation de rentrée scolaire sous forme de bons d’achat réservés exclusivement aux fournitures scolaires",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "d8da9bce2634ce9fe321f6d785ea27623ec3920df1faac5bb5c23ae4a93b5623",
+        "tiree": false
+      },
+      {
+        "id": "edu-524",
+        "citation": "Améliorer l’orientation en présentant chaque mois, deux heures durant, dès la classe de quatrième, une palette de métiers et de parcours professionnels.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "d9c2bd81a82130840691efa362d976635d08e6feaa79b2b4e8494be80630a70e",
+        "tiree": false
+      },
+      {
+        "id": "edu-508",
+        "citation": "Intégrer systématiquement la question du handicap à la formation initiale des enseignants, afin que chaque professeur soit préparé à accueillir et accompagner les élèves en situation de handicap.",
+        "url": "https://www.debout-la-france.fr/projet/handicap/",
+        "empreinte": "da772a0722623b9f7c89e4423ccf8ab413b3d3d0114c3958fe74b27f1e50f023",
+        "tiree": false
+      },
+      {
+        "id": "edu-475",
+        "citation": "Rétablir à tous les niveaux des notes chiffrées claires et explicites et faire apparaître dans le livret scolaire unique les compétences non acquises.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "da7dc495cb5f725e1d1703d787c1b82cdbce45e9275d4798d11dc6675b5aab5c",
+        "tiree": false
+      },
+      {
+        "id": "edu-519",
+        "citation": "Lancer un plan national de création de 100 000 places de crèches en 5 ans.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "e3346580af83c9785c2b70023ab1934796eb1484b43a41c21459480584fa1147",
+        "tiree": false
+      },
+      {
+        "id": "edu-477",
+        "citation": "Instaurer le principe de souveraineté des conseils de classe (redoublement, choix d’orientation, etc.).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "e5fd954217cb16fded29a776be6a83042d287dfdaf223fc9ad032b71cc11cf68",
+        "tiree": false
+      },
+      {
+        "id": "edu-478",
+        "citation": "Diminuer significativement la part de contrôle continu pour l’obtention du baccalauréat et faire la part belle aux épreuves écrites (copie anonyme).",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "eba2c36a376d2f47d5c332992bf233beb9d6c447b2c7d585f56c9400a7de8f5f",
+        "tiree": false
+      },
+      {
+        "id": "edu-463",
+        "citation": "Revenir à la pratique du redoublement lorsque ni l’accompagnement personnalisé ni la différenciation n’ont permis de résorber les lacunes de l’élève.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "edf4bc6b3117d716aaf5f6780fe13120d58405b0816e0aca0a52c956014f3bec",
+        "tiree": false
+      },
+      {
+        "id": "edu-526",
+        "citation": "réaffirmer le principe d’un accès gratuit à l’enseignement supérieur et aux concours.",
+        "url": "https://www.debout-la-france.fr/projet/famille/",
+        "empreinte": "f2698b164940c1c938b5b0faa3432efe6b48addfa8b75ff0a7eb6cc7fc1b6777",
+        "tiree": false
+      },
+      {
+        "id": "edu-467",
+        "citation": "Revenir sur la réforme du concours du CAPES qui allège aujourd’hui les exigences disciplinaires au profit de « connaissances pédagogiques ».",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "f5e697e7ff72c71cba6fc286ee9f274b33a1d89562a4be65bb05dadcfaeee0d3",
+        "tiree": false
+      },
+      {
+        "id": "edu-448",
+        "citation": "Organiser, à la sortie du primaire, un examen sur le modèle du certificat d’études, dont les résultats conditionneront l’entrée au collège.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "f78fe8b3df77b4a805ca1fb7fe581e3475bcbaa9a254704749494633cc4edeb6",
+        "tiree": false
+      },
+      {
+        "id": "edu-433",
+        "citation": "Uniforme obligatoire, niveau de langage minimum et vouvoiement.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "fb97675843f94028775147343daf5da0806f837b6c547ea28f85347c5696c32e",
+        "tiree": false
+      },
+      {
+        "id": "edu-469",
+        "citation": "Revoir les enseignements des masters M2E (anciennement MEEF), aujourd’hui foyers du « pédagogisme », et conditionner leur accès à la réussite du CAPES.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "empreinte": "fe595b1dbc6a5d9342702b8fcd0a2d1e42980ea4f7970e3da058ea777d387c84",
+        "tiree": false
+      }
+    ]
   }
 ]

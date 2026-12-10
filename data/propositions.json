@@ -4594,5 +4594,176 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-435",
+    "theme": "education",
+    "texte_neutre": "Exclure les élèves auteurs de harcèlement.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Exclusion des élèves harceleurs.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/"
+      }
+    ],
+    "explication": "Un élève qui harcèle un camarade serait exclu de son établissement. Au collège et au lycée, le conseil de discipline peut déjà décider d'exclure un élève.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2025-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-446",
+    "theme": "education",
+    "texte_neutre": "Repérer en maternelle et au CP les élèves en difficulté pour leur proposer un accompagnement personnalisé.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Repérer les élèves en difficulté en maternelle et au CP et leur permettre un accompagnement personnalisé.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/"
+      }
+    ],
+    "explication": "En maternelle et au CP, l'école repérerait les élèves en difficulté pour leur proposer une aide adaptée à chacun. Les élèves de CP passent déjà des évaluations nationales en début d'année ; la mesure va plus loin et ajoute un accompagnement personnalisé.",
+    "sources": [
+      "src-senat-2023-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-470",
+    "theme": "education",
+    "texte_neutre": "Recréer les écoles normales d'instituteurs, organisées comme les masters d'enseignement (M2E) réformés, avec un concours d'entrée dès la licence.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Recréer les écoles normales d’instituteurs et calquer leur fonctionnement sur celui des masters M2E réformés et dont l’accès se fera sur concours dès la licence.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/"
+      }
+    ],
+    "explication": "Les écoles normales formaient autrefois les instituteurs, avant d'être remplacées par les instituts universitaires de formation des maîtres. Elles reviendraient sur le modèle des nouveaux masters d'enseignement : les futurs professeurs des écoles y entreraient par un concours passé dès la licence.",
+    "sources": [
+      "src-senat-commission-de-la-culture-de-l-educ-2013-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-488",
+    "theme": "education",
+    "texte_neutre": "Accepter les ouvertures de classes demandées par les établissements privés, et y mener des inspections régulières sur le respect des principes nationaux.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Accepter les créations de classes demandées par les établissements privés pour répondre à la forte demande des familles.\nSoumettre ces établissements à des inspections régulières afin de garantir le bon respect de nos principes nationaux.",
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/"
+      }
+    ],
+    "explication": "L'État accepterait les ouvertures de classes que demandent les établissements privés. En échange, il les inspecterait régulièrement pour vérifier qu'ils respectent les principes nationaux. Dans le privé sous contrat, c'est déjà l'État qui paie les enseignants.",
+    "sources": [
+      "src-eurydice-commission-europeenne-2023-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-518",
+    "theme": "education",
+    "texte_neutre": "Créer un chèque pour la garde des enfants, ouvert à toutes les familles.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Mettre en place un vrai « chèque garde d’enfant » universel.",
+        "url": "https://www.debout-la-france.fr/projet/famille/"
+      }
+    ],
+    "explication": "Toutes les familles recevraient un chèque pour les aider à payer la garde de leurs enfants. La caisse d'allocations familiales aide déjà à payer une assistante maternelle ou une garde à domicile, avec un montant qui dépend des revenus.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2026-06",
+      "src-ministere-des-solidarites-2026-02"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
