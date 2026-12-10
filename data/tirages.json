@@ -10885,5 +10885,24 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "place-publique-education",
+    "parti": "place-publique",
+    "theme": "education",
+    "graine": "place-publique-education-2026-12-10",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-10",
+    "extraits": [
+      {
+        "id": "edu-428",
+        "citation": "Écoles : nous viserons la rénovation de 4 000 écoles primaires chaque année et plus de 2800 collèges et lycées, pour garantir aux enfants des conditions dignes d’apprentissage, en commençant par ceux qui ont dû fermer cet été.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14,
+        "empreinte": "9feb128b242c16c10cc85a1c6872e3a7b29ccb1e05f2e37fa47a3d082ddad15f",
+        "tiree": true
+      }
+    ]
   }
 ]

@@ -1460,5 +1460,27 @@
     "date": "2026-11-09",
     "citation": "remplace les dispositifs « Transitions collectives » (Transco) et « Reconversion ou promotion par alternance » (Pro-A)",
     "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-commission-europeenne-reseau-eurydice-2023-12-b",
+    "titre": "Administration et gouvernance du système éducatif au niveau local (France)",
+    "auteur": "Commission européenne, réseau Eurydice",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://eurydice.eacea.ec.europa.eu/fr/national-education-systems/france/administration-et-gouvernance-du-systeme-educatif-au-niveau-local",
+    "date": "2023-12-14",
+    "citation": "des constructions et travaux dans les établissements d'enseignement secondaire supérieur",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-ih2ef-ministere-de-l-education-nationale-2023-03",
+    "titre": "La construction, la rénovation et l'entretien des collèges",
+    "auteur": "IH2EF (ministère de l'Éducation nationale), d'après le rapport public annuel 2023 de la Cour des comptes",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ih2ef.gouv.fr/la-construction-la-renovation-et-lentretien-des-colleges",
+    "date": "2023-03-17",
+    "citation": "Depuis le 1er janvier 1986, la gestion des bâtiments des collèges relève des collectivités départementales.",
+    "verifie_le": "2026-12-10"
   }
 ]

@@ -4424,5 +4424,41 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-428",
+    "theme": "education",
+    "texte_neutre": "Viser la rénovation de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées, en commençant par les établissements fermés cet été.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Écoles : nous viserons la rénovation de 4 000 écoles primaires chaque année et plus de 2800 collèges et lycées, pour garantir aux enfants des conditions dignes d’apprentissage, en commençant par ceux qui ont dû fermer cet été.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14
+      }
+    ],
+    "explication": "L'objectif serait de rénover 4 000 écoles primaires par an, ainsi que plus de 2 800 collèges et lycées. Les établissements fermés cet été passeraient en premier. Les travaux et l'entretien de ces bâtiments sont à la charge des communes pour les écoles, des départements pour les collèges et des régions pour les lycées.",
+    "sources": [
+      "src-commission-europeenne-reseau-eurydice-2023-12-b",
+      "src-ih2ef-ministere-de-l-education-nationale-2023-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
