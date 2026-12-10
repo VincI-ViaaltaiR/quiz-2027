@@ -1482,5 +1482,49 @@
     "date": "2023-03-17",
     "citation": "Depuis le 1er janvier 1986, la gestion des bâtiments des collèges relève des collectivités départementales.",
     "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-service-public-gouv-fr-dila-2026-10",
+    "titre": "Parcoursup",
+    "auteur": "Service-public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15767",
+    "date": "2026-10-28",
+    "citation": "Si vous recevez plusieurs propositions d'admission, vous pouvez accepter une proposition et renoncer aux autres.",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-service-public-gouv-fr-dila-2025-11",
+    "titre": "Mon Master 2026 : phase complémentaire d'admission jusqu'au 19 juillet",
+    "auteur": "Service-public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17117",
+    "date": "2025-11-14",
+    "citation": "La plateforme Mon Master s'adresse aux étudiants titulaires (ou en préparation) d'un diplôme national de licence",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-senat-commission-de-la-culture-de-l-educ-2023-06",
+    "titre": "Parcoursup : l'urgence à gagner la confiance des lycéens et des étudiants (rapport d'information n° 793, 2022-2023)",
+    "auteur": "Sénat, commission de la culture, de l'éducation et de la communication",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r22-793/r22-7931.html",
+    "date": "2023-06-28",
+    "citation": "Cinq ans après le lancement de la plate-forme d'accès à l'enseignement supérieur Parcoursup,",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-ministere-de-l-enseignement-superieur-et-2022-10",
+    "titre": "Pénurie de places en master (question écrite au Sénat, réponse du ministère de l'enseignement supérieur et de la recherche)",
+    "auteur": "Ministère de l'enseignement supérieur et de la recherche (réponse publiée au JO Sénat)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/questions/base/2022/qSEQ220701660.html",
+    "date": "2022-10-13",
+    "citation": "il revient aux universités, dans le cadre de l'autonomie pédagogique, scientifique, administrative et financière qui leur est conférée par la loi, de répondre aux demandes d'inscription des étudiants en fonction de critères qui leur sont propres.",
+    "verifie_le": "2026-12-10"
   }
 ]

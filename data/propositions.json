@@ -4460,5 +4460,139 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-429",
+    "theme": "education",
+    "texte_neutre": "Supprimer Parcoursup et MonMaster, les plateformes nationales d'admission après le bac et en master.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Abrogation de Parcoursup et MonMaster",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Parcoursup et MonMaster sont les sites nationaux où les lycéens et les étudiants de licence font leurs vœux de formation et reçoivent les réponses. Ces deux plateformes seraient supprimées. Le texte ne dit pas ce qui les remplacerait.",
+    "sources": [
+      "src-service-public-gouv-fr-dila-2026-10",
+      "src-service-public-gouv-fr-dila-2025-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-430",
+    "theme": "education",
+    "texte_neutre": "Permettre à tout bachelier de s'inscrire dans la filière de son choix et à tout titulaire d'une licence d'entrer en master.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "garantir à chacun le droit de poursuivre ses études : tout bachelier pourrait s'inscrire dans la filière de son choix et tout titulaire d'une licence pourrait accéder à un master",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Après le bac, les candidatures passent par la plateforme Parcoursup. Avec cette mesure, chaque bachelier pourrait s'inscrire dans la filière qu'il veut, et l'université ne pourrait plus refuser l'entrée en master à un étudiant qui a obtenu sa licence.",
+    "sources": [
+      "src-senat-commission-de-la-culture-de-l-educ-2023-06",
+      "src-ministere-de-l-enseignement-superieur-et-2022-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-431",
+    "theme": "education",
+    "texte_neutre": "Créer 300 000 places dans l'enseignement supérieur public pour que tout bachelier puisse suivre les études choisies, quels que soient son milieu et les moyens familiaux.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel propose d'ouvrir 300 000 places supplémentaires dans l'enseignement supérieur public, afin que chaque bachelier puisse suivre les études de son choix, quels que soient son origine sociale et les moyens de sa famille.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "L'État ouvrirait 300 000 places de plus dans les universités et les écoles publiques. Le but est que chaque bachelier puisse suivre les études qu'il a choisies, quels que soient son milieu et les moyens de sa famille.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-432",
+    "theme": "education",
+    "texte_neutre": "Recruter 90 000 enseignants pour réduire le nombre d'élèves par classe, remplacer tous les professeurs absents et mieux accompagner les élèves en difficulté.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Il propose de recruter 90 000 enseignantes et enseignants pour réduire les effectifs par classe, garantir le remplacement des absences et renforcer l'accompagnement des élèves en difficulté.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "L'État embaucherait 90 000 enseignants. Avec ces postes, les classes compteraient moins d'élèves, chaque professeur absent serait remplacé et les élèves en difficulté seraient suivis de plus près.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

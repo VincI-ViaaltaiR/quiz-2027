@@ -10904,5 +10904,44 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "pcf-education",
+    "parti": "pcf",
+    "theme": "education",
+    "graine": "pcf-education-2026-12-10",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-10",
+    "extraits": [
+      {
+        "id": "edu-429",
+        "citation": "Abrogation de Parcoursup et MonMaster",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "0ac3f4f9a1ac32db794ece84c23576f65edddf0672e5d5b35ca693c520bff000",
+        "tiree": true
+      },
+      {
+        "id": "edu-432",
+        "citation": "Il propose de recruter 90 000 enseignantes et enseignants pour réduire les effectifs par classe, garantir le remplacement des absences et renforcer l'accompagnement des élèves en difficulté.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "3e5fb8d288778c3ab082b2fdbb46acb8fd5f02f763a3e60345a1b645901eb61f",
+        "tiree": true
+      },
+      {
+        "id": "edu-431",
+        "citation": "Fabien Roussel propose d'ouvrir 300 000 places supplémentaires dans l'enseignement supérieur public, afin que chaque bachelier puisse suivre les études de son choix, quels que soient son origine sociale et les moyens de sa famille.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "75dab5307d2f0b9919f97dc305147da053e75aea83b70a9ebb32372221e4f8f3",
+        "tiree": true
+      },
+      {
+        "id": "edu-430",
+        "citation": "garantir à chacun le droit de poursuivre ses études : tout bachelier pourrait s'inscrire dans la filière de son choix et tout titulaire d'une licence pourrait accéder à un master",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "be5caa13bfdfed2eb2ca629b6050dfeced67299569a15340158a8852e2f9b280",
+        "tiree": true
+      }
+    ]
   }
 ]
