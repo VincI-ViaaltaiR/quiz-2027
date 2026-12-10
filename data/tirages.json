@@ -9858,5 +9858,1032 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-education",
+    "parti": "lr",
+    "theme": "education",
+    "graine": "lr-education-2026-12-10",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-10",
+    "extraits": [
+      {
+        "id": "edu-410",
+        "citation": "généraliserons les partenariats structurants entre universités, laboratoires et entreprises de l’IA - conventions CIFRE, chaires industrielles, laboratoires communs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "0208c67dfe5dbd2113686a916e420b48e9cdc4fcda1bade76e6f39a8f5956365",
+        "tiree": true
+      },
+      {
+        "id": "edu-403",
+        "citation": "Avec une règle qui change tout : un adulte n’a pas à prouver, il doit signaler le moindre doute. C’est le silence qui sera sanctionné.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 34,
+        "empreinte": "05d7ac223c75b723de9ee1dff44a65730df3dde1032bf969e9600d56886c4141",
+        "tiree": true
+      },
+      {
+        "id": "edu-411",
+        "citation": "Nous nous appuierons en priorité sur des outils qui ont fait leurs preuves mais que la politique erratique des dernières années a délaissés : les préparations opérationnelles à l’emploi (POEI, POEC) et les transitions collectives (Transco)",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "0a4b8a482864cd5030b77a7a088742ccb4f81d6830b6973c03dc2bc666f340e3",
+        "tiree": true
+      },
+      {
+        "id": "edu-356",
+        "citation": "Les Cités éducatives, qui réunissent écoles et collèges sur un même site avec les collectivités, seront développées.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24,
+        "empreinte": "0b2ac835f4a6c673c5004ca447e8c83b653f977e64879aef650809d155668828",
+        "tiree": true
+      },
+      {
+        "id": "edu-309",
+        "citation": "Les futurs professeurs du second degré, eux, acquerront d’abord à l’université la maîtrise approfondie de leur discipline, puis apprendront l’art de transmettre à l’École Normale du Professorat.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11,
+        "empreinte": "0be2cc48ed0235e42ff35034e3e8c398f538dd52c4674ed0f69c9faabb01a175",
+        "tiree": true
+      },
+      {
+        "id": "edu-389",
+        "citation": "L’affectation sera décidée par l’autorité académique après des exclusions répétées, sans que le refus des parents puisse y faire obstacle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 32,
+        "empreinte": "0e464c56d3be2eb800362afd41a82b7bd2cc37779fe855c66f0df4a916a82c2b",
+        "tiree": false
+      },
+      {
+        "id": "edu-331",
+        "citation": "Et la voie d’excellence des classes préparatoires et des concours aux grandes écoles sera réhabilitée, débarrassée des critères non académiques qui ont brouillé le recrutement, avec des internats développés dans les lycées qui les abritent, pour les ouvrir aux meilleurs bacheliers des territoires les plus éloignés des grands centres.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 17,
+        "empreinte": "108342be3600e3b3094561aca44d5ad2b11cb8b3b4656a4450789913cd626180",
+        "tiree": false
+      },
+      {
+        "id": "edu-371",
+        "citation": "La distribution des prix sera rétablie au collège et au lycée",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "11910a97a7fb4dbeceb6dea04de2b0e30bc7542d30e11d3cbec867b0b5fbeb5b",
+        "tiree": false
+      },
+      {
+        "id": "edu-364",
+        "citation": "Le brevet redeviendra un véritable palier d’orientation, conditionnant l’entrée en lycée dans la voie générale, technologique ou professionnelle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 26,
+        "empreinte": "123525b6626cd542e0cb0f6c0e93257db9c17421638f4fb0de763b6c4cda0f2b",
+        "tiree": false
+      },
+      {
+        "id": "edu-327",
+        "citation": "Les mathématiques, d’abord, y retrouveront la place qu’une nation d’ingénieurs n’aurait jamais dû leur retirer. Dès la seconde, deux niveaux seront proposés, le niveau actuel et un niveau renforcé, avec la possibilité de passer de l’un à l’autre en cours d’année.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 17,
+        "empreinte": "1511202bddab730d57f1c498e47f3aa61868b5267d500e4bc15886577228c166",
+        "tiree": false
+      },
+      {
+        "id": "edu-339",
+        "citation": "Pour accompagner ces mutations, des parcours numériques seront organisés tout au long de la scolarité et adaptés cycle par cycle à la maturité des élèves.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 20,
+        "empreinte": "15cebf764e3e68329faa5fa26ad5d79a0a2dc777497ad0a7b4dc8843570c7d3c",
+        "tiree": false
+      },
+      {
+        "id": "edu-360",
+        "citation": "À chaque difficulté détectée devront répondre une remise à niveau et une remédiation, faute de quoi le retard pris se creuse jusqu’au décrochage.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 26,
+        "empreinte": "167120ea9a42d3b27e398517d5ad6658096f9e9f885f225df0defeb0123f46a1",
+        "tiree": false
+      },
+      {
+        "id": "edu-405",
+        "citation": "Nous doublerons le nombre d’ingénieurs spécialisés en IA, informatique, robotique, mathématiques appliquées et infrastructures numériques, notamment avec l’appui des Universités de Technologie.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 12,
+        "empreinte": "17b91520d7f0e6a5cac718919c45324295878f8ee8ca2ccf53932f06730750ce",
+        "tiree": false
+      },
+      {
+        "id": "edu-359",
+        "citation": "Ce sera le retour de la note chiffrée, claire et lisible, pour que chacun sache où il en est et que les parents ne soient plus tenus à l’écart par des codes de couleurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 26,
+        "empreinte": "1e6bee6a5067149ac1eeac74304c6836662bc0f94e8d67d7ae924dca824fe78f",
+        "tiree": false
+      },
+      {
+        "id": "edu-314",
+        "citation": "Les programmes du primaire seront recentrés sur le lire, écrire, compter, et sur l’histoire et la géographie de la France.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 14,
+        "empreinte": "1f2b985fd14c9fa7c4748e86baac55802bff487ab49f268d523826eb3b642b97",
+        "tiree": false
+      },
+      {
+        "id": "edu-340",
+        "citation": "Un plan national « Numérique éducatif » comblera les disparités d’accès et d’usage pour garantir à chaque élève les bases communes indispensables à leur réussite scolaire et à leur insertion sociale et professionnelle.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 20,
+        "empreinte": "1f9eb10ac90c6dd024fad0a2cc724b281267a9fba79f6c03c680e1c5029cee6e",
+        "tiree": false
+      },
+      {
+        "id": "edu-323",
+        "citation": "Plusieurs écoles seront regroupées autour de leur collège pour former une « école du socle », bâtie avec les collectivités locales autour d’un projet éducatif commun, qui fera collaborer les professeurs, mettra les locaux en partage et associera le tissu associatif.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 16,
+        "empreinte": "21e26a9ead97418019740c93f93dbff2c99702873df2835cbfdf4cd1dd234a32",
+        "tiree": false
+      },
+      {
+        "id": "edu-301",
+        "citation": "Les primes, elles aussi, seront revues. Nous rémunérerons les missions réellement assurées et engagerons une revue complète des missions, pour alléger le poids de l’administration administrante et réorienter ces moyens vers le salaire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 9,
+        "empreinte": "2421d2ff0f146522d47f6647ce273f09f067f44db298c9eeeda5da112906ba15",
+        "tiree": false
+      },
+      {
+        "id": "edu-378",
+        "citation": "Nous récompenserons aussi le mérite des enfants modestes, par des bourses au mérite revalorisées",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 28,
+        "empreinte": "263a75ca894212478e6966dc098d9f0d320193307eb53951f52ccc06a2949e05",
+        "tiree": false
+      },
+      {
+        "id": "edu-334",
+        "citation": "nous viserons 100 % d’alternance, jusqu’à ce qu’aucun diplôme professionnel ne puisse plus s’obtenir sans passage par le travail réel.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 18,
+        "empreinte": "27628196593290d1bb8ffac2a1d5bd2a7bbcc74bf49447460434f9ab639fb21f",
+        "tiree": false
+      },
+      {
+        "id": "edu-344",
+        "citation": "Sous la direction des chefs d’établissement, les équipes pédagogiques décideront elles-mêmes, dans le cadre de leur projet d’école, de l’organisation des cycles, des groupes, du soutien et des ateliers, en lien avec leur collectivité.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "27bd5ec9727b21df9882400ee718f5323114beeee94918f224759a1113b75466",
+        "tiree": false
+      },
+      {
+        "id": "edu-425",
+        "citation": "La compétence d’orientation sera transférée vers les 500 missions locales avec une gouvernance partagée régions/entreprises afin de rapprocher les parcours des réalités économiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 25,
+        "empreinte": "282d1dd8e199caed61e16c98885eee6d94e8c44e39f7b6fdd6f85684ad06418d",
+        "tiree": false
+      },
+      {
+        "id": "edu-412",
+        "citation": "Les parcours entièrement fondés sur l’apprentissage, et donc sans frais d’inscription pour l’étudiant, seront préservés, afin de permettre à des jeunes issus de milieux modestes d’accéder à l’enseignement supérieur",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 31,
+        "empreinte": "2aaa817f9ccb9aca282ef0863399f25674b096a5c0e6b5a22abcec284f9310f2",
+        "tiree": false
+      },
+      {
+        "id": "edu-419",
+        "citation": "Nous proposons d’aligner le régime des micro-crèches sur celui des MAM, plus souple et plus accessible",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 20,
+        "empreinte": "2b1116000fc2512f36abedc6e5ac31aef81806c219892fec58eb5e0094ffd8ba",
+        "tiree": false
+      },
+      {
+        "id": "edu-348",
+        "citation": "Ces établissements seront créés par contrat de cinq ans négocié avec l’autorité académique et la collectivité de tutelle. Autorisés à déroger aux programmes, ils définiront leurs méthodes et objectifs pédagogiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "2f72d0394ad76b7b6ac1622baaecd1da1dbb8c8fd6a0b4abf204dd288fee830a",
+        "tiree": false
+      },
+      {
+        "id": "edu-423",
+        "citation": "Un plan massif de montée en compétences corrigera les pénuries critiques, avec un objectif de + 75 % de vétérinaires et + 30 % d’ingénieurs agronomes par rapport à 2017, soit plus de 360 vétérinaires et 780 ingénieurs formés chaque année jusqu’en 2030.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 24,
+        "empreinte": "31040c359d343aaaf1ce37347556e65314aaf93a23b100352f6608103d4e40e1",
+        "tiree": false
+      },
+      {
+        "id": "edu-308",
+        "citation": "En mathématiques, cette formation devra dépasser la maîtrise opératoire des calculs enseignés aux élèves, en permettant aux futurs professeurs des écoles de comprendre les fondements théoriques des notions qu’ils transmettent : éléments de logique, construction rigoureuse du nombre, et fondements des structures algébriques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11,
+        "empreinte": "3dcf711fb1d14c0ca73a8ca3e12a8172b7ca93045c008354e58fa4cb5398845f",
+        "tiree": false
+      },
+      {
+        "id": "edu-414",
+        "citation": "Pour accélérer leur modernisation, les plateaux techniques des lycées professionnels bénéficieront d’un dispositif de sur-amortissement fiscal destiné à encourager les entreprises à investir dans leur équipement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 31,
+        "empreinte": "3ec12a49cd73a2039acf50caab13d463757df76b0765e6379c3e27cd243cc74f",
+        "tiree": false
+      },
+      {
+        "id": "edu-335",
+        "citation": "Les référentiels professionnels, trop théoriques et souvent obsolètes, seront réécrits avec les branches, pour faire toute leur place aux savoirs pratiques et aux compétences comportementales attendues en entreprise.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 18,
+        "empreinte": "3ee11610f28cf8062da5ca4cffc221a9adf993850b1897fe1f1347a540c0edfe",
+        "tiree": false
+      },
+      {
+        "id": "edu-310",
+        "citation": "Le concours ne sera plus l’unique porte d’entrée. Dans une société où l’on mène deux, trois carrières ou davantage, l’école aurait tort de se priver de ceux qui ont une expérience à transmettre, ces ingénieurs, ces cadres, ces artisans, en activité ou en retraite, qui veulent mettre leur savoir au service de la jeunesse.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 12,
+        "empreinte": "4345132faef8e355978a800d0168cceb2788502d9788b27a545f68d4ca0114b5",
+        "tiree": false
+      },
+      {
+        "id": "edu-376",
+        "citation": "L’éducation prioritaire, aujourd’hui figée sur une carte devenue obsolète, sera refondée et étendue aux territoires ruraux qu’on oublie toujours.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 28,
+        "empreinte": "43b29120524baa425f4c0df38065708008c27498ed5b6503dd2dce8f0a6a2700",
+        "tiree": false
+      },
+      {
+        "id": "edu-367",
+        "citation": "Elles recruteront au mérite par un Parcoursup refondé en outil d’information et de sélection, fondé sur les seuls résultats, la motivation et les besoins du pays et des régions.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "48e9eff725d416fbba3e97fa69426bc0a1963746e593afacbf26f76a8d34a190",
+        "tiree": false
+      },
+      {
+        "id": "edu-382",
+        "citation": "des notifications valables pour tout un cycle scolaire quand le handicap n’évolue pas.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "4a7f534d9599cf0ebe7e9de5e59180e967394f3c7a3d133f125264e0373e9427",
+        "tiree": false
+      },
+      {
+        "id": "edu-395",
+        "citation": "le téléphone interdit dans l’enceinte des établissements jusqu’à la fin du lycée.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 33,
+        "empreinte": "4ab8a12e5e0086d095b6742ccd9bd85f18bbd22d9025d82f43d8d340c3a19371",
+        "tiree": false
+      },
+      {
+        "id": "edu-324",
+        "citation": "Les rythmes scolaires du collège seront repensés. Les établissements qui le souhaitent pourront réorganiser la journée en ramenant les cours d’une heure à cinquante minutes, libérant ainsi chaque jour du temps pour des ateliers encadrés par les professeurs",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 16,
+        "empreinte": "4bf71da2408fc906d91f0495905855070df91bd7ae871b3891e62ff256e19368",
+        "tiree": false
+      },
+      {
+        "id": "edu-307",
+        "citation": "Les futurs professeurs des écoles suivront des licences centrées sur les disciplines fondamentales du primaire, mathématiques et sciences comprises, trop souvent délaissées, et s’y approprieront les méthodes de transmission les plus efficaces, en dehors de tout dogmatisme.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11,
+        "empreinte": "4d66800c39dc473fdcdcff3903066cb6b54baef7e642f2a8ef29f939c6230f50",
+        "tiree": false
+      },
+      {
+        "id": "edu-316",
+        "citation": "Au collège, le temps réservé aux disciplines fondamentales sera augmenté.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 14,
+        "empreinte": "4e1e94dae610195d9ff445c98d899cea4ea72eb685d332cb07a55d5d918eebfc",
+        "tiree": false
+      },
+      {
+        "id": "edu-381",
+        "citation": "Nous mettrons fin au parcours du combattant administratif : une seule porte d’entrée pour la famille, un seul interlocuteur qui suit l’enfant",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "4ef486530cdb86e33081d88289b0465b3209ee36ac5e2d9b3375e948371bf0df",
+        "tiree": false
+      },
+      {
+        "id": "edu-400",
+        "citation": "Et sans attendre, nous imposerons ce qui protège dès demain : jamais un adulte seul hors de vue avec un enfant, des locaux qui laissent voir",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 34,
+        "empreinte": "5023a5c4b451a6728085d8767f9fe42aed578885af75edd8a1dfbcf4982d0efe",
+        "tiree": false
+      },
+      {
+        "id": "edu-374",
+        "citation": "des stages de découverte seront organisés dès la sixième et jusqu’en terminale",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "5122c773ca33af4a5760f39135d56296bbebab4e70e9484f7592bfd787b0d875",
+        "tiree": false
+      },
+      {
+        "id": "edu-390",
+        "citation": "Reconnu dépositaire de l’autorité publique, le professeur bénéficiera des mêmes peines aggravées que ceux qui font respecter la loi dans la rue ou au tribunal, et les parquets recevront instruction de poursuivre systématiquement ces agressions.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 32,
+        "empreinte": "51afdb722e9b85ba616b13365dddd00b81e0749198f38b6aed0075e9f84e779d",
+        "tiree": false
+      },
+      {
+        "id": "edu-397",
+        "citation": "Et les parents des élèves violents ou durablement absentéistes seront responsabilisés, accompagnés au sein des conseils des droits et devoirs des familles, rendus obligatoires dans les communes de plus de 5 000 habitants, jusqu’à, s’il le faut, réduire ou suspendre les allocations désormais regroupées en un « Revenu familial »",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 33,
+        "empreinte": "5383516e49be311f7a2b0306b413ea9e632e8c86f8a7a629cda9bcd301d0b556",
+        "tiree": false
+      },
+      {
+        "id": "edu-409",
+        "citation": "Nous renforcerons le rôle de l’Association nationale de la recherche et de la technologie (ANRT)",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "539d7735316f5820ab59754f50ec327f3ea1e39670d6a51f7212916e360f70fc",
+        "tiree": false
+      },
+      {
+        "id": "edu-413",
+        "citation": "Dans ce cadre, les lycées professionnels convergeront progressivement vers le modèle des centres de formation des apprentis (CFA) et intégreront davantage les entreprises dans leur gouvernance afin de garantir une insertion réelle des jeunes et une adéquation effective avec les besoins des filières productives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 31,
+        "empreinte": "54201c4da8e8a93241d64853105714b0f98d989fde70909025d0703a13786160",
+        "tiree": false
+      },
+      {
+        "id": "edu-406",
+        "citation": "Nous mettrons en place des bourses d’excellence, des cursus renforcés et des programmes d’élite de niveau international",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 12,
+        "empreinte": "55f975f130e4abd8e82fd4094fa3735d1f6eea3dad49ed370e8c85b9d150a641",
+        "tiree": false
+      },
+      {
+        "id": "edu-343",
+        "citation": "le Conseil supérieur des programmes sera supprimé.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "59235c2e5bddaba4cbf26752422d445eec2171e580453d9fd814f9d57561988b",
+        "tiree": false
+      },
+      {
+        "id": "edu-377",
+        "citation": "Chaque recteur définira, avec les collectivités, des territoires à besoins éducatifs particuliers, urbains comme ruraux, dont les écoles et les établissements contractualiseront tous les cinq ans leurs objectifs et leurs moyens.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 28,
+        "empreinte": "5af7e94245a1d093cd9be73e675a45eb4e9105c8cc481768363a0ab10d52b733",
+        "tiree": false
+      },
+      {
+        "id": "edu-337",
+        "citation": "nos élèves n’auront aucune exposition directe à l’intelligence artificielle avant le lycée, pour que rien ne vienne concurrencer, dans les jeunes années, l’acquisition des savoirs fondamentaux.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 19,
+        "empreinte": "5baa0d6f73e43129172bcf033a5909d15f9455f3c3c0cd63764f3ebc50d23079",
+        "tiree": false
+      },
+      {
+        "id": "edu-404",
+        "citation": "Toute condamnation pour violence sexuelle sur mineur entraînera l’inscription automatique sur une liste nationale et l’interdiction définitive d’exercer un métier au contact d’enfants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 34,
+        "empreinte": "5cda30c0e60d30c783be147decc080039435573da53c0f6b7b4c4bc0e670e5e2",
+        "tiree": false
+      },
+      {
+        "id": "edu-369",
+        "citation": "Dans le cadre de la refondation de Parcoursup et de la revalorisation du Baccalauréat, nous proposons d’intégrer les résultats du Bac au processus d’orientation.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "6116d49109ed0029ee6159a07723deede3705b17cb72ebe83097173ae054617b",
+        "tiree": false
+      },
+      {
+        "id": "edu-318",
+        "citation": "Parce que la lecture recule si fortement chez les jeunes, les professeurs des écoles et des collèges lui consacreront quinze minutes chaque jour, à hauteur de chaque âge.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 14,
+        "empreinte": "647cd864dfb127894ba336a98ffcabaf50eddc5d7585547db7e1a6b42341b5f8",
+        "tiree": false
+      },
+      {
+        "id": "edu-361",
+        "citation": "À chaque palier, les savoirs seront évalués, et l’on ne montera dans la classe supérieure qu’après les avoir acquis, jamais par le seul effet de l’âge.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 26,
+        "empreinte": "6af0bf3445a73a7971796ecb6a8f3af2b2d2576b3a869ef4aa6584e28839447c",
+        "tiree": false
+      },
+      {
+        "id": "edu-312",
+        "citation": "Parce qu’on n’enseigne toujours mieux si l’on continue soi-même d’apprendre, la formation continue deviendra obligatoire dans le second degré, et nettement renforcée.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 12,
+        "empreinte": "6b81191a66e523ae7d792e7b9e26688431fd62a1f4318101cef143a63d2d3071",
+        "tiree": false
+      },
+      {
+        "id": "edu-354",
+        "citation": "Le contrôle de la qualité de l’enseignement reviendra au ministère lui-même, tandis que la certification de la bonne gestion des établissements sera confiée, selon un cahier des charges rigoureux, à des organismes spécialisés et indépendants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24,
+        "empreinte": "6c172a9799aa6b2d978d2fdb58c23655406e9ff3d93c66b5d03e6aa3747aab70",
+        "tiree": false
+      },
+      {
+        "id": "edu-407",
+        "citation": "Nous refondrons les programmes du supérieur. Tous les cursus - médecine, droit, gestion, ingénierie, sciences humaines, administration, enseignement - devront intégrer un socle de maîtrise de l’IA adapté à leur finalité.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 12,
+        "empreinte": "6d9711a0832d325fb22eda170d7c766c41246a5fe879e31f66d52c43dadd4667",
+        "tiree": false
+      },
+      {
+        "id": "edu-399",
+        "citation": "La priorité au recrutement de femmes dans l’animation auprès des jeunes enfants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 34,
+        "empreinte": "6e48d95a301846d8aa8d2809848c4cba1b7b47a7bb1bf131845f7816b1c5dcde",
+        "tiree": false
+      },
+      {
+        "id": "edu-370",
+        "citation": "Une version modernisée de Parcoursup doit par ailleurs permettre des délais de réponse beaucoup plus courts afin d’éviter les files d’attente et l’incertitude jusqu’à la rentrée.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "6e6e0376badff1c672356ef80434ba9deab92a3d8ecb8a1e6f7302c59475345a",
+        "tiree": false
+      },
+      {
+        "id": "edu-302",
+        "citation": "Une revalorisation nette et lisible sur la fiche de paie, pas un énième « Pacte » de primes conditionnées. Elle s’accompagnera d’une présence accrue dans l’établissement, pour mieux accompagner les élèves tout au long de leur scolarité.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 10,
+        "empreinte": "6f36cbef554f4dec25feb8beba2471f7fcabe6a19d808cd851ba21c1a3b7173d",
+        "tiree": false
+      },
+      {
+        "id": "edu-422",
+        "citation": "Nous mettrons pleinement en œuvre et amplifierons la loi d’orientation agricole adoptée en mars 2025, avec une hausse de 30 % des effectifs de l’enseignement technique agricole d’ici 2030, de la classe de quatrième au BTSA, afin de garantir un agriculteur formé pour chaque départ à la retraite.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 24,
+        "empreinte": "70340fb0cb233978231a15302fcb433dcc97af987774bb27be8cfda66389a3f7",
+        "tiree": false
+      },
+      {
+        "id": "edu-338",
+        "citation": "Quant aux contenus numériques et aux manuels, ils devront se conformer strictement aux programmes nationaux, et un cahier des charges rigoureux sera imposé aux éditeurs, pour qu’aucun entrisme, ni mercantile ni idéologique, ne s’invite dans ce que lisent nos enfants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 19,
+        "empreinte": "717ed1cb17e991a8092a7343f1e170311110a6ffa6f3143e77921b6f95a9a593",
+        "tiree": false
+      },
+      {
+        "id": "edu-319",
+        "citation": "Une « Classe Culture », pilotée par les professeurs et dotée d’un budget propre, sera créée dans chaque école et chaque établissement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 15,
+        "empreinte": "728bdccd236276c18f28435924cab5f619feb7346cab83eb88a24f48dcc96894",
+        "tiree": false
+      },
+      {
+        "id": "edu-383",
+        "citation": "Et dans le cadre de l’autonomie, un directeur d’école ou un chef d’établissement pourra regrouper ses moyens pour ouvrir une classe adaptée aux élèves dys ou autistes",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "7a0d86a4649214cc78fbeeffa8c023f8cdd81d6cdb63568164aa46a0576807d7",
+        "tiree": false
+      },
+      {
+        "id": "edu-349",
+        "citation": "les EPI auront totale liberté dans le recrutement des professeurs et des élèves, l’organisation des cycles et la mise en œuvre des enseignements et des activités éducatives.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "7a787ed613e0da3e5babc40d8f164575eb5c372884bcf758c69d72194e8474c4",
+        "tiree": false
+      },
+      {
+        "id": "edu-401",
+        "citation": "une formation annuelle obligatoire au repérage des violences",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 34,
+        "empreinte": "7a8591294e3d2fdd4811dce7640d3cb384aa601f61c39b29793170d2ea6e4b7b",
+        "tiree": false
+      },
+      {
+        "id": "edu-325",
+        "citation": "Nos vacances scolaires, parmi les plus longues d’Europe, seront ramenées de seize à quatorze semaines, à la moyenne des pays européens.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 16,
+        "empreinte": "801cd2e6bd64a1c0d9f3ed3594a358e39b5780fbee1a13c2abdc1db3372a6699",
+        "tiree": false
+      },
+      {
+        "id": "edu-391",
+        "citation": "Dans chaque rectorat, un service de protection juridique le défendra.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 32,
+        "empreinte": "83019ef1bbe8b09f8a9666664bdf98e30aa22acd86fa842f1a50d17dc7f559f0",
+        "tiree": false
+      },
+      {
+        "id": "edu-305",
+        "citation": "Nous l’assumons : la formation des maîtres sortira du giron de l’université, qui a failli dans cette mission, pour être rendue à l’Éducation nationale.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11,
+        "empreinte": "834675a6c6bcce7c9e1e83cb96a454039f0eed1ba6442ca0146e25e236b5c72e",
+        "tiree": false
+      },
+      {
+        "id": "edu-394",
+        "citation": "Ce sera donc zéro écran à l’école primaire",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 33,
+        "empreinte": "84f12ab6f3e8db24cd96ad8f6f636f5042a545e135e8c76453ddea26ea1f35a5",
+        "tiree": false
+      },
+      {
+        "id": "edu-355",
+        "citation": "Dans chaque région, une autorité académique mettra en œuvre la politique éducative au plus près des réalités.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24,
+        "empreinte": "86f658c3b9c15c7662da44b9b164e25d71f5dafc5b2481b6e2c75fb8fc48fafe",
+        "tiree": false
+      },
+      {
+        "id": "edu-346",
+        "citation": "nous créerons enfin un statut de directeur d’école, à l’image des chefs d’établissement, doté d’une autorité réelle sur son équipe et de l’évaluation de ses professeurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "8762af90854a6f67920fdec16140cbf86929d53964a7da51e9b6356c128a01e8",
+        "tiree": false
+      },
+      {
+        "id": "edu-385",
+        "citation": "Pour qu’il vive davantage dans l’établissement, des salles de professeurs y seront organisées par discipline.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 31,
+        "empreinte": "8919babf5226d42cef5d576ddddaf54bf5d6c08e27f632138cff62aaed9a9816",
+        "tiree": false
+      },
+      {
+        "id": "edu-362",
+        "citation": "Le redoublement comme l’orientation relèveront à nouveau de la seule souveraineté des conseils de classe.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 26,
+        "empreinte": "8a903e67e75a86545112cc1e265ba1ac755fc31d774f10e5687066dcb710e263",
+        "tiree": false
+      },
+      {
+        "id": "edu-320",
+        "citation": "Nous créerons, sur le modèle de la réserve opérationnelle de nos armées, une Réserve nationale des sciences. Dans chaque académie, elle rassemblera des ingénieurs, des chercheurs, des techniciens ou encore des médecins volontaires, en activité ou à la retraite, qui interviendront dans les classes sous l’autorité du professeur",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 15,
+        "empreinte": "8c8b6378776862a83f364fc7f05f808a42e887ab89569dd8a04483136b722d30",
+        "tiree": false
+      },
+      {
+        "id": "edu-332",
+        "citation": "Pour cela, les lycées professionnels seront confiés aux Régions, qui connaissent l’emploi et les entreprises de leur territoire, et rapprochés des centres de formation des apprentis jusqu’à leur fusion.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 18,
+        "empreinte": "8e793c1eb1150f9d8d43a800b1a6a61a68e67581938a5b1a1416df142bb079d3",
+        "tiree": false
+      },
+      {
+        "id": "edu-424",
+        "citation": "Nous déploierons le Bachelor Agro conférant le grade de licence afin de moderniser l’enseignement supérieur agricole et renforcer l’attractivité des parcours.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 24,
+        "empreinte": "90683128794afe14abb3819856ebb4a0fbee290bc23c8a56ade7a500a565f1c4",
+        "tiree": false
+      },
+      {
+        "id": "edu-353",
+        "citation": "Nous créerons donc une instance nationale d’évaluation, sur le modèle de l’Ofsted britannique, chargée d’évaluer et de certifier publiquement chaque établissement, public comme privé sous contrat. Rattachée au ministre et dirigée par un responsable nommé pour cinq ans, elle remplacera le Conseil national d’évaluation de l’école, supprimé.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24,
+        "empreinte": "912ed457f7b063e2a5ef008733c16d1ca687c964ae3f2d98c7f3585725192cd6",
+        "tiree": false
+      },
+      {
+        "id": "edu-352",
+        "citation": "Et nous rendrons aux parents qui le souhaitent la liberté d’instruire leur enfant en famille jusqu’à six ans.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 23,
+        "empreinte": "94963c868ec4c7b0802013e2d1e58272069c140e61afab4b3700490393b598fd",
+        "tiree": false
+      },
+      {
+        "id": "edu-408",
+        "citation": "Dans les formations scientifiques, nous introduirons un tronc commun plus exigeant articulant mathématiques, algorithmique, modélisation, données, robotique et enjeux de souveraineté numérique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13,
+        "empreinte": "96e3ae3084fd58b3c954ae924858342caddbfd510f9b487a974906c3463c30f8",
+        "tiree": false
+      },
+      {
+        "id": "edu-380",
+        "citation": "Dans chaque académie, l’École Normale du Professorat comportera un module obligatoire et évalué sur le repérage et la prise en charge des troubles de l’apprentissage, de l’attention et du spectre autistique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "998cc388051b4e4504c2a26ffcf0a303264faaeafad6f02f9c7640ac8f3f4bdc",
+        "tiree": false
+      },
+      {
+        "id": "edu-372",
+        "citation": "un programme national de détection des talents sera lancé",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "99be99f0c9e9797af9553ac6f318e16c545059a2d6bfa9a7e9f75dc6e60289f3",
+        "tiree": false
+      },
+      {
+        "id": "edu-317",
+        "citation": "L’anglais ne sera plus le privilège de quelques-uns. Nous en ferons une priorité nationale, du primaire au lycée",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 14,
+        "empreinte": "9a698b36ed39db5e3288db6eb63da9bfc89ee71e2e4c07c5a49b1efc786ca63b",
+        "tiree": false
+      },
+      {
+        "id": "edu-366",
+        "citation": "Les universités seront autorisées à choisir leurs étudiants sur des critères transparents et selon leurs capacités d’accueil.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "9b639bab5c3d1cdec84f50ec10ca35d3cf2158f8ff8d8f2dea930daa2f85cfea",
+        "tiree": false
+      },
+      {
+        "id": "edu-321",
+        "citation": "Il sera mis fin au collège unique, devenu au fil des décennies un collège uniforme.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 15,
+        "empreinte": "9bd163f2fa0acae453a30915f221d2e9ca77b95a36feea99e78fdf86e7c8a46f",
+        "tiree": false
+      },
+      {
+        "id": "edu-329",
+        "citation": "Pour tous les autres, un tronc commun de deux heures par semaine, en première, remplacera l’actuel cours de mathématiques spécifiques et garantira un socle solide. Et le programme de la spécialité, de la première à la terminale, sera relevé à horaire constant.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 17,
+        "empreinte": "9c05c09f49d5e0f445a48389b6ec4b2e963e29ec0484988bf2557b9a94002e06",
+        "tiree": false
+      },
+      {
+        "id": "edu-336",
+        "citation": "Des cadres d’entreprise viendront enseigner, et l’accueil des élèves en entreprise sera renforcé par un travail de fond avec les fédérations professionnelles.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 18,
+        "empreinte": "9dc434af29d9c5bcc58e143ba02e4c6a4d8d98520a9d6dbbbd00285fdf66491d",
+        "tiree": false
+      },
+      {
+        "id": "edu-418",
+        "citation": "Jusqu’à 2 000 emplois de chercheurs pourront ainsi être redéployés vers ces disciplines stratégiques, afin de concentrer les moyens là où ils produisent un impact économique, industriel et technologique mesurable.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 32,
+        "empreinte": "a24037edf28c193c8f1fd83931aa5930407477826e07d3de81dbb2d693d9df07",
+        "tiree": false
+      },
+      {
+        "id": "edu-322",
+        "citation": "Pour rendre à chacun toutes ses chances, un examen d’entrée en sixième déterminera l’affectation du nouveau collégien dans des groupes de niveau, où il pourra acquérir vraiment, consolider ou approfondir les connaissances attendues à la fin du primaire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 15,
+        "empreinte": "a71906a4eb2dbae73dbac78cab2977396338996be7f6dfc700053b336684dd4c",
+        "tiree": false
+      },
+      {
+        "id": "edu-427",
+        "citation": "La loi de finances pour 2026 prévoit la suppression des APL pour les étudiants étrangers hors UE qui ne sont pas boursiers. Cette mesure concerne environ 100 000 étudiants. Nous l’appliquerons strictement, avec un contrôle renforcé, pour une économie de 200 millions d’euros par an.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 46,
+        "empreinte": "acafc1f3a83b3352f90c74661d9f6ad2efc5da8afb6cff42e3fa0d878cdd5076",
+        "tiree": false
+      },
+      {
+        "id": "edu-313",
+        "citation": "Nous porterons ce socle à cinq jours au minimum, organisés hors du temps de classe, pour ne jamais sacrifier une heure de cours à la formation des maîtres.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 12,
+        "empreinte": "acc45106bd559c99c234f35f2a5172bda54645b25ae6f021cffbfef9bfbf7e20",
+        "tiree": false
+      },
+      {
+        "id": "edu-368",
+        "citation": "Un bachelier de l’enseignement technique ou professionnel aux résultats et au dossier remarquables pourra parfaitement postuler à une formation au sein de l’enseignement supérieur général.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "aef291189b2e32a74cbf933753e0468dc45d0dc4ef6c8dcb8e0d9c352e02470f",
+        "tiree": false
+      },
+      {
+        "id": "edu-303",
+        "citation": "Les concours resteront la principale voie d’accès au métier, parce qu’ils demeurent la voie la plus équitable et la plus efficace de recrutement de professeurs qualifiés, maîtres d’un savoir approfondi. Mais nous les régionaliserons. À l’exception de l’agrégation, qui restera nationale, ils seront désormais organisés après la licence, dans le cadre de chaque académie.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11,
+        "empreinte": "af44fb41c9e9410d71f3a820280b11330408e63af3d9612794d13ac5d1ab3b52",
+        "tiree": false
+      },
+      {
+        "id": "edu-306",
+        "citation": "La formation s’y déploiera sur cinq ans, deux années pour les élèves-professeurs, puis trois années de formation continuée pour les néo-titulaires, car ce métier ne s’apprend pas hors-sol, mais sur le terrain, où chaque débutant sera guidé par un professeur plus expérimenté.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11,
+        "empreinte": "b585a8fa012a74dda751c24b99930455a40f20e7203e10d794f5fa76c5acb5f6",
+        "tiree": false
+      },
+      {
+        "id": "edu-415",
+        "citation": "L’argent public ne financera plus une recherche sans perspective industrielle. Tout financement public devra s’inscrire dans un continuum clair entre recherche, innovation et production, avec l’identification d’un débouché industriel, même lointain, et d’une trajectoire crédible vers le marché.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 32,
+        "empreinte": "b5aaaa3659e6822864dc2dfdff1cb3a9315fe32094c2fc39d7f1db0b6c409be4",
+        "tiree": false
+      },
+      {
+        "id": "edu-417",
+        "citation": "l’effort national de recherche sera rééquilibré au profit des sciences et technologies, qui contribuent directement à la souveraineté industrielle, sans renoncer à l’excellence académique",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 32,
+        "empreinte": "b73b06ba91a80e999cde224d4cc34d418a6776d165e76d519a272723bb4eda1e",
+        "tiree": false
+      },
+      {
+        "id": "edu-342",
+        "citation": "Les programmes ne fixeront plus que de grandes orientations, que chaque établissement pourra adapter à ses élèves et à son territoire",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "bdb67ae61562d4c60ed436bb72bdae4b1f7a6bce60260b873a0d27466c60c810",
+        "tiree": false
+      },
+      {
+        "id": "edu-345",
+        "citation": "Pour accéder à cette autonomie, les écoles primaires seront progressivement érigées en établissements de plein exercice",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "c38d930801407b6ca5e4f3d034118bedb23c871aa4c9fa0a727fcd5b106f5448",
+        "tiree": false
+      },
+      {
+        "id": "edu-326",
+        "citation": "Et parce qu’un savoir transmis est un héritage national, l’examen du baccalauréat sera décalé d’une semaine, afin que le brevet et le baccalauréat soient remis chaque année le 14 juillet, inscrivant la réussite de nos enfants dans la fierté de la République.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 16,
+        "empreinte": "c4d03e5e1eb6e4b5916d18498c2a1d6bce2e08f12420d3f39ae6fb44159c5abe",
+        "tiree": false
+      },
+      {
+        "id": "edu-396",
+        "citation": "Cette alliance prendra la forme d’un contrat d’engagement, signé par chaque famille, portant sur le respect des programmes, de la laïcité et de l’autorité des professeurs, et dont la signature conditionnera l’admission de l’élève comme le non-respect, son exclusion.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 33,
+        "empreinte": "c51ba037bee28f6f083b33fb3bb5b7b698ab87a3fa3c5a94e850e524a9f13440",
+        "tiree": false
+      },
+      {
+        "id": "edu-375",
+        "citation": "une séance d’orientation sera proposée à chaque élève après le brevet.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "c700e3c8b111950631e3a81ad7fd370f930884efc27e6fd6183bf4139b48decc",
+        "tiree": false
+      },
+      {
+        "id": "edu-341",
+        "citation": "L’État ne décrétera pas une solution unique depuis Paris. Par la commande publique, il confortera une filière française et exigera de ses fournisseurs qu’ils forment et accompagnent les équipes ; aux établissements, ensuite, de choisir les outils qui servent le mieux leurs élèves.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 20,
+        "empreinte": "cacf413da4098b2141a8a64263251bdce3b49a21a905f92b464d450f85967fb2",
+        "tiree": false
+      },
+      {
+        "id": "edu-373",
+        "citation": "Dans chaque établissement, des associations d’anciens élèves verront le jour",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "cbb173ede85acfcd2ed0902136a886196e6ed434d6d04619307b8132529496bd",
+        "tiree": false
+      },
+      {
+        "id": "edu-384",
+        "citation": "L’accès aux activités périscolaires et extrascolaires sera garanti au même titre que la classe",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 29,
+        "empreinte": "cc991d60de77a3a89f40b7cba305cd1ed2ff5ef1676d35d1a84144c6aa6b2c2f",
+        "tiree": false
+      },
+      {
+        "id": "edu-393",
+        "citation": "le port de l’uniforme encouragé, pour faire vivre, par-delà les origines, une identité commune et le sentiment d’appartenir à une même école.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 32,
+        "empreinte": "ccf27f48ff2fa686cbbcc4262863e60c78d3931b996f1fee0be464ab58c20184",
+        "tiree": false
+      },
+      {
+        "id": "edu-350",
+        "citation": "L’évaluation de l’EPI aura lieu tous les 3 ans. Elle tranchera, le statut sera maintenu s’il a fait ses preuves, retiré sinon.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 23,
+        "empreinte": "cf44d0edd9cd3a8c51e6ad034f5210b4bebef6279cae8157375f7b7c6fc82675",
+        "tiree": false
+      },
+      {
+        "id": "edu-304",
+        "citation": "Car dans chaque académie renaîtra une École Normale du Professorat. Placée sous la tutelle du ministère et l’autorité du recteur, elle aura le statut d’université des métiers de l’enseignement, délivrera ses propres licences et masters et pourra conventionner avec les universités.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11,
+        "empreinte": "d48c26170db21e7a458f5772e3bfe8673580281df31c1a96a7be7e592873ac37",
+        "tiree": false
+      },
+      {
+        "id": "edu-365",
+        "citation": "Le niveau du baccalauréat sera substantiellement relevé.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 27,
+        "empreinte": "d664caa5ca70f544237228ce422b2bf98345d9670a58a2bda5a8650145251829",
+        "tiree": false
+      },
+      {
+        "id": "edu-363",
+        "citation": "L’évaluation des élèves à la fin du CM2, dans le cadre d’un examen d’entrée en 6ème, fixera les conditions d’admission en collège et la constitution des groupes de niveaux.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 26,
+        "empreinte": "db819c8074a88cfb8a476f77273abedc60cf591ebc157b34cf1230ea8d8a1f4c",
+        "tiree": false
+      },
+      {
+        "id": "edu-351",
+        "citation": "C’est pourquoi nous mettrons fin à la règle non écrite du « 80-20 », qui, depuis quarante ans, étouffe un enseignement de plus en plus plébiscité en bornant à 20 % les moyens publics qui lui sont accordés.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 23,
+        "empreinte": "dbad08325742f0b94ba05ef5d63ad0bdbc9e11e29459ae91ec3f551c6bd9bbb6",
+        "tiree": false
+      },
+      {
+        "id": "edu-387",
+        "citation": "Et contre le harcèlement, nous appliquerons une règle simple, trop longtemps inversée : c’est le harceleur qui part, jamais le harcelé.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 31,
+        "empreinte": "dd0eb7e42f2e4dc080846e537bdc482e009689a7e8e4919633dd59dc4182764b",
+        "tiree": false
+      },
+      {
+        "id": "edu-357",
+        "citation": "La carte scolaire du primaire deviendra pluriannuelle, négociée et contractualisée avec les communes au lieu d’être subie",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24,
+        "empreinte": "de132abe3676e478390d0e62f2d3d3a22c76c60f60baae486a509f9d1a4fe34a",
+        "tiree": false
+      },
+      {
+        "id": "edu-311",
+        "citation": "Les lauréats suivront, à l’École Normale du Professorat, un cycle de formation pratique d’un an, rémunéré et pour partie en établissement, sous le tutorat d’un professeur formateur. Ils bénéficieront d’un statut contractuel de droit public de cinq ans, renouvelable et mieux rémunéré, en contrepartie d’obligations de service plus importantes.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 12,
+        "empreinte": "e02d74c0099554d013ef129945c4cd0a74a0a43ee4967f6211d502a3c64a63d7",
+        "tiree": false
+      },
+      {
+        "id": "edu-392",
+        "citation": "La neutralité de la loi de 2004 sera étendue aux accompagnateurs des sorties scolaires",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 32,
+        "empreinte": "e1d794d376adf9a72481e3638676f6612dbfb8eac8beeac08387d87f92dc0c9a",
+        "tiree": false
+      },
+      {
+        "id": "edu-379",
+        "citation": "des internats d’excellence développés dans les quartiers comme dans les campagnes, pour que l’origine ne soit plus jamais un plafond.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 28,
+        "empreinte": "e216bf0363e97327375a8d7ee9f7cbbdaef4674fb4a5e070caeeae3a050e1710",
+        "tiree": false
+      },
+      {
+        "id": "edu-388",
+        "citation": "Nous créerons un réseau d’établissements disciplinaires, avec l’objectif d’au moins un par académie : encadrement renforcé par des professeurs volontaires, formés à ces publics et mieux rémunérés par nos contrats de mission, des éducateurs, un lien permanent avec la protection judiciaire de la jeunesse ; scolarité complète et internat.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 32,
+        "empreinte": "e70ca098d66639a96a8c1d0e6fd55f6e59499d743abc59df45f972ec8e556851",
+        "tiree": false
+      },
+      {
+        "id": "edu-426",
+        "citation": "Les lycées professionnels agricoles s’inscriront dans la réforme des lycées professionnels et de l’apprentissage, avec un pilotage par les Régions et les branches professionnelles pour aligner les formations sur les besoins des filières.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 25,
+        "empreinte": "ec472c65683f6c25ad0b9db82cc04a081f1ffc49287407007cf8ee0a5ba0fb84",
+        "tiree": false
+      },
+      {
+        "id": "edu-330",
+        "citation": "Un enseignement de l’économie sera proposé dès la seconde, pour que chaque élève comprenne l’entreprise, le rôle des entrepreneurs et des investisseurs, les grands mécanismes économiques, et devienne ainsi un citoyen majeur et un acteur économique responsable.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 17,
+        "empreinte": "ee32c4f756cc9002ca0f12950c4ad1cbc005a5fbf625d6e19a131b1bf640a703",
+        "tiree": false
+      },
+      {
+        "id": "edu-358",
+        "citation": "dans les communes rurales, aucune classe ne fermera sans consultation obligatoire du conseil municipal.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24,
+        "empreinte": "efd736ed94fbde9501b15906833fb7c25ace65c15b1e12585a6a7203e3282e4b",
+        "tiree": false
+      },
+      {
+        "id": "edu-398",
+        "citation": "Aucun adulte n’approchera un enfant sans avoir été contrôlé : enseignant, animateur, vacataire, accompagnateur, bénévole. Nous prendrons modèle sur le Disclosure and Barring Service britannique : une vérification avant la prise de poste, puis une surveillance permanente qui alerte l’employeur le jour même où tombe une condamnation, et l’obligation pour tout employeur de signaler au fichier national l’adulte écarté pour des faits mettant en cause la sécurité d’un enfant.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 34,
+        "empreinte": "f06ed67c1d20de323884449869225d21522a24167503d1c07fafae8d6d37771c",
+        "tiree": false
+      },
+      {
+        "id": "edu-402",
+        "citation": "dans chaque école comme dans chaque structure un référent protection de l’enfance formé, sur le modèle britannique",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 34,
+        "empreinte": "f28c92184ca4328502c2dbdc8355231914abb999c4e0e4142ea147fd05ff1e18",
+        "tiree": false
+      },
+      {
+        "id": "edu-328",
+        "citation": "La spécialité mathématique sera ensuite réservée à ceux qui auront suivi le parcours renforcé.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 17,
+        "empreinte": "f416fc89c4836bbf6933ec018eb0d8e705f7bc6962cf7b0ff9cb7ef13b34921b",
+        "tiree": false
+      },
+      {
+        "id": "edu-333",
+        "citation": "des passerelles seront créées entre les voies générale, technologique, professionnelle et l’apprentissage",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 18,
+        "empreinte": "f5a35e6303a3ae383c9d8bd16f9f9d7da141b2a40f710bb4ea62df286adb0020",
+        "tiree": false
+      },
+      {
+        "id": "edu-315",
+        "citation": "Nous mettrons fin, dans le temps scolaire, à la dispersion des « éducations à » ceci ou cela qui ont peu à peu grignoté les heures d’apprentissage : ce temps sera rendu au français, au calcul et à l’anglais.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 14,
+        "empreinte": "f5b31576cbd51e584d87364fa30b7a71469af64141da6531650994e99cef5590",
+        "tiree": false
+      },
+      {
+        "id": "edu-386",
+        "citation": "Les chefs d’établissement, eux, verront leurs pouvoirs d’autorité et de sanction renforcés. Ils présideront des conseils de discipline aux prérogatives restaurées, dotés d’une échelle de sanctions claire, connue de tous et appliquée sans délai, jusqu’à l’exclusion définitive.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 31,
+        "empreinte": "f744bea7cdb0661aa3cd3ca4433f02e169ef993d57941bc3dc3f6ce81a9c9721",
+        "tiree": false
+      },
+      {
+        "id": "edu-421",
+        "citation": "Revaloriser les professionnels de la petite enfance. Ces métiers souffrent d’un manque d’attractivité qui aggrave la pénurie de places. Nous proposons d’améliorer les statuts et conditions d’exercice des professionnels du secteur, et de leur ouvrir un accès prioritaire au logement social à proximité de leur lieu de travail",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 21,
+        "empreinte": "fb1e1878ab5d61839f5c04a7d240b402451d559d9539d5354a63168a1a985501",
+        "tiree": false
+      },
+      {
+        "id": "edu-420",
+        "citation": "de permettre à la protection maternelle et infantile (PMI) d’autoriser l’ouverture d’une micro-crèche en entreprise en moins de six mois",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 20,
+        "empreinte": "fd866c0456f0467173ec9af50e0176d13081bdd2d7b4d137bcebbc33a9e1b141",
+        "tiree": false
+      },
+      {
+        "id": "edu-416",
+        "citation": "La circulation des talents entre la recherche publique et les entreprises sera facilitée, et les financements conditionnés à un impact économique réel, évalué dans la durée.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 32,
+        "empreinte": "fdd2e1962ffd283d03a6a5fdcd601de3f7300d59b2cec93b0dad2f17f11e2c9d",
+        "tiree": false
+      },
+      {
+        "id": "edu-347",
+        "citation": "Nous lancerons les Établissements publics innovants, véritables poches d’innovation du système éducatif et nous en fixons l’ambition : 1 000 Établissements publics innovants d’ici 2032 - écoles, collèges et lycées, partout, dans les villes, les campagnes, les quartiers et les territoires en difficulté.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 22,
+        "empreinte": "fdf3abf7be6336875c2892231e7c55d1bbc2f1bed544ca805f5eb38a73a687bb",
+        "tiree": false
+      }
+    ]
   }
 ]

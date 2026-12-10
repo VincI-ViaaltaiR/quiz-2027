@@ -4282,5 +4282,147 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-309",
+    "theme": "education",
+    "texte_neutre": "Former les futurs professeurs de collège et de lycée d'abord à leur matière à l'université, puis au métier d'enseignant dans une école normale du professorat.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Les futurs professeurs du second degré, eux, acquerront d’abord à l’université la maîtrise approfondie de leur discipline, puis apprendront l’art de transmettre à l’École Normale du Professorat.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 11
+      }
+    ],
+    "explication": "Les futurs professeurs de collège et de lycée étudieraient d'abord leur matière à l'université, par exemple les mathématiques ou l'histoire. Ils apprendraient ensuite à enseigner dans une école dédiée, appelée école normale du professorat. Ce nom reprend celui des anciennes écoles normales, qui formaient les instituteurs.",
+    "sources": [
+      "src-senat-commission-de-la-culture-de-l-educ-2013-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-356",
+    "theme": "education",
+    "texte_neutre": "Développer les cités éducatives, qui réunissent sur un même site des écoles, des collèges et les collectivités locales.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Les Cités éducatives, qui réunissent écoles et collèges sur un même site avec les collectivités, seront développées.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/09/LR_Ecole_vF.pdf",
+        "page": 24
+      }
+    ],
+    "explication": "Les cités éducatives existent déjà dans certains quartiers prioritaires. Elles font travailler ensemble les écoles, les collèges et les collectivités locales autour des enfants d'un même quartier. La mesure en créerait davantage.",
+    "sources": [
+      "src-agence-nationale-de-la-cohesion-des-terr-2026-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-410",
+    "theme": "education",
+    "texte_neutre": "Généraliser les partenariats entre universités, laboratoires et entreprises de l'intelligence artificielle : thèses en entreprise (CIFRE), chaires financées par des industriels, laboratoires communs.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "généraliserons les partenariats structurants entre universités, laboratoires et entreprises de l’IA - conventions CIFRE, chaires industrielles, laboratoires communs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13
+      }
+    ],
+    "explication": "Les thèses CIFRE existent déjà. Le doctorant est salarié d'une entreprise et fait sa recherche avec un laboratoire public, et l'État aide l'entreprise à payer. La mesure étendrait ce type de liens à l'intelligence artificielle, avec aussi des postes de recherche payés par des industriels et des laboratoires partagés entre universités et entreprises.",
+    "sources": [
+      "src-universite-paris-cite-2026-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "edu-411",
+    "theme": "education",
+    "texte_neutre": "Relancer en priorité les formations financées avant une embauche (POEI, POEC) et les reconversions collectives de salariés (Transco).",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous nous appuierons en priorité sur des outils qui ont fait leurs preuves mais que la politique erratique des dernières années a délaissés : les préparations opérationnelles à l’emploi (POEI, POEC) et les transitions collectives (Transco)",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 13
+      }
+    ],
+    "explication": "La POEI (préparation opérationnelle à l'emploi individuelle) forme un demandeur d'emploi avant son embauche sur un poste précis. La POEC, sa version collective, prépare un groupe de demandeurs d'emploi à des métiers qui recrutent. Transco permettait de reconvertir ensemble des salariés dont l'emploi était menacé vers d'autres métiers ; la mesure relancerait ces formations en priorité.",
+    "sources": [
+      "src-france-travail-2026-12",
+      "src-france-travail-2026-12-b",
+      "src-ministere-du-travail-code-travail-gouv-f-2026-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

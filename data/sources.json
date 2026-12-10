@@ -1394,5 +1394,71 @@
     "date": "2026-10-14",
     "citation": "Aujourd'hui, 9 enfants sur 10 fréquentent un accueil périscolaire, le matin, le midi ou le soir.",
     "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-senat-commission-de-la-culture-de-l-educ-2013-05",
+    "titre": "Rapport n° 568 (2012-2013) sur le projet de loi d'orientation et de programmation pour la refondation de l'école de la République",
+    "auteur": "Sénat, commission de la culture, de l'éducation et de la communication (rapporteure Françoise Cartron)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l12-568/l12-5681.html",
+    "date": "2013-05-14",
+    "citation": "en se substituant aux écoles normales d'instituteurs, aux centres pédagogiques régionaux qui formaient les futurs professeurs des lycées et collèges",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-agence-nationale-de-la-cohesion-des-terr-2026-11",
+    "titre": "Programme Cités Éducatives",
+    "auteur": "Agence nationale de la cohésion des territoires (data.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.data.gouv.fr/datasets/programme-cites-educatives",
+    "date": "2026-11-04",
+    "citation": "Le programme a pour objectif de mobiliser et de structurer tous les acteurs de la communauté éducative (État, collectivités locales, parents, associations, intervenants du périscolaire, travailleurs sociaux, écoles et collèges…) autour d’enjeux éducatifs partagés",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-universite-paris-cite-2026-08",
+    "titre": "CIFRE – Procédure doctorants UPCité",
+    "auteur": "Université Paris Cité",
+    "categorie": "academique",
+    "usage": "fait",
+    "url": "https://u-paris.fr/doctorat/these-cifre/",
+    "date": "2026-08-31",
+    "citation": "Ce dispositif permet à un doctorant d'être recruté par une entreprise, qui bénéficiera d'une aide financière de l'ANRT.",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-france-travail-2026-12",
+    "titre": "La Préparation Opérationnelle à l'Emploi individuelle (POE I)",
+    "auteur": "France Travail",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.francetravail.fr/employeur/aides-aux-recrutements/les-aides-a-la-formation/la-preparation-operationnelle-a.html",
+    "date": "2026-12-10",
+    "citation": "La POEI s'adresse en priorité aux demandeurs d'emploi, indemnisés ou non, présélectionnés sur l'emploi à pourvoir.",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-france-travail-2026-12-b",
+    "titre": "La préparation opérationnelle à l'emploi collective",
+    "auteur": "France Travail",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.francetravail.fr/candidat/en-formation/mes-aides-financieres/la-preparation-operationnelle-1.html",
+    "date": "2026-12-10",
+    "citation": "La POEC est une formation collective pour les demandeurs d’emploi inscrits à France Travail",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-ministere-du-travail-code-travail-gouv-f-2026-11",
+    "titre": "La période de reconversion",
+    "auteur": "Ministère du Travail (code.travail.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://code.travail.gouv.fr/fiche-ministere-travail/la-periode-de-reconversion",
+    "date": "2026-11-09",
+    "citation": "remplace les dispositifs « Transitions collectives » (Transco) et « Reconversion ou promotion par alternance » (Pro-A)",
+    "verifie_le": "2026-12-10"
   }
 ]
