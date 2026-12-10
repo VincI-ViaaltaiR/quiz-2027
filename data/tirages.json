@@ -11654,5 +11654,2060 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-ecologie",
+    "parti": "lfi",
+    "theme": "ecologie",
+    "graine": "lfi-ecologie-2026-12-10",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-10",
+    "extraits": [
+      {
+        "id": "env-144",
+        "citation": "Interdire l’installation de photovoltaïque et d’éolien exigeant des coupes rases",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "0151f84945d47a5726a1f0ac09e33a0b93006f849bd98b94cbbc75103e1d72eb",
+        "tiree": true
+      },
+      {
+        "id": "env-051",
+        "citation": "rendre obligatoire le raccordement des plateformes logistiques au réseau ferré, dès lors qu’aucune contrainte écologique n’existe",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "01e1947aafe282daffb57dd34f2b24bac2c3f750e464d306b3a2c90798fd9d60",
+        "tiree": true
+      },
+      {
+        "id": "env-173",
+        "citation": "favoriser le débarquement des marchandises de transit européen dans les ports français de Marseille et du Havre",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "01fcd001e3c2b1e822d42c9a838e9bb7ba565b2a63f4f378e0af93788b07ea77",
+        "tiree": true
+      },
+      {
+        "id": "env-100",
+        "citation": "allonger les durées de garantie légale des produits",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "0383e803a8896a4f239bb3c41c1c52f7462b73c990b4f36dfe77bb7313f88c86",
+        "tiree": true
+      },
+      {
+        "id": "env-062",
+        "citation": "Renationaliser les autoroutes en revenant sur les hausses de prix passées, ainsi que les aéroports stratégiques",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "048b583dd73f300ab46fa2583f7b47de62901804d70f1cb032e1494aa336cebf",
+        "tiree": true
+      },
+      {
+        "id": "env-032",
+        "citation": "Planifier l’installation de solutions de rafraîchissement dans les hôpitaux, les établissements d’hébergement pour personnes âgées dépendantes (EHPAD), les écoles, les lieux collectifs et les espaces publics (réseaux de fraîcheur urbains, climatisation, végétalisation, ombrières, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "06617f78476a6fb98d90a6729c57b2e573aa2e6c9e76278817cb6bf3c13b29d7",
+        "tiree": false
+      },
+      {
+        "id": "env-067",
+        "citation": "arrêter le programme de nouveau nucléaire (EPR2)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "06dfe2a758c4cc4fcd0afb04eb383da636ae3bd126c909332de1fe349e46d159",
+        "tiree": false
+      },
+      {
+        "id": "env-254",
+        "citation": "Imposer l’empreinte eau dans le devoir de vigilance pour contraindre les grandes entreprises à mesurer, prévenir et réduire leur consommation et pollution d’eau douce",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "07ceb97f34bfda6b0fd913f33d36cf046c2c6d32ef46883b963719673139d102",
+        "tiree": false
+      },
+      {
+        "id": "env-189",
+        "citation": "mettre en place des réserves marines excluant toute activité industrielle et interdisant toute extraction ou capture",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "08d1e75e4819df2b10e555ce1633ef408eb15cbcd81542b24342570533455f56",
+        "tiree": false
+      },
+      {
+        "id": "env-177",
+        "citation": "Augmenter l’efficacité énergétique des centres de données, réduire leur consommation d’eau, réduire et récupérer leur production de chaleur, soumettre ces centres à une autorisation de construction",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "090d4e1bd71a6bd59d39cb5f4d39b7bd8f556d6efffea882ff0fdf71364b5e04",
+        "tiree": false
+      },
+      {
+        "id": "env-005",
+        "citation": "Inscrire dans la Constitution le principe de la « règle verte », selon laquelle on ne prélève pas davantage sur la nature que ce qu’elle est en état de reconstituer",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "0a0b8c7d2ab6036bbee934aaf50bea5e95896465f4db93604a43b13cb6319fd5",
+        "tiree": false
+      },
+      {
+        "id": "env-225",
+        "citation": "améliorer la collecte des matériels de pêche usagés ou défectueux dans les ports, en développant un service public de la réparation et du réemploi s’appuyant sur la responsabilité élargie du producteur (REP) « engins de pêche contenant du plastique », et en estampillant les équipements de pêche pour une meilleure traçabilité des filets",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "0a34c566e0a48a7147d53ebd34590e77fd16b82fb33bd3d20cdcf927dbd0b99d",
+        "tiree": false
+      },
+      {
+        "id": "env-243",
+        "citation": "réserver les financements publics aux navires ou équipements construits en France et aux propulsions décarbonées, et les supprimer pour les énergies carbonées (y compris le GNL)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "0a7dc9ab006d3a848b81ea0a8bbf0d7739010c0c14bd5d63e9d49e37a5691c85",
+        "tiree": false
+      },
+      {
+        "id": "env-244",
+        "citation": "réserver les marchés publics aux navires permettant un transport décarboné chaque fois que cela est possible",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "0f0954d6a327f05e7b469ca9b61dfe56c6221aefe36c7178774c4f1e5f918742",
+        "tiree": false
+      },
+      {
+        "id": "env-155",
+        "citation": "Laisser vieillir les forêts et réserver au moins 25 % de la surface de la forêt française en libre évolution",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "0fa8da8ea3bf26454cca598febb4f01572abc29dd5d14a3c23827034fda23183",
+        "tiree": false
+      },
+      {
+        "id": "env-082",
+        "citation": "Conditionner l’attribution de labels écologiques à l’obtention de résultats énergétiques concrets et vérifiés pour les bâtiments neufs comme pour les rénovations thermiques dans les bâtiments anciens",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "0fd234865663ac8b2a0f270c565f69185465838c1fd07f6dbcb11266f9fed1f0",
+        "tiree": false
+      },
+      {
+        "id": "env-219",
+        "citation": "gérer les quotas de pêche de manière pluriannuelle, en se basant sur une approche scientifique et écosystémique, et utiliser cet outil pour protéger la biodiversité, préserver les ressources et organiser les transitions des modes de pêche",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "10077017ecc5e0b8c7a9a8e6bae06dc136ecb7ae13433ec5bd05c57c8f52c38a",
+        "tiree": false
+      },
+      {
+        "id": "env-204",
+        "citation": "réduire les pollutions atmosphériques et maritimes provoquées par le transport maritime, et notamment les navires de croisières, en poussant à la création de zones ECA (zone de contrôle des émissions atmosphériques) et à l’amélioration des zones existantes",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "10aa09c9bc15df4476220be216075cf17222d7fe14051c2a473cccfddf9e59c9",
+        "tiree": false
+      },
+      {
+        "id": "env-016",
+        "citation": "Mettre en place une logistique verte : rompre avec les flux tendus, développer les modes de transport propres et structurer une logistique territoriale, notamment en renforçant le rôle du train et du fluvial ainsi qu’en mutualisant les flux du dernier kilomètre",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "11767b6369af3d32b7a60397a87381ff1be0daa9ad1adcb6e10d1e84fc054bb9",
+        "tiree": false
+      },
+      {
+        "id": "env-242",
+        "citation": "mettre en place un programme de retrofit des navires existants",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "137a9ef861efb68f146e9ca57ea03ccbea283ff0fe9fd7b715faa892bb1ba761",
+        "tiree": false
+      },
+      {
+        "id": "env-070",
+        "citation": "Remettre en place des tarifs réglementés de l’énergie, calculés à partir des coûts de production, pour les particuliers comme pour les entreprises, les collectivités locales et les bailleurs sociaux, tout en y incluant des objectifs sociaux, comme la gratuité des premières quantités indispensables à une vie digne",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "13b4009812d30451e5940292d0b74693d4fc7c520a43a8179b7591b14f9ce3ed",
+        "tiree": false
+      },
+      {
+        "id": "env-212",
+        "citation": "maximiser les retombées industrielles en constituant une Base industrielle et technologique des énergies renouvelables (BITER), sur le modèle de la Base industrielle et technologique de défense (BITD), pour assurer la souveraineté énergétique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "13bae5c10a426c382c9116439268cc1e18754d4e24ec5730babf4c650347cc76",
+        "tiree": false
+      },
+      {
+        "id": "env-272",
+        "citation": "Reconnaître le sol vivant et l’eau verte comme des infrastructures hydrologiques de premier rang en engageant un plan national de désimperméabilisation et de restauration du bocage (haies, zones humides, noues et jardins de pluie)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "141a3b7bb8880021f72f25812ffeb81e4ebd862971bae6bf96340d5457d972da",
+        "tiree": false
+      },
+      {
+        "id": "env-260",
+        "citation": "Protéger de façon plus étendue et plus strictement par des mesures opposables et non par le seul volontariat toutes les aires d’alimentation de captage",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "14bd29ab237c6b6af4dda44823542b8fafc139b4ea4160486bad2f652887aae6",
+        "tiree": false
+      },
+      {
+        "id": "env-187",
+        "citation": "Notre pays doit protéger 30 % de l’espace maritime français d’ici 2030, dont un tiers en protection stricte.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "14f5ad667382d9b453c394a42a993718ce9919a4ef50f307b96689ac80ab5600",
+        "tiree": false
+      },
+      {
+        "id": "env-130",
+        "citation": "Créer un centre national de régénération des charbons actifs destinés à la destruction des PFAS dans l’eau",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "157a1a1a98fce3949073c9bfa971bd9c5b826529a390d2e4e3ba483e221bba14",
+        "tiree": false
+      },
+      {
+        "id": "env-196",
+        "citation": "poursuivre les efforts diplomatiques en faveur d’un traité international contre la pollution plastique, avec un objectif clair de réduction de la production à la source",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "16df8e99ba2d60a3814fc1db712208004a05cffa8c63d096f2d4a19f46923899",
+        "tiree": false
+      },
+      {
+        "id": "env-072",
+        "citation": "stopper la privatisation des barrages hydroélectriques",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "177571a5bd538c4915503c759fd9c118c358fe60756d6ba8251d0d293c960a25",
+        "tiree": false
+      },
+      {
+        "id": "env-031",
+        "citation": "Planifier le développement de filières d’écoconstruction en matériaux biosourcés et géosourcés (dont bois, terre, paille), imposer des quotas dans la commande publique",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "182afdc23de771804d6e82e12358499c534854b005af8ec09f8d8c7fff363700",
+        "tiree": false
+      },
+      {
+        "id": "env-037",
+        "citation": "Adopter la régie comme mode de gestion de l’eau et de l’assainissement tout en prévoyant des sanctions conséquentes lorsque les délégataires, concessionnaires et fermiers ne remplissent pas leurs obligations contractuelles, notamment en matière d’entretien des réseaux",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "183d78f6168eaacde6ba98196353999345777bc8642331f20f732ef8ba5f60e9",
+        "tiree": false
+      },
+      {
+        "id": "env-115",
+        "citation": "créer une caisse de défaisance pour reprendre les dettes agricoles des exploitants qui se sont convertis au 100 % bio",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "18508d61b2c39645adb2439187fccdc979d42b02668b9d6576142387ac264190",
+        "tiree": false
+      },
+      {
+        "id": "env-184",
+        "citation": "renforçant les moyens alloués à l’évaluation de l’impact de l’élévation du niveau des mers sur les rivages de l’hexagone et des Outre-mer",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "19e465854324e29772613325837709032e70c3604ec18f057d384a0b283b2cf8",
+        "tiree": false
+      },
+      {
+        "id": "env-161",
+        "citation": "Organiser un ambitieux plan national de restauration des écosystèmes pour assurer la conservation de la biodiversité, le stockage du carbone, et l’adaptation au changement climatique",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "1c1ed913e4021965c6f97ae851e715cf0a697e8e9733a3bddecd833f7f01d24b",
+        "tiree": false
+      },
+      {
+        "id": "env-050",
+        "citation": "Développer massivement le fret ferroviaire, notamment le wagon isolé",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "1d318f171c7d0f3a3b31b9a56ae049623cc9928f3adb2a2828a0d431c5b1925f",
+        "tiree": false
+      },
+      {
+        "id": "env-175",
+        "citation": "Promouvoir un programme international de dépollution de l’orbite basse, porté par les Nations unies",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "1d520c4dfc32ff4dcdda2e21529896d1ede4473c835f7bb6c6e3d789271dac0d",
+        "tiree": false
+      },
+      {
+        "id": "env-098",
+        "citation": "Organiser un maillage de mines urbaines, recycleries et ateliers de réparation dans tout le pays",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "1e3e9b813f29e4d34ee161f10c8e600926ce25e93cd1d41b2db144b1d25a60fa",
+        "tiree": false
+      },
+      {
+        "id": "env-107",
+        "citation": "empêcher la mise sur le marché de produits qui auraient un score de durabilité insuffisant",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "1f3363ba48488f4bd89a9ea2e45d610bc6908eca785216e3319cfabb0e1db274",
+        "tiree": false
+      },
+      {
+        "id": "env-198",
+        "citation": "utiliser la diplomatie française pour instaurer des zones maritimes particulièrement vulnérables (ZMPV, ou PSSA en anglais) qui sont délimitées par l’Organisation maritime internationale (OMI), protégeant au niveau international des zones marines pour des raisons socio-économiques, écologiques ou scientifiques",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "1f37243ddd9ed2aea6f12e0c30c61f8d04e961c42e280ce5445ff2e5ad2cac2c",
+        "tiree": false
+      },
+      {
+        "id": "env-147",
+        "citation": "Augmenter la part des forêts publiques, notamment par l’extension du droit de préemption publique avec des budgets suffisants",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "1fd4054f941fc14fed46df6805f0565c9f379265a5cfba0c91412bf8ddfff54e",
+        "tiree": false
+      },
+      {
+        "id": "env-214",
+        "citation": "interdire les pratiques de pêche destructrices et les engins trop peu sélectifs : chalutage des fonds marins, senne démersale, dispositifs de concentration de poissons",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "20be752125a19b72d22ff5b2e0894db526093f70dc4ca04a371ac188f579022b",
+        "tiree": false
+      },
+      {
+        "id": "env-006",
+        "citation": "Instaurer un moratoire sur les grands projets inutiles, imposés et écocidaires, les réévaluer au regard de la « règle verte » et de leur impact sur la biosphère",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "21643322dd8679edfaa6ba1db6ced4698460dc0a26950eca3d7dc88a3b4e2c05",
+        "tiree": false
+      },
+      {
+        "id": "env-192",
+        "citation": "réduire, voire interdire le trafic maritime dans certaines zones, notamment dans et aux abords des aires marines protégées strictement, dans le cadre d’accords internationaux",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "219ad826336cfcf912d67c02b5b5a0f38c08cedd87014cabe253504f05586beb",
+        "tiree": false
+      },
+      {
+        "id": "env-153",
+        "citation": "Stopper les projets industriels de production d’énergie bois",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "21dce18e0d0e4f65ed00ed1f656d43ad4af405ba9ea1f221417cd0172bac1259",
+        "tiree": false
+      },
+      {
+        "id": "env-252",
+        "citation": "Imposer une recherche obligatoire plus étendue ainsi que des seuils plus stricts et protecteurs que les directrices européennes dans la surveillance des substances toxiques dans l’eau potable",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "244178bb5cca7b4e66eb5ab97d73d4b3eee824a11fdaba0e236de04ccb5ab5c2",
+        "tiree": false
+      },
+      {
+        "id": "env-274",
+        "citation": "Favorisant l’expansion territoriale du castor",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "247ece7ab7353b7a84e288f90478f2fc80454f88039715d41353b88d24960aca",
+        "tiree": false
+      },
+      {
+        "id": "env-169",
+        "citation": "Déployer l’éolien en mer, posé et flottant, pour atteindre au moins 45 gigawatts de puissance installée en 2050, ainsi que les énergies marines renouvelables (EMR), comme l’hydrolien ou l’énergie de la houle, dans le cadre du plan de bifurcation énergétique",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "24b0c5048379e2030c0ccf27dc710bce73cc583e4b6377ae9d66b632f20b55e8",
+        "tiree": false
+      },
+      {
+        "id": "env-059",
+        "citation": "Adopter un plan de développement du ferroutage et de report modal (cabotage maritime, fluvial et par dirigeable)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "256e786ab2f2ea854b87e249fefddbd45c7c07dbb302ffae0cda6f9575210037",
+        "tiree": false
+      },
+      {
+        "id": "env-182",
+        "citation": "délivrerons les quotas et possibilités de pêche sur critères sociaux, environnementaux et économiques en faisant enfin appliquer l’article 17 de la politique commune de la pêche (PCP)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "257f415658f0faff6a85fad3340a73490ea019eeb25ed61905823d5386769ca7",
+        "tiree": false
+      },
+      {
+        "id": "env-251",
+        "citation": "Analyser systématiquement l’ensemble des PFAS, les métabolites de pesticides, les microplastiques et les résidus de médicaments dans toutes les eaux, dans les boues d’épuration et dans les déchets ultimes des filières déchets ménagers et industriels banals",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "26109b08807aa184b815cbe7843980d45faa4be5030e7f05c334fc0c08485e7d",
+        "tiree": false
+      },
+      {
+        "id": "env-170",
+        "citation": "Renforcer la maîtrise publique des acteurs stratégiques de l’éolien maritime, si nécessaire par des nationalisations, par exemple des activités de GE Vernova (ex-Alstom)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "27dfb9cec77cc541380b74acb5fc6c209c5041c31712262e821a6fa46ce79543",
+        "tiree": false
+      },
+      {
+        "id": "env-080",
+        "citation": "renforcer les programmes de détection des passoires énergétiques",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "2ac8004c3e55becb6e9e4c347005ee84b4b1f48a7fe07af16520d993cc72255b",
+        "tiree": false
+      },
+      {
+        "id": "env-201",
+        "citation": "mettre en place un fonds international pour la reconversion des activités polluantes",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "2bc280d0d07adc1fb3a9a413589130cac94efcc5e2597c4d6bc42956224a8e95",
+        "tiree": false
+      },
+      {
+        "id": "env-138",
+        "citation": "Organiser la gestion publique autour de régies locales d’eau potable et d’assainissement, ouvertes avec voix délibérative aux habitantes et habitants et aux salariés",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "2ca6fdb760d132ad9c69d4cd92c21397ab1b4892b98d77244ea9a858e47280da",
+        "tiree": false
+      },
+      {
+        "id": "env-183",
+        "citation": "La loi Littoral, votée à l’unanimité en 1986, sera préservée et son impact évalué.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "2dec266123265c91323b2fe1ee4e330fbf80f221e8941c51792b41bb7c94d296",
+        "tiree": false
+      },
+      {
+        "id": "env-015",
+        "citation": "Développer un outil national via l’Institut national de la statistique et des études économiques (Insee) pour suivre en temps réel les données clés sur l’économie et l’environnement en compilant des images satellites, des mesures terrestres et maritimes, des informations sur les actifs industriels énergétiques et leur impact, etc.",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "2e13738d64ef0c8d2a01f1c5cd7bb3622cae0a237726cfd761becd35bc3112ec",
+        "tiree": false
+      },
+      {
+        "id": "env-172",
+        "citation": "Relancer les ports français et moderniser les infrastructures portuaires dans une logique multimodale mer-rail-fluvial d’électrification, de décarbonation et de soutien aux énergies renouvelables",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "2fe215f07205e4a435ed66a118d9fce18784252081c2bcc62bf674da3d3d3565",
+        "tiree": false
+      },
+      {
+        "id": "env-142",
+        "citation": "Planifier la sortie des PFAS en mettant fin à la fabrication, à l’importation et à la vente de produits qui en contiennent",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "30c8200248fe5fa875e74f476002741881f8f94bf60d392c18c7308dee5e22da",
+        "tiree": false
+      },
+      {
+        "id": "env-231",
+        "citation": "utiliser les champs d’éoliennes en mer et d’énergies marines renouvelables (EMR) pour développer des zones d’aquaculture en pleine mer",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "31cf0c93bbf63a89989e0a2081c0e0182aafecb8df0cbef1210a1459c285f5d5",
+        "tiree": false
+      },
+      {
+        "id": "env-039",
+        "citation": "Garantir que ni la dette existante, ni les investissements à venir des opérateurs de l’eau, ne seront répercutés sur la facture des usagers",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "32380bf02d14b46331f0cabb6494fd66ba9f603da72203e0775751b0165bc7e3",
+        "tiree": false
+      },
+      {
+        "id": "env-194",
+        "citation": "interdire réellement l’exploration et l’exploitation des hydrocarbures offshore dans les eaux françaises et réorienter les savoir-faire vers les énergies renouvelables",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "32a1d37356977641b1aad0e62c3314a9464ef33e4a991629c438be4dfc1fa5bc",
+        "tiree": false
+      },
+      {
+        "id": "env-266",
+        "citation": "Ferons financer la dépollution et le traitement des boues par ceux qui les polluent pour que le coût de ce traitement n’incombe pas aux collectivités quand cette pollution n’est pas de leur fait",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "32d89e5bd70a29c24c612fe9b860667b3d178d2f6f43c30a5397b75417dc40c9",
+        "tiree": false
+      },
+      {
+        "id": "env-238",
+        "citation": "investir dans les infrastructures et les services ferroviaires et fluviaux dans les ports pour développer l’intermodalité, notamment sur l’axe rhodanien jusqu’à Marseille-Fos",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "34c0319c318b678b9ccc8ee9c12e341fe370c7ac05fde9fc80f74d4adf2af344",
+        "tiree": false
+      },
+      {
+        "id": "env-121",
+        "citation": "Protéger nos produits du terroir de la concurrence internationale en sanctuarisant les moyens d’action de l’Institut national de l’origine et de la qualité (INAO), qui délivre l’appellation d’origine protégée (AOP) et l’indication géographique protégée (IGP)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "34da8fdded8c209420ec4f6a9176908b4b2bc69ad8e3b5cb306031d735c4dc86",
+        "tiree": false
+      },
+      {
+        "id": "env-085",
+        "citation": "Interdire les fermes-usines",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "35289fa866bcea3aa2afe857198113eb5ae8159eb8a4810045dc5fe8f2ba9a43",
+        "tiree": false
+      },
+      {
+        "id": "env-029",
+        "citation": "Réaliser un diagnostic national des ouvrages d’art (ponts, viaducs, digues, barrages) et les consolider",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "357e64173d96ad5aa0b6983d34b3514fd60ae02ff04e00a750041e4443616872",
+        "tiree": false
+      },
+      {
+        "id": "env-126",
+        "citation": "Établir un plan d’urgence pour la dépollution rapide des régions durablement polluées en France, dont en priorité la Guadeloupe et la Martinique, victimes du chlordécone",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "35ca4479fe729b52565b007871234e40d9831a4d661e022cdf6b3a24f92ae1f1",
+        "tiree": false
+      },
+      {
+        "id": "env-181",
+        "citation": "garantirons l’électrification effective d’ici 2030 de tous les quais des ports",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "3646460fd118e824f4ea534ecebe51f381b1a3686fe454a8630894d642a0e370",
+        "tiree": false
+      },
+      {
+        "id": "env-105",
+        "citation": "Généraliser l’indice de durabilité des produits (possibilité d’être réparé, durée minimale de vie, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "36e375aa6505dfbc046e881fadfe66209c732974956245966b1db8483a7ff2b8",
+        "tiree": false
+      },
+      {
+        "id": "env-228",
+        "citation": "réduire la consommation globale de poisson en France, en commençant par notre demande de poissons carnivores d’élevage et de ceux majoritairement importés",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "3715eeae6a79283afd8bb753247fbc40bf3bf83debd39edd7b689cd67c4cb4c5",
+        "tiree": false
+      },
+      {
+        "id": "env-139",
+        "citation": "Établir une tarification juste : gratuité des mètres cubes indispensables à une vie digne, suppression de l’abonnement, tarification progressive et différenciée selon les usages, fin des tarifs dégressifs",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "372dca9f4a9a4ace3ad90b66e182fb9e31dada0f7e10318a49644090cadf9401",
+        "tiree": false
+      },
+      {
+        "id": "env-276",
+        "citation": "Renaturalisant des têtes de bassins versant (partie en amont d’un bassin versant, là où naissent les petits cours d’eau)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "386caab06da85b464bc26e87453c701d88ca912fa0e973bf971929dc4e0746bc",
+        "tiree": false
+      },
+      {
+        "id": "env-285",
+        "citation": "Mettant en place des défenseurs de la nature, chargés de la protection de l’eau, l’air, la forêt, la végétalisation et la perméabilité des sols",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "389167308255ff295392f6d9ed150e5815c2c052861d2459478fdf2cc7bd0dd1",
+        "tiree": false
+      },
+      {
+        "id": "env-011",
+        "citation": "Créer un conseil à la planification écologique pour l’organiser",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "3934dec416610ff1c981654ace670ccec500e5de26df00f804e4babea967c172",
+        "tiree": false
+      },
+      {
+        "id": "env-091",
+        "citation": "Déterminer de nouvelles normes pour améliorer les conditions d’élevage : accès à l’air libre, pâturage, densité, surface minimale",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "3a04697ac0a18ab0aede19707d2f5ccd9f8b0424fcd2018469e8b66216f1c220",
+        "tiree": false
+      },
+      {
+        "id": "env-271",
+        "citation": "Faisant respecter la protection stricte et inaliénable du débit minimum biologique (DMB), soit la sanctuarisation des débits par cours d’eau nécessaires à la vie",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "3b98c9d3de2b7b6d14c2d3c0552a317ccca4d0e31489f47bd063b2387c110801",
+        "tiree": false
+      },
+      {
+        "id": "env-166",
+        "citation": "Défendre un moratoire sur les forages en Méditerranée",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "3d886635334f101c88b7355c98cdcd1839172705101e534dbb4c0ed0fcb09917",
+        "tiree": false
+      },
+      {
+        "id": "env-296",
+        "citation": "Nous renforcerons la constitution de réseaux de mobilités douces (véloroutes, voies vertes, sentiers de randonnée balisés)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "3dc5d36c75d3efffeef03c38892957504f67922c59b2ee49e64af350b8c37635",
+        "tiree": false
+      },
+      {
+        "id": "env-114",
+        "citation": "Garantir des prix rémunérateurs aux producteurs en instaurant des prix planchers pour les agriculteurs",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "3e6981627ebf8c8f99bc3241a803f4b51402619e455106234e789baa00ead531",
+        "tiree": false
+      },
+      {
+        "id": "env-090",
+        "citation": "Interdire le commerce de la fourrure et l’élevage d’animaux, même domestiques, à cette fin",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "3f1e807a6b191c9b3addd04c10c44667cbb0f47d5a49b856658c139b5ad1d50a",
+        "tiree": false
+      },
+      {
+        "id": "env-045",
+        "citation": "Stopper la suppression des lignes ferroviaires du quotidien",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "3f9b24e43ca7d9540a2dcaac658ec7965409cb0a916c5d86fc9245899f0820af",
+        "tiree": false
+      },
+      {
+        "id": "env-097",
+        "citation": "Structurer un service public du réemploi, avec la mise en place de formations pour certains métiers (électricité, électronique, bâtiment, textile)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "4241e914c68b955742fddfe4ec2fe1a6fb28ef05cad168bc921d07e84240fd08",
+        "tiree": false
+      },
+      {
+        "id": "env-178",
+        "citation": "interdirons l’accès des 12 milles côtiers français aux navires-usines de pêche",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "4603a7c9216cbd763a60998bcfda9768c40111b1cf3ee2c3214df820f3eb999d",
+        "tiree": false
+      },
+      {
+        "id": "env-223",
+        "citation": "accompagner les pêcheur·ses concerné·es par les nécessaires fermetures spatio-temporelles (golfe de Gascogne, etc.)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "47781303cfc870107147a0c218af3b751c9d9908b8c7cb644f4acb97ebe17af3",
+        "tiree": false
+      },
+      {
+        "id": "env-034",
+        "citation": "Planifier une stratégie nationale de sobriété métal, qui permette une utilisation de minerai conforme aux besoins collectifs et à l’intérêt général humain",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "4791c40b4fc027a2456f429b2b43b1f705c04f4bc13b6df522168c1b4e04fed7",
+        "tiree": false
+      },
+      {
+        "id": "env-106",
+        "citation": "encadrer le prix des pièces de rechange et contraindre les fabricants à ce qu’elles soient disponibles à la vente",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "47de966d05afef2168a2a61ae12f5a6b93d6d2d1ff2f2a99159a70064cbbde54",
+        "tiree": false
+      },
+      {
+        "id": "env-086",
+        "citation": "Contre les émissions de GES et la maltraitance animale, réduire de 50 % notre consommation moyenne de protéines animales (viande, poisson, produits laitiers, œufs)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "48309e0654b5f14fc0f42cdc27ebd3211e1858c64b74c472cf6aa18c18664386",
+        "tiree": false
+      },
+      {
+        "id": "env-040",
+        "citation": "Mettre en œuvre un plan d’urgence pour résoudre la crise de l’eau à Mayotte",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "487521e9f36ff8005e46ab0799c69e4ad7b55e1a9d36e47df0b5ede6de60d9f7",
+        "tiree": false
+      },
+      {
+        "id": "env-071",
+        "citation": "Annuler la libéralisation du marché de l’électricité et du gaz",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "48897bb7dbc320b5082b9a708f03a6248b6f9126c693db2b3e90cf3216a62c58",
+        "tiree": false
+      },
+      {
+        "id": "env-030",
+        "citation": "Reconstituer de manière durable nos capacités productives dans le secteur du bois et fixer les unités de production au plus près des massifs forestiers : sciage, menuiserie (meubles, charpentes, constructions écologiques), production de panneaux, cartons et pâte à papier",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "4a69c813bc3cff16466f7283148dd5e71d111c70bc465f7b3d5666b37c7cf745",
+        "tiree": false
+      },
+      {
+        "id": "env-171",
+        "citation": "Investir plus fortement l’Organisation maritime internationale (OMI) pour soutenir l’objectif de neutralité carbone du transport maritime en 2050",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "4ac1138c1898ebef779c2633a21aa8dc7fe7f3872555299fa7a632063510d376",
+        "tiree": false
+      },
+      {
+        "id": "env-152",
+        "citation": "Prioriser la régénération naturelle et favoriser la diversité en essences et en âges pour rendre les forêts résilientes au changement climatique",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "4af5366239fc8922a6a29948892a56f39e0572682955409b62455e558945bf1d",
+        "tiree": false
+      },
+      {
+        "id": "env-064",
+        "citation": "organiser la sortie des énergies fossiles avant 2050",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "4b4c8d77e16a2a1dbd626d9abdd5c2d631c29db0d85357d52c4f07c40cc2154e",
+        "tiree": false
+      },
+      {
+        "id": "env-292",
+        "citation": "Refondera les critères permettant le développement de nouvelles grandes et moyennes surfaces (GMS) pour les soumettre aux objectifs de zéro artificialisation nette des sols et de préservation des petits commerces",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "4c38b6f9f7d66532d8d307adab65fa80428635425aaee9bf6f8844b026f793c4",
+        "tiree": false
+      },
+      {
+        "id": "env-081",
+        "citation": "Créer un droit opposable à la protection contre les fortes chaleurs, qui oblige les bailleurs à équiper les logements présentant des risques de surchauffe pour les rendre habitables (volets, stores, brasseurs d’air, films solaires)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "4d14f74cc84ddeca5e0ca4cf9ccc8060f3193f25c7a6695eaa3c866d795d4bda",
+        "tiree": false
+      },
+      {
+        "id": "env-027",
+        "citation": "Lancer des grands travaux de rénovation des voies ferrées et de réouverture des lignes et gares fermées ces trente dernières années",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "4d1cd4bcee87208d08a2930837201172f80ecbb9a9d7a9d5e97a0cd656b785c2",
+        "tiree": false
+      },
+      {
+        "id": "env-116",
+        "citation": "Refondre la politique agricole commune (PAC) : orienter les aides publiques agricoles pour favoriser la production écologiquement soutenable, l’intensité en main-d’œuvre des exploitations et le développement des protéines végétales",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "4e249d2621d6e886feb018b1437fde17087d93681c5786ae2b64a11d14adb9d0",
+        "tiree": false
+      },
+      {
+        "id": "env-221",
+        "citation": "renforcer les critères et le contrôle du lien économique réel de l’activité de pêche avec le territoire national pour bénéficier des autorisations de pêche et des quotas français",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "4ef8c3d6d38d80ff2bb552d1fcbe399ba10c64087c558e383c943be596dcb0d1",
+        "tiree": false
+      },
+      {
+        "id": "env-263",
+        "citation": "Créerons de nouvelles grandes aires de protection des zones humides en priorité dans les secteurs des mégabassines",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "51e92eae8b5f780a03bded39a534371904f04a7c99b363598dc8c1ac158cdd2c",
+        "tiree": false
+      },
+      {
+        "id": "env-008",
+        "citation": "rendre public un bilan annuel incluant les émissions importées",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "52fbd9de018dea13655bfdd47a5cb801baa88e8d55267e31e1a073562b657605",
+        "tiree": false
+      },
+      {
+        "id": "env-227",
+        "citation": "garantir les revenus des pêcheur·ses en encadrant les marges des distributeurs",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "5306f6806b6f24b7367aa176d38cba9a47b0671b72f0ec72e281b45ab5d43b04",
+        "tiree": false
+      },
+      {
+        "id": "env-287",
+        "citation": "Garantissant une gestion publique et démocratique de l’eau et en priorisant les usages domestiques et agricoles nourriciers en cas de tension sur la ressource",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "533220e64800e33fd856d34b5c0278b57d364132b2ec64d22bbe7c13a349b959",
+        "tiree": false
+      },
+      {
+        "id": "env-052",
+        "citation": "Développer les transports publics à la demande hors des zones denses en transport public",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "54539cf9d3de571ab3acc6f13d0b37a46b0bbdda1645a30343f99a16c0326315",
+        "tiree": false
+      },
+      {
+        "id": "env-255",
+        "citation": "nous décréterons un moratoire sur l’osmose inverse et les filtrations membranaires (techniques de traitement de l’eau)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "55794b4b4aec4b27ebee6a92074dafc6ed2b83a64b1890da8e0344bfc3e3ba5b",
+        "tiree": false
+      },
+      {
+        "id": "env-149",
+        "citation": "Conditionner les aides publiques à une gestion forestière adaptée au changement climatique, visant l’augmentation des puits de carbone et la préservation d’écosystèmes forestiers variés",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "55dacc54bfec9217185fbb0531209a1870a4474fa8b84f1eabf7cf06e1afda60",
+        "tiree": false
+      },
+      {
+        "id": "env-234",
+        "citation": "planifier le développement d’une filière algues respectueuse de l’environnement, notamment à destination de la consommation humaine",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "55f7bc53f15b51db22890a7b3e5ca49a13530e9eaf76e4f39bdcf9e46e3940ad",
+        "tiree": false
+      },
+      {
+        "id": "env-158",
+        "citation": "Bannir de la commande publique et privée les produits liés à la déforestation",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "595d8c0b2c37c4019b25fa2d328553e4c759d11c9afa3a357e6967de27a6636f",
+        "tiree": false
+      },
+      {
+        "id": "env-073",
+        "citation": "créer un pôle public de l’énergie en lien avec des coopératives locales et EDF, et en renationalisant Engie",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "596aa36f238ba11ff75a1463465d1cc2fa486b2d34d1e25f1f71abfc2a05500f",
+        "tiree": false
+      },
+      {
+        "id": "env-108",
+        "citation": "interdire le dépôt de prospectus publicitaires commerciaux dans les boîtes aux lettres, ainsi que les panneaux publicitaires numériques",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "5a0821d9e7ca74c70bf2f21c00a7556b6bc73fe159abbbfcb7d1435221e12e97",
+        "tiree": false
+      },
+      {
+        "id": "env-168",
+        "citation": "Lutter contre l’acidification des océans et la multiplication des « zones mortes » dépourvues d’oxygène en commençant par une alliance pour la sauvegarde de la mer Méditerranée",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "5a17b614b1b0a551f824f836887c7750666e0b5c8ae6c2293758b7e72f8a8c72",
+        "tiree": false
+      },
+      {
+        "id": "env-270",
+        "citation": "Rétablissant un statut administratif plus large et plus protecteur pour les cours d’eau et en mettant fin à leur déclassement (donc à leur disparition de la carte)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "5b337371987d8ad79bf7bf8a7abf47ea02e467bf57aa7dda36e2565099fc8b69",
+        "tiree": false
+      },
+      {
+        "id": "env-079",
+        "citation": "interdire réellement la location des passoires thermiques",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "5c3511762bde5e9139e1d5019ba7d5d23e9be2314ac3365300b65e0e21a913ec",
+        "tiree": false
+      },
+      {
+        "id": "env-215",
+        "citation": "faire du bien-être animal une partie intégrante de la politique commune de la pêche",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "5cb36900830dd7a2e5415ba27854c483d568bfc2850003908237af4a8da8b8d7",
+        "tiree": false
+      },
+      {
+        "id": "env-132",
+        "citation": "En Guadeloupe et en Martinique, reconnaître le statut de crise sanitaire et écologique concernant l’eau potable et son assainissement, la contamination au chlordécone et les effets cocktails avec d’autres substances dont les conséquences sont inconnues",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "5d8e334dff19f1036fb97eb80e012b7da74e3a951509143006e018b5b96935ed",
+        "tiree": false
+      },
+      {
+        "id": "env-281",
+        "citation": "Les industriels et les grands pollueurs agro-industriels financeront la dépollution des eaux brutes et la potabilisation via des redevances majorées.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "5e11e2034212f3f2e2083237c5a1138dd3b0a9766e6a41bd84f2249953c33385",
+        "tiree": false
+      },
+      {
+        "id": "env-190",
+        "citation": "œuvrer à la création des grandes réserves marines projetées dans les eaux ultramarines françaises (Clipperton, Terres australes et antarctiques françaises) en concertation avec les populations concernées",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "5e79484b56ab5e66cbc1dda70b41d39e1aabcacbc1ec011ef6dae88cb3b52fd3",
+        "tiree": false
+      },
+      {
+        "id": "env-103",
+        "citation": "Rendre obligatoires le réemploi, le compostage individuel ou collectif, le recyclage (dans cet ordre de priorité)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "60a8924894dd7dd8ff3b4d1e492803a621b1a92f235573c6a4ecd9c8353ff97a",
+        "tiree": false
+      },
+      {
+        "id": "env-127",
+        "citation": "Prendre en charge et indemniser les victimes, y compris indirectes, des essais nucléaires français et reconnaître leurs dommages environnementaux, en particulier en Polynésie",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "60e8a76a19ed3ab1a5dbd5ef3c573d7b5bdd79398df0e05eaa2340838817dab2",
+        "tiree": false
+      },
+      {
+        "id": "env-125",
+        "citation": "interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes) et l’importation de productions qui en contiennent",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "60f174fcb0a948e42b45f1a6561c29311a952810b99848a45db23bcbb6efa6e7",
+        "tiree": false
+      },
+      {
+        "id": "env-066",
+        "citation": "Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans leur durée de vie",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "615216bf2cd9336c65a8a5a9e4c1b165f808bdef9608f5eb83070fe97045584b",
+        "tiree": false
+      },
+      {
+        "id": "env-043",
+        "citation": "Renationaliser la Société nationale des chemins de fer français (SNCF)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "6383a7cd7eb9b2dd2d90f0395a49f9eac534f72d96f775b830cac498c4e64452",
+        "tiree": false
+      },
+      {
+        "id": "env-093",
+        "citation": "Interdire les pratiques de chasse, de pêche et de « loisirs » dès lors qu’elles sont cruelles pour les animaux (déterrage, chasse à courre, pêche au vif, corrida, exploitation des animaux sauvages dans les cirques et les delphinariums, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "64830bc098f9d817d26f5ea91afb3a34b1bf31adde9f12f9274d0c8a56a0fbad",
+        "tiree": false
+      },
+      {
+        "id": "env-068",
+        "citation": "Mettre fin au projet d’enfouissement des déchets nucléaires",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "6767ca1321a5535e425833bb125306f21fad0a606077d7729c84e58abdff8adb",
+        "tiree": false
+      },
+      {
+        "id": "env-208",
+        "citation": "garantir l’indépendance scientifique des études préalables à l’installation de dispositifs de production d’énergie en mer et les adapter aux écosystèmes marins locaux",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "677983b5a255d8b7abf7475187417e778378747e2e67b20c8db4d5e2c0ede91f",
+        "tiree": false
+      },
+      {
+        "id": "env-188",
+        "citation": "se fonder sur les impacts des activités autorisées dans les aires marines protégées (AMP) afin d’évaluer plus finement leur efficacité écologique, et assurer leurs interconnexions pour faciliter la circulation des espèces",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "68fbd1e98fde38d634ca34e393bec82aee3b056cbf38bd2837964cdca4b67a64",
+        "tiree": false
+      },
+      {
+        "id": "env-102",
+        "citation": "Restaurer la consigne sur les bouteilles et bocaux en verre",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "6984cd2e2b1942fcc2e1d5b9662b948d2c8b4909a401e809aec10ef79cdaa36c",
+        "tiree": false
+      },
+      {
+        "id": "env-042",
+        "citation": "Mailler tout le pays de transports publics interconnectés combinant trains, transports collectifs urbains et interurbains, vélos",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "69c75cafd04ca325ab8f72ec607485406700d3f655a9b3f06c93a69017c3cefb",
+        "tiree": false
+      },
+      {
+        "id": "env-209",
+        "citation": "investir massivement dans le réseau électrique, les infrastructures portuaires, les navires et les formations professionnelles pour permettre le développement des énergies marines",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "6add26b600122aac911b88432823be6ed35a29ced8b9720e59ac95af96eef1bf",
+        "tiree": false
+      },
+      {
+        "id": "env-038",
+        "citation": "En cas de pénurie, déclencher un plan visant à la distribution de bouteilles d’eau (plan ORSEC-eau), en plafonnant leur prix, dans tous les endroits où le service public de l’eau potable et de l’assainissement est défaillant",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "6e5fa8233b22b5b117891b7163fb068c957b590787081a0c0945cbafdac29903",
+        "tiree": false
+      },
+      {
+        "id": "env-202",
+        "citation": "la France exigera le remplacement des accords de pêche passés entre l’Union européenne et les pays tiers par des accords de coopération qui protègent la biodiversité et la pêche artisanale locale",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "6ee59135deca8895e3989143f2664927e917676dc40ae43a60647fa4740eb441",
+        "tiree": false
+      },
+      {
+        "id": "env-020",
+        "citation": "Renforcer la résilience des Outre-mer face aux risques naturels majeurs en améliorant les dispositifs de prévention, de gestion de crise et de réparation avec des solutions innovantes et des moyens adaptés aux besoins des populations",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "6eedfd9c287ebe38be1181ba0eafa4e5a57adfa0cce5ce06554dab7750349692",
+        "tiree": false
+      },
+      {
+        "id": "env-044",
+        "citation": "refuser la mise en concurrence des lignes de transport",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "6f49899ee1f7fe60301759ead42a5a1d2113d9f99e5d1af6960665a261a89fa1",
+        "tiree": false
+      },
+      {
+        "id": "env-162",
+        "citation": "Proposer d’accueillir la deuxième COP « Océans » en France en 2028",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "70006d1471f6afbbb3b87768ee7ba3148ae35d06e1f998a0fdd28638f081031e",
+        "tiree": false
+      },
+      {
+        "id": "env-058",
+        "citation": "Garantir le droit à la mobilité et l’accès aux réseaux dans les collectivités peu dotées en transports collectifs par le soutien aux garages solidaires et une aide suffisante à la réparation dans le cadre du contrôle technique",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "71a3cf96c5c864b91a356833237b9e073b00df7fb3f460070b992275107d3bcd",
+        "tiree": false
+      },
+      {
+        "id": "env-140",
+        "citation": "Garantir l’accès de tous à l’eau, par la fin des coupures illégales et un maillage de fontaines, douches et sanitaires publics gratuits",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "7252fbcf62554e793ac41658c9df7216c6ec25125a6c554faccb67d60612087d",
+        "tiree": false
+      },
+      {
+        "id": "env-143",
+        "citation": "Interdire les coupes rases, sauf en cas d’impasse sanitaire avérée",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "727144e31b8b9040a83958e26f00f8902ab3b69c82d3b50f8b109aba9d24aeba",
+        "tiree": false
+      },
+      {
+        "id": "env-117",
+        "citation": "Conduire une réforme agraire pour encourager la création de nouvelles exploitations à taille humaine en renforçant les possibilités de préemption des terres en faveur de l’installation des nouveaux paysans",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "72a1ce5784f6b754db06445a444dd001596c3076adc1f524248d604fce41f382",
+        "tiree": false
+      },
+      {
+        "id": "env-286",
+        "citation": "Adaptant les zones habitées au changement climatique notamment en désimperméabilisant les sols et en créant des îlots et corridors de fraîcheur",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "74007bc6f7b58d952e7738aa87c050f9cccdc2b6a40cee438fc2ad5bf2b469df",
+        "tiree": false
+      },
+      {
+        "id": "env-217",
+        "citation": "aligner la définition française de la pêche artisanale sur la définition européenne, c’est-à-dire un navire de moins de 12 mètres utilisant des engins « dormants » (immobiles ou en dérive) avec armateur·rice embarqué·e",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "75e6370bd53356af997db10f37066e7682912313ca266096dcd7b4ebdaa0048d",
+        "tiree": false
+      },
+      {
+        "id": "env-076",
+        "citation": "Abroger la loi qui a fusionné l’Autorité de sûreté nucléaire (ASN) et l’Institut de radioprotection et de sûreté nucléaire (IRSN) et garantir leurs moyens respectifs",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "76558bebbe59c84c82f36ece797c47f5386fe732def66f60a5402adb5ed19d00",
+        "tiree": false
+      },
+      {
+        "id": "env-028",
+        "citation": "Accélérer la modernisation et l’enfouissement du réseau de lignes à haute tension",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "782b9e112d6d051a0d6f31e2f4c47a4764a5671404a997ecf840fdcec498b6e9",
+        "tiree": false
+      },
+      {
+        "id": "env-134",
+        "citation": "Consacrer une « règle bleue » sur le principe de la « règle verte » : ne pas prélever, ni transformer, ni polluer le cycle de l’eau au-delà de ce que la nature peut reconstituer",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "794c9372be000d5583a6afd9f2f239661735509b74313cdc117f757d80499cdd",
+        "tiree": false
+      },
+      {
+        "id": "env-113",
+        "citation": "Instaurer une agriculture relocalisée, diversifiée et écologique et créer 500 000 emplois agricoles",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "7b83ac7875cbea88f79eba9448ac23316a1c50a2043487f9911aacc3ad0d3df8",
+        "tiree": false
+      },
+      {
+        "id": "env-293",
+        "citation": "Appuyer le développement des circuits courts de transformation et de distribution, des coopérations et des échanges entre villes et communes rurales, pour une plus grande autonomie alimentaire des bassins de vie, en favorisant les regroupements de producteurs locaux sous forme de coopératives à taille humaine",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "7fc5b00a9c8e04c130a2eb3c7101b2dc47701a44e8c7d25eba4aa3cf403804f9",
+        "tiree": false
+      },
+      {
+        "id": "env-230",
+        "citation": "lutter contre la pêche minotière (pêche industrielle intensive destinée à alimenter les filières industrielles avec des petits poissons transformés en farines et en huiles)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "801b6539252e4f058f8cc8d9ef9da53f9509863e4c2e8826e66dc2ce75d09241",
+        "tiree": false
+      },
+      {
+        "id": "env-222",
+        "citation": "refonder la composition et le fonctionnement des comités des pêches pour garantir la représentation des petits pêcheur·ses, des pêcheur·ses artisan·nes et des acteur·ices engagé·es dans des pratiques écologiques",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "80edaf65257d0699e2645e027be18882dac6db15257e272622dae604b5724054",
+        "tiree": false
+      },
+      {
+        "id": "env-268",
+        "citation": "Généraliserons la récupération du phosphore sous forme de struvite, ce qui consiste à récupérer le phosphore des eaux usées pour en faire des engrais",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "80f5d15a05adc7fccdcd7ccc79f55af65c5cc0a138ff2cd121654c6d543c55af",
+        "tiree": false
+      },
+      {
+        "id": "env-213",
+        "citation": "empêcher la réautorisation de la pêche électrique voulue notamment par les Pays-Bas",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "81a78b1003e6ae74922d8ac7bbecd16f3d3139f412f6c2cb190904cb47c5aac4",
+        "tiree": false
+      },
+      {
+        "id": "env-179",
+        "citation": "confirmerons sans délai les nouveaux projets d’éolien en mer et accélérerons le calendrier de leur réalisation sous l’égide de l’état d’urgence écologique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "81d06197eb1365b8aa961e9ad12f361a85542a4214fd99dc8ca5235daa780d21",
+        "tiree": false
+      },
+      {
+        "id": "env-261",
+        "citation": "Mettre en place une réelle transparence des rejets industriels toxiques, et mettre fin à leurs émissions de toxiques dans notre eau",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "8299b7a126db5c4e18e9e2a0ff0ffd4e3cd235515edd7c80ce67df49996baecb",
+        "tiree": false
+      },
+      {
+        "id": "env-256",
+        "citation": "nous créerons un fonds national de dépollution, abondé par les pollueurs et non par les usager·es",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "831dd64d98369e34c658f47e686400fd9af98d434c13c4e4103f8c6d2a9f8492",
+        "tiree": false
+      },
+      {
+        "id": "env-265",
+        "citation": "Couperons à la source la pollution aux métaux lourds et aux PFAS en mettant fin à la fabrication, l’importation et la vente de produits qui en contiennent et accompagnerons les usines vers la fin de leurs rejets",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "83690d7d908f7758a43ebcfe84c9fa0ea08d14347275b77cd6629939af120e0e",
+        "tiree": false
+      },
+      {
+        "id": "env-013",
+        "citation": "Instaurer un crime climatique de dissimulation et de tromperie sur les émissions carbone des entreprises",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "83ff20704422f4bd0b9ba7d19860270d67fda9b47a7018a5c9599f088dffb06a",
+        "tiree": false
+      },
+      {
+        "id": "env-124",
+        "citation": "Planifier la réduction progressive des doses d’engrais et de pesticides",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "8422feb4a4e57e32afe3afbaeb8cfde5e1352005fb333ff5e469a9407b4a9d05",
+        "tiree": false
+      },
+      {
+        "id": "env-151",
+        "citation": "interdire le dessouchage pour préserver les sols forestiers, leur fonction de puits carbone et la biodiversité",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "84dc510cc51dbc293ec3b3ec7bea3fdc8f05d7ffca0789a249c1b82b9d5ca0d4",
+        "tiree": false
+      },
+      {
+        "id": "env-133",
+        "citation": "Instaurer une zone tampon pour protéger les enfants des pesticides et polluants autour des habitations, des crèches, des écoles et des hôpitaux",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "84e3116f6ff3c0741a5c126ab66f2b34e83a0d9df2f9847be5d51bace67b0976",
+        "tiree": false
+      },
+      {
+        "id": "env-094",
+        "citation": "Remplacer les zoos fermés où les animaux sont en captivité par des sanctuaires, lieux de découverte, de préservation d’espèces menacées et de recherche",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "8688a003f81207d9be6879547c7b30d90319b1496ee00236e807dfcd0e06aa11",
+        "tiree": false
+      },
+      {
+        "id": "env-216",
+        "citation": "réserver les 12 milles de la zone côtière de l’Union européenne aux pratiques de pêche durables et aux pêcheur·ses artisan·nes",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "869416ccc0c860a47687448775f89d64cddf568a9b2b3509fc040742eff8a072",
+        "tiree": false
+      },
+      {
+        "id": "env-273",
+        "citation": "Remettant en méandres (rendre aux cours d’eau leur tracé naturel)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "88c90765d4e97596bb7cb64a04ee65ef951717507ae3ee4bc1a02a23d86ef296",
+        "tiree": false
+      },
+      {
+        "id": "env-289",
+        "citation": "Remplacer progressivement tous les chauffages au fioul et au gaz fossile par des systèmes n’émettant pas de gaz à effet de serre comme des pompes à chaleur et la géothermie",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "89ceb042fbd74bdfc14411fcc6c276ab6d7390a5ddc3ec9815cbd0bd42702c8b",
+        "tiree": false
+      },
+      {
+        "id": "env-024",
+        "citation": "Engager un plan global de rénovation de nos infrastructures pour les adapter au changement climatique",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "8a5a6e05d12df35b084cc0a5272084a7ce4c823e30fb42641a31939a9ec5cbc7",
+        "tiree": false
+      },
+      {
+        "id": "env-284",
+        "citation": "Instaurant un droit de préemption des communes sur les zones stratégiques pour la planification écologique dans les plans locaux d’urbanisme (carrières, énergies renouvelables, protection des forêts)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "8b2c60aaec4dec0f1b5e530f2dc01ddc4760e0651c3e9f369268a4056f12d5dc",
+        "tiree": false
+      },
+      {
+        "id": "env-240",
+        "citation": "organiser un axe de transport de fret ferroviaire du sud au nord, sur l’arc Atlantique et la Manche",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "8b96a2831ed6cfa2ae573d8734a4ff74728a63698c84b8e51426b6a814255614",
+        "tiree": false
+      },
+      {
+        "id": "env-246",
+        "citation": "mettant en place un plan de gestion des épaves, de l’enlèvement au recyclage",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "8c3b986859b53ee7b2839ab3592f6316d4566c92ffaf3cf60e057d29b2142357",
+        "tiree": false
+      },
+      {
+        "id": "env-269",
+        "citation": "Soutiendrons une filière de destruction des PFAS résultant de la potabilisation et de l’assainissement des eaux usées",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "8c44b0c7156ff51a9f906f4596f4e15be8cab59178bd1c5d613a82e255186bbf",
+        "tiree": false
+      },
+      {
+        "id": "env-211",
+        "citation": "soutenir la recherche-développement et les projets pilotes sur les autres énergies marines renouvelables (énergie thermique des mers, énergie osmotique, houlomoteur, etc.) et sur le stockage de l’électricité (STEP marine, etc.)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "8c56c83c7b0e23bac3e0a3c403987da812c14b43f4a64b35731c3acd39f82ef2",
+        "tiree": false
+      },
+      {
+        "id": "env-021",
+        "citation": "Généraliser et faciliter les prélèvements et analyses des sols des « jardins créoles » des particuliers (notamment en Martinique et Guadeloupe)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "8ec5c0f1aa962ec31f3b6180c5c27129dfe7831bad49abd770c170d89a3d3415",
+        "tiree": false
+      },
+      {
+        "id": "env-257",
+        "citation": "Nous agirons pour que, dans le droit international, le droit à l’eau et à l’assainissement devienne un droit contraignant à travers un traité global et soit ainsi rendu réellement effectif.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "8f3ae67a05b436fa1ca003212e744c200e7af216ec3e910ec7803331c65ba048",
+        "tiree": false
+      },
+      {
+        "id": "env-018",
+        "citation": "Tendre vers l’autosuffisance alimentaire grâce à l’agriculture paysanne écologique et aux filières agroalimentaires locales",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "8fc8212a7e02db004c6244ccb8657d2713d9a24612d897b110cc65327cfd71c3",
+        "tiree": false
+      },
+      {
+        "id": "env-197",
+        "citation": "porter sur le plan diplomatique un moratoire sur l’exploitation minière des grands fonds marins et l’appliquer dès à présent à ceux sous responsabilité française",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "8fca8ec4e4d73d451d7616dcd606f79d928f75001c8ca743c5f66809ca47ea0d",
+        "tiree": false
+      },
+      {
+        "id": "env-026",
+        "citation": "Rénover l’intégralité des réseaux d’eau et d’assainissement pour limiter les fuites et garantir le droit humain à l’eau et à l’assainissement",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "91952c5c96c1f17bf07fee8efed5d04ba3deaa9033e922780851d009216f0564",
+        "tiree": false
+      },
+      {
+        "id": "env-174",
+        "citation": "Refuser le grand projet « canal Seine-Nord » tourné vers les ports du nord de l’Europe, et lui préférer le développement du port du Havre",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "91c89158ca2174b5b17b45a0b2d34560ac8ea83a7c495f944f6e53a5e8fd30a3",
+        "tiree": false
+      },
+      {
+        "id": "env-137",
+        "citation": "Multiplier au moins par trois les effectifs de la police de l’eau et des inspecteurs de l’environnement, étendre leurs missions au contrôle de tout le cycle et garantir leur autonomie face aux préfets et au ministère de l’Agriculture",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "92feee14f905ab85dc26afb703d9a0590daed3443d8f488283738fbcaa197f67",
+        "tiree": false
+      },
+      {
+        "id": "env-010",
+        "citation": "Donner les moyens humains et financiers à l’État et ses opérateurs publics (comme le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema), l’Office national des forêts (ONF), l’Office français de la biodiversité (OFB) ou Météo-France) de mener à bien la planification",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "936bf4f2d91d9f517efa3d6150f5a169e5e061450f9e2978bd787a2c674c6d54",
+        "tiree": false
+      },
+      {
+        "id": "env-012",
+        "citation": "Obliger les entreprises à adopter une comptabilité carbone pour les émissions directes et indirectes de GES certifiée par un organisme public agréé en commençant par les secteurs les plus polluants – énergie, transport, bâtiment, industrie lourde – puis selon la taille des entreprises, accompagnée d’une trajectoire de baisse de leurs émissions",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "93b21fa11ae9cf20e6ce53bf8e773e0eb27059452d4d7bfc21b9bc6f069e0cf2",
+        "tiree": false
+      },
+      {
+        "id": "env-295",
+        "citation": "Structurer les filières d’avenir qui permettent le déploiement local d’emplois écologiques (lin, chanvre, miscanthus, etc.)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "93c86d80f07ea47aec88eeac0057ebe417a8875241f447fac142b6801146e130",
+        "tiree": false
+      },
+      {
+        "id": "env-110",
+        "citation": "Interdire les mentions publicitaires mensongères comme les étiquettes « neutre en carbone », qui trompent les consommateurs et leur font croire à une absence d’impact sur le climat de certains produits",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "93ca819c47c5cd02b3b079030be6b1fa2efc277b8c8b4c24c69424416323f797",
+        "tiree": false
+      },
+      {
+        "id": "env-099",
+        "citation": "Abolir l’obsolescence programmée",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "94144579ec76ac7aa838f8de73172a7248b02023eeafeaa733ba32a06305ded3",
+        "tiree": false
+      },
+      {
+        "id": "env-069",
+        "citation": "Planifier le déploiement de technologies de stockage d’énergie et de mécanismes nécessaires à l’équilibre d’un système énergétique 100 % renouvelable",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "94b3ae0293fbd4f465fbb150610f5815a77ca932e82674cd1e5993619922777c",
+        "tiree": false
+      },
+      {
+        "id": "env-154",
+        "citation": "mettre en place une hiérarchisation des usages : le bois d’œuvre d’abord, l’énergie en dernier recours",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "94f68f17f8a9a3346dee5a429e309e12d7a8aeaf4ceab19b765536ff7313c0a7",
+        "tiree": false
+      },
+      {
+        "id": "env-233",
+        "citation": "développer l’aquaculture écologique à terre dans les marais littoraux, notamment ceux acquis par le Conservatoire du littoral, et accompagner les porteurs de projets, notamment sur le plan administratif",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "971550076c5996057ce6a165c37a0d23f0455665a643db9fd72759eeabbf24c3",
+        "tiree": false
+      },
+      {
+        "id": "env-294",
+        "citation": "Développer des petites structures de transformation alimentaire de proximité permettant la valorisation des produits agricoles locaux",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "982fdb902dd961df15c19ebc881f8841e32861db06aee22e3a2873dfa6abd8f8",
+        "tiree": false
+      },
+      {
+        "id": "env-150",
+        "citation": "Limiter la taille des engins forestiers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "989072ab45f5a88deb27fb3bfa9b2fcbfd9412781b88bfb1227c43fc2c8b9460",
+        "tiree": false
+      },
+      {
+        "id": "env-277",
+        "citation": "Limitant les prélèvements agro-industriels en étiage",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "98e785f4723ca6d771f0bf08719a251c0faf6c829839d52e5bf63047f5be7fc6",
+        "tiree": false
+      },
+      {
+        "id": "env-237",
+        "citation": "établir un plan national de transport de marchandises fret / fluvial / maritime pour une desserte coordonnée, cohérente, globale et de proximité, incluant le cabotage sur la façade maritime, élaboré en lien avec les professionnel·les et les usager·es des ports, et structurant leur arrière-pays",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "99017ce9c43638738f57a2eb3cf97b9f3d5c3fef791b029634ad7f4b008602c3",
+        "tiree": false
+      },
+      {
+        "id": "env-118",
+        "citation": "Mettre en place un plan de protection généralisée du foncier agricole, forestier et naturel en vue de mettre en œuvre le « zéro artificialisation nette » (ZAN) des sols dans l’Hexagone",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "9928e0b7580c19bb328fa0e7e0a062dd5c958f72cfa55ccd8ca5e8c92252f4b6",
+        "tiree": false
+      },
+      {
+        "id": "env-199",
+        "citation": "maintenir en Antarctique le régime d’interdiction des activités de prospection et d’exploitation des ressources sous-marines (sauf à des fins scientifiques)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "9ac23f8a1def057e6f5a38aba74ceb692f929f3128e7d8ab26ecfa2fb7cb8b1c",
+        "tiree": false
+      },
+      {
+        "id": "env-033",
+        "citation": "Imposer la gratuité de lieux refuges, rafraîchis en cas d’alerte canicule (piscines publiques, médiathèques, musées, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "9c78d2f986c8baf00b53cb2cb24030f9dda82537d6b6e4cc56e1c9e98ce13bd8",
+        "tiree": false
+      },
+      {
+        "id": "env-283",
+        "citation": "Mettre fin au plafond mordant des agences de l’eau et leur affecter 100 % des redevances à l’eau : l’argent de l’eau collecté par les agences de l’eau doit rester dans l’eau, et non alimenter le budget général de l’État",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "9d74e3311985ce1153a6acd65758c0a209a35b58ec1388b3191052bc74512cef",
+        "tiree": false
+      },
+      {
+        "id": "env-264",
+        "citation": "Nous relancerons une cartographie exhaustive des cours d’eau.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "9d7e4ad7f152d2f11aff5042bf32ab93e3cdee7d56ed35c3bb4f4d93f57c419c",
+        "tiree": false
+      },
+      {
+        "id": "env-164",
+        "citation": "Augmenter le niveau de protection des aires marines protégées (AMP) et en créer de nouvelles, notamment en haute mer",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "9dc0f402a4e82eb6802b0f79143167018bbb7f25c61ff42384fd9e58848c7935",
+        "tiree": false
+      },
+      {
+        "id": "env-229",
+        "citation": "réviser les normes de production aquacole afin de sortir de l’élevage intensif et de soutenir une aquaculture à faible impact et régénérative (permaculture de l’Océan)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "9e21d30bd9d745da499bb64270bccc18ee6f807938776195c86ee31a195ecd89",
+        "tiree": false
+      },
+      {
+        "id": "env-019",
+        "citation": "Sauver les trésors de biodiversité des Outre-mer en renforçant les moyens d’étude et de protection des espèces animales et végétales",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "9ee4f8ac281a87347e34bfebc3a04a77421a3b348c443e246e569c1c96c5ec36",
+        "tiree": false
+      },
+      {
+        "id": "env-048",
+        "citation": "Réduire le prix des billets de train, notamment en mettant fin à la gestion algorithmique des prix",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "9f10c8144017e3b45e2ff4099e5643b233642edb96679ff29a97ff64e6ace8cb",
+        "tiree": false
+      },
+      {
+        "id": "env-122",
+        "citation": "Aider les victimes des pollutions et les lanceurs d’alerte grâce à un fonds abondé par les consommations polluantes",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "9feccac91ec03550a58595c8c380d8dfac2f33944b6ceff483887d9228222f12",
+        "tiree": false
+      },
+      {
+        "id": "env-288",
+        "citation": "Se doter d’un service public ambitieux en charge de la planification, du financement, de l’organisation de la rénovation énergétique pour mettre fin prioritairement aux situations de précarité énergétique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "a015d83c7c60825ece4c4e21926124017a60b1187fc0534f53bf9c6a8b583730",
+        "tiree": false
+      },
+      {
+        "id": "env-165",
+        "citation": "Mettre en place un plan de lutte contre les marées de sargasses dans les Antilles et contribuer à élaborer un plan d’action international pour lutter contre le problème à la source",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "a075ccbad07596aaae961fe7b6a68a6a9850929b6352ee53de69cbf0e5fb8169",
+        "tiree": false
+      },
+      {
+        "id": "env-185",
+        "citation": "créant un fonds national « érosion côtière » pour adapter les littoraux au changement climatique et faire face au recul du trait de côte",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "a0bdfc3903107d1ccf15775597a7c247299fef69be2ea51b8e9f5b7550d4eeef",
+        "tiree": false
+      },
+      {
+        "id": "env-092",
+        "citation": "Bannir l’utilisation des animaux à des fins scientifiques en orientant la recherche vers des méthodes non animales",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "a0e6ba90d466893f9f11883db8c5c0b64e5f7b8429612b4b1cbc254463835c39",
+        "tiree": false
+      },
+      {
+        "id": "env-135",
+        "citation": "Inscrire que l’eau est un commun et la protection de l’ensemble de son cycle, y compris les nappes phréatiques, les rivières et les fleuves, dans la Constitution, ainsi que le droit à l’eau salubre, à l’assainissement de qualité et à l’hygiène",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "a2259af788191d2a60c7bb8ca089d62d751297a8877f6fca491c2a1dd17115b7",
+        "tiree": false
+      },
+      {
+        "id": "env-120",
+        "citation": "Plafonner le prix des produits alimentaires en fixant des coefficients multiplicateurs et en encadrant les marges des industries agroalimentaires et de la grande distribution",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "a27e9041632da9bb54d9c913cf64e21d733d3b99901eb6a17cbeb358465230f1",
+        "tiree": false
+      },
+      {
+        "id": "env-053",
+        "citation": "Supprimer les lignes aériennes intérieures quand l’alternative en train est inférieure à quatre heures",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "a4331833649ec29fd4a8e45c18b0af7159ac5aad690b68fa405129e2b124d155",
+        "tiree": false
+      },
+      {
+        "id": "env-041",
+        "citation": "Créer un pôle public des transports et de la mobilité",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "a4a6f4e7d794b0f56d4031e0d91f8d2596b06c297507457e145824bfcc716c6b",
+        "tiree": false
+      },
+      {
+        "id": "env-220",
+        "citation": "interdire le commerce d’ailerons, la vente de homards vivants aux non-professionnels et améliorer leurs conditions de transport et de mise à mort",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "a59eeb1ce83164c0c07794ff6d430f88fa16706b568e8bc2ad94b055fddab696",
+        "tiree": false
+      },
+      {
+        "id": "env-077",
+        "citation": "Refaire l’isolation d’au moins 700 000 logements par an",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "a5c60ad9fe184c6f468881095bb79416e93686ed574e78825f393678c1b8fd84",
+        "tiree": false
+      },
+      {
+        "id": "env-282",
+        "citation": "plus un euro d’argent public ne servira à accélérer l’artificialisation des sols et à promouvoir les modèles agro-industriels qui gaspillent et polluent l’eau",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "a7130ae2311ab2c6126100064b3e351eb74b7ede7231ea49eff9fa76dd4c388b",
+        "tiree": false
+      },
+      {
+        "id": "env-235",
+        "citation": "Nous planifierons la décarbonation du transport maritime en établissant des lignes directes par navires à propulsion vélique, en particulier vers les ports secondaires, dans le cadre d’accords de protectionnisme solidaire",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "a74e0da9cb63002430dc2bb2e0bf7ae35a29fce961e362422145e91ad8c1ab84",
+        "tiree": false
+      },
+      {
+        "id": "env-009",
+        "citation": "Adopter des lois-cadres instaurant une planification écologique et démocratique coordonnant les échelles nationale et locale",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "a841a0ffb34dd90bac4b916e77a9c77b67b6f0260789c424b5068a94fe170adf",
+        "tiree": false
+      },
+      {
+        "id": "env-109",
+        "citation": "Proscrire, sur tous types de supports, la publicité des produits et des services les plus émetteurs de GES et les plus générateurs de déchets",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "aa2e581405f1910ce6dd55ff45c43adec68accf7003786e56f5737b3dcfe411c",
+        "tiree": false
+      },
+      {
+        "id": "env-065",
+        "citation": "Arrêter les subventions aux énergies fossiles, y compris à l’étranger",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "aa8808d4bfd7634c01fbe44762ba7bc91df19aa8e3d199c5313a71ed60af8575",
+        "tiree": false
+      },
+      {
+        "id": "env-146",
+        "citation": "Renforcer les moyens humains et matériels de lutte contre les feux de forêt",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "ab36faae381eb40dc6b6147a32e0b45f28d9cc83d9cdb8bb4c12523d57dd1471",
+        "tiree": false
+      },
+      {
+        "id": "env-206",
+        "citation": "soutiendrons le développement de l’hydrolien pour atteindre 5 GW en 2050",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "ac65e6b36a21b08778d99ef032d6ce9017efd0220ee94eacce8d26a794e1016a",
+        "tiree": false
+      },
+      {
+        "id": "env-084",
+        "citation": "Optimiser les usages de l’énergie dans tous les secteurs, notamment dans le tertiaire (extinction nocturne des bâtiments, équipements LED obligatoires)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "adad965bb89dcbd170fca8794f0a28143894842a388c562c913bfcacbc2ebb5b",
+        "tiree": false
+      },
+      {
+        "id": "env-129",
+        "citation": "augmenter le nombre d’inspecteurs des installations classées pour la protection de l’environnement (ICPE)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "adcbeba0f5164daf763c2707e5d1115903d4584fec0a418c873030d9890d7de9",
+        "tiree": false
+      },
+      {
+        "id": "env-226",
+        "citation": "engager un plan de renouvellement et de conversion de la flotte de pêche pour des navires plus sûrs et plus sobres",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "af9fd024b8fb58c08d16e045eacf0736fb54f09e15736ad748973e64d760d1e0",
+        "tiree": false
+      },
+      {
+        "id": "env-249",
+        "citation": "En engageant un grand plan de rénovation des canalisations en commençant en priorité par celles des réseaux des Outre-mer, qui sera notamment financé par une taxe sur les industriels qui embouteillent et exportent de l’eau",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "b0d9fb7b6c11cd08a4967c2b277bdcb53cfff302540d5e39ae9311cba3511c34",
+        "tiree": false
+      },
+      {
+        "id": "env-119",
+        "citation": "Instaurer un protectionnisme écologique pour tenir compte des conditions de production : appliquer la « clause de sauvegarde » pour interdire l’importation de produits contrevenant aux normes sanitaires ou environnementales nationales, tout en fixant un prix minimum d’entrée pour lutter contre la concurrence déloyale",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "b0f6f4d7e28cc9f676fe7c06a61d9c2792041cd31d403c42c8e7add16337fecc",
+        "tiree": false
+      },
+      {
+        "id": "env-145",
+        "citation": "Augmenter les moyens humains et financiers de l’ONF et stopper sa privatisation",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "b11fb6d95ef219acadd223912abaf95f4fcf0994223b9ec176675099bd6454a2",
+        "tiree": false
+      },
+      {
+        "id": "env-218",
+        "citation": "exiger que les fonds européens pour la pêche soient réservés aux pratiques durables",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "b1498707f84ccbd3146a3cad337e6c7c58994e3ccf26219547dfd6231746e48b",
+        "tiree": false
+      },
+      {
+        "id": "env-186",
+        "citation": "rétablissant les financements coupés à l’Office français de la biodiversité et au Conservatoire du littoral",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "b305d3b5ac6074aeab35b372bb18eefb0fbe1236db85ced96bf1004494069591",
+        "tiree": false
+      },
+      {
+        "id": "env-083",
+        "citation": "mettre en place un « guichet unique » public à destination des propriétaires pour les aider à rénover leurs biens",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "b3db19124cb2f3402e0700366cbebadac1bb46664a40a75867ee7df6ade3adb7",
+        "tiree": false
+      },
+      {
+        "id": "env-200",
+        "citation": "soutenir la création de nouvelles aires marines protégées et de zones de protection renforcée en Arctique et dans l’Océan Austral",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "b4f78b2ddc045453b82136bc9764054baf9d3759409edda23ab9ed567a6fcb2e",
+        "tiree": false
+      },
+      {
+        "id": "env-096",
+        "citation": "interdire préventivement les élevages de céphalopodes avant qu’ils ne se développent en France",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "b508add82829461d9a9aa0464ed959f29ab313764464a9c0aed882ae983cb128",
+        "tiree": false
+      },
+      {
+        "id": "env-056",
+        "citation": "Utiliser la commande publique et le leasing social pour diffuser les voitures électriques légères et à prix modeste",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "b5e5da578350f792c3a5ac13e11d86981aa123a9a631f406c363130e48486518",
+        "tiree": false
+      },
+      {
+        "id": "env-022",
+        "citation": "Engager un plan spécifique de développement des transports collectifs en Outre-mer sur le modèle du projet de tram-train à La Réunion",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "b6e67f70f50832689549d1c8b675452dfce8466a81d2c29bf21d4a75c553165e",
+        "tiree": false
+      },
+      {
+        "id": "env-075",
+        "citation": "refuser la méthanisation à outrance",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "b6f78835eb81e6b131703d03676c90f8d482f68d5d2a1cbc091ecb69203b0a19",
+        "tiree": false
+      },
+      {
+        "id": "env-023",
+        "citation": "Lutter contre la pêche illégale dans les eaux territoriales françaises",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "b846eed14c57d8cc2e1d473a9848d918edde45d0ee3ba3cd834f4045e1f7f75d",
+        "tiree": false
+      },
+      {
+        "id": "env-247",
+        "citation": "développant une « économie bleue circulaire » avec, par exemple, le recyclage des coques de bateaux en matériaux de construction (comme à La Réunion) et la valorisation des déchets marins",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "b8680140e66905791e92b15d1997417ff8ac3568de0ce25e34898bedf981d59d",
+        "tiree": false
+      },
+      {
+        "id": "env-025",
+        "citation": "Lancer un plan de dépollution de la Méditerranée, ainsi que de nos façades maritimes et fonds marins de l’océan Atlantique, de la mer du Nord, de l’océan Indien et de l’océan Pacifique",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "babd04bb5ba9850cfea479bc6673e82c1703e45a5ee9fbd38b8f7430fa3f3ed1",
+        "tiree": false
+      },
+      {
+        "id": "env-291",
+        "citation": "L’ouverture des transports scolaires à d’autres usager·es, y compris hors périodes scolaires, afin d’assurer une continuité de services publics de transport",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "bb4c93125df9562c375dbd644a7cf7d633a1759dcc7b731e22cb387a15e6f8e5",
+        "tiree": false
+      },
+      {
+        "id": "env-275",
+        "citation": "Libérant les zones d’expansion des crues (ZEC)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "bd16e7831190c9b05067406073564ea18507da7c93750daa9c0947fe95244954",
+        "tiree": false
+      },
+      {
+        "id": "env-176",
+        "citation": "Réduire l’impact écologique du numérique (réglementations sur l’obsolescence programmée, politiques incitatives sur l’écoconception, indice carbone sur le Web, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "bdd4072f8c1c8f633d41026ed13b098bcd322df3e4c4fee2aca708aadc545946",
+        "tiree": false
+      },
+      {
+        "id": "env-087",
+        "citation": "Limiter les temps de transport des animaux vivants, puis en finir progressivement avec les exportations d’animaux vivants",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "bdeff6698fa1675524e0d1ddf0f20a0f8a7a99518e020b3df52713cbc1d17a23",
+        "tiree": false
+      },
+      {
+        "id": "env-245",
+        "citation": "appliquant la convention de Hong Kong pour le recyclage sûr et écologiquement rationnel des navires",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "bfad00628c75f1ed941f66599464ef3e8200ec2e6e84d30434c28b735261e925",
+        "tiree": false
+      },
+      {
+        "id": "env-195",
+        "citation": "faire appliquer le nouveau traité sur la haute mer de l’Organisation des Nations unies (ONU), préservant la mer comme patrimoine commun de l’humanité",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "bfe67c332eda63a2ef5a4d6155c890cf3204e1077d4c3c77959f3c3bc66635f3",
+        "tiree": false
+      },
+      {
+        "id": "env-250",
+        "citation": "En créant dans les Outre-mer un dispositif permettant d’assurer la continuité de l’approvisionnement en eau potable intégré au ORSEC (Organisation de la Réponse de Sécurité Civile) et articulé avec le Plan Eau DOM, comprenant des unités mobiles de traitement prépositionnées, des réserves et citernes tampon, ainsi que des plans de desserte prioritaire des établissements sanitaires, médico-sociaux, scolaires et des populations les plus vulnérables",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "c131dc555b250d968595c0335b66d1258bb795800b8f0d7dd5b1701e7485fd0a",
+        "tiree": false
+      },
+      {
+        "id": "env-180",
+        "citation": "flécherons au moins 150 millions d’euros issus de la taxe carbone européenne (ETS) vers la décarbonation du transport maritime dès 2027",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "c1e335d759beddef3510d89ab8ca3da4c3fbf024cd6a647a77faea93ce913b87",
+        "tiree": false
+      },
+      {
+        "id": "env-054",
+        "citation": "Rétablir le plan Vélo supprimé par la Macronie et porter les investissements à la hauteur des besoins pour assurer la sécurité des cyclistes",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "c367151604fbd6c6c1e2c8c89127e2a6df302424e7955a0a0280491ea997e2e6",
+        "tiree": false
+      },
+      {
+        "id": "env-248",
+        "citation": "nous refondrons les agences de l’eau en agences écorégionales du cycle de l’eau, qui rassembleront autour d’elles, à l’échelle du bassin, le financement, la planification, l’instruction et le contrôle des politiques de l’eau",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "c44ae3c5376b533ee3962f9613c1e83616b55ea90b15bb5528e8146845888505",
+        "tiree": false
+      },
+      {
+        "id": "env-232",
+        "citation": "garantir la qualité de l’eau, notamment en investissant dans les stations d’épuration, et protéger notamment les filières conchylicoles et ostréicoles",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "c533a2fa678760097761ed0695120a1586c6d1fe9a8eac3515fd9a123360af44",
+        "tiree": false
+      },
+      {
+        "id": "env-057",
+        "citation": "Décréter un moratoire sur les zones à faibles émissions (ZFE) dans leur conception actuelle, dont les critères induisent des inégalités sociales et une trop grande tolérance à l’égard de certains véhicules, notamment les SUV, qualifiés à tort de non-polluants",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "c60bb739fbf827d9bc6e0a24d8f7e3671f0c0ff7910bce3153b23d95ec73c128",
+        "tiree": false
+      },
+      {
+        "id": "env-262",
+        "citation": "Interdire le rejet de micropolluants dans les cours d’eau",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "c63c6f7954866d64a521de468199f1ef417e82ee60f2c79517a8c6c3fd7c4a12",
+        "tiree": false
+      },
+      {
+        "id": "env-112",
+        "citation": "Réorganiser les filières « responsabilité élargie du producteur », en donnant la priorité à la réduction des déchets",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "c73fce69df570793e1d13327f763f7e4711efa5f8c9b533cc94663ea33cd0b72",
+        "tiree": false
+      },
+      {
+        "id": "env-258",
+        "citation": "Nous œuvrerons également à la création d’un Conseil diplomatique des bassins transfrontaliers.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "c7deba19eb902fccd4e41a5da4928c81d091ad439e6a1c58ab3ce2115beeeb7d",
+        "tiree": false
+      },
+      {
+        "id": "env-104",
+        "citation": "Imposer l’écoconception des produits afin de limiter l’utilisation de ressources non renouvelables",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "c8776a2b7f4ad0bf4b4daa8d1ceb631e4d614bafd652d5625033e7c801d7eabc",
+        "tiree": false
+      },
+      {
+        "id": "env-241",
+        "citation": "mettre en place un plan de décarbonation de la marine marchande avec un volet « construction navale » et faire de la France le leader des navires à propulsion vélique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "c9a007258f639ca228fa6b21a9b22d79ed0766ad17226828e713c301b5e306f2",
+        "tiree": false
+      },
+      {
+        "id": "env-267",
+        "citation": "Assurerons la traçabilité complète de chaque lot de boues usées",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "ca3a766378c79191add3560d64aa4aeddf9cfa46a511e3df763d6af1df25ba45",
+        "tiree": false
+      },
+      {
+        "id": "env-017",
+        "citation": "Faire des Outre-mer des territoires pilotes de la planification écologique : circuits courts, autonomie énergétique et 100 % renouvelable, autosuffisance alimentaire, politique maritime, protection de la biodiversité",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "caf05a4eaffbbb59c05cdc7b08c3967ce419ffa88caef6f1655e3e74773a7da0",
+        "tiree": false
+      },
+      {
+        "id": "env-078",
+        "citation": "Privilégier les rénovations complètes",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "cdcc2fc2c5e81f7b980f3f5ce2db0f67cdc7b2046dffd14bcb6e5836b45e922a",
+        "tiree": false
+      },
+      {
+        "id": "env-055",
+        "citation": "Limiter la taille, le poids et les dimensions des SUV autorisés à la vente",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "ce536b229d97bec95205801c934fdf7ebfe2c36d547d8e8d742b533d32e4dac8",
+        "tiree": false
+      },
+      {
+        "id": "env-047",
+        "citation": "maintenir et réimplanter des guichets physiques dans les gares",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "cec559bc2711cfa51c103adb3ee3db307509a14d867533bb32d9a4c94b4c00fc",
+        "tiree": false
+      },
+      {
+        "id": "env-095",
+        "citation": "Instaurer un moratoire sur les élevages de saumons",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "d03029a8611d2da3248c6680bc7a97d0f03e47fd60fdc42573257169faaf6709",
+        "tiree": false
+      },
+      {
+        "id": "env-036",
+        "citation": "Lancer des travaux urgents pour remplacer, notamment en Guadeloupe, les canalisations des réseaux d’eau potable et d’assainissement via un financement de l’État",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "d034c8cb5416a6a75b677b775fe615a8971a3a884acbc250374d2a8d579ba789",
+        "tiree": false
+      },
+      {
+        "id": "env-089",
+        "citation": "Prohiber les pratiques cruelles : élevage de poules et de lapins en batterie, broyage des oisillons, ablation de la queue, etc.",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "d05f382b473bea63649d8a65905b1d3a7b140c5af5ff8c4367e3834fa79dd48a",
+        "tiree": false
+      },
+      {
+        "id": "env-101",
+        "citation": "Interdire immédiatement et réellement les plastiques à usage unique et charger l’Agence de la transition écologique (ADEME) de contrôler la bonne application de cette loi",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "d20b5149b3297f1f8f0a97e072401a204abaf1716613de6ce4d1301edeb7a537",
+        "tiree": false
+      },
+      {
+        "id": "env-193",
+        "citation": "confirmer l’interdiction des mouillages et ancrages des navires de plaisance dans les zones d’habitats sensibles, comme les herbiers de posidonie",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "d2a8d85f66f8e8b9ff6b6fbfb21b71d474a860b73a4aa5885f50833fd3ba80f4",
+        "tiree": false
+      },
+      {
+        "id": "env-074",
+        "citation": "Revenir sur les hausses abusives du prix du gaz",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "d2d56f91c2a86812d205ee75defd91c95f61ba554ab74ac61baeff4a062b126f",
+        "tiree": false
+      },
+      {
+        "id": "env-156",
+        "citation": "Rompre avec les accords internationaux qui augmentent la déforestation et industrialisent la forêt : Mercosur, crédits compensation carbone, etc.",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "d2e6d6019d6e96a7d3e2fbded1ce148f303be6a638934cc5dc2dd026e8dc534e",
+        "tiree": false
+      },
+      {
+        "id": "env-163",
+        "citation": "Lancer un programme international de dépollution des mers et de l’Océan (récupération des déchets plastiques, équipements des littoraux en stations d’épuration, etc.) en commençant par la mer Méditerranée et les Outre-mer français",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "d623da6a2997bdd3ff7380d0c3851a07c28dc0f2423525f0c77468ee307d7425",
+        "tiree": false
+      },
+      {
+        "id": "env-128",
+        "citation": "Gérer les risques industriels avec la création d’une autorité de sûreté des risques industriels indépendante",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "d81856bb3c2c4184bf0811f3062aa81bede0f197835b64f1f60a9e26a89bd6af",
+        "tiree": false
+      },
+      {
+        "id": "env-205",
+        "citation": "développer les ports à sec et les cales publiques respectueuses de l’environnement pour le nettoyage des coques de bateau, notamment de plaisance",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "d8c44e450bfaf359d3fd674211108d4f1795caf37dd3daf47db38a12a296a4cd",
+        "tiree": false
+      },
+      {
+        "id": "env-167",
+        "citation": "Interdire les prélèvements massifs de sable marin pour le secteur de la construction et lutter contre son extraction illicite à l’échelle nationale et internationale",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "db16b30bc7694ed757e8e1e8180c2d8ddb064c68eb5a8418e0de52426398a6f3",
+        "tiree": false
+      },
+      {
+        "id": "env-210",
+        "citation": "développer dans les Outre-mer des programmes d’EMR adaptés, pour participer à leurs plans d’autonomie énergétique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "db85123d48212811bf686246575749e794d2725077e4f0fdb0c977bccb845b3b",
+        "tiree": false
+      },
+      {
+        "id": "env-191",
+        "citation": "instaurer une période de repos biologique dans la zone côtière pendant la reproduction de certaines espèces de poissons, en accompagnant les pêcheur·ses",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "dc41e2066cb2ceaeca302a31c2b343d2c95010304a0cfc306374f31264538982",
+        "tiree": false
+      },
+      {
+        "id": "env-280",
+        "citation": "Constituer une réserve citoyenne de l’eau au sein de la sécurité civile dans conscription citoyenne, dotée de moyens, pour faire face aux sécheresses et aux inondations",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "dc873c82193af8fa39f0905f31f99b569e55255e4ce3f357b7e8aaf7ab238990",
+        "tiree": false
+      },
+      {
+        "id": "env-088",
+        "citation": "Créer un haut-commissariat dédié à la condition animale",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "dca64b4f84cf3c9c4ad631fea79137a56d81e0fbeb169e0b38ef7e6b5ea533b2",
+        "tiree": false
+      },
+      {
+        "id": "env-049",
+        "citation": "Revenir sur la liquidation de Fret SNCF, poussée par la Commission européenne et mise en place par les gouvernements Macron",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "de8c92f4787667db31da6e6611343524e76f9e6a5bc46c438dc3c11dcb1ddbea",
+        "tiree": false
+      },
+      {
+        "id": "env-279",
+        "citation": "Imposant la récupération d’eau de pluie et la valorisation des eaux grises dans les constructions neuves et les bâtiments publics",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "df9909c06e228152c041ed02c4eacaa1323510616264f008e7725a307ddc14ba",
+        "tiree": false
+      },
+      {
+        "id": "env-207",
+        "citation": "améliorer, affiner et mettre à jour tous les 10 ans la cartographie de l’espace maritime, afin notamment d’installer la production d’énergie renouvelable là où elle est la moins nocive pour la biodiversité",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "e07042eff305c1542ba8abe213cdd15ae59c56791672007b6d059d1186f9c204",
+        "tiree": false
+      },
+      {
+        "id": "env-157",
+        "citation": "Relocaliser la transformation du bois en encadrant son achat et sa vente à l’étranger",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "e0e68794599447cf85a7b5960538e22bbab80273fa179d1df99bd0debbc4c495",
+        "tiree": false
+      },
+      {
+        "id": "env-131",
+        "citation": "Lutter contre le cadmium dans les engrais et dans l’alimentation, lancer un plan de réduction de la pollution déjà présente et prendre en charge un réel suivi médical pour les personnes exposées",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "e152004fca52a19cb13b08e33ab358b580346ea580ff22b8ff241446112bc4be",
+        "tiree": false
+      },
+      {
+        "id": "env-014",
+        "citation": "Inscrire dans les comptes publics un diagnostic régulier de l’état des écosystèmes, avec des indicateurs biophysiques et économiques permettant d’évaluer les coûts d’une restauration de leurs capacités",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "e2f3d558fc8ac953785e0b4602feacd7538e9b4ee4284fdf755307d842e05471",
+        "tiree": false
+      },
+      {
+        "id": "env-159",
+        "citation": "Interdire les dépôts de brevets sur des organismes vivants pour empêcher l’appropriation d’espèces animales et végétales par des entreprises privées",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "e4b4a1d3ea1d6641a74983dcd5152b2a733c76b3d7a14b1f78a33277ed1f17df",
+        "tiree": false
+      },
+      {
+        "id": "env-239",
+        "citation": "renforcer l’intermodalité, notamment en allant au bout du projet de chenal, appelé « chatière », du port du Havre",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "e5fd21bb6179ad2764536fa90aead0b120d6765704e58fa7b84f5311079e1df7",
+        "tiree": false
+      },
+      {
+        "id": "env-007",
+        "citation": "Respecter au plus vite les engagements climatiques de la France, relever le niveau de ses ambitions, avec une baisse de 65 % des émissions de gaz à effet de serre (GES) d’ici 2033",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "e66f99880e317f50da16923ad7f0ca8f745c6830fd2b89849bd9a4560c756a26",
+        "tiree": false
+      },
+      {
+        "id": "env-136",
+        "citation": "Créer un haut-commissariat à l’eau, incluant une instance scientifique indépendante en lien étroit avec les éco-régions",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "e71e2a254c69ba98c1f81fb41291b94d4adb02e5837d4b5974e5f0e667f58cfd",
+        "tiree": false
+      },
+      {
+        "id": "env-290",
+        "citation": "Le développement des usages partagés de la voiture (autopartage, covoiturage)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/ruralite/",
+        "empreinte": "e9bc41ea9fcf3b2a85fb96b09808642f32070c6f3fce70ee533faa2b9cf8f97d",
+        "tiree": false
+      },
+      {
+        "id": "env-224",
+        "citation": "développer le modèle des armements coopératifs et s’appuyer sur lui pour renforcer la filière et mettre en œuvre la reconversion écologique de la flotte de pêche",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "eb88d8dd1e3c9a889c8d86ed25ba3cefe7861c3669de2b3f3404912b643e449b",
+        "tiree": false
+      },
+      {
+        "id": "env-253",
+        "citation": "Traiter les concentrés de dépollution des eaux comme des déchets dangereux",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "ee1c852b85dd14b6f97c20befad577c3b6fe1768dfa84b7deeab20f4dfe89d1f",
+        "tiree": false
+      },
+      {
+        "id": "env-063",
+        "citation": "Atteindre le 100 % d’énergies renouvelables au plus tard en 2060",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "f07b871e7dc0f7c6beac4ca1348c12b261600e8b50575f186bcd2f75a85d5eef",
+        "tiree": false
+      },
+      {
+        "id": "env-046",
+        "citation": "augmenter le nombre et la fréquence des trains tout en garantissant des tarifs accessibles",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "f1dc7c66c4b3d1b1ee229838ffd8d826c40460832c85537f24752e21ee5ec9fc",
+        "tiree": false
+      },
+      {
+        "id": "env-203",
+        "citation": "interdire le mouillage dans les eaux françaises des yachts de plus de 50 m sauf pour des raisons de sécurité",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "f4569eb4a0730c535c88b6898006d095d9328dbe805642552d5c14274a5ca7d8",
+        "tiree": false
+      },
+      {
+        "id": "env-259",
+        "citation": "Sortir de manière planifiée de l’utilisation des pesticides et des engrais de chimiques de synthèse, à commencer par toutes les aires d’alimentation de captage d’eau potable, en accompagnant les agriculteur·ices",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "f4dbd2f48faf2cdcc92588122a77f2092693495302e0dbba758f06dd63365516",
+        "tiree": false
+      },
+      {
+        "id": "env-035",
+        "citation": "Garantir, quoi qu’il en coûte, l’accès à l’eau courante potable à tous les habitants des Outre-mer",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "f53740d7681b0787f7c258d77192948f0f517c43b93e833d382f179c54109a34",
+        "tiree": false
+      },
+      {
+        "id": "env-148",
+        "citation": "réhabiliter les communs forestiers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "f63b0267118e4f5cfbad9a812f570a35c9c3e4f37ecddaa8e63ed446e9fb8371",
+        "tiree": false
+      },
+      {
+        "id": "env-278",
+        "citation": "Réutilisant les eaux usées traitées",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+        "empreinte": "f6b3fc4639f8af6005fddabff91445bb0169f272a8979dabef23ecf5f7065c67",
+        "tiree": false
+      },
+      {
+        "id": "env-141",
+        "citation": "Sanctuariser la ressource en eau en instaurant un moratoire immédiat sur les méga-bassines et en en finissant avec l’accaparement de l’eau",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "f90d112c69522b1fdcc871dd6de9b3bab963ade62d40a0fe3cf73aaaa58a1ec2",
+        "tiree": false
+      },
+      {
+        "id": "env-160",
+        "citation": "Refuser les organismes génétiquement modifiés (OGM et nouvelles techniques génomiques)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "fa73fc411deb025de29f8e65ced0bed336ee8842fa266b136d3a74e0e81811e2",
+        "tiree": false
+      },
+      {
+        "id": "env-123",
+        "citation": "Revenir sur l’affaiblissement des normes environnementales et des mécanismes de participation publique décidés lors du précédent quinquennat (décrets permettant aux préfets de déroger aux normes environnementales, par exemple)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "faff9010f53a2bf86e41bd0cbd3ab11a1347c60a1c347eb9da68d9bfeccaa936",
+        "tiree": false
+      },
+      {
+        "id": "env-060",
+        "citation": "Interdire les vols de nuit dans tous les aéroports français entre 23 h et 6 h",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "fcbdcc8acac0790619963e4ae412e59708313a376990b531fa1b14fff1aa19cf",
+        "tiree": false
+      },
+      {
+        "id": "env-061",
+        "citation": "réduire le nombre de créneaux de décollage disponibles le reste du temps",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "fe879ea1ac41f01a3e4418adcf5c036a2469ee202ade71452b6accf3521e133e",
+        "tiree": false
+      },
+      {
+        "id": "env-236",
+        "citation": "développer les activités industrialo-portuaires tout en préservant le littoral, l’écosystème et la santé des populations, grâce à un plan de développement écologique des zones industrialo-portuaires (priorisation des projets liés aux activités portuaires et maritimes, réduction des pollutions, stratégie foncière, suivi de la santé des populations riveraines et des salarié·es)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "fe90430ecb4aa012495639787af520723ad46c081b02beba28cc8ce1c1ac6a12",
+        "tiree": false
+      },
+      {
+        "id": "env-111",
+        "citation": "Instaurer un moratoire sur les nouveaux projets d’incinérateurs de déchets et mettre en place un plan de lutte contre les pollutions de ces installations, notamment contre les polluants éternels (PFAS)",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "empreinte": "ffce96cf61f3d2b0153e4c4f8a122fff136ae07c3b136969d26f9830dafa867c",
+        "tiree": false
+      }
+    ]
   }
 ]

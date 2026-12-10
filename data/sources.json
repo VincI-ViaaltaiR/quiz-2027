@@ -1581,5 +1581,38 @@
     "date": "2023-01-05",
     "citation": "À l'école élémentaire, depuis la rentrée 2018, tous les élèves de CP et de CE1 passent des évaluations nationales, standardisées, dès le mois de septembre",
     "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-senat-commission-d-enquete-sur-le-contro-2020-09",
+    "titre": "Concessions autoroutières : des profits futurs à partager équitablement avec l'État et les usagers - rapport",
+    "auteur": "Sénat, commission d'enquête sur le contrôle, la régulation et l'évolution des concessions autoroutières",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r19-709-1/r19-709-1_mono.html",
+    "date": "2020-09-16",
+    "citation": "Depuis leur privatisation en 2006, ces sociétés, qui sont titulaires de concessions dont la durée a été prolongée",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-08-b",
+    "titre": "Achat d'un produit : garantie légale de conformité",
+    "auteur": "Service-Public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094",
+    "date": "2026-08-17",
+    "citation": "La réparation du bien ou son remplacement ne doit pas vous occasionner de frais",
+    "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-2021-06",
+    "titre": "Stratégie nationale portuaire (SNP)",
+    "auteur": "Ministère de la Transition écologique",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/strategie-nationale-portuaire-snp",
+    "date": "2021-06-03",
+    "citation": "Passer de 60% à 80% la part du fret conteneurisé à destination/en provenance de la France",
+    "verifie_le": "2026-12-10"
   }
 ]

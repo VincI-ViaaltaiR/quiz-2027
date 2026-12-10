@@ -4765,5 +4765,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-051",
+    "theme": "ecologie",
+    "texte_neutre": "Obliger les plateformes logistiques à se raccorder au réseau ferré, sauf si une contrainte écologique s'y oppose.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "rendre obligatoire le raccordement des plateformes logistiques au réseau ferré, dès lors qu’aucune contrainte écologique n’existe",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+      }
+    ],
+    "explication": "Les plateformes logistiques sont de grands entrepôts où l'on stocke les marchandises avant de les envoyer vers les magasins ou les clients. Elles devraient être reliées aux voies ferrées pour recevoir et expédier des trains, sauf si ce raccordement nuit à l'environnement du site.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-062",
+    "theme": "ecologie",
+    "texte_neutre": "Renationaliser les autoroutes, en annulant les hausses de prix passées, ainsi que les aéroports stratégiques.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Renationaliser les autoroutes en revenant sur les hausses de prix passées, ainsi que les aéroports stratégiques",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+      }
+    ],
+    "explication": "Les autoroutes sont aujourd'hui gérées par des sociétés privées dans le cadre de contrats passés avec l'État, appelés concessions. L'État reprendrait leur gestion et ramènerait les péages au niveau d'avant les hausses passées. Il reprendrait aussi le contrôle des aéroports jugés stratégiques.",
+    "sources": [
+      "src-senat-commission-d-enquete-sur-le-contro-2020-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-100",
+    "theme": "ecologie",
+    "texte_neutre": "Allonger la durée de la garantie légale des produits.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "allonger les durées de garantie légale des produits",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3"
+      }
+    ],
+    "explication": "La garantie légale oblige le vendeur à réparer ou à remplacer sans frais un produit qui présente un défaut. Elle dure deux ans pour un produit neuf, et la mesure allongerait cette durée.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-08-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-144",
+    "theme": "ecologie",
+    "texte_neutre": "Interdire les panneaux solaires et les éoliennes dont l'installation exige d'abattre tous les arbres d'une parcelle (coupe rase).",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Interdire l’installation de photovoltaïque et d’éolien exigeant des coupes rases",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1"
+      }
+    ],
+    "explication": "Une coupe rase consiste à abattre d'un coup tous les arbres d'une parcelle. Les panneaux solaires et les éoliennes dont l'installation demande une telle coupe seraient interdits.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-173",
+    "theme": "ecologie",
+    "texte_neutre": "Encourager le déchargement dans les ports de Marseille et du Havre des marchandises en transit vers l'Europe.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "favoriser le débarquement des marchandises de transit européen dans les ports français de Marseille et du Havre",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5"
+      }
+    ],
+    "explication": "L'idée est que les navires qui transportent des marchandises destinées à d'autres pays européens les déchargent à Marseille ou au Havre. Selon les chiffres officiels, environ 40 % des conteneurs qui arrivent en France ou en partent passent par des ports étrangers.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-2021-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-10",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-10",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
