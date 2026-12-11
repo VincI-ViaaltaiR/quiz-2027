@@ -1614,5 +1614,60 @@
     "date": "2021-06-03",
     "citation": "Passer de 60% à 80% la part du fret conteneurisé à destination/en provenance de la France",
     "verifie_le": "2026-12-10"
+  },
+  {
+    "id": "src-ministere-de-l-agriculture-2026-08",
+    "titre": "Un décret définit des sanctions financières pour les animaleries ne respectant pas l'interdiction de vente de chiens et de chats",
+    "auteur": "Ministère de l'Agriculture",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://agriculture.gouv.fr/un-decret-definit-des-sanctions-financieres-pour-les-animaleries-ne-respectant-pas-linterdiction-de",
+    "date": "2026-08-06",
+    "citation": "les animaleries ne peuvent plus vendre de chiens et de chats dans leur établissement",
+    "verifie_le": "2026-12-11"
+  },
+  {
+    "id": "src-office-francais-de-la-biodiversite-ofb-2021-04",
+    "titre": "Mieux connaître le réseau d'eau potable français",
+    "auteur": "Office français de la biodiversité (OFB)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://ofb.gouv.fr/doc/mieux-connaitre-le-reseau-eau-potable-francais",
+    "date": "2021-04-01",
+    "citation": "1 litre d'eau potable sur 5 ne parvient pas à l’usager",
+    "verifie_le": "2026-12-11"
+  },
+  {
+    "id": "src-service-de-recherche-du-parlement-europe-2025-11",
+    "titre": "China's rare-earth export restrictions",
+    "auteur": "Service de recherche du Parlement européen (EPRS)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://research.europarl.europa.eu/contents/publications/EPRS/2025/11/EPRS_ATA(2025)779220.html",
+    "date": "2025-11-24",
+    "citation": "China controls 60 % of global REE production and 90 % of their refining, a position that is unlikely to change",
+    "verifie_le": "2026-12-11"
+  },
+  {
+    "id": "src-service-public-fr-dila-premier-ministre-2026-07",
+    "titre": "Sécheresse : restrictions d'eau (actualité Service-Public)",
+    "auteur": "Service-Public.fr (DILA, Premier ministre)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18382?lang=fr",
+    "date": "2026-07-07",
+    "citation": "Les préfets peuvent prendre des mesures temporaires de limitation ou de suspension de certains usages de l’eau",
+    "verifie_le": "2026-12-11"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-2025-09",
+    "titre": "FAQ – Programme de location sociale (leasing social)",
+    "auteur": "Ministère de la Transition écologique",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/faq-programme-location-sociale-2026",
+    "date": "2025-09-05",
+    "citation": "Le dispositif de leasing social est une aide à la location d'une voiture électrique neuve pour une durée d’au moins trois ans",
+    "verifie_le": "2026-12-11"
   }
 ]

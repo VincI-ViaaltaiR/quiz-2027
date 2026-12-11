@@ -13709,5 +13709,240 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-ecologie",
+    "parti": "renaissance",
+    "theme": "ecologie",
+    "graine": "renaissance-ecologie-2026-12-11",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-11",
+    "extraits": [
+      {
+        "id": "env-305",
+        "citation": "Mille milliards de litres d'eau économisés par an d'ici 2035 en réparant les 500 réseaux de distribution qui fuient le plus.",
+        "url": "https://attalpresident.fr/programme/mesures/reparer-cinq-cents-reseaux-eau",
+        "empreinte": "05a9518bddc3d09fe0a23fdae5b22049782dadad80b63544a9647b201b06e1ca",
+        "tiree": true
+      },
+      {
+        "id": "env-326",
+        "citation": "Un leasing de voitures électriques destiné aux travailleurs de première ligne.",
+        "url": "https://attalpresident.fr/programme/mesures/leasing-electrique-premiere-ligne",
+        "empreinte": "0e0d8b698a06a18a14291a91c40b48e1544ae21998bd40dd18d66fa3b3b5fd10",
+        "tiree": true
+      },
+      {
+        "id": "env-308",
+        "citation": "Des sanctions renforcées contre ceux qui ignorent les restrictions d'eau en période de sécheresse.",
+        "url": "https://attalpresident.fr/programme/mesures/sanctions-alertes-secheresse",
+        "empreinte": "3002e8548a8f0d0e05e8173de5a6590f9bb945397a74a1266eadce441069ab8a",
+        "tiree": true
+      },
+      {
+        "id": "env-301",
+        "citation": "Supprimer les salons du chiot et du chaton, où l'animal est exposé comme un produit.",
+        "url": "https://attalpresident.fr/programme/mesures/supprimer-salons-du-chiot",
+        "empreinte": "4af72d5e8d733fed14b8fb39ca226b09812c3c7be59588f7dee99bd7dc6fcabb",
+        "tiree": true
+      },
+      {
+        "id": "env-323",
+        "citation": "Gabriel Attal propose donc de créer une véritable filière européenne de recyclage des métaux critiques, mais également de raffinage des terres rares.",
+        "url": "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire",
+        "empreinte": "4c08c37586dfb945fcd668feb6285b60c82b526614ff7f93320e3aa04f4ce5ea",
+        "tiree": true
+      },
+      {
+        "id": "env-307",
+        "citation": "Gabriel Attal veut lever les freins réglementaires à la réutilisation des eaux usées.",
+        "url": "https://attalpresident.fr/programme/mesures/reutilisation-eaux-usees",
+        "empreinte": "4ca53de4711ffcb8c05027bb48d40df026bd87a36ad53e274b61d6e196002c68",
+        "tiree": false
+      },
+      {
+        "id": "env-303",
+        "citation": "Un ministère de plein exercice consacré à l'eau, compétence aujourd'hui éclatée entre de nombreuses administrations.",
+        "url": "https://attalpresident.fr/programme/mesures/ministere-de-l-eau",
+        "empreinte": "4d97a25277e92e695e6c5cb876b481bc06fde4865342ea774a8f9b78b9d60689",
+        "tiree": false
+      },
+      {
+        "id": "env-309",
+        "citation": "Réduire de moitié les émissions de gaz à effet de serre en dix ans, grâce au nucléaire et aux renouvelables.",
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+        "empreinte": "50b597a0c838049ce38a0aa22f94b77ac65b8a4a506bf4d0ba990f4894dd7f7c",
+        "tiree": false
+      },
+      {
+        "id": "env-313",
+        "citation": "Gabriel Attal veut sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an.",
+        "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+        "empreinte": "5221ac88da505df5b6ad31d6d790e60745f8d4d72b65ea635b48693a95e96807",
+        "tiree": false
+      },
+      {
+        "id": "env-312",
+        "citation": "Un plan Messmer II pour ramener la part des énergies fossiles de près de 60 % à 30 % en 2035, avec une électricité décarbonée, abondante et moins chère.",
+        "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+        "empreinte": "5f0445ae3d97622d44f52cb0c5bb130564c6c36cc2259a1d5adc461a2e05d053",
+        "tiree": false
+      },
+      {
+        "id": "env-306",
+        "citation": "Un soutien aux petites retenues d'eau agricoles, intégrées au paysage.",
+        "url": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+        "empreinte": "64e2353739ac31a049d06aefb064fc551f824ad1670bbe0b8e638b22f84596f8",
+        "tiree": false
+      },
+      {
+        "id": "env-319",
+        "citation": "Réunir les meilleurs ingénieurs européens autour de la fusion nucléaire, l'énergie de long terme du plan Messmer II.",
+        "url": "https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe",
+        "empreinte": "6ea63a659baf71da54984ad872ef54fca34e43bfa5a2f855b7a753ac2e1f9b5a",
+        "tiree": false
+      },
+      {
+        "id": "env-302",
+        "citation": "Gabriel Attal propose un bouclier tarifaire qui garantit aux familles un prix bas sur l'eau du quotidien, celle qu'on ne peut pas choisir de ne pas consommer.",
+        "url": "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau",
+        "empreinte": "7428bd522b40975181457c879ec43e9371cd4b4a6d047b0caca83d3f225da38f",
+        "tiree": false
+      },
+      {
+        "id": "env-325",
+        "citation": "Accélérer les projets de lithium jugés stratégiques, dans le Massif central et en Alsace.",
+        "url": "https://attalpresident.fr/programme/mesures/lithium-massif-central-alsace",
+        "empreinte": "75d73059bc897df54477ae859bfda009702353463a88d145d69d69fdeca56d27",
+        "tiree": false
+      },
+      {
+        "id": "env-298",
+        "citation": "Un encadrement des annonces de vente d'animaux en ligne, principal canal des achats impulsifs et des trafics.",
+        "url": "https://attalpresident.fr/programme/mesures/encadrer-ventes-animaux-en-ligne",
+        "empreinte": "771a190f008632a935dea1e0cb2654fe9e14eb3dd59f4a9da80b29b503bd610b",
+        "tiree": false
+      },
+      {
+        "id": "env-321",
+        "citation": "Faire financer par l'État la moitié du coût d'installation d'un boîtier pour rouler au superéthanol E85.",
+        "url": "https://attalpresident.fr/programme/mesures/boitiers-e85",
+        "empreinte": "7db0f5f5447069c87a5cda7647200dcc7fca0a2e7826095313547a6e54127226",
+        "tiree": false
+      },
+      {
+        "id": "env-320",
+        "citation": "Un grand programme de recherche pour réutiliser les matières nucléaires et fermer le cycle du combustible.",
+        "url": "https://attalpresident.fr/programme/mesures/valoriser-dechets-nucleaires",
+        "empreinte": "8155340a3287d2448dac11fce28faefa1a42965e862239b4e517861c640caf0b",
+        "tiree": false
+      },
+      {
+        "id": "env-327",
+        "citation": "Une politique agricole commune dotée de moyens renforcés, contre les projets de réduction du budget agricole européen.",
+        "url": "https://attalpresident.fr/programme/mesures/pac-moyens-renforces",
+        "empreinte": "82dd1174ba9d938f047759398d693e6c6df3c81670cd45cdfe83d53cb1a95993",
+        "tiree": false
+      },
+      {
+        "id": "env-299",
+        "citation": "Un fichier national des personnes interdites de détenir un animal, consulté avant toute adoption.",
+        "url": "https://attalpresident.fr/programme/mesures/fichier-interdits-de-detention",
+        "empreinte": "8e138c9cdf2ed123fb919d766df933996f9554b6a4e3ac9253914b3272b74d8c",
+        "tiree": false
+      },
+      {
+        "id": "env-315",
+        "citation": "Doubler les subventions à la géoénergie, pour les porter à 160 millions d'euros par an dès 2027.",
+        "url": "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie",
+        "empreinte": "8e53a3ddfdb594dd46ddb9ac61ca34f688c3cb99c675fac86896e218c744d6eb",
+        "tiree": false
+      },
+      {
+        "id": "env-310",
+        "citation": "Simplifier l'accès au label Reconnu garant de l'environnement et renforcer la lutte contre la fraude.",
+        "url": "https://attalpresident.fr/programme/mesures/simplifier-label-rge-artisans",
+        "empreinte": "9854def6059e4905f173097a7864c6437d07dc499cbea8dfaedc6573575d6ed2",
+        "tiree": false
+      },
+      {
+        "id": "env-328",
+        "citation": "Réunir les conditions pour qu'une voiture électrique française ou européenne soit accessible à 10 000 euros.",
+        "url": "https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros",
+        "empreinte": "ac5060b5ce6bbf1a326806eb96f34c10bab174d3c02e943ae7fc0885e1b72432",
+        "tiree": false
+      },
+      {
+        "id": "env-300",
+        "citation": "Appliquer effectivement les sanctions prévues contre les animaleries qui vendent encore des chiens et des chats.",
+        "url": "https://attalpresident.fr/programme/mesures/sanctions-animaleries-appliquees",
+        "empreinte": "afee4c7c706adf14a2fc43966f6613a7ca10a4108a9f20e2bd481a4795bfb867",
+        "tiree": false
+      },
+      {
+        "id": "env-316",
+        "citation": "Multiplier par cinq les capacités de géoénergie d'ici 2035, pour placer la France au premier rang européen.",
+        "url": "https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie",
+        "empreinte": "b13c6c978aa9461d62e46e86360cd78353342d1e8abca9874994437883c70e85",
+        "tiree": false
+      },
+      {
+        "id": "env-297",
+        "citation": "Une amende forfaitaire dès le premier acte de maltraitance animale constaté, sans attendre la récidive.",
+        "url": "https://attalpresident.fr/programme/mesures/amende-des-le-premier-acte-maltraitance",
+        "empreinte": "bedf39baa35812ea33a1cb294311c9d3c33dce3ff207d8e9e2f1fd7eddde4861",
+        "tiree": false
+      },
+      {
+        "id": "env-314",
+        "citation": "Un prix autour de 100 euros le mégawattheure est trop élevé pour un pays dont l'électricité est produite à 95 % sans énergie fossile. Le plan vise environ 75 euros pour le nouveau nucléaire et moins de 50 euros pour les industriels exposés à la concurrence internationale.",
+        "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+        "empreinte": "cba38bded528daeeca02dada10317c056466774b22fb1084462a1687a57b7544",
+        "tiree": false
+      },
+      {
+        "id": "env-318",
+        "citation": "Gabriel Attal veut alléger les règles des forages géothermiques, pour que les forages les moins profonds puissent s'exécuter sans formalité superflue.",
+        "url": "https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques",
+        "empreinte": "cf77ed5ccdd0a2273450459ffa00ed026fe53dc4710c07915592c356f61d1e3e",
+        "tiree": false
+      },
+      {
+        "id": "env-322",
+        "citation": "Gabriel Attal veut faire de la France la première économie circulaire au monde, avec un objectif : couvrir à terme 30 % des besoins grâce à la réutilisation et au recyclage.",
+        "url": "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire",
+        "empreinte": "d72e7bce88fcd0a2729cb243d0f36624d44dfeb1ac2755bbacc89fc41e4ae905",
+        "tiree": false
+      },
+      {
+        "id": "env-304",
+        "citation": "Six cents millions d'euros redéployés et des prêts de long terme : le plan Eau financé sans impôt nouveau.",
+        "url": "https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant",
+        "empreinte": "db68e8a3e2b8cf8e17b4e397ee54f94bc4de3cc35d205d7e9283479e3c60e598",
+        "tiree": false
+      },
+      {
+        "id": "env-311",
+        "citation": "Des prix de l'électricité stables pendant cinq ans, pour que les entreprises puissent investir en France.",
+        "url": "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite",
+        "empreinte": "e28f18a4dc93eae36cdd3214d45e83ae871fad3e7b4b4ffcae4b7872e6b20a0d",
+        "tiree": false
+      },
+      {
+        "id": "env-324",
+        "citation": "Étendre le bonus électrique aux voitures d'occasion, pour rendre l'électrique accessible à ceux qui n'achètent pas de voiture neuve.",
+        "url": "https://attalpresident.fr/programme/mesures/bonus-voiture-electrique-occasion",
+        "empreinte": "f1983ec093eb57f3a843bbf25c102d45c6408c0386418f01e36a99b335d25f85",
+        "tiree": false
+      },
+      {
+        "id": "env-317",
+        "citation": "Un délai maximal de 90 jours pour répondre à toute demande de subvention à la géoénergie.",
+        "url": "https://attalpresident.fr/programme/mesures/reponse-subvention-quatre-vingt-dix-jours",
+        "empreinte": "fd0660b06ab3b1e2a1fec32d8806d3a764ad8568ee3277edb6398f98474d2a9c",
+        "tiree": false
+      }
+    ]
   }
 ]

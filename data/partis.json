@@ -763,6 +763,151 @@
         "titre": "Mesure : Interdire les réseaux sociaux aux moins de quinze ans",
         "url": "https://attalpresident.fr/programme/mesures/reseaux-sociaux-moins-de-quinze-ans",
         "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Punir les propriétaires d’animaux d’une amende dès le premier acte de maltraitance",
+        "url": "https://attalpresident.fr/programme/mesures/amende-des-le-premier-acte-maltraitance",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Encadrer les ventes d'animaux en ligne",
+        "url": "https://attalpresident.fr/programme/mesures/encadrer-ventes-animaux-en-ligne",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Créer un fichier national recensant les personnes interdites de détenir un animal",
+        "url": "https://attalpresident.fr/programme/mesures/fichier-interdits-de-detention",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Appliquer effectivement les sanctions contre les animaleries",
+        "url": "https://attalpresident.fr/programme/mesures/sanctions-animaleries-appliquees",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Supprimer les salons du chiot et du chaton",
+        "url": "https://attalpresident.fr/programme/mesures/supprimer-salons-du-chiot",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Instaurer un bouclier tarifaire sur le prix de l’eau",
+        "url": "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Créer un ministère de l'Eau pour centraliser la gestion de l’eau par la création d’un “ministère de l’eau”",
+        "url": "https://attalpresident.fr/programme/mesures/ministere-de-l-eau",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Un plan Eau sans impôts nouveaux",
+        "url": "https://attalpresident.fr/programme/mesures/plan-eau-a-euro-constant",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Réparer les cinq cents réseaux d'eau les plus vétustes",
+        "url": "https://attalpresident.fr/programme/mesures/reparer-cinq-cents-reseaux-eau",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Soutenir les petites retenues d'eau agricoles",
+        "url": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Lever tous les obstacles à la réutilisation des eaux usées",
+        "url": "https://attalpresident.fr/programme/mesures/reutilisation-eaux-usees",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Renforcer les sanctions contre les contrevenants aux alertes sécheresse",
+        "url": "https://attalpresident.fr/programme/mesures/sanctions-alertes-secheresse",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Réduire de moitié les émissions de GES en dix ans",
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Simplifier et mieux contrôler l’accès au label Reconnu garant de l'environnement des artisans",
+        "url": "https://attalpresident.fr/programme/mesures/simplifier-label-rge-artisans",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Garantir la stabilité des prix de l'électricité sur cinq ans",
+        "url": "https://attalpresident.fr/programme/mesures/stabilite-prix-electricite",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Réduire notre dépendance énergétique",
+        "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Doubler les subventions à la géoénergie",
+        "url": "https://attalpresident.fr/programme/mesures/doubler-subventions-geoenergie",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Multiplier par cinq les capacités de production en géoénergie d’ici 2035",
+        "url": "https://attalpresident.fr/programme/mesures/quintupler-capacites-geoenergie",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Répondre à toute demande de subvention pour la géoénergie en moins de 90 jours",
+        "url": "https://attalpresident.fr/programme/mesures/reponse-subvention-quatre-vingt-dix-jours",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Simplifier les règles des forages géothermiques",
+        "url": "https://attalpresident.fr/programme/mesures/simplifier-forages-geothermiques",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Développer la recherche sur la fusion nucléaire au niveau européen",
+        "url": "https://attalpresident.fr/programme/mesures/fusion-nucleaire-europe",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Réutiliser et valoriser les déchets nucléaires",
+        "url": "https://attalpresident.fr/programme/mesures/valoriser-dechets-nucleaires",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Financer la moitié des boîtiers E85 pour voiture",
+        "url": "https://attalpresident.fr/programme/mesures/boitiers-e85",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Devenir la première économie circulaire au monde",
+        "url": "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Un bonus pour l'achat d'une voiture électrique d'occasion",
+        "url": "https://attalpresident.fr/programme/mesures/bonus-voiture-electrique-occasion",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Accélérer les projets de minage de lithium dans le Massif central et en Alsace",
+        "url": "https://attalpresident.fr/programme/mesures/lithium-massif-central-alsace",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Le leasing électrique pour les travailleurs de première ligne",
+        "url": "https://attalpresident.fr/programme/mesures/leasing-electrique-premiere-ligne",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Renforcer la PAC",
+        "url": "https://attalpresident.fr/programme/mesures/pac-moyens-renforces",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Une voiture électrique française à 10 000 euros",
+        "url": "https://attalpresident.fr/programme/mesures/voiture-electrique-dix-mille-euros",
+        "empreinte": "sha256:fictif"
       }
     ]
   },

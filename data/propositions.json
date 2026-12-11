@@ -4931,5 +4931,175 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-301",
+    "theme": "ecologie",
+    "texte_neutre": "Interdire les salons où l'on vend des chiots et des chatons.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Supprimer les salons du chiot et du chaton, où l'animal est exposé comme un produit.",
+        "url": "https://attalpresident.fr/programme/mesures/supprimer-salons-du-chiot"
+      }
+    ],
+    "explication": "Ces salons sont des foires où des éleveurs ou des vendeurs proposent des animaux qu'on peut acheter sur place. La vente de chiots et de chatons en animalerie est déjà interdite. La mesure étendrait cette interdiction aux salons.",
+    "sources": [
+      "src-ministere-de-l-agriculture-2026-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-11",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-305",
+    "theme": "ecologie",
+    "texte_neutre": "Réparer d'ici 2035 les 500 réseaux de distribution d'eau qui fuient le plus, pour économiser 1 000 milliards de litres par an.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Mille milliards de litres d'eau économisés par an d'ici 2035 en réparant les 500 réseaux de distribution qui fuient le plus.",
+        "url": "https://attalpresident.fr/programme/mesures/reparer-cinq-cents-reseaux-eau"
+      }
+    ],
+    "explication": "Une partie de l'eau potable se perd dans des canalisations qui fuient avant d'arriver au robinet. Les 500 réseaux qui perdent le plus d'eau seraient réparés d'ici 2035. Selon les auteurs de la mesure, cela économiserait 1 000 milliards de litres par an.",
+    "sources": [
+      "src-office-francais-de-la-biodiversite-ofb-2021-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-11",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-308",
+    "theme": "ecologie",
+    "texte_neutre": "Alourdir les sanctions contre ceux qui ne respectent pas les restrictions d'eau en période de sécheresse.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Des sanctions renforcées contre ceux qui ignorent les restrictions d'eau en période de sécheresse.",
+        "url": "https://attalpresident.fr/programme/mesures/sanctions-alertes-secheresse"
+      }
+    ],
+    "explication": "En période de sécheresse, le préfet peut limiter ou suspendre certains usages de l'eau. Ne pas respecter ces restrictions est déjà puni d'une amende. Les sanctions seraient plus lourdes.",
+    "sources": [
+      "src-service-public-fr-dila-premier-ministre-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-11",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-323",
+    "theme": "ecologie",
+    "texte_neutre": "Créer une filière européenne de recyclage des métaux critiques et de raffinage des terres rares.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal propose donc de créer une véritable filière européenne de recyclage des métaux critiques, mais également de raffinage des terres rares.",
+        "url": "https://attalpresident.fr/programme/mesures/premiere-economie-circulaire"
+      }
+    ],
+    "explication": "Les métaux critiques, comme le lithium ou le cobalt, et les terres rares servent à fabriquer des batteries, des éoliennes ou des appareils électroniques. Leur raffinage se fait surtout en Chine. L'Europe récupérerait ces métaux dans les produits usagés et les traiterait sur son sol.",
+    "sources": [
+      "src-service-de-recherche-du-parlement-europe-2025-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-11",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-326",
+    "theme": "ecologie",
+    "texte_neutre": "Mettre en place une location longue durée de voitures électriques pour les travailleurs de première ligne.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Un leasing de voitures électriques destiné aux travailleurs de première ligne.",
+        "url": "https://attalpresident.fr/programme/mesures/leasing-electrique-premiere-ligne"
+      }
+    ],
+    "explication": "Avec une location longue durée, on paie un loyer chaque mois pour utiliser une voiture sans l'acheter. Une formule de ce type existe déjà pour les ménages les plus modestes. Elle serait aussi proposée aux travailleurs de première ligne.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-2025-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-11",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-11",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
