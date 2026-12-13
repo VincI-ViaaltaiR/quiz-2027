@@ -5645,5 +5645,181 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-488",
+    "theme": "ecologie",
+    "texte_neutre": "Rénover les barrages hydroélectriques, augmenter leur puissance et les laisser sous la gestion d'EDF.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Les barrages hydroélectriques seront rénovés, leur puissance améliorée et ils resteront dans le giron d’EDF.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+      }
+    ],
+    "explication": "Les barrages hydroélectriques seraient rénovés et modernisés pour produire plus d'électricité. Ils resteraient gérés par EDF, qui exploite déjà la plus grande partie de ces barrages en France.",
+    "sources": [
+      "src-senat-commission-des-affaires-economique-2026-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-497",
+    "theme": "ecologie",
+    "texte_neutre": "Alléger l'obligation de contrôle technique des véhicules.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Alléger l’obligation du contrôle technique.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/"
+      }
+    ],
+    "explication": "Le contrôle technique vérifie à intervalles réguliers l'état d'un véhicule : freins, éclairage, pollution… Il est déjà obligatoire pour les voitures. La mesure le rendrait moins contraignant pour les propriétaires.",
+    "sources": [
+      "src-service-public-fr-dila-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-498",
+    "theme": "ecologie",
+    "texte_neutre": "Supprimer définitivement les zones à faibles émissions.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Acter la suppression définitive des zones à faibles émissions.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/"
+      }
+    ],
+    "explication": "Les zones à faibles émissions sont des secteurs urbains où la circulation des véhicules les plus polluants est limitée ou interdite, selon leur vignette Crit'Air. Ces zones seraient supprimées définitivement.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-10-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-504",
+    "theme": "ecologie",
+    "texte_neutre": "Supprimer l'interdiction européenne des véhicules thermiques prévue pour 2035.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Supprimer l’interdiction des véhicules thermiques à l’horizon 2035 imposée par l’UE.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/"
+      }
+    ],
+    "explication": "Une règle européenne prévoit qu'à partir de 2035, les voitures et camionnettes neuves devront être à zéro émission, ce qui exclut les moteurs à essence et diesel. La mesure supprimerait cette règle : on pourrait continuer à vendre des véhicules thermiques neufs après 2035.",
+    "sources": [
+      "src-parlement-europeen-2023-02"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-505",
+    "theme": "ecologie",
+    "texte_neutre": "Utiliser la chaleur dégagée par les centres de données pour alimenter les réseaux de chauffage urbain.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Tirer parti du refroidissement des centres de données pour le chauffage urbain (des datacenters vers les Smart Cities).",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/"
+      }
+    ],
+    "explication": "Un réseau de chauffage urbain amène la chaleur d'une installation centrale jusqu'à plusieurs bâtiments, par des canalisations. Les serveurs des centres de données produisent de la chaleur en fonctionnant : elle serait récupérée pour alimenter ces réseaux.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-2025-03",
+      "src-ministere-de-la-transition-ecologique-2018-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

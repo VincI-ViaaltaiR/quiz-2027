@@ -15075,5 +15075,275 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-ecologie",
+    "parti": "dlf",
+    "theme": "ecologie",
+    "graine": "dlf-ecologie-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "env-498",
+        "citation": "Acter la suppression définitive des zones à faibles émissions.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "00eeab948de8de655abfffacfd9c2a4420de9bc67fd06a26249add06256c50fb",
+        "tiree": true
+      },
+      {
+        "id": "env-488",
+        "citation": "Les barrages hydroélectriques seront rénovés, leur puissance améliorée et ils resteront dans le giron d’EDF.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "0391a6c0403d542ed5a2eaa248bed5a356c363a62f4ec748e5c0a5216bf45ee8",
+        "tiree": true
+      },
+      {
+        "id": "env-504",
+        "citation": "Supprimer l’interdiction des véhicules thermiques à l’horizon 2035 imposée par l’UE.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "0421da7642602a02e0717a86d92b44fb1bba4626b78376f0cac016591cf09320",
+        "tiree": true
+      },
+      {
+        "id": "env-497",
+        "citation": "Alléger l’obligation du contrôle technique.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "0a9ae75526ab6755a6030aed75983af344296c520273effdf3d83955b5e429d8",
+        "tiree": true
+      },
+      {
+        "id": "env-505",
+        "citation": "Tirer parti du refroidissement des centres de données pour le chauffage urbain (des datacenters vers les Smart Cities).",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "10f7d3632eb4bb7bddfa41fb872363838a257ead073dd6b6e0832ab0e42dc994",
+        "tiree": true
+      },
+      {
+        "id": "env-489",
+        "citation": "Les trains diesel de la SNCF seront enfin remplacés par des trains Alstom à hydrogène pour développer progressivement toute la filière hydrogène (fabriqué à partir d’électricité) en France.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "116f2742cf3ad589923f08e4ab8c36d94b6aeff2218a0db9b3328be1c606aa87",
+        "tiree": false
+      },
+      {
+        "id": "env-496",
+        "citation": "Sanctuariser le permis à vie en mettant fin à la directive européenne qui institue une visite médicale obligatoire tous les 15 ans.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "193bd0176ef9b29261d8af5061e6dedb9cce86618bdfbff1b5835d622ed117f9",
+        "tiree": false
+      },
+      {
+        "id": "env-499",
+        "citation": "Revenir aux 90 km/h sur les routes départementales",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "1c0173608d42e9b375fdfd1fdf61ff3dcd2d39b990cac67237e155f767d87e07",
+        "tiree": false
+      },
+      {
+        "id": "env-484",
+        "citation": "Encourager la régénération des sols et lutter contre l’érosion et la perte de terres arables par l’accompagnement des pratiques d’agriculture de conservation.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "2aabe37ecc1930f8ac496a742ffa2a96384eb603256fd6910ea1f89aa83acbd6",
+        "tiree": false
+      },
+      {
+        "id": "env-469",
+        "citation": "Rompre les accords déloyaux de libre-échange signés par la Commission de Bruxelles, CETA, Nouvelle-Zélande, Kenya, Ukraine et Mercosur (s’il était approuvé contre l’avis de la France) en application du compromis de Luxembourg.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "2eab5cfea04b56f8cd964e73128d04766e70508986d189f5ff3b37bb65464a4d",
+        "tiree": false
+      },
+      {
+        "id": "env-478",
+        "citation": "créer un label unique « Produit en France » pouvant aussi être décliné dans les départements « Produit en France – Nom du département ».",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "32cedb4ba4ac22980b42d37cfabe021b0fb8278111d0b1ad239995514066c4f6",
+        "tiree": false
+      },
+      {
+        "id": "env-494",
+        "citation": "Financer la moitié du coût du permis de conduire en échange d’un travail d’intérêt général dans une collectivité, comme cela fonctionne depuis des années à Yerres, en Essonne.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "3cfda2864bb9d81f91f492ea1693903285d46653927970d5fd28fbc6e98e97d8",
+        "tiree": false
+      },
+      {
+        "id": "env-503",
+        "citation": "Développer le transport par voie ferrée (ferroutage) pour réduire le trafic des camions et réduire la pollution.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "4447a78e12efeaf01c7b5d8f8826b613d52f14ce10c81f68f99252333c832ee9",
+        "tiree": false
+      },
+      {
+        "id": "env-472",
+        "citation": "Sortir de la Politique Agricole Commune en rétablissant une politique agricole nationale, à l’exemple de la Suisse ou du Canada.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "475e19ae0539c49c22c9273a71720e9ea67ac5d07fc3f6551f84f855dba4ce4f",
+        "tiree": false
+      },
+      {
+        "id": "env-474",
+        "citation": "Comme les Suisses ou les Canadiens le font, des « primes tricolores » remplaceront les « primes PAC » pour compenser la différence entre le prix mondial fluctuant et le prix garanti permettant aux exploitants de vivre dignement.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "58793151231b5c42b64f2bab4af5c89be3f2db2c20e7926e9d109619e2d35813",
+        "tiree": false
+      },
+      {
+        "id": "env-500",
+        "citation": "Rendre gratuites les autoroutes autour de l’Île-de-France (et favoriser ainsi son contournement) afin de limiter le trafic des poids lourds qui utilisent et saturent le réseau routier francilien pour se rendre dans d’autres régions.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "66aa6c8f843a861f77349361f722322b7b0dc0f9a7fea24d4be6f7345544141d",
+        "tiree": false
+      },
+      {
+        "id": "env-501",
+        "citation": "Interdire totalement la circulation des poids lourds sur les autoroutes de 7 h à 22 h les jours de grandes affluences (départ et retour de vacances/week-ends prolongés) afin de lutter contre les bouchons provoqués par les camions en transit.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "7ac42779ff471b5513d79264db920017648579dcffe1ab8ae5b0b5f887e824a6",
+        "tiree": false
+      },
+      {
+        "id": "env-479",
+        "citation": "Réserver aux producteurs français 50% puis progressivement 80% des commandes publiques, notamment des cantines scolaires et de la restauration collective.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "8a5c4b040fd0f82516d1e16c84fc8f1116c7a127c4c1a96f33ba292f43a02cdc",
+        "tiree": false
+      },
+      {
+        "id": "env-470",
+        "citation": "Se mobiliser pour instaurer une exception agricole au sein de l’OMC",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "946fcfc0c1a8b476579cb0bab20c37339b60236006c81d3bf693c127475923c3",
+        "tiree": false
+      },
+      {
+        "id": "env-471",
+        "citation": "bloquer les importations de produits qui ne respectent aucune de nos normes sanitaires",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "9cf77e818be9dc39f53e68eed3034a32b38ae37d47d29a3eff8d00c3a8c669e4",
+        "tiree": false
+      },
+      {
+        "id": "env-480",
+        "citation": "Encourager les circuits courts et autoriser la vente libre de céréales entre producteurs et éleveurs pour limiter les marges des intermédiaires.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "a3224c079c39a6a0ea2c8a33a9ea642d06ad6ec64d19966c28ed76883a6bb314",
+        "tiree": false
+      },
+      {
+        "id": "env-477",
+        "citation": "Rétablir et garantir les avantages fiscaux du gazole non routier.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "b30d29c5ae4a26c1c8187905409300a8537d6bf04d665d23d9eb0714c6368d4d",
+        "tiree": false
+      },
+      {
+        "id": "env-473",
+        "citation": "Revenir à une politique agricole nationale, échappant aux délires bureaucratiques de la Commission de Bruxelles et simplifiant les procédures (fin du pacte vert européen, des quotas de jachères, etc).",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "b5a50ba684e1336c8bcb38c1fd37c70ae74ea1ceb0902856b870a0b2e3da8d41",
+        "tiree": false
+      },
+      {
+        "id": "env-483",
+        "citation": "Promouvoir une agriculture durable et résiliente en rémunérant les services rendus par les agriculteurs dans les zones à handicap naturel, notamment pour l’entretien des haies et les pratiques traditionnelles qui préservent les milieux naturels.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "b6c667c799e074a7042fbfc2b658f38ad37fffae7750a4c1a77c117a5ef29834",
+        "tiree": false
+      },
+      {
+        "id": "env-476",
+        "citation": "Supprimer les cotisations sociales agricoles qui pèsent sur nos exploitations afin de rendre nos productions plus compétitives face à la concurrence européenne et remplacer leur produits par une très légère taxe sur la grande distribution.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "bcd4964caa4152c226e2b5dc79cc4e0d2f59098ca59ff234419c2c729b4c9f8d",
+        "tiree": false
+      },
+      {
+        "id": "env-493",
+        "citation": "Stopper les projets éoliens qui produisent une énergie intermittente pour un coût faramineux (9 milliards d’euros en 2025) et défigurent nos campagnes et nos littoraux.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "bce7617f1fec4dc824dcc3426c4610e049b7a2bafa43dc319b84d3058c648d2b",
+        "tiree": false
+      },
+      {
+        "id": "env-490",
+        "citation": "Annuler notamment le transfert obligatoire de la compétence « eau » aux intercommunalités.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "bf51fb574aea43f49a2d3574c3d0ea7c818b15a4bdbb9e82e137cc97e207ef2d",
+        "tiree": false
+      },
+      {
+        "id": "env-491",
+        "citation": "dissoudre l’Office Français de la Biodiversité (OFB), en rattachant ses fonctionnaires directement aux préfectures.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "bf792ef6c8a5f5a6298098cd19ac057a97c6b1020060531c5dad39b4df79a827",
+        "tiree": false
+      },
+      {
+        "id": "env-502",
+        "citation": "Réaliser les aménagements nécessaires sur les réseaux routiers et combler notamment les nids-de-poule, extrêmement dangereux pour les motards.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "c637da3990c26f2e1487387d41dfb2102c5d2ca177e117ea55f66ee33848f307",
+        "tiree": false
+      },
+      {
+        "id": "env-481",
+        "citation": "Empêcher l’accaparement des terres et la spéculation par des fonds d’investissement notamment étrangers en modifiant la législation des SAFER.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "c89f671e512bec3cb55eb8548f180f80f0c95d285b17a9273a7776420bfaab50",
+        "tiree": false
+      },
+      {
+        "id": "env-487",
+        "citation": "En outre, nus relancerons et donnerons des moyens au projet Astrid.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "d65839285e55f1f5a82f7b1b1c0e2950a12f0511f1042a0ed05bc3f3fe96e2b9",
+        "tiree": false
+      },
+      {
+        "id": "env-486",
+        "citation": "Un vaste programme de recherche et développement pour développer les filières de réacteurs à neutrons rapides sera lancé.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "d877540693178a71d6e2432cf92ce54c20dd5b67db384367c51556ec7bae0513",
+        "tiree": false
+      },
+      {
+        "id": "env-485",
+        "citation": "Les programmes de construction des EPR2 et de déploiement des petits réacteurs modulaires français pour remplacer nos centrales en fin de vie seront accélérés.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "d99f7c27203ab35022d3e34d00ee8a2543642afdff801bc33a21b9854699380b",
+        "tiree": false
+      },
+      {
+        "id": "env-492",
+        "citation": "Maintenir et rénover le réseau ferroviaire traditionnel qui irrigue l’ensemble de nos territoires et supprimer l’ouverture à une concurrence faussée qui empêche toute péréquation tarifaire et menace, à terme, les lignes non rentables.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "dd68a1a3cf3399dcda82a308a68b601769a0a6e8daa82bcaede490ca1fe8adc0",
+        "tiree": false
+      },
+      {
+        "id": "env-482",
+        "citation": "Sauver la filière bio en respectant les calendriers de versement des aides, en les revalorisant, et en contrôlant les importations de produits bio qui ne respectent pas nos normes.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "e20b5bc0096c218c715395ed4873077315b5302b0d7052c0c312baa1b400558b",
+        "tiree": false
+      },
+      {
+        "id": "env-475",
+        "citation": "Ces prix garantis seront rétablis sur quelques grandes productions agricoles (lait, viande, céréales) assortis de quotas de production. Ils seront ajustés année après année au terme d’une conférence agricole entre le Ministère et les syndicats.",
+        "url": "https://www.debout-la-france.fr/projet/agriculture/",
+        "empreinte": "e695c79ef3f065d88d1e99c08f0b0e59a3ce34d073648aeba897d7383fb32a43",
+        "tiree": false
+      },
+      {
+        "id": "env-495",
+        "citation": "Suppression du permis à points qui est une usine à gaz (comme en Belgique ou en Suède), tout en luttant contre les vrais chauffards qui roulent sans permis avec des sanctions pénales fortes.",
+        "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "ff5a50fc62a05cdd8926b9b4b96a2b8cb8332c2075d30dc37cf2e88f0a4d37c2",
+        "tiree": false
+      }
+    ]
   }
 ]

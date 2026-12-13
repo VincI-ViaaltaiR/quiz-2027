@@ -1812,5 +1812,82 @@
     "date": "2026-05-07",
     "citation": "C’est ce nouveau modèle industriel d’une production de série avec une large part de préfabrication en usine",
     "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-01",
+    "titre": "Contrôle technique d'une voiture (catégorie M1)",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33354",
+    "date": "2026-01-01",
+    "citation": "est soumis à un contrôle technique périodique obligatoire quelle que soit la source d'énergie utilisée",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-commission-europeenne-dg-climate-action-2023-03",
+    "titre": "Fit for 55: EU reaches new milestone to make all new cars and vans zero-emission from 2035",
+    "auteur": "Commission européenne (DG Climate Action)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://climate.ec.europa.eu/news-other-reads/news/fit-55-eu-reaches-new-milestone-make-all-new-cars-and-vans-zero-emission-2035-2023-03-28_en",
+    "date": "2023-03-28",
+    "citation": "The direction of travel is clear: in 2035, new cars and vans must have zero emissions.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-senat-commission-des-affaires-economique-2026-04",
+    "titre": "Rapport n° 498 (2025-2026) sur la proposition de loi visant à relancer les investissements dans le secteur de l'hydroélectricité pour contribuer à la transition énergétique",
+    "auteur": "Sénat, commission des affaires économiques (rapporteurs D. Gremillet, P. Chauvet, J.-J. Michau, F. Gay)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l25-498/l25-498_mono.html",
+    "date": "2026-04-01",
+    "citation": "Électricité de France (EDF), société anonyme d'intérêt national dont le capital est intégralement détenu par l'État, qui couvre environ 70 % de la production hydroélectrique grâce à ses près de 300 concessions",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-10-b",
+    "titre": "Circuler en zone à faibles émissions mobilité (ZFE ou ZFE-m)",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/entreprendre/vosdroits/F38025",
+    "date": "2026-10-05",
+    "citation": "Les zones à faibles émissions mobilité (ZFE ou ZFE-m) sont des territoires dans lesquels la circulation des véhicules les plus polluants peut être restreinte afin de réduire la pollution de l'air. Les véhicules y circulant doivent disposer d'une vignette Crit'Air permettant d'identifier leur niveau de pollution et attestant ainsi s'ils sont autorisés à circuler.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-2025-03",
+    "titre": "Les réseaux de chaleur",
+    "auteur": "Ministère de la Transition écologique",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/reseaux-chaleur",
+    "date": "2025-03-26",
+    "citation": "Il comprend une ou plusieurs unités de production de chaleur, un réseau de distribution primaire",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-2018-08",
+    "titre": "Chaleur de récupération des processus industriels",
+    "auteur": "Ministère de la Transition écologique",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/chaleur-recuperation-processus-industriels",
+    "date": "2018-08-23",
+    "citation": "La chaleur de récupération (ou chaleur fatale) est la chaleur générée par un procédé",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-parlement-europeen-2023-02",
+    "titre": "Zéro émission de CO2 pour les véhicules et les camionnettes neuves en 2035",
+    "auteur": "Parlement européen",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.europarl.europa.eu/news/fr/press-room/20230210IPR74715/fit-for-55-zero-co2-emissions-for-new-cars-and-vans-in-2035",
+    "date": "2023-02-14",
+    "citation": "l'objectif à l'échelle du parc de l'UE vise à réduire de 100% les émissions de CO2 produites par les voitures et les camionnettes neuves par rapport à 2021.",
+    "verifie_le": "2026-12-13"
   }
 ]
