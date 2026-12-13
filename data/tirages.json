@@ -15050,5 +15050,30 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "pcf-ecologie",
+    "parti": "pcf",
+    "theme": "ecologie",
+    "graine": "pcf-ecologie-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "env-467",
+        "citation": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "40a1057d2b4797f2b4711b03a7c401be3d6d81332f10572328e953b8fd132a0a",
+        "tiree": true
+      },
+      {
+        "id": "env-468",
+        "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "aa41a28190820abcd6e9497e41aac9adac75e7f4c00232ddde31f9008cc28f60",
+        "tiree": true
+      }
+    ]
   }
 ]

@@ -1779,5 +1779,38 @@
     "date": "2026-01-21",
     "citation": "Cette opération est actuellement réalisée en Russie par Tenex, filiale de Rosatom, dans le cadre d’un contrat passé avec EDF, qui court jusqu’en 2032.",
     "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-cour-des-comptes-2025-01",
+    "titre": "La filière EPR : une dynamique nouvelle, des risques persistants",
+    "auteur": "Cour des comptes",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ccomptes.fr/fr/publications/la-filiere-epr-une-dynamique-nouvelle-des-risques-persistants",
+    "date": "2025-01-14",
+    "citation": "Le gouvernement a annoncé en février 2022 un programme de construction de trois paires de réacteurs EPR 2",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-autorite-de-surete-nucleaire-asn-aujourd-2024-06",
+    "titre": "ASN Report 2023",
+    "auteur": "Autorité de sûreté nucléaire (ASN), aujourd'hui ASNR",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://regulation-oversight.asnr.fr/annual_report/2023gb/12/",
+    "date": "2024-06-26",
+    "citation": "design of the EPR 2 reactor differs from that of the EPR, with a number of simplifications to facilitate construction",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-autorite-de-surete-nucleaire-et-de-radio-2026-05",
+    "titre": "Les petits réacteurs modulaires (PRM) et leurs combustibles",
+    "auteur": "Autorité de sûreté nucléaire et de radioprotection (ASNR)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://reglementation-controle.asnr.fr/controle/petits-reacteurs-modulaires/les-petits-reacteurs-modulaires-prm",
+    "date": "2026-05-07",
+    "citation": "C’est ce nouveau modèle industriel d’une production de série avec une large part de préfabrication en usine",
+    "verifie_le": "2026-12-13"
   }
 ]

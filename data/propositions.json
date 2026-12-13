@@ -5577,5 +5577,73 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-467",
+    "theme": "ecologie",
+    "texte_neutre": "Doubler d'ici 2050 la production d'électricité stable et bas carbone, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "La mesure prévoit de doubler d'ici 2050 la production d'électricité stable et bas carbone. Pour y arriver, elle compte autant sur les énergies renouvelables que sur le nucléaire.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-468",
+    "theme": "ecologie",
+    "texte_neutre": "Construire d'ici 2050 vingt réacteurs nucléaires de type EPR2 et 12 petits réacteurs, au sein d'une filière nucléaire publique.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "L'EPR2 est une version simplifiée du réacteur EPR. Le gouvernement en a annoncé six en février 2022, et la mesure en prévoit vingt, plus douze petits réacteurs, moins puissants et en grande partie fabriqués en usine. Une filière nucléaire publique se chargerait de ces constructions.",
+    "sources": [
+      "src-cour-des-comptes-2025-01",
+      "src-autorite-de-surete-nucleaire-asn-aujourd-2024-06",
+      "src-autorite-de-surete-nucleaire-et-de-radio-2026-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
