@@ -5992,5 +5992,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-144",
+    "theme": "securite",
+    "texte_neutre": "Créer un registre national obligatoire des groupes de plus de 20 caravanes, pour suivre leurs déplacements d'un lieu à l'autre.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal propose un registre national obligatoire qui répertorie les groupes de plus de 20 caravanes et assure leur suivi d'un déplacement à l'autre.",
+        "url": "https://attalpresident.fr/programme/mesures/registre-national-grands-convois"
+      }
+    ],
+    "explication": "Les groupes qui voyagent avec plus de 20 caravanes devraient obligatoirement s'inscrire dans un registre national. Ce fichier servirait à suivre leurs déplacements d'un lieu à l'autre.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-169",
+    "theme": "securite",
+    "texte_neutre": "Accompagner et protéger les victimes dès leur premier signalement, et les tenir informées des suites données à leur témoignage.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Dès le premier signalement, les victimes doivent être accompagnées, protégées et informées de ce qui a été fait de leur parole.",
+        "url": "https://attalpresident.fr/programme/mesures/premiers-actes-quarante-huit-heures"
+      }
+    ],
+    "explication": "Une victime serait accompagnée et protégée dès qu'elle signale les faits. On la tiendrait aussi au courant de ce qui est fait après son témoignage.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-184",
+    "theme": "securite",
+    "texte_neutre": "Contrôler les financements venus de l'étranger pour les lieux de culte, dès 1 000 euros.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Contrôler les financements étrangers des lieux de culte dès 1 000 euros",
+        "url": "https://attalpresident.fr/programme"
+      }
+    ],
+    "explication": "La loi oblige déjà les associations qui gèrent un lieu de culte à déclarer les dons venus de l'étranger, mais à partir d'un seuil plus élevé. Le contrôle commencerait dès 1 000 euros.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2025-12-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-188",
+    "theme": "securite",
+    "texte_neutre": "Réduire au moins de moitié la dépendance des équipements militaires aux fournisseurs situés hors d'Europe.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Diviser au moins par deux la dépendance des équipements militaires aux fournisseurs hors d'Europe.",
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-dependance-militaire"
+      }
+    ],
+    "explication": "Certains matériels militaires français dépendent de fournisseurs étrangers, surtout américains. La mesure vise à réduire au moins de moitié la dépendance aux fournisseurs situés hors d'Europe.",
+    "sources": [
+      "src-assemblee-nationale-commission-de-la-def-2026-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-193",
+    "theme": "securite",
+    "texte_neutre": "Augmenter dès le premier budget la part européenne des achats de défense français, puis défendre au Conseil européen cette règle comme condition des financements communs.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs.",
+        "url": "https://attalpresident.fr/programme/mesures/preference-europeenne-defense"
+      }
+    ],
+    "explication": "Dès le premier budget, la France achèterait une plus grande part de son matériel de défense en Europe. Elle demanderait ensuite au Conseil européen, qui réunit les chefs d'État ou de gouvernement de l'Union, de faire de cette règle une condition des financements européens communs.",
+    "sources": [
+      "src-union-europeenne-eur-lex-2016-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

@@ -1955,5 +1955,38 @@
     "date": "2016-10-24",
     "citation": "Une fois chiffré, faute d'avoir la clé spécifique, un message est inaccessible et illisible",
     "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2025-12-b",
+    "titre": "Comment une association cultuelle doit déclarer des financements étrangers du culte ?",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/associations/vosdroits/F36412",
+    "date": "2025-12-05",
+    "citation": "l'obligation de déclaration s'impose, dès que le montant perçu, sur une année comptable, dépasse 15 300 €.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-de-la-def-2026-04",
+    "titre": "Rapport d'information sur les dépendances militaires de la France vis-à-vis de l'étranger (n° 2617)",
+    "auteur": "Assemblée nationale, commission de la défense nationale et des forces armées",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B2617.html",
+    "date": "2026-04-01",
+    "citation": "Certains équipements ne sont pas produits en France du fait des choix réalisés ces trente dernières années. […] Les États-Unis sont prédominants dans ces dépendances en raison de leur avance technologique",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-union-europeenne-eur-lex-2016-06",
+    "titre": "Traité sur l'Union européenne (version consolidée 2016), article 15",
+    "auteur": "Union européenne (EUR-Lex)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://eur-lex.europa.eu/eli/treaty/teu_2016/art_15/oj/fra/pdf",
+    "date": "2016-06-07",
+    "citation": "Le Conseil européen est composé des chefs d'État ou de gouvernement des États membres",
+    "verifie_le": "2026-12-13"
   }
 ]

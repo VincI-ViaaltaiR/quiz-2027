@@ -16294,5 +16294,401 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-securite",
+    "parti": "renaissance",
+    "theme": "securite",
+    "graine": "renaissance-securite-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "sec-188",
+        "citation": "Diviser au moins par deux la dépendance des équipements militaires aux fournisseurs hors d'Europe.",
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-dependance-militaire",
+        "empreinte": "034c3ea583822479fc182684b5fc8b2dc4e380b0ab6006b759682a779e17f01c",
+        "tiree": true
+      },
+      {
+        "id": "sec-144",
+        "citation": "Gabriel Attal propose un registre national obligatoire qui répertorie les groupes de plus de 20 caravanes et assure leur suivi d'un déplacement à l'autre.",
+        "url": "https://attalpresident.fr/programme/mesures/registre-national-grands-convois",
+        "empreinte": "0ee1e1a2380c8bd9d1d0ef7445ff09fc44d4f3b221e129ae287baea66cca4328",
+        "tiree": true
+      },
+      {
+        "id": "sec-169",
+        "citation": "Dès le premier signalement, les victimes doivent être accompagnées, protégées et informées de ce qui a été fait de leur parole.",
+        "url": "https://attalpresident.fr/programme/mesures/premiers-actes-quarante-huit-heures",
+        "empreinte": "0efba4e43678bdae5a290bfb468fb4897de6298c6eb40bf16078488c92edb8a6",
+        "tiree": true
+      },
+      {
+        "id": "sec-184",
+        "citation": "Contrôler les financements étrangers des lieux de culte dès 1 000 euros",
+        "url": "https://attalpresident.fr/programme",
+        "empreinte": "1024c2a6f8b57c66d150767ae84274b1d859ef4d45961cf14a273b8068d43049",
+        "tiree": true
+      },
+      {
+        "id": "sec-193",
+        "citation": "Gabriel Attal veut augmenter la part européenne des achats de défense français dès le premier budget, puis défendre la même règle au Conseil européen comme condition des financements communs.",
+        "url": "https://attalpresident.fr/programme/mesures/preference-europeenne-defense",
+        "empreinte": "210cc83bd6b3855679892126b952f6b2dc298a1f108c982f1d20c8a9bd39338a",
+        "tiree": true
+      },
+      {
+        "id": "sec-192",
+        "citation": "Gabriel Attal veut faire rédiger dès 2027 un nouveau Livre blanc de la défense nationale. Il posera les fondements de la future loi de programmation militaire, autour de trois priorités : innover, accélérer, coopérer. Il s'accompagnera d'une revue complète des programmes d'équipement, pour adapter le matériel aux guerres d'aujourd'hui.",
+        "url": "https://attalpresident.fr/programme/mesures/livre-blanc-defense-2027",
+        "empreinte": "23ba152c6afd7e405a96aa40e989a137151fd93e8cb34660d4a97ddff1810a9f",
+        "tiree": false
+      },
+      {
+        "id": "sec-179",
+        "citation": "Gabriel Attal veut équiper les forces de l'ordre d'une intelligence artificielle souveraine, développée et hébergée en France, qui prend en charge les tâches administratives. L'objectif : diviser par deux le nombre d'agents dans les bureaux pour les remettre sur le terrain.",
+        "url": "https://attalpresident.fr/programme/mesures/ia-souveraine-policiers-hors-des-bureaux",
+        "empreinte": "2adf0418bb38bd9fd7cf0f7fa5192de94fc130ec69fc3ad6dc730c56209048bf",
+        "tiree": false
+      },
+      {
+        "id": "sec-185",
+        "citation": "Gabriel Attal veut lancer dès les premiers mois du mandat une revue exhaustive de tous les programmes d'armement, pour traquer les coûts et les délais de livraison. Aucun programme n'en est exclu.",
+        "url": "https://attalpresident.fr/programme/mesures/audit-programmes-armement",
+        "empreinte": "2ee100e85ca4d93277788dab0114943d22a1f8e05c1b3811f98b7366fa819761",
+        "tiree": false
+      },
+      {
+        "id": "sec-180",
+        "citation": "Gabriel Attal veut pérenniser cette vidéoprotection algorithmique, avec des règles claires pour protéger les libertés.",
+        "url": "https://attalpresident.fr/programme/mesures/perenniser-videoprotection-algorithmique",
+        "empreinte": "301883158da01ab5ebb3d99faf2799a8e86a10b26e73dfc9adfba0cbb5c182f4",
+        "tiree": false
+      },
+      {
+        "id": "sec-154",
+        "citation": "Gabriel Attal fixe un objectif simple : le zéro papier dans l'ensemble des juridictions.",
+        "url": "https://attalpresident.fr/programme/mesures/zero-papier-juridictions",
+        "empreinte": "30a421414d51b5a2742de8a98fe1311f4129bc4a3137268aa2a415fc244f207a",
+        "tiree": false
+      },
+      {
+        "id": "sec-163",
+        "citation": "Les peines encourues pour les viols en série doivent être alourdies",
+        "url": "https://attalpresident.fr/programme/mesures/perpetuite-reelle-predateurs",
+        "empreinte": "32b136a8282c90a353ab3661111712e1238d6582e56de8834c99c5ab3c175a4c",
+        "tiree": false
+      },
+      {
+        "id": "sec-153",
+        "citation": "Gabriel Attal veut faire entrer l'intelligence artificielle à tous les étages du traitement judiciaire. Elle doit automatiser les tâches administratives, accélérer l'étude des dossiers et assister l'analyse des éléments à charge et à décharge.",
+        "url": "https://attalpresident.fr/programme/mesures/ia-traitement-judiciaire",
+        "empreinte": "3ae514cd1da31d5ba9f17f73f467dc21fe44bac43d696bbf3007aa2a09cac9b7",
+        "tiree": false
+      },
+      {
+        "id": "sec-172",
+        "citation": "Pour les nouvelles places de prison, il s'agit d'une loi d'exception, inspirée de celle qui a permis de reconstruire Notre-Dame : délais contraints, procédures allégées, calendrier tenu. Ces établissements seront classés en opération d'intérêt national et l'État pourra lever certains blocages locaux.",
+        "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+        "empreinte": "3c4a4ee95e8e50d2726088bb68fba31d5d0b3a7c2fd7855f5211f18681076390",
+        "tiree": false
+      },
+      {
+        "id": "sec-173",
+        "citation": "Les communes qui accueillent une prison rendent un service au pays. Elles bénéficieront d'incitations renforcées, contrepartie assumée d'un effort collectif.",
+        "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+        "empreinte": "4ff529d8afb31e65496c765e10c560be9f54b520c016ff08474708fd78e48c77",
+        "tiree": false
+      },
+      {
+        "id": "sec-143",
+        "citation": "Gabriel Attal veut que chaque convoi dépose un dossier administratif strict : itinéraire exact, communes traversées, dates d'arrivée et de départ, nombre précis de véhicules, identité du responsable légal, garanties d'assurance, besoins d'accès à l'eau et à l'électricité.",
+        "url": "https://attalpresident.fr/programme/mesures/dossier-administratif-par-convoi",
+        "empreinte": "524a39362461ee324e3934200deea399d9363d78134871739144c05d1ace4a12",
+        "tiree": false
+      },
+      {
+        "id": "sec-174",
+        "citation": "Gabriel Attal propose une procédure accélérée pour expulser les trafiquants de leur logement social.",
+        "url": "https://attalpresident.fr/programme/mesures/expulser-trafiquants-logements-sociaux",
+        "empreinte": "543c963ccf6865de56bbf39df80f7207f9257eaa51a1c75a8c89122794ae74c9",
+        "tiree": false
+      },
+      {
+        "id": "sec-176",
+        "citation": "Gabriel Attal veut affecter plus de douaniers dans les grands ports de commerce comme dans les ports de plaisance identifiés comme les plus à risque.",
+        "url": "https://attalpresident.fr/programme/mesures/plus-de-douaniers-grands-ports-et-ports-de-plaisance",
+        "empreinte": "5536fe80637629146667d6ab6a92081b8291165a864c198ed7fafb0cfa72807d",
+        "tiree": false
+      },
+      {
+        "id": "sec-186",
+        "citation": "Gabriel Attal veut que la France étende son parapluie atomique pour devenir l'assurance-vie du continent, dans la ligne de la doctrine de dissuasion avancée dans le discours de l’île Longue. La dissuasion française reste exclusivement française : elle couvre ce que la France décide de couvrir.",
+        "url": "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire",
+        "empreinte": "5b9c891eab20d30265306eb399c768731cd04b38af7f432e426ce484a6690b31",
+        "tiree": false
+      },
+      {
+        "id": "sec-140",
+        "citation": "chaque convoi devra désigner un responsable civil et pénal, garant de l'état des lieux au départ",
+        "url": "https://attalpresident.fr/programme/mesures/amendes-majorees-saisie-vehicules",
+        "empreinte": "5c180f2db83ad4bee9cb96a3d22e5714ebbcaaffb2986186c2c1292add95b47a",
+        "tiree": false
+      },
+      {
+        "id": "sec-164",
+        "citation": "une circulaire pénale doit demander aux procureurs de toujours requérir la prison ferme pour les actes de pédocriminalité en série, partout en France",
+        "url": "https://attalpresident.fr/programme/mesures/perpetuite-reelle-predateurs",
+        "empreinte": "60fde7b154d4342c782cfff621a3ff947e6a82b9a7ebd2d9af18a7f7d2ce7cc5",
+        "tiree": false
+      },
+      {
+        "id": "sec-167",
+        "citation": "Gabriel Attal veut créer un parquet national de lutte contre la pédocriminalité, sur le modèle du Parquet national antiterroriste.",
+        "url": "https://attalpresident.fr/programme/mesures/parquet-national-pedocriminalite",
+        "empreinte": "63eb4376fc3e18dd0569f9ebb44c8832b593d7eef168449c0c1e0da6eec811fe",
+        "tiree": false
+      },
+      {
+        "id": "sec-181",
+        "citation": "Créer des unités drones et antidrones dans la police et la gendarmerie.",
+        "url": "https://attalpresident.fr/programme/mesures/unites-drones-et-antidrones",
+        "empreinte": "6533b0372cdd1d3c6b0edf26b3db9bab649b77ceb8baba954940057306ed97f7",
+        "tiree": false
+      },
+      {
+        "id": "sec-165",
+        "citation": "Gabriel Attal veut rendre imprescriptibles les crimes sexuels commis sur les mineurs. L'imprescriptibilité est totale et vaut pour tous les crimes commis contre des enfants.",
+        "url": "https://attalpresident.fr/programme/mesures/imprescriptibilite-crimes-sexuels-mineurs",
+        "empreinte": "666ac676f3cbd254b80168c8bd6a0140fda28be15546fe94289a6c200ed2e565",
+        "tiree": false
+      },
+      {
+        "id": "sec-158",
+        "citation": "Gabriel Attal veut supprimer le juge de l'application des peines. La décision rendue par la juridiction de jugement deviendra la décision appliquée.",
+        "url": "https://attalpresident.fr/programme/mesures/suppression-juge-application-peines",
+        "empreinte": "6bc848b4c6fd7e07056d0d06b70f0d9badbac345c79ce384248bf359b89f92c5",
+        "tiree": false
+      },
+      {
+        "id": "sec-155",
+        "citation": "Gabriel Attal veut recruter 3 000 magistrats et greffiers supplémentaires.",
+        "url": "https://attalpresident.fr/programme/mesures/trois-mille-magistrats-greffiers",
+        "empreinte": "72ce45836e29149023f51062f72b916cba79468ac5ec964ff6999e81a5f9d1e3",
+        "tiree": false
+      },
+      {
+        "id": "sec-191",
+        "citation": "Gabriel Attal veut porter l'effort de défense à 3 % de la richesse nationale d'ici 2032, puis à 3,5 % en 2035.",
+        "url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+        "empreinte": "759481e84760952a520e8550be38ef6458854ef9ee8bb4fd7ec007c67b08a599",
+        "tiree": false
+      },
+      {
+        "id": "sec-149",
+        "citation": "Tenir les deux parents responsables des actes commis par leurs enfants mineurs, dégradations comprises.",
+        "url": "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs",
+        "empreinte": "7e37a4ee9c8b3490be3f9a98dff01b2e59f5058bdf242e793711f9492b9702ca",
+        "tiree": false
+      },
+      {
+        "id": "sec-151",
+        "citation": "Pour les mineurs, il veut développer les travaux d'intérêt général et les sanctions éducatives : réparer ce qui a été arraché, nettoyer ce qui a été souillé, rendre au quartier ce qui lui a été pris.",
+        "url": "https://attalpresident.fr/programme/mesures/tu-casses-tu-repares",
+        "empreinte": "81dc7bf946d2f57c2ef8700c8850b2d8bec69360eb6dfb37004297065ad89c12",
+        "tiree": false
+      },
+      {
+        "id": "sec-141",
+        "citation": "Gabriel Attal veut créer un délit de maintien illicite. Les préfets recevront des compétences directes pour ordonner l'expulsion, sans dépendre des lenteurs judiciaires habituelles.",
+        "url": "https://attalpresident.fr/programme/mesures/delit-maintien-illicite",
+        "empreinte": "82c56cf0dbc3f63ffb34cf7c861b06d863e5cc5d1ed17f0823fd63ae9350cefb",
+        "tiree": false
+      },
+      {
+        "id": "sec-182",
+        "citation": "47 000 réservistes sur la voie publique",
+        "url": "https://attalpresident.fr/programme",
+        "empreinte": "82e4685e1d3dbf2fbc896fc206481972c1ea9991764b218d71c2dba73f88714e",
+        "tiree": false
+      },
+      {
+        "id": "sec-156",
+        "citation": "La justice fera aussi l'objet d'une loi de programmation.",
+        "url": "https://attalpresident.fr/programme/mesures/referendum-transformer-justice-si-blocages",
+        "empreinte": "82f4ab82e6a89546a1dd82edfd8de0266fb4237937d0185af255dd395ca7171c",
+        "tiree": false
+      },
+      {
+        "id": "sec-171",
+        "citation": "Gabriel Attal veut créer un service de renseignement spécialisé, adossé à l'Office mineurs (OFMIN). Sa mission : identifier les prédateurs, surveiller les réseaux criminels et prévenir les passages à l'acte.",
+        "url": "https://attalpresident.fr/programme/mesures/renseignement-ofmin",
+        "empreinte": "834fe6cb9566e8929c1dcec76920112b53b019387aaa44c9c9e8ee88b696f5e4",
+        "tiree": false
+      },
+      {
+        "id": "sec-175",
+        "citation": "Gabriel Attal veut multiplier les opérations coup de poing aux frontières, dans les ports et dans les aéroports. Ces contrôles massifs et imprévisibles mobilisent en même temps douaniers, policiers et gendarmes.",
+        "url": "https://attalpresident.fr/programme/mesures/operations-coup-de-poing-frontieres-ports-aeroports",
+        "empreinte": "8ac3d411cddb65aa90ed3ffa6ab00bf7aff6dafc6103a59df97c947f9a00c462",
+        "tiree": false
+      },
+      {
+        "id": "sec-177",
+        "citation": "Gabriel Attal veut créer un délit d'entrisme. Il permettra de poursuivre ceux qui s'organisent pour faire passer une idéologie contraire aux lois de la République avant les règles communes.",
+        "url": "https://attalpresident.fr/programme/mesures/delit-d-entrisme",
+        "empreinte": "8f010a0034a442f078533312679b6153c6037810bf1f0f6304a4a47529bf1105",
+        "tiree": false
+      },
+      {
+        "id": "sec-166",
+        "citation": "Gabriel Attal veut interconnecter complètement les fichiers de la police, de la gendarmerie, de la justice et de l'Éducation nationale.",
+        "url": "https://attalpresident.fr/programme/mesures/interconnecter-fichiers",
+        "empreinte": "98251c656893d1edae27a3dc8bc1aa65ca387e4efb42f00b7dca5aba170e9a20",
+        "tiree": false
+      },
+      {
+        "id": "sec-139",
+        "citation": "Gabriel Attal veut multiplier les amendes forfaitaires délictuelles, pour qu'elles puissent être réglées immédiatement. En cas de non-paiement, les pouvoirs de saisie seront renforcés, notamment sur les véhicules.",
+        "url": "https://attalpresident.fr/programme/mesures/amendes-majorees-saisie-vehicules",
+        "empreinte": "99abed8226cccf1133ab2d93736190f34cf42445ae4ba8811a8ce8c988601d11",
+        "tiree": false
+      },
+      {
+        "id": "sec-145",
+        "citation": "Gabriel Attal veut que tout terrain occupé, privé ou public, donne lieu à une facturation systématique, au minimum au tarif des terrains de camping environnants.",
+        "url": "https://attalpresident.fr/programme/mesures/facturation-tarif-camping",
+        "empreinte": "9c1876b64f108ce3130d017dca2d0aa3638cccb27ca2b16e4fdbab7b12cb5254",
+        "tiree": false
+      },
+      {
+        "id": "sec-152",
+        "citation": "En cas d'incivilité ou de délit, les travaux d'intérêt général seront exécutés dans les 3 mois, contre 16 mois en moyenne aujourd'hui.",
+        "url": "https://attalpresident.fr/programme/mesures/tu-casses-tu-repares",
+        "empreinte": "a2011d3911db839b6910bda8ab6f48a49269a991640f0311db4d559bcb970e43",
+        "tiree": false
+      },
+      {
+        "id": "sec-168",
+        "citation": "Gabriel Attal veut imposer le traitement immédiat des plaintes pour viol ou agression sexuelle sur mineur : un premier acte d'enquête est réalisé dans les 48 heures après le dépôt de toute plainte, sans file d'attente.",
+        "url": "https://attalpresident.fr/programme/mesures/premiers-actes-quarante-huit-heures",
+        "empreinte": "af6ce6243638e10066cc25f77e2e7e655a233a1fa894c81aa75683e851ca70a1",
+        "tiree": false
+      },
+      {
+        "id": "sec-178",
+        "citation": "Gabriel Attal veut accélérer les procédures de dissolution. Une association qui refuse les lois de la République ne doit pas pouvoir continuer à agir pendant des mois.",
+        "url": "https://attalpresident.fr/programme/mesures/dissoudre-plus-vite-associations-hostiles-republique",
+        "empreinte": "b175802c2f05596e2368c0a407b105ce5d941eca864c49667c970c72f4f1fead",
+        "tiree": false
+      },
+      {
+        "id": "sec-161",
+        "citation": "Gabriel Attal veut que les viols sur mineurs soient punis comme les meurtres, jusqu'à la perpétuité.",
+        "url": "https://attalpresident.fr/programme/mesures/perpetuite-reelle-predateurs",
+        "empreinte": "bd642a1c5fa40447a531bee10bca4071f949ef0a64c59abfe6555e4c075232a5",
+        "tiree": false
+      },
+      {
+        "id": "sec-162",
+        "citation": "Il veut aussi instaurer la perpétuité réelle pour les auteurs de viols en série et les prédateurs sexuels les plus dangereux.",
+        "url": "https://attalpresident.fr/programme/mesures/perpetuite-reelle-predateurs",
+        "empreinte": "c2069be54a18b79dfed227e250a29f3bb3ecca72c406809ca1602096fc4361c6",
+        "tiree": false
+      },
+      {
+        "id": "sec-187",
+        "citation": "Gabriel Attal veut créer une véritable DARPA (Defense Advanced Research Projects Agency) européenne, agence d'innovation militaire à l'échelle du continent.",
+        "url": "https://attalpresident.fr/programme/mesures/darpa-europeenne",
+        "empreinte": "c7ac2fd559c4d7b84bb9c9305bf9ebb238c4e291224d8124053bfe2765c8fcc7",
+        "tiree": false
+      },
+      {
+        "id": "sec-189",
+        "citation": "la France doit nouer des partenariats directs avec l'Italie, l'Espagne, la Pologne et le Royaume-Uni et explorer de nouvelles coopérations avec la Suède",
+        "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-dependance-militaire",
+        "empreinte": "c7d93b590e1e3c9ad55b117df291b6a646f70005a394028b7826a719be9f6bd8",
+        "tiree": false
+      },
+      {
+        "id": "sec-183",
+        "citation": "Une police municipale armée dans chaque ville de plus de 10 000 habitants",
+        "url": "https://attalpresident.fr/programme",
+        "empreinte": "d435f28c57f179b05ec78636cfc51d282428ee6aee60076123ad4b14ab632db2",
+        "tiree": false
+      },
+      {
+        "id": "sec-148",
+        "citation": "Gabriel Attal veut que l'excuse de minorité ne soit plus automatique.",
+        "url": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+        "empreinte": "df3bded6556b17a7cac2f245c4649ac7861f5a97fc8c8864d4a3b9c113b8748a",
+        "tiree": false
+      },
+      {
+        "id": "sec-146",
+        "citation": "Gabriel Attal veut affecter des policiers et des gendarmes supplémentaires aux zones de grand passage, pour faire appliquer l'ensemble des mesures : dossier préalable, facturation des occupations, sanctions effectives, évacuation rapide.",
+        "url": "https://attalpresident.fr/programme/mesures/renforts-zones-grand-passage",
+        "empreinte": "dfae6a4575f189d587976fffa795d975b00d4111358a932b201e8a6928028872",
+        "tiree": false
+      },
+      {
+        "id": "sec-147",
+        "citation": "Gabriel Attal veut que la comparution immédiate soit possible pour les mineurs, en menant à son terme la loi sur la justice des mineurs interrompue par la dissolution de 2024.",
+        "url": "https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs",
+        "empreinte": "e4bf2665907f87c8759763d9259de945e61f8a6239d5a7025c668989c98d8dbc",
+        "tiree": false
+      },
+      {
+        "id": "sec-142",
+        "citation": "Gabriel Attal veut que la loi impose une procédure d'urgence : saisi d'une demande d'évacuation, le juge administratif statue sous 48 heures maximum.",
+        "url": "https://attalpresident.fr/programme/mesures/juge-statue-sous-quarante-huit-heures",
+        "empreinte": "e4c2b8ef5323e5c0ae7b41f0f107bf7798d98517f7f80f195a69e2fc8a95d53e",
+        "tiree": false
+      },
+      {
+        "id": "sec-159",
+        "citation": "Les aménagements de peine seront supprimés pour les multirécidivistes.",
+        "url": "https://attalpresident.fr/programme/mesures/suppression-juge-application-peines",
+        "empreinte": "e98a026ac289fddfd16c5f3de15f860843f80d7a19e556e1dda0870a55849227",
+        "tiree": false
+      },
+      {
+        "id": "sec-157",
+        "citation": "Gabriel Attal veut réécrire entièrement le Code de procédure pénale, avec un double objectif : simplifier les procédures et réduire les délais.",
+        "url": "https://attalpresident.fr/programme/mesures/reecrire-code-procedure-penale",
+        "empreinte": "ea49845666c97c3be4493a8d30303f9dd266ad458a7582a8a826ae9107b60b29",
+        "tiree": false
+      },
+      {
+        "id": "sec-160",
+        "citation": "Gabriel Attal veut supprimer les remises de peine",
+        "url": "https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines",
+        "empreinte": "f149d480d970b49d6cfdbb52c20e934818e37b9b184dd5d882703a568cd09957",
+        "tiree": false
+      },
+      {
+        "id": "sec-190",
+        "citation": "Gabriel Attal veut construire un dôme de fer européen capable d'intercepter ces missiles et ces drones. Il veut avancer en constituant une coalition de pays volontaires, avec l'Italie, l'Espagne, la Pologne ou le Royaume-Uni, sans attendre que les vingt-sept avancent à la même vitesse.",
+        "url": "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
+        "empreinte": "f2cdffe5be87db1bb89ea565cebb41668f2a9b5a78f3a4fdec98c6cf3e6e1402",
+        "tiree": false
+      },
+      {
+        "id": "sec-150",
+        "citation": "les casseurs doivent payer directement ce qu'ils ont détruit et chacun assumer sa part de responsabilité, y compris financière",
+        "url": "https://attalpresident.fr/programme/mesures/tu-casses-tu-repares",
+        "empreinte": "f62c6ddbe1eca36f98997d432a9ed5c3ccbae2c3e12fb003e4e8ceb3650d896f",
+        "tiree": false
+      },
+      {
+        "id": "sec-170",
+        "citation": "Gabriel Attal veut que, pour toute plainte pour viol ou agression sexuelle sur mineur, l'enquête soit bouclée en trois mois. Des délais limites doivent s'appliquer aux enquêtes et aux premiers actes judiciaires, à chaque maillon de la chaîne pénale.",
+        "url": "https://attalpresident.fr/programme/mesures/procedures-mineurs-trois-mois",
+        "empreinte": "f9981ceca111367d07f984af1079c6998f3c7bd5b3bee3dc40c64f586a8f8f40",
+        "tiree": false
+      }
+    ]
   }
 ]
