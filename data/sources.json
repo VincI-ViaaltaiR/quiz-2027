@@ -1889,5 +1889,71 @@
     "date": "2023-02-14",
     "citation": "l'objectif à l'échelle du parc de l'UE vise à réduire de 100% les émissions de CO2 produites par les voitures et les camionnettes neuves par rapport à 2021.",
     "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-des-lois-2026-01",
+    "titre": "Rapport fait au nom de la commission des lois sur la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre (n° 2342)",
+    "auteur": "Assemblée nationale, commission des lois",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L17B2342.raw",
+    "date": "2026-01-14",
+    "citation": "Ces deux présomptions simples opèrent néanmoins un renversement de la charge de la preuve",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-des-lois-2021-07",
+    "titre": "Rapport d'information sur l'évaluation de l'impact de la loi n° 2016-1691 du 9 décembre 2016 (Sapin 2), n° 4325",
+    "auteur": "Assemblée nationale, commission des lois",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L15B4325.html",
+    "date": "2021-07-07",
+    "citation": "Ce dispositif transactionnel permet à une personne morale de ne pas être condamnée en contrepartie de certaines obligations",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-senat-commission-des-finances-2018-06",
+    "titre": "Rapport n° 602 (2017-2018) sur le projet de loi relatif à la lutte contre la fraude",
+    "auteur": "Sénat, commission des finances",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l17-602/l17-602_mono.html",
+    "date": "2018-06-27",
+    "citation": "autoriser la conclusion d'une convention judiciaire d'intérêt public (CJIP) en matière de fraude fiscale",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-senat-2024-10",
+    "titre": "Prise en charge des militaires blessés, rapport d'information n° 77 (2024-2025)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-077/r24-0775.html",
+    "date": "2024-10-24",
+    "citation": "Les Maisons ATHOS sont un dispositif récent de réhabilitation psychosociale mis en place par le ministère des Armées.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-ministere-des-solidarites-solidarites-go-2026-10",
+    "titre": "Parcours de sortie de la prostitution et aide à l'insertion sociale et professionnelle (AFIS)",
+    "auteur": "Ministère des Solidarités (solidarites.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://solidarites.gouv.fr/parcours-de-sortie-de-la-prostitution-et-aide-linsertion-sociale-et-professionnelle-afis",
+    "date": "2026-10-02",
+    "citation": "Ce parcours est élaboré et mis en œuvre avec l’accord du bénéficiaire par une association agréée.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-cnil-2016-10",
+    "titre": "Comprendre les grands principes de la cryptologie et du chiffrement",
+    "auteur": "CNIL",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.cnil.fr/fr/comprendre-les-grands-principes-de-la-cryptologie-et-du-chiffrement",
+    "date": "2016-10-24",
+    "citation": "Une fois chiffré, faute d'avoir la clé spécifique, un message est inaccessible et illisible",
+    "verifie_le": "2026-12-13"
   }
 ]

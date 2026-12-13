@@ -15345,5 +15345,954 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-securite",
+    "parti": "lfi",
+    "theme": "securite",
+    "graine": "lfi-securite-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "sec-071",
+        "citation": "renforcer le dispositif ATHOS et simplifier l’indemnisation et la reconnaissance des blessures physiques et psychiques au sein de l’armée française",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "01427306cc3fe1472a6931a52ee295c19a4e926abd480df82e6b6ab633138c6a",
+        "tiree": true
+      },
+      {
+        "id": "sec-090",
+        "citation": "Constitutionnaliser le droit au chiffrement et à la sécurité des données et des communications, afin de se prémunir contre les moyens d’interception et de surveillance",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "01815862fdc4707e2d4bd677376485cfbfaa4c97a427c98e36a2d4ceebf75173",
+        "tiree": true
+      },
+      {
+        "id": "sec-043",
+        "citation": "supprimer la convention judiciaire d’intérêt public",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "023cd9dc8eca0b1348f156e824879e192187edc2b2fb529d668f1bf02aa9c523",
+        "tiree": true
+      },
+      {
+        "id": "sec-020",
+        "citation": "refuser la loi dite « permis de tuer XXL » instaurant une présomption de légitime défense pour les policiers",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "070a760e689e5d18e39f80723d5c11095365dc8766f0adcebfb612b034709f24",
+        "tiree": true
+      },
+      {
+        "id": "sec-132",
+        "citation": "Évaluer et renforcer les parcours de sortie de la prostitution : augmenter les fonds alloués aux associations spécialisées agréées, revaloriser l’aide sociale et professionnelle (AFIS), allonger les parcours à 12 mois renouvelables",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "092f2b6389f006f882b5bc8c4a8c84e2458bea4aed1f85a1e786bc3283561dae",
+        "tiree": true
+      },
+      {
+        "id": "sec-099",
+        "citation": "Organiser des campagnes d’information et de sensibilisation permanentes dans les services publics, en particulier dans les transports en commun et dans les médias",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "0db845c55770267bace6472bbf0f0a742b575a41637868cc9e772bb1df7be36e",
+        "tiree": false
+      },
+      {
+        "id": "sec-127",
+        "citation": "Nous lutterons contre la récidive des hommes condamnés pour violences, notamment en systématisant les stages de responsabilisation des auteurs de violences conjugales.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "11f902e2001d7cde9babac22e3ed7cefd14a8c3d4571683c410f6108534e97e6",
+        "tiree": false
+      },
+      {
+        "id": "sec-128",
+        "citation": "Cela se fera en renforçant les effectifs du service pénitentiaire d’insertion et de probation (SPIP), les centres ressources pour intervenant·es auprès d’auteurs de violences sexuelles (CRIAVS) et les centres de prise en charge des auteurs de violence (CPCA).",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "15ea101bd7a710367a5754cfe758e3ce16b4af24a97c87d7576c1ed2799d55ea",
+        "tiree": false
+      },
+      {
+        "id": "sec-100",
+        "citation": "Mettre fin au harcèlement sexiste et aux agressions sexuelles dans l’espace public en agissant en particulier sur la prévention et en promouvant un urbanisme féministe (éclairage public par exemple)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "1b64148847bf44edf27d68fdf9643864916a05ee99562b50a4006805f3cd4a3f",
+        "tiree": false
+      },
+      {
+        "id": "sec-065",
+        "citation": "Définir, avec la communauté internationale, une doctrine de sécurisation des sites nucléaires en zones de guerre et soutenir la protection immédiate des réacteurs en Ukraine et au Moyen-Orient, par la présence de l’ONU, avec l’appui de l’Agence internationale de l’énergie atomique (AIEA)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "1c0ed7ee3b8a00dca3766da927fe3d6d8b2bc8a9d07955d8d1160970a04b12f6",
+        "tiree": false
+      },
+      {
+        "id": "sec-025",
+        "citation": "Interdire les techniques d’immobilisation létales : plaquage ventral, pliage ventral, clé d’étranglement",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "1f740143d5805b57ac0153fed36e9c258963b988ab93281bf6da6b1a8d795076",
+        "tiree": false
+      },
+      {
+        "id": "sec-053",
+        "citation": "Protéger le Groenland face aux menaces états-uniennes en étendant à l’ensemble des territoires associés à l’UE les garanties de sécurité prévues par les traités",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "204bf4003cff69a50680eb00539446eb5e9e16edad3a3971ac0f43d56db617a5",
+        "tiree": false
+      },
+      {
+        "id": "sec-101",
+        "citation": "Garantir le respect de la loi de 2001 et les trois séances annuelles d’EVARS afin de détecter les violences et favoriser l’apprentissage du consentement dès le plus jeune âge",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "21f2ed312863d0469001c569031f138177cbb5de251cf76319fbf85fa88b0583",
+        "tiree": false
+      },
+      {
+        "id": "sec-068",
+        "citation": "Faire de la lutte contre les violences sexuelles et sexistes et contre les discriminations au sein des armées une exigence immédiate, dans les unités comme dans les écoles de formation et les lycées militaires",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "24cfbb55a82e9adfda29db589a828664d5ed76fd0e6df6d14a1659f4e68a543c",
+        "tiree": false
+      },
+      {
+        "id": "sec-029",
+        "citation": "En finir avec la politique du chiffre et les primes aux résultats pour réorienter l’évaluation des agents de police et la gendarmerie vers la qualité du service rendu, la résolution des problèmes et la confiance avec les citoyens",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "2599a1160ce8d40b4430e210538f527877f18bae64a8ba46c60bf5aca107bc81",
+        "tiree": false
+      },
+      {
+        "id": "sec-131",
+        "citation": "Renforcer, sans condition, l’accompagnement social, sanitaire, juridique et professionnel des personnes en situation de prostitution",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "27d72f296b925ae8d950e4fb62738ce8a077321d571915cee0b1bde4c3db74d1",
+        "tiree": false
+      },
+      {
+        "id": "sec-135",
+        "citation": "Reconnaître et inscrire dans la loi un principe de non-sanction des mineur·es victimes de traite d’êtres humains, lorsque contraint·es de participer à des activités illicites",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "29a0e903513f08a7788fce6967d8c436bc6a683f513f290e550247e1b8779def",
+        "tiree": false
+      },
+      {
+        "id": "sec-023",
+        "citation": "Réformer le dialogue social au sein de la police et de la gendarmerie pour garantir la transparence, renforcer la déontologie et professionnaliser les instances de concertation",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "2c164db9ed186e4dd979afe4e7ac4ed46c3c3019e8d613cf0530b8da082d9b0c",
+        "tiree": false
+      },
+      {
+        "id": "sec-073",
+        "citation": "Engager un plan de lutte contre le phénomène social massif des violences sexuelles faites aux enfants, fondé sur les préconisations de la Commission indépendante sur l’inceste et les violences sexuelles faites aux enfants (Ciivise)",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "2f09f9626959bfa83544de7390c390bed6526a7201b4737f3760ad8d748d6c1d",
+        "tiree": false
+      },
+      {
+        "id": "sec-008",
+        "citation": "Garantir le contrôle du juge judiciaire dans la lutte contre le terrorisme",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "31856548bb53f47a45dccbecbf590a0c05e4f8213429aa57373927c737734d3a",
+        "tiree": false
+      },
+      {
+        "id": "sec-095",
+        "citation": "Dès la première année de mandat, dans le cadre du budget rectificatif, nous allouerons a minima les 3 milliards d’euros de budget demandés par les associations.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "325b86ec9426fc8b269d69d1215669d055fa857074a0c5bb8f11a95ba558db1e",
+        "tiree": false
+      },
+      {
+        "id": "sec-032",
+        "citation": "Doubler les moyens de la police scientifique",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "353aa686d05a565dd6127e1e7204825b377d24c88149deccde39731562426905",
+        "tiree": false
+      },
+      {
+        "id": "sec-041",
+        "citation": "supprimer réellement le « verrou de Bercy »",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "35fc51571a4971ad385e2970f1f47a357d5f6d371234a6c9e2f725f528bff715",
+        "tiree": false
+      },
+      {
+        "id": "sec-026",
+        "citation": "Rétablir la police de proximité comme pilier du service public",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "39d2559d3a369a7f55526899dda9d674cf92f59ac743598bb3a6330453f79e1b",
+        "tiree": false
+      },
+      {
+        "id": "sec-118",
+        "citation": "Créer au sein de chaque commissariat une cellule d’urgence avec un personnel qualifié, qui peut être activée par une victime dès le début des faits et qui la prend en charge : soutien psychologique, écoute, accompagnement pour le dépôt de plainte et l’examen médical",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "3a9626b61e91b894c4c0555e9937b043a3900b3e9eba9adde57e144654177624",
+        "tiree": false
+      },
+      {
+        "id": "sec-049",
+        "citation": "expérimenter les jurés dans les tribunaux correctionnels",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "3affc3aee20f79276807b7f4f264563e2fbf75556cefc7e5a7e1afa39e0ac188",
+        "tiree": false
+      },
+      {
+        "id": "sec-136",
+        "citation": "Abroger les lois criminalisant l’entraide et la solidarité à l’égard des personnes prostituées",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "3c79b4bb3c67544bee5fc414b95eb89a9fd7163d275760213e11549d2c807e66",
+        "tiree": false
+      },
+      {
+        "id": "sec-013",
+        "citation": "Supprimer l’Inspection générale de la police nationale (IGPN) et l’Inspection générale de la gendarmerie nationale (IGGN) et les remplacer par une autorité indépendante incluant des magistrats, des universitaires, des citoyens, rattachée au Défenseur des droits, en lui octroyant une capacité de sanctions disciplinaires propre sur les agents fautifs",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "3c91bf7c05b0b5d5b5acc5720d138d35741be3273b0b08bb9d40085f13e02c41",
+        "tiree": false
+      },
+      {
+        "id": "sec-115",
+        "citation": "Faire appliquer la loi qui place les femmes disposant d’une ordonnance de protection comme public prioritaire au titre du droit au logement opposable (DALO)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "3d2edb36795a3adc996692257d19fc31d07f889d8e13cc99ebfb4d2df0ebb18b",
+        "tiree": false
+      },
+      {
+        "id": "sec-138",
+        "citation": "Renforcer l’accès à la justice, notamment en étendant le dispositif de l’ordonnance de protection et du téléphone grave danger aux victimes de proxénétisme",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "3e940d5a90c21c9c004dbff3e53fd8aa7fa8d5ccfa5cd9de3a49c4ff1af35467",
+        "tiree": false
+      },
+      {
+        "id": "sec-014",
+        "citation": "Interdire les pistolets à impulsion électrique (tasers), les grenades de désencerclement, les lanceurs de balles de défense (LBD) pour la police du quotidien ou la gestion des rassemblements, de sorte à favoriser une stratégie de maintien de l’ordre basée sur la désescalade",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "3f2abae9183959535351a3de90763e6869b2060d878cc69f21f39b612a03df36",
+        "tiree": false
+      },
+      {
+        "id": "sec-122",
+        "citation": "En finir avec la correctionnalisation des viols et la victimisation secondaire (quand une femme victime de violences est de nouveau victime lors de son parcours devant la police ou la justice) des victimes de violences sexistes et sexuelles au cours de la procédure judiciaire, notamment par la formation et l’augmentation des moyens du personnel judiciaire et de police",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "44eb9bad877835dcd48aaf8156c69ca2fe01002842ca8b6a7e68662b7ef9dd02",
+        "tiree": false
+      },
+      {
+        "id": "sec-114",
+        "citation": "Protéger les lanceuses d’alerte qui signalent une excision, un risque d’excision ou l’apologie de l’excision, et garantir un accompagnement gratuit et complet des victimes (médical, psychologique, social et juridique) à travers des centres pluridisciplinaires de référence, en particulier là où les besoins sont les plus marqués",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "496e3149cc28cbd232363883efd6d1bfe27cebe4b37d08fa18f4dfdfc81aaa0a",
+        "tiree": false
+      },
+      {
+        "id": "sec-078",
+        "citation": "Mettre en œuvre un plan d’éradication des violences à l’encontre des personnes LGBTI",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "4a007621dce5e266cdc347c2804b3806cd4414f828d21b52830230cebb7a15b4",
+        "tiree": false
+      },
+      {
+        "id": "sec-064",
+        "citation": "Instaurer un contrôle parlementaire effectif des exportations d’armes pour s’assurer du respect du droit international humanitaire et des droits humains, en particulier du respect par la France du traité sur le commerce des armes",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "4c0394d34e7e8b97a5b370a53aa7881e56c7bfa4d1c6c09fad25109f71a0f17e",
+        "tiree": false
+      },
+      {
+        "id": "sec-034",
+        "citation": "Interdire la reconnaissance faciale et les dispositifs de « techno­police » reposant sur une surveillance biométrique généralisée dans les espaces publics, incompatibles avec les libertés publiques et le respect de la vie privée",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "4d0575dc93bde511c490bf7914a15b5036437d003036d09f2bdb24b67fcac8ca",
+        "tiree": false
+      },
+      {
+        "id": "sec-093",
+        "citation": "Lancer un programme national d’urgence de cryptographie post-quantique",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "4d518a28cab8f10b6379168376bc4066e3be19d01d6249cc10466a8a07b34538",
+        "tiree": false
+      },
+      {
+        "id": "sec-045",
+        "citation": "Reconnaître le statut de victime indépendamment de l’issue ou de l’engagement d’une procédure pénale",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "4dea1a834373640e6163a91aeb1a191ead9431230946d8c413ca5effc2b09e32",
+        "tiree": false
+      },
+      {
+        "id": "sec-005",
+        "citation": "Réaffirmer la place centrale du renseignement humain face aux limites et aux dérives du tout-technologique ; réduire la dépendance aux solutions techniques privées et étrangères",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "4f27a7d29323e00c2b51d5419a12cae58a108fdb63f70e2f15d81a75191e7d34",
+        "tiree": false
+      },
+      {
+        "id": "sec-021",
+        "citation": "Abroger les lois sécuritaires inefficaces et renforcer les logiques de prévention, notamment grâce à davantage de moyens humains (éducateurs spécialisés, éducateurs de rue, médiateurs)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "4f88ba07a398061a18b050b26c9bf63ab13a6344caa3d93149feb93360ca4bbc",
+        "tiree": false
+      },
+      {
+        "id": "sec-044",
+        "citation": "Créer un service public d’accueil, d’accompagnement et de prise en charge des victimes",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "50553e1d4dca1dfafb0f0cca606c419c421c355147108993ce60d743f1413460",
+        "tiree": false
+      },
+      {
+        "id": "sec-103",
+        "citation": "Plus largement, nous adapterons le monde du travail à la réalité des violences et renforcerons les obligations de l’employeur en matière de violences sexistes et sexuelles au travail et de violences conjugales à travers un plan de lutte dédié",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "559d96487bae5486248cd8ab390ae32e69b69c3f024ba34a99f4abddad807a3f",
+        "tiree": false
+      },
+      {
+        "id": "sec-056",
+        "citation": "refonder et restaurer toutes les capacités de recherche, de formation et de production stratégique dans les domaines des sauts technologiques pour pallier les dépendances militaires dans une trajectoire compatible avec la bifurcation écologique",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "55fdd1deff40c5208c01f11ed362d828661e99f483ade7ed07bd66a264845319",
+        "tiree": false
+      },
+      {
+        "id": "sec-040",
+        "citation": "doubler les effectifs des services qui luttent contre les infractions financières",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "5903662625cb1d5f20a704e90b0c0d5327b82b0e232eb30b8a5a56f9888b08cf",
+        "tiree": false
+      },
+      {
+        "id": "sec-083",
+        "citation": "Abolir la prostitution",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "5d3d1162f25971182a90508361473b4cfe99aebd4fe9e079b377c730dc0efb8c",
+        "tiree": false
+      },
+      {
+        "id": "sec-087",
+        "citation": "Doter la France des moyens de neutralisation des actions hostiles menées contre elle",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "5d6817b7028ad6ab008d645acc6f059d7c5f0ea054ee0d79ecc055bd1eef6862",
+        "tiree": false
+      },
+      {
+        "id": "sec-050",
+        "citation": "limiter le recours à la visioconférence, qui déshumanise la justice",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "5ebdb209f364bc3d1ea0dad84c03b25923d14857ee85782624d94e8cc03f8abb",
+        "tiree": false
+      },
+      {
+        "id": "sec-062",
+        "citation": "Engager une stratégie ambitieuse pour la maîtrise des fonds marins en confortant les services compétents de la Marine, en charge notamment de la cartographie ainsi que de la protection des approches et des infrastructures",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "5ebed8c8916b79fd00cb931bd1e3932cf587cfdd883af616628ee8f5be9623e5",
+        "tiree": false
+      },
+      {
+        "id": "sec-054",
+        "citation": "Refuser toute inscription de notre pays dans une alliance militaire permanente dans la région Asie-Pacifique et ailleurs",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "5f089836c1c47f3228a6bb459ed27f496ab82e83e8544f1c17ca8378cbbbc57d",
+        "tiree": false
+      },
+      {
+        "id": "sec-069",
+        "citation": "Adapter le matériel militaire et l’équipement de nos soldats à la nouvelle donne climatique",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "63249378dea7de48cda22a3b87eade93e0b62621c8c0340814d3778fdc55d584",
+        "tiree": false
+      },
+      {
+        "id": "sec-119",
+        "citation": "Garantir à chaque victime la possibilité de déposer plainte directement à l’hôpital",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "6544f8b44c099e682e8266f0b5cbbb1cd4919e89de8f8fc159327219cfea2bc6",
+        "tiree": false
+      },
+      {
+        "id": "sec-126",
+        "citation": "Améliorer l’indemnisation des victimes notamment en renforçant les moyens des Commissions d’indemnisation des victimes d’infractions (CIVI) et en réformant le barème d’indemnisation pour les VSS",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "654afca3e9b10b55040459c3cdfbb4756d698fab0706728628f6530f96c91987",
+        "tiree": false
+      },
+      {
+        "id": "sec-035",
+        "citation": "Confier au Parlement l’orientation de la politique pénale du pays par un débat annuel sur un texte soumis au vote",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "6d2ebc6a39a0f2710eaf7cb5a1c0b2a4137e907cc87b9f17d4f9c46a7ddfd9de",
+        "tiree": false
+      },
+      {
+        "id": "sec-048",
+        "citation": "Planifier des moyens pour la justice et recruter davantage de fonctionnaires : magistrats, greffiers, agents de la protection judiciaire de la jeunesse",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "6ecb8843f8d6cf3543a01e84170d04adfa0d413b122107568769aca54cd9209b",
+        "tiree": false
+      },
+      {
+        "id": "sec-106",
+        "citation": "Imposer aux plateformes de modifier leurs algorithmes qui surexposent actuellement les plus jeunes aux discours masculinistes et aux violences",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "7315f9dd2ced27cb15edb654277f2e579e19c21dce3baeaabc08888f513317e7",
+        "tiree": false
+      },
+      {
+        "id": "sec-055",
+        "citation": "Nous redéfinirons le format de nos armées, en donnant la priorité aux moyens techniques qui rendent possible l’usage de la force : les « encapacitants » stratégiques, c’est-à-dire les moyens du renseignement, information, communication et logistique notamment.",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "7350ad50f47323bf8a8e27ade1483240953bd0f6dbcf63d0b17b2c284ac42be3",
+        "tiree": false
+      },
+      {
+        "id": "sec-019",
+        "citation": "Abroger la loi dite « Cazeneuve » sur le refus d’obtempérer",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "73f088e65af5169c9666276cd24ab13142d2a2ddd16a770510c3cb79e52178ad",
+        "tiree": false
+      },
+      {
+        "id": "sec-012",
+        "citation": "Rétablir une référence déontologique forte pour les agents de police et la gendarmerie en réintroduisant les principes du Code de déontologie de 1986, notamment l’indépendance, l’impartialité, le respect des libertés publiques et la protection des citoyens",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "74985da2ceaff1b807c47e4c07a0b15fd2023d6b4e547b82c6a57dd8a34816ce",
+        "tiree": false
+      },
+      {
+        "id": "sec-084",
+        "citation": "Cesser la criminalisation des supporters",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "752232f3196f0739d8907abe61672605001eb9e97868e94ecc304ff24687a0b8",
+        "tiree": false
+      },
+      {
+        "id": "sec-022",
+        "citation": "Créer une commission dite « Vérité et Justice », chargée d’établir les responsabilités dans les cas de violences policières mortelles ou mutilantes afin de garantir la reconnaissance des faits et de prévenir leur répétition",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "78d363322470f4c560ead2180cfc8d0bd12ffe0a46d279890ede66351ca69a1f",
+        "tiree": false
+      },
+      {
+        "id": "sec-037",
+        "citation": "Sécuriser le secret de l’instruction et de l’enquête en renforçant les mécanismes de poursuite des auteurs et de leurs complices",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "7b5a30db55594e0646a546ba86eb49e7b71e5ba8bb7ce89d86208310d5c3f60f",
+        "tiree": false
+      },
+      {
+        "id": "sec-057",
+        "citation": "Créer un modèle d’armée basé sur les technologies de ruptures, (cyber, spatial, cloud, IA) et réduire nos dépendances militaires dans ces domaines en développant des programmes souverains",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "7ea50f4bda87ebbac1f58e3b36a1cd3f538041ae3d89f7e6e3e0fb580db49004",
+        "tiree": false
+      },
+      {
+        "id": "sec-063",
+        "citation": "Refuser tout soutien aux guerres illégales, quels qu’en soient les belligérants, en interdisant l’accès aux infrastructures logistiques françaises et en stoppant toutes les exportations d’armement et de biens à double usage",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "7f3f9375513f332bf7047c8135899ae438944216b8a8d9d7b0a51792a99f6a8f",
+        "tiree": false
+      },
+      {
+        "id": "sec-129",
+        "citation": "Les stages seront rallongés, leurs contenus revus et leurs intervenant·es formé·es dans une perspective de genre et en lien avec l’expertise des associations féministes. Leur financement relèvera de la Justice et non du budget égalité femme-homme pour ne plus entrer en concurrence avec le financement des associations d’aide aux femmes.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "80497611ea2d7a94d82a3e0b4c03ae4e7f5b49766a114b78f3467af7aea7a007",
+        "tiree": false
+      },
+      {
+        "id": "sec-081",
+        "citation": "Reconnaître et sanctionner les violences obstétricales et gynécologiques",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "80811408ea5de63ec0d163d1bc6b599c518f6602d6983f4ac9dc4ff3579d7963",
+        "tiree": false
+      },
+      {
+        "id": "sec-104",
+        "citation": "Intégrer la prévention et la lutte contre les violences sexistes et sexuelles et les discours masculinistes dans l’ensemble des politiques publiques du numérique, notamment lors des séances d’éducation à l’école",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "82485c02d07290cbd8879ade12184c7a2be4c124397a82270f10e5e32836da34",
+        "tiree": false
+      },
+      {
+        "id": "sec-112",
+        "citation": "Rembourser les tests de soumission chimique sur l’ensemble du territoire",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "849a0fa39a19ad30a2065a4712424f09ec815f92461d7db29c56ac038389ef3d",
+        "tiree": false
+      },
+      {
+        "id": "sec-059",
+        "citation": "Créer un pôle public de l’armement pour réintégrer dans le secteur public les entreprises nécessaires pour planifier à long terme la satisfaction de nos besoins industriels et technologiques en matière de défense",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "854115c0e920e8dc01fd7fb63c918adc7e52cbab86cedb4d6a0a6a306c9aee09",
+        "tiree": false
+      },
+      {
+        "id": "sec-110",
+        "citation": "Sanctuariser et améliorer le 3919 par une augmentation des aides pour que les répondant·es soient en nombre suffisant",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "890ff06c066589d0e7c3c1575f040501c08326d34b9257434f18fa5471491bf9",
+        "tiree": false
+      },
+      {
+        "id": "sec-091",
+        "citation": "Former les personnes amenées à traiter des données sensibles et à caractère personnel et encadrer strictement la transmission de ces données à des tiers",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "8a53e7b155e2a8a2aeea51de6f4806439610c6d9ae1fe199b9d3000eaceeb553",
+        "tiree": false
+      },
+      {
+        "id": "sec-105",
+        "citation": "Former les agent·es de la police, de la gendarmerie et de la justice aux discours masculinistes, aux cyberviolences et aux discriminations sur les plateformes du numérique",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "8aa40c9a7d28d8b0b97d579c17533d833f280612b269493fbc544952fef3d09c",
+        "tiree": false
+      },
+      {
+        "id": "sec-079",
+        "citation": "Faire appliquer l’interdiction des thérapies de conversion en ciblant les acteurs qui en font la promotion",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "8c9c7c4d5b8e7b3eb99446eb4f0727f0c3bf740fd235cebf59b0ddf3972d276a",
+        "tiree": false
+      },
+      {
+        "id": "sec-113",
+        "citation": "Augmenter le montant de l’aide financière d’urgence accordée aux femmes victimes de violences conjugales pour leur garantir a minima de vivre avec 1 337 € par mois, soit le seuil de pauvreté",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "8d0c1800be89c0393779c71c398173368c3965edf5606883591ae272cead3623",
+        "tiree": false
+      },
+      {
+        "id": "sec-060",
+        "citation": "Relancer les processus multilatéraux de désarmement nucléaire et conventionnel dans le cadre de la conférence du désarmement de l’Organisation des Nations unies (ONU)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "91fec24a7f7677541a32562a4e567b9ed01f5b14c9daa641b6a19bb2b44070d3",
+        "tiree": false
+      },
+      {
+        "id": "sec-137",
+        "citation": "Former les soignant·es sur les violences spécifiques auxquelles les personnes prostituées sont exposées",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "945bea2bf83ff7710429f6f6a1d183da5ccef5966334c5aca70e6dbe5d2ed7e8",
+        "tiree": false
+      },
+      {
+        "id": "sec-096",
+        "citation": "Cela s’accompagnera d’une loi de lutte contre le sexisme et les violences faites aux femmes et aux enfants, articulée autour de plusieurs priorités : développer la prévention et la formation, soutenir les associations spécialisées et remettre en route la justice.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "945faf4137696f08af0d714317a3f28596101855b9208ea6938de7bb6ad1f9dc",
+        "tiree": false
+      },
+      {
+        "id": "sec-082",
+        "citation": "Créer un fonds dédié au dédommagement des enfants des victimes de féminicides",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "94a59a9c6990003757e1b6832c7f2d27ceafef33adbdab9d15f1c5921b12de2e",
+        "tiree": false
+      },
+      {
+        "id": "sec-133",
+        "citation": "Rendre effectif l’élargissement de l’hébergement d’urgence dédié aux femmes victimes de violences dites conjugales aux victimes du système prostitutionnel et créer de nouvelles places",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "9870336a62c4afb0a57d7dea386fc9173d4ecc624dbb5e7863d0d81be5e15c8c",
+        "tiree": false
+      },
+      {
+        "id": "sec-109",
+        "citation": "Mettre en circulation davantage de téléphones grave danger doublés de bracelets anti-rapprochement",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "98d9c696b999a17a267c76555ebc2d9af853f9f47d7a44e5383f124a5e19795f",
+        "tiree": false
+      },
+      {
+        "id": "sec-046",
+        "citation": "Garantir un accompagnement individualisé, tant sur le plan social que juridique, ainsi que la prise en charge d’un parcours de soins spécialisé pour les victimes de violences sexistes et sexuelles à 100 % par la Sécurité sociale",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "9a829a8ac6376d5bfcbe3f6ef797f2c0e3c605b00808c8cd00688164c498ad95",
+        "tiree": false
+      },
+      {
+        "id": "sec-094",
+        "citation": "Interdire certains usages de l’IA et du « big data » qui vont à l’encontre des droits individuels et sociaux : identification biométrique, surveillance pour l’évaluation des droits sociaux, gestion des flux migratoires, notation des individus pour l’attribution de crédits et la tarification des assurances, police prédictive, etc.",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "9b3c4665bfce99082ae03ba45b2f5f66bce8ed19f44d1dc8ce5c2bad323887ea",
+        "tiree": false
+      },
+      {
+        "id": "sec-016",
+        "citation": "réouvrir des écoles nationales pour les activités de police",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "9ccb9549bf01a4b70509480e9d69d90e4c04c92947e3e43cf6d9c922b39bd326",
+        "tiree": false
+      },
+      {
+        "id": "sec-075",
+        "citation": "rétablir les principes de l’ordonnance de février 1945 de primauté de l’action éducative sur l’action répressive",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "9dced698bd040bc3bbcf146c698f0d350cbcbb275880d0d0626cac92f05bdaaa",
+        "tiree": false
+      },
+      {
+        "id": "sec-047",
+        "citation": "Donner les moyens d’une justice pénale environnementale efficace",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "9f3b0f6f2263374ae5cdec805c137c65692bcf69d90c0b56ecb301c28488a886",
+        "tiree": false
+      },
+      {
+        "id": "sec-052",
+        "citation": "Rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "a43d769bdfe9282531ff3830c42b47dda8292708c1dc6ec60e6554cc1c76d99b",
+        "tiree": false
+      },
+      {
+        "id": "sec-058",
+        "citation": "Porter assistance à nos partenaires par la production d’« encapacitants » de pointe, dans les domaines cyber, spatial et de renseignement, par exemple en offrant une alternative à Starlink",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "a5b1ff34b603d34014d72004450cb9bf73fa6ba00ed209b3a9ed4a969c177f2d",
+        "tiree": false
+      },
+      {
+        "id": "sec-042",
+        "citation": "augmenter le nombre de juges d’instruction",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "a7a70e7d0d8e95c3e6e7bdbb4d4db0a2896db3402c11b870edfad14423462455",
+        "tiree": false
+      },
+      {
+        "id": "sec-098",
+        "citation": "Augmenter et pérenniser les financements des associations féministes et LGBTI, notamment les associations locales d’accueil, d’écoute, d’hébergement et d’accompagnement des victimes et les plannings familiaux",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "aad76ee98bc9d02882ac7b6a50af69b569c903a336f8745476a6499f5410393f",
+        "tiree": false
+      },
+      {
+        "id": "sec-017",
+        "citation": "Interdire en manifestation la technique de la « nasse » (ou « encerclement »)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "ad3800b8fbcc6a8800ae6bdacb833a5960054ba48b4b2a5a336e4db9242480c6",
+        "tiree": false
+      },
+      {
+        "id": "sec-067",
+        "citation": "Organiser une capacité de projection des forces armées françaises, dont le déploiement se ferait exclusivement dans le cadre d’un mandat de l’ONU",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "ad79816f8933a1d217b0c7008ff0ab84cf6a652a7082067658f0ac5eda0453f8",
+        "tiree": false
+      },
+      {
+        "id": "sec-117",
+        "citation": "Nous garantirons aux victimes étrangères, quel que soit leur statut administratif, un accès effectif aux dispositifs de protection et d’accompagnement détaillés ci-dessus.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "afd1831e05068032cd3128be4cc8be91916a67644fb0b96371fb5fa7c881b594",
+        "tiree": false
+      },
+      {
+        "id": "sec-018",
+        "citation": "rendre obligatoire et effectif le port du référentiel des identités et de l’organisation (RIO) par tous les agents intervenant lors des manifestations",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "b6148f26d2efab90c09719759c1d6703a47795093d366d6831846692ae278b34",
+        "tiree": false
+      },
+      {
+        "id": "sec-097",
+        "citation": "Nous y allouerons les 2 milliards d’euros de budget complémentaires pour lutter contre les violences faites aux enfants.",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "b62542f43c278e75c3e689e1d8d67740601042fa159729faa78e748843bee726",
+        "tiree": false
+      },
+      {
+        "id": "sec-102",
+        "citation": "Instaurer un entretien de détection des violences, annuel et obligatoire pour tous les enfants de l’école maternelle jusqu’à la terminale, effectué par du personnel formé (médecins, infirmièr·es ou psychologues scolaires)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "b6f6869ca587fcdad694d2ff3ad3304478641b244a921b237bdb2ee17e40e3a4",
+        "tiree": false
+      },
+      {
+        "id": "sec-070",
+        "citation": "Renforcer les moyens dédiés à la condition militaire et les moyens du service de santé des armées",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "b803e270ca32255eeb7ed510b44403e5f3ec5cd8ff70f195a0684fcd5c5de782",
+        "tiree": false
+      },
+      {
+        "id": "sec-028",
+        "citation": "Intégrer progressivement les polices municipales dans une police de proximité républicaine, formée aux exigences du service public, sous l’autorité fonctionnelle des maires et l’autorité hiérarchique de l’État, sans armes létales ; répartir ses effectifs selon les besoins réels des communes",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "b85dd82fcd494e4307edd1403de85e7926094511d34951b2d56259b005a79520",
+        "tiree": false
+      },
+      {
+        "id": "sec-124",
+        "citation": "Créer un pôle judiciaire spécialisé dans les violences intrafamiliales par cour d’appel, comprenant des magistrat·es du siège et du parquet ainsi que des officier·es qui pourront prendre en charge rapidement les dossiers et ainsi diminuer drastiquement les délais d’attente des procédures",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "bb8b4abf3ae03aa2bdaf9bb9dab6555b92fcfcf11069d3f8fe62ccea96e4a9c5",
+        "tiree": false
+      },
+      {
+        "id": "sec-036",
+        "citation": "Renforcer l’indépendance de la justice vis-à-vis de l’exécutif : interdire les remontées d’information individuelles, sauf lorsqu’elles appellent à une intervention directe de l’exécutif en matière d’ordre public (le terrorisme, par exemple)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "bd356d2568651c9f1c9d7c25428b782583c240f52e8b0e8c0f96274b570b15b7",
+        "tiree": false
+      },
+      {
+        "id": "sec-027",
+        "citation": "démanteler les brigades anticriminalité (BAC) ainsi que les brigades de répression des actions violentes motorisées (BRAV-M)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "bec4c2cc004f9c3816d2e4f8e422d3043a5993e4432011b397dc688821b50207",
+        "tiree": false
+      },
+      {
+        "id": "sec-007",
+        "citation": "Procéder à l’évaluation des résultats des lois déjà adoptées et abroger les dispositions liberticides qui ont instauré un état d’urgence permanent",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "c4497acfd8b573c4d3ca2e79c593b169a2c4e41d16301b5778995282553e0bc6",
+        "tiree": false
+      },
+      {
+        "id": "sec-030",
+        "citation": "Renforcer les moyens dédiés au recueil des plaintes et à l’accompagnement des victimes",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "c47fbfbadb8538d81f14869349cdae2e3ef3e0dbf31ddfce947e67f7b0216da0",
+        "tiree": false
+      },
+      {
+        "id": "sec-086",
+        "citation": "Fermer le Centre spatial de l’Organisation du traité de l’Atlantique nord (OTAN) à Toulouse",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "c602c3cc2be1d0bac2f60f100e33b8226412151c5fc256349168a3132e12e663",
+        "tiree": false
+      },
+      {
+        "id": "sec-123",
+        "citation": "Augmenter les budgets des unités médico-judiciaires pour le recueil des preuves",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "c6114035a4518470eeafd7835e3ee4b0cd3b4247b028028c0e93c9211f81aaa5",
+        "tiree": false
+      },
+      {
+        "id": "sec-134",
+        "citation": "Renforcer les équipes de police judiciaire afin de démanteler les réseaux de proxénétisme et de trafic de mineur·es",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "c9b9b0fbd91aae2d0142cea9d5e7442ad7779f3ba1bd67ce6cf4037501150d59",
+        "tiree": false
+      },
+      {
+        "id": "sec-015",
+        "citation": "Porter à deux ans la formation des élèves gardiens de la paix, réviser son contenu (déontologie, maîtrise du droit, pratiques de désescalade et relation avec la population)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "caacc0d8d11266560ae4119e171fdcc6dec85f582a98fd2167470df926b0a3e8",
+        "tiree": false
+      },
+      {
+        "id": "sec-116",
+        "citation": "Garantir l’autonomie financière et une protection effective des droits patrimoniaux des victimes de violences conjugales, en facilitant notamment la liquidation du patrimoine commun et des indivisions lors de la séparation",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "ceb07841cfe4dfde236d681cb6918ce97efc3eae3ce41e4bd0e017f5b35f341f",
+        "tiree": false
+      },
+      {
+        "id": "sec-009",
+        "citation": "Placer la lutte contre le terrorisme sous l’autorité du Premier ministre",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "ceb75b59c34ba097143ef79b5f91ba4ee10702a43834d0e4391ccf1da662b879",
+        "tiree": false
+      },
+      {
+        "id": "sec-031",
+        "citation": "Faire de la lutte contre la criminalité organisée, les trafics, la corruption et la délinquance financière une priorité en renforçant les effectifs spécialisés",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "d1c5a07019cfafad2497eedaf23242fb865ed36831bb2a08b2571253fb0d02d2",
+        "tiree": false
+      },
+      {
+        "id": "sec-038",
+        "citation": "en finir avec la surpopulation carcérale par la mise en place d’un mécanisme contraignant de régulation carcérale",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "d1c8ea5cca4e3aa96cf9e997c15fd2ca338ab3f445a9a91107e91556629eb737",
+        "tiree": false
+      },
+      {
+        "id": "sec-088",
+        "citation": "Garantir l’utilisation de Galileo par le grand public et nos forces armées",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "d4752ab44db9687c587cd24436a489860cff0477167590c29fa0268667c30b00",
+        "tiree": false
+      },
+      {
+        "id": "sec-107",
+        "citation": "Criminaliser la création et la diffusion de deepfakes à caractère sexuel sans consentement",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "d7dc2605807d7f359191d7ccbbd99d0ea72881429797a0d6dd8b3e8c435bbc57",
+        "tiree": false
+      },
+      {
+        "id": "sec-033",
+        "citation": "revenir sur la réforme de la police judiciaire et recréer un corps spécifique de police judiciaire, indépendant et placé sous l’autorité des magistrats enquêteurs",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "da5505d4d2aa7f1fdac6e3f11bd8bd53987cff24fce39d5ddaf2c2266fd45d24",
+        "tiree": false
+      },
+      {
+        "id": "sec-039",
+        "citation": "assurer aux personnes détenues les moyens de se réinsérer dans notre société",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "dc1dd0a1424bdb16609093ba94bb278b2089f2742855108ed998fa7744fe8241",
+        "tiree": false
+      },
+      {
+        "id": "sec-072",
+        "citation": "Refuser toute participation à la guerre menée par les États-Unis et Israël contre l’Iran",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "dcd45bd6035dd8bca50e9f10374a867086465cd5d1285efd5272c1a42e9d522d",
+        "tiree": false
+      },
+      {
+        "id": "sec-120",
+        "citation": "Assurer une formation spécifique et obligatoire, initiale et continue, en matière de violences sexistes et sexuelles et de psychotraumatisme pour tous·tes les professionnel·les concerné·es (santé, police, justice, éducation nationale, services sociaux, etc.)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "dd77808148feeb2dce22fb9ed019fa10dfab12d3d049c065a2d278ef3905259c",
+        "tiree": false
+      },
+      {
+        "id": "sec-089",
+        "citation": "Proposer un nouveau traité international pour la non-appropriation des ressources spatiales et la démilitarisation de l’espace, basé sur le traité de la Lune que la France ratifiera",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre6",
+        "empreinte": "deffe1cd0fdc9fdf6a86af2990a676a6f2796e381af9c32797853ef2df73efbe",
+        "tiree": false
+      },
+      {
+        "id": "sec-125",
+        "citation": "Abroger les cours criminelles départementales, qui n’empêchent pas la correctionnalisation des viols, et rétablir les cours d’assises et leur jury populaire pour l’ensemble des crimes",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "df337d8fe9e0531df1960c43972eeaabdf8f39e41545f0ee824e5206d52b225f",
+        "tiree": false
+      },
+      {
+        "id": "sec-076",
+        "citation": "doter la Protection judiciaire de la jeunesse (PJJ) de moyens adaptés",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "df8a03c136f7f8f518409a40ec48eea8e62ccf219fc4eac233ad8aae7b0b7672",
+        "tiree": false
+      },
+      {
+        "id": "sec-066",
+        "citation": "Porter des initiatives de régulation des nouveaux armements dans les enceintes onusiennes : démilitarisation de l’espace, encadrement des systèmes d’armes létales autonomes (SALA)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "e2356dda9260aa89e8b5f33259b8eaf5b2a096f859b362e6acaec369f587fb2f",
+        "tiree": false
+      },
+      {
+        "id": "sec-121",
+        "citation": "Garantir aux femmes étrangères, notamment allophones et/ou dépourvues de titre de séjour, un accès effectif au dépôt de plainte, en renforçant notamment l’accès à l’interprétariat et en interdisant le signalement de leur statut administratif lorsqu’elles viennent témoigner de violences sexistes et sexuelles",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "e2d23959f413603dc0baf939542b4bdaada46a8a658e42a36bcc9a83fe32bf69",
+        "tiree": false
+      },
+      {
+        "id": "sec-130",
+        "citation": "Lutter contre les violences gynécologiques et obstétricales, notamment par la formation des professionnel·les de santé",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "e866b226efdb4ecd03d53247ecd7ed1f68d46271ac4b5f474c5a827b2935692e",
+        "tiree": false
+      },
+      {
+        "id": "sec-074",
+        "citation": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "e893a6eba090d1b36ebe2fe07e66017f677af42ed3f385e73e3859d3b5bca988",
+        "tiree": false
+      },
+      {
+        "id": "sec-061",
+        "citation": "participer comme observateur au traité sur l’interdiction des armes nucléaires (TIAN)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "ea462a5b4fbabea7b5b1ccbd844b0cc4ce9bc03443d2587181e91e31ef9a7722",
+        "tiree": false
+      },
+      {
+        "id": "sec-111",
+        "citation": "Soutenir les permanences associatives et les dispositifs itinérants d’aide aux femmes victimes de violences là où l’offre d’accompagnement est insuffisante, notamment en zones rurales et dans les quartiers populaires",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "edc1561a40130e0ba94306b9eaf1156db8739dea489517a6b0832813a15ee1bf",
+        "tiree": false
+      },
+      {
+        "id": "sec-108",
+        "citation": "Permettre l’éloignement du conjoint violent en assurant systématiquement la communication de ses droits à toute victime déclarant des violences conjugales et demander aux juridictions de réduire le délai maximum de six jours dans lequel se tient l’audience en renforçant les moyens qui leur sont dédiés",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "f05593aa3f9eab294f06a88a805effe2013122d809fa1933ce2106169eac9bb4",
+        "tiree": false
+      },
+      {
+        "id": "sec-006",
+        "citation": "Assécher les réseaux de financement du terrorisme en renforçant les moyens d’enquête et de poursuite contre les entreprises, associations et structures qui participent à des activités illicites, au blanchiment ou à la fraude fiscale",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "f4e37fc9e7d74f4a21bd8446377c7d87c53e937deb5112b1993163bae42942b6",
+        "tiree": false
+      },
+      {
+        "id": "sec-011",
+        "citation": "Renforcer les moyens humains de la plateforme PHAROS, afin de lutter plus efficacement contre les appels en ligne à la violence, au racisme et aux discriminations",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "f5f04227a3cdd572d906dc7f430137eb09956441c4914ca346bedf0203b3288d",
+        "tiree": false
+      },
+      {
+        "id": "sec-010",
+        "citation": "Lutter contre tous les processus d’embrigadement en renforçant les dispositifs de prévention, d’accompagnement et de prise en charge des personnes concernées ; étendre les dispositifs de prévention et de coordination existants aux groupuscules d’extrême droite",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "f6ae6accad1b99bbffad95c96ec181d91302a424f51e743b3cfc3db222399e52",
+        "tiree": false
+      },
+      {
+        "id": "sec-077",
+        "citation": "Prolonger le délai de prescription du délit de non-dénonciation pour les faits de violences sexuelles, tels que définis par le Code pénal, dès lors qu’ils sont commis sur un mineur",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "f8031fd07b9f78ab07bf1fbb981b42d9c41789e4d5593d6b2c329c7f3d42635e",
+        "tiree": false
+      },
+      {
+        "id": "sec-092",
+        "citation": "Renforcer les moyens de la Commission nationale de l’informatique et des libertés (CNIL) pour qu’elle garantisse l’application effective des exigences de sécurité prévues par le règlement général sur la protection des données (RGPD)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "f97c3c705ff70284d45d21f9f955a9a292039e48e8a5bedc273c6d494bfa2378",
+        "tiree": false
+      },
+      {
+        "id": "sec-051",
+        "citation": "Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "f9b782b93c048a2c9ff24ab9b37c6db8ba25fa1d13b88127a6477bdd7c5d7350",
+        "tiree": false
+      },
+      {
+        "id": "sec-080",
+        "citation": "Interdire et sanctionner toute intervention médicale non consentie sur les enfants intersexes (mutilations, traitements hormonaux, stérilisations) et assurer un accès effectif à la justice, via des enquêtes indépendantes et diligentes, pour toute atteinte à leurs droits humains",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "fb643f3c759f3b28ce15b780bde20fb415b0484f71578c55d30dca1ede01068d",
+        "tiree": false
+      },
+      {
+        "id": "sec-085",
+        "citation": "Organiser la mise en place réelle, à la fois contrôlée et évaluée, d’un plan d’action, de formation et de sensibilisation sur les violences sexistes, racistes et LGBTIphobes dans le sport",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "fb9f4807c24f59013b244e8530f023398dfce784a88365e1a9b05d6de44cb4c3",
+        "tiree": false
+      },
+      {
+        "id": "sec-024",
+        "citation": "Intégrer au service public certaines fonctions de sécurité aujourd’hui privées, comme le gardiennage des services publics",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "empreinte": "fdc07fee4623828738ac9a2fd9dc9d888eacff1fc0c91a59e54c1de98d53d4f5",
+        "tiree": false
+      }
+    ]
   }
 ]

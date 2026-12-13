@@ -5821,5 +5821,176 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-020",
+    "theme": "securite",
+    "texte_neutre": "Rejeter toute loi qui créerait une présomption de légitime défense pour les policiers.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "refuser la loi dite « permis de tuer XXL » instaurant une présomption de légitime défense pour les policiers",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2"
+      }
+    ],
+    "explication": "La légitime défense permet de ne pas être condamné pour un acte de violence commis pour se protéger ou protéger quelqu'un. Avec une présomption, l'acte d'un policier serait d'abord considéré comme légitime, et ce serait à l'accusation de prouver le contraire. La mesure consiste à refuser toute loi de ce type.",
+    "sources": [
+      "src-assemblee-nationale-commission-des-lois-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-043",
+    "theme": "securite",
+    "texte_neutre": "Supprimer la convention judiciaire d'intérêt public.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "supprimer la convention judiciaire d’intérêt public",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2"
+      }
+    ],
+    "explication": "La convention judiciaire d'intérêt public existe depuis la loi Sapin 2. Elle permet à une entreprise poursuivie, par exemple pour corruption ou fraude fiscale, de payer une amende et de se mettre en règle, sans procès ni condamnation. Cette possibilité disparaîtrait : ces affaires iraient devant un tribunal.",
+    "sources": [
+      "src-assemblee-nationale-commission-des-lois-2021-07",
+      "src-senat-commission-des-finances-2018-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-071",
+    "theme": "securite",
+    "texte_neutre": "Renforcer le dispositif ATHOS et simplifier l'indemnisation et la reconnaissance des blessures physiques et psychiques dans l'armée française.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "renforcer le dispositif ATHOS et simplifier l’indemnisation et la reconnaissance des blessures physiques et psychiques au sein de l’armée française",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2"
+      }
+    ],
+    "explication": "ATHOS est un dispositif du ministère des Armées qui accueille des militaires souffrant de blessures psychiques, comme le stress post-traumatique, pour les aider à se reconstruire hors de l'hôpital. Il serait renforcé, et les démarches pour faire reconnaître et indemniser une blessure, physique ou psychique, seraient simplifiées.",
+    "sources": [
+      "src-senat-2024-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-090",
+    "theme": "securite",
+    "texte_neutre": "Inscrire dans la Constitution le droit au chiffrement et à la sécurité des données et communications, face aux interceptions et à la surveillance.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Constitutionnaliser le droit au chiffrement et à la sécurité des données et des communications, afin de se prémunir contre les moyens d’interception et de surveillance",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7"
+      }
+    ],
+    "explication": "Le chiffrement brouille un message ou des données pour que seules les personnes qui ont la clé puissent les lire. Le droit de chiffrer ses données et ses communications serait inscrit dans la Constitution, pour les protéger des interceptions et de la surveillance.",
+    "sources": [
+      "src-cnil-2016-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-132",
+    "theme": "securite",
+    "texte_neutre": "Évaluer et allonger à 12 mois renouvelables les parcours de sortie de la prostitution, financer davantage les associations spécialisées agréées et revaloriser l'aide financière à l'insertion sociale et professionnelle.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Évaluer et renforcer les parcours de sortie de la prostitution : augmenter les fonds alloués aux associations spécialisées agréées, revaloriser l’aide sociale et professionnelle (AFIS), allonger les parcours à 12 mois renouvelables",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/"
+      }
+    ],
+    "explication": "Les parcours de sortie de la prostitution existent déjà : une association agréée accompagne la personne, qui peut toucher une aide financière pour se réinsérer. Ces parcours dureraient 12 mois renouvelables et seraient évalués. Les associations recevraient plus d'argent et l'aide financière serait augmentée.",
+    "sources": [
+      "src-ministere-des-solidarites-solidarites-go-2026-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
