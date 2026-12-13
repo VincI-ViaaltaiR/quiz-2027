@@ -14911,5 +14911,144 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "place-publique-ecologie",
+    "parti": "place-publique",
+    "theme": "ecologie",
+    "graine": "place-publique-ecologie-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "env-458",
+        "citation": "Nous favoriserons les opérations d’autoconsommation, gage d’autonomie pour les ménages, les entreprises et les collectivités.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12,
+        "empreinte": "0485de5435683103949524ecd412552535b2d4ea259da8ef0d4c86bfec43353c",
+        "tiree": true
+      },
+      {
+        "id": "env-461",
+        "citation": "Nous engagerons le retrait d’EDF, de Framatome et d’Orano des partenariats avec Rosatom, l’opérateur nucléaire russe lié à Poutine.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12,
+        "empreinte": "26f0c94cd28c4b20c8ea0659c6aea9eb12f3686d6c3e4cb51956521b88de5f0f",
+        "tiree": true
+      },
+      {
+        "id": "env-454",
+        "citation": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 11,
+        "empreinte": "2ffe2d35117ea57780956105078260c3ed2b224d917031aa1db1054a13a193d5",
+        "tiree": true
+      },
+      {
+        "id": "env-453",
+        "citation": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 11,
+        "empreinte": "314837b9a90ee17edd420353e12cb99100c099e87bc873229345deda993a9aff",
+        "tiree": true
+      },
+      {
+        "id": "env-455",
+        "citation": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 11,
+        "empreinte": "3aeadc5b645f3b4f2a99ca35438c0a1e726cf41efe10a4407f36721edb6463e4",
+        "tiree": true
+      },
+      {
+        "id": "env-460",
+        "citation": "Pour l’avenir du nucléaire en France, nous rendrons de nouveau indépendant le contrôle crucial de la sûreté et de la sécurité nucléaire.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12,
+        "empreinte": "481dcfe9000cc7d37ca15e126d1ec6f8fac7d4486aa9af284e3b0ef2434c31ee",
+        "tiree": false
+      },
+      {
+        "id": "env-459",
+        "citation": "Nous prolongerons et sécuriserons les réacteurs nucléaires existants.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12,
+        "empreinte": "4fe8f89b25cbf4efbe641c0835e3eccd5ffc1531fca734c434053e10f0bc4181",
+        "tiree": false
+      },
+      {
+        "id": "env-457",
+        "citation": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12,
+        "empreinte": "5eb3d80794370e59cfe67c5b8df79373aded34ff430351fdd3e330193b8594c2",
+        "tiree": false
+      },
+      {
+        "id": "env-463",
+        "citation": "Nous tiendrons nos engagements internationaux de solidarité financière à l’égard des pays du Sud, les plus impactés et pourtant les moins responsables du dérèglement climatique.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "7a698023c6eecf72bcb4aec2e61de7967b62e3a765a80b9a9f2c341506eaf77f",
+        "tiree": false
+      },
+      {
+        "id": "env-466",
+        "citation": "Les ministres devront privilégier le train plutôt que l’avion pour leurs déplacements professionnels.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 16,
+        "empreinte": "898c2809b118772e4b1b7c2790c02a4f2de8c6fd38f506ce5bdf0626694326a8",
+        "tiree": false
+      },
+      {
+        "id": "env-452",
+        "citation": "Leasing social : 1 million de voitures électriques sur 5 ans, à 100 € par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 10,
+        "empreinte": "ba7c8d69175a12ea875f2dad49eef6ee68270f10c493ca518d2ced9f7c908d8e",
+        "tiree": false
+      },
+      {
+        "id": "env-462",
+        "citation": "Data centers : nous maîtrisons les installations de centres de données en veillant à leur impact sur l’environnement, au partage local de la valeur et imposerons la récupération de la chaleur fatale produite pour la réinjecter dans les réseaux locaux.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 13,
+        "empreinte": "c8b8559413f715af6a05d99340a1ea8481cb797beddd5be37fc894353ed22d01",
+        "tiree": false
+      },
+      {
+        "id": "env-456",
+        "citation": "des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 11,
+        "empreinte": "d919ff93519c78cb94db513c72f6d43d547105fff2ecda9aef848576b30a201a",
+        "tiree": false
+      },
+      {
+        "id": "env-464",
+        "citation": "Droit à la fraîcheur : nous lancerons, avec les collectivités, un plan national garantissant l’accès de toutes et tous à la fraîcheur en été, par des dispositifs d’ombrage urbain, des refuges climatiques et des toitures fraîches, mais aussi la gratuité des piscines et la location de climatiseurs d’urgence durant la canicule.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14,
+        "empreinte": "e702ce07f2da2196fa1dbbb31f56a1fad7b5ad98176362f5e99d4449efa8e391",
+        "tiree": false
+      },
+      {
+        "id": "env-451",
+        "citation": "Une loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s’impose chaque année aux lois de finances pour que l’écologie ne dépende plus des arbitrages d’une année sur l’autre.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 15,
+        "empreinte": "f76d262842294e809a9fb0d2bda3cf3b80b655b603ee4a729e347564a9077fbc",
+        "tiree": false
+      },
+      {
+        "id": "env-465",
+        "citation": "Nous adapterons les conditions d’indemnisation des sinistrés en créant un fonds d’indemnisation dédié permettant d’avancer le paiement des dommages aux sinistrés.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14,
+        "empreinte": "f7dcfc3c7aee0ebf7aa1eef543414d7c48602e9fbb903051e5f9757602721d01",
+        "tiree": false
+      }
+    ]
   }
 ]

@@ -5406,5 +5406,176 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-453",
+    "theme": "ecologie",
+    "texte_neutre": "Proposer 1 million de pompes à chaleur à 1 € par jour, réversibles en climatisation quand c'est utile, d'abord aux logements au fioul ou au gaz ou les plus exposés aux fortes chaleurs.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 11
+      }
+    ],
+    "explication": "Un million de pompes à chaleur seraient proposées pour 1 € par jour. Elles pourraient aussi servir de climatisation quand c'est utile. Les logements chauffés au fioul ou au gaz, et ceux qui sont le plus exposés aux fortes chaleurs, passeraient en premier.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-454",
+    "theme": "ecologie",
+    "texte_neutre": "Créer 5 000 lignes de covoiturage d'ici 2035, avec un premier appel à projets dans les 100 premiers jours.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 11
+      }
+    ],
+    "explication": "Une ligne de covoiturage marche un peu comme une ligne de bus : des passagers attendent à des arrêts fixes, et des conducteurs qui font le même trajet les prennent. Il y en aurait 5 000 d'ici 2035. Un premier appel à projets, qui sert à choisir les projets à soutenir, serait lancé dans les 100 premiers jours.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2026-02"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-455",
+    "theme": "ecologie",
+    "texte_neutre": "Créer un forfait de transport à 1 € par jour pour les jeunes de moins de 25 ans.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 11
+      }
+    ],
+    "explication": "Les jeunes de moins de 25 ans auraient droit à un forfait de transport à 1 € par jour.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-458",
+    "theme": "ecologie",
+    "texte_neutre": "Encourager l'autoconsommation, c'est-à-dire produire sa propre électricité, pour les ménages, les entreprises et les collectivités.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Nous favoriserons les opérations d’autoconsommation, gage d’autonomie pour les ménages, les entreprises et les collectivités.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12
+      }
+    ],
+    "explication": "Produire sa propre électricité, le plus souvent avec des panneaux solaires sur le toit, permet de consommer ce qu'on produit et de vendre le surplus. Des aides existent déjà pour s'équiper. La mesure veut développer cette pratique chez les particuliers, dans les entreprises et dans les communes.",
+    "sources": [
+      "src-service-public-gouv-fr-dila-2026-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-461",
+    "theme": "ecologie",
+    "texte_neutre": "Faire sortir EDF, Framatome et Orano de leurs partenariats avec Rosatom, l'entreprise publique russe du nucléaire.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Nous engagerons le retrait d’EDF, de Framatome et d’Orano des partenariats avec Rosatom, l’opérateur nucléaire russe lié à Poutine.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 12
+      }
+    ],
+    "explication": "EDF, Framatome et Orano sont trois entreprises françaises du nucléaire. Elles mettraient fin à leurs accords avec Rosatom, le groupe public russe du nucléaire. EDF a par exemple un contrat avec une filiale de Rosatom, qui convertit pour elle l'uranium tiré du retraitement de son combustible usé, une étape avant de le réutiliser dans les centrales.",
+    "sources": [
+      "src-assemblee-nationale-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

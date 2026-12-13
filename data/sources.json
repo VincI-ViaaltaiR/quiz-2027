@@ -1746,5 +1746,38 @@
     "date": "2023-05-04",
     "citation": "Les négociations commerciales entre fournisseurs et distributeurs ont lieu chaque année du 1er décembre au 1er mars.",
     "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-service-public-gouv-fr-dila-2026-12",
+    "titre": "Obtenir de l'électricité avec des panneaux solaires (panneaux photovoltaïques)",
+    "auteur": "Service-public.gouv.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31497",
+    "date": "2026-12-01",
+    "citation": "Vous bénéficiez d’un taux de taxe sur la valeur ajoutée (TVA) de 5,5 % si les 7 conditions suivantes sont respectées :",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-service-public-fr-direction-de-l-informa-2026-02",
+    "titre": "Un nouveau service de covoiturage gratuit en Île-de-France",
+    "auteur": "Service-Public.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18799",
+    "date": "2026-02-13",
+    "citation": "Ce fonctionnement s'apparente à celui d'un bus",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-assemblee-nationale-2026-01",
+    "titre": "Compte rendu n° 46 de la commission des affaires économiques : audition de M. Claude Imauven, dont le renouvellement à la présidence du conseil d'administration du groupe Orano est envisagé (article 13 de la Constitution)",
+    "auteur": "Assemblée nationale",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO419610N046.html",
+    "date": "2026-01-21",
+    "citation": "Cette opération est actuellement réalisée en Russie par Tenex, filiale de Rosatom, dans le cadre d’un contrat passé avec EDF, qui court jusqu’en 2032.",
+    "verifie_le": "2026-12-13"
   }
 ]
