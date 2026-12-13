@@ -5101,5 +5101,172 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-332",
+    "theme": "ecologie",
+    "texte_neutre": "Lancer un plan national pour développer la géothermie et le biométhane, avec les collectivités locales et les agriculteurs.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Engager un plan Messmer des énergies de la Terre, géothermie et biométhane, avec les collectivités et les agriculteurs.",
+        "url": "https://www.edouardphilippe.fr/programme/energie"
+      }
+    ],
+    "explication": "La géothermie utilise la chaleur du sous-sol pour chauffer des bâtiments ou produire de l'électricité. Le biométhane est un gaz produit à partir de déchets agricoles ou alimentaires. L'État mènerait ce plan avec les communes, les régions et les agriculteurs, qui fournissent une partie de ces déchets.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-2026-03",
+      "src-ministere-de-la-transition-ecologique-2026-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-334",
+    "theme": "ecologie",
+    "texte_neutre": "Faire financer par la Banque européenne d'investissement le nucléaire et les liaisons électriques entre pays européens.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Faire de l’Europe une puissance énergétique, avec la Banque européenne d’investissement pour financer le nucléaire et les interconnexions.",
+        "url": "https://www.edouardphilippe.fr/programme/energie"
+      }
+    ],
+    "explication": "La Banque européenne d'investissement est la banque publique de l'Union européenne : elle prête de l'argent pour financer de grands projets. Elle financerait des centrales nucléaires et des lignes électriques qui relient les réseaux de différents pays, pour qu'ils puissent s'échanger de l'électricité.",
+    "sources": [
+      "src-banque-europeenne-d-investissement-2025-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-338",
+    "theme": "ecologie",
+    "texte_neutre": "Fusionner quatre agences existantes en un seul organisme public chargé d'aider les territoires à s'adapter au changement climatique.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "un opérateur public unique, fusionnant quatre agences existantes, pour accompagner les territoires dans leur adaptation",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
+      }
+    ],
+    "explication": "Quatre agences qui existent déjà seraient regroupées en un seul organisme public. Ce nouvel organisme aurait une seule mission : aider les territoires à s'adapter au changement climatique.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-342",
+    "theme": "ecologie",
+    "texte_neutre": "Supprimer les règles d'urbanisme qui gênent l'adaptation des espaces publics et des logements aux fortes chaleurs.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "lever les règles d’urbanisme qui freinent l’adaptation des espaces publics et des logements à la chaleur.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
+      }
+    ],
+    "explication": "Certaines règles d'urbanisme seraient supprimées : celles qui empêchent d'adapter les espaces publics et les logements aux fortes chaleurs.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-343",
+    "theme": "ecologie",
+    "texte_neutre": "Lancer un plan national pour rendre la baignade possible dans toutes les rivières.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut lancer un plan baignade national pour rendre baignables toutes nos rivières",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique"
+      }
+    ],
+    "explication": "Pour qu'on puisse se baigner dans une rivière, l'eau doit être assez propre, ce qui demande notamment de mieux traiter les eaux usées et de réduire les pollutions. Un plan national viserait à le permettre dans toutes les rivières.",
+    "sources": [
+      "src-sante-fr-ministere-charge-de-la-sante-2026-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

@@ -13944,5 +13944,233 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-ecologie",
+    "parti": "horizons",
+    "theme": "ecologie",
+    "graine": "horizons-ecologie-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "env-332",
+        "citation": "Engager un plan Messmer des énergies de la Terre, géothermie et biométhane, avec les collectivités et les agriculteurs.",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "034ed5569626a70a337e302425fb7a2c82ada7e05fd73464a7fde65e6298d90f",
+        "tiree": true
+      },
+      {
+        "id": "env-342",
+        "citation": "lever les règles d’urbanisme qui freinent l’adaptation des espaces publics et des logements à la chaleur.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "1397f49f9328ecf27a01198e1a4b1643485e7bbb5f3c278d747e395644ab1c3b",
+        "tiree": true
+      },
+      {
+        "id": "env-338",
+        "citation": "un opérateur public unique, fusionnant quatre agences existantes, pour accompagner les territoires dans leur adaptation",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "18ac2c27fca1ff61e42825401b4a4ee3c997f952d11438f1fcd34b1b844ef4f9",
+        "tiree": true
+      },
+      {
+        "id": "env-334",
+        "citation": "Faire de l’Europe une puissance énergétique, avec la Banque européenne d’investissement pour financer le nucléaire et les interconnexions.",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "1eef0859258a353b51c31a084268c506ce75e3045765d94ed29cd91f4022f156",
+        "tiree": true
+      },
+      {
+        "id": "env-343",
+        "citation": "Édouard Philippe veut lancer un plan baignade national pour rendre baignables toutes nos rivières",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "2442d1df5479bd0c8c9fc6eea4d58368f8a75f03c8d5759e3391a656411383dc",
+        "tiree": true
+      },
+      {
+        "id": "env-354",
+        "citation": "Il veut aider les territoires ultramarins à adapter leur agriculture au changement climatique, en favorisant le stockage de l’eau et la diffusion des nouvelles technologies pour tous les producteurs",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "24ca6afc728b52d4062fd0b54ad5ce1ee05ec615663a16860356feda4db5029b",
+        "tiree": false
+      },
+      {
+        "id": "env-348",
+        "citation": "Édouard Philippe veut intégrer un volet environnemental au futur service national. Les jeunes pourront participer à des missions de débroussaillage, d’entretien des forêts ou de sensibilisation du public.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "2a364b6edf3da0ff496354d77530749ead34484d76c9cb60474909cdf06fe95d",
+        "tiree": false
+      },
+      {
+        "id": "env-329",
+        "citation": "Édouard Philippe propose de lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs.",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "2adea9ef32f4c44466246928656d236442d06cbdd0ed466314bcf1bce6553130",
+        "tiree": false
+      },
+      {
+        "id": "env-345",
+        "citation": "Édouard Philippe veut accélérer le stockage de l’eau agricole, en plaçant « la protection avant la procédure ».",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "2d078f69bb41e209e64a6c8d6ca62f5ef5cf8ec263c559b68e0a661268da38d5",
+        "tiree": false
+      },
+      {
+        "id": "env-341",
+        "citation": "Édouard Philippe veut multiplier les plantations d’arbres pour donner de l’ombre à nos villes",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "2d1c63999b56b35755ba3cbfa19654d7ac0d6d7d9b31c7bc6190ce6e89ce9e4c",
+        "tiree": false
+      },
+      {
+        "id": "env-337",
+        "citation": "Édouard Philippe veut créer un fonds d’adaptation au changement climatique doté de 2 milliards d’euros par an. Il réunira le fonds Barnier et le Fonds vert, et financera des investissements dont l’impact devra être mesurable.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "2ece43ae8dac26a610f11a196f333efd2cd945a0d51a04e11774543a8faa7bd1",
+        "tiree": false
+      },
+      {
+        "id": "env-357",
+        "citation": "développer les énergies renouvelables et l’économie bleue",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "4ba89129111965270da25d4069fa5216d63d742cf4f3890c869feba8f5226d1a",
+        "tiree": false
+      },
+      {
+        "id": "env-344",
+        "citation": "Édouard Philippe veut revoir le système d’assurance du risque climatique, et notamment la prise en charge du retrait-gonflement des argiles, qui fissure les maisons lors des sécheresses.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "55faf776bfe6a79d4c85fd29d93542e31b81fbd7e796b59340e9ec9c03f15a85",
+        "tiree": false
+      },
+      {
+        "id": "env-359",
+        "citation": "un moratoire sur l’interdiction de location des passoires thermiques pendant la durée du quinquennat.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "5fcb621332297a15df6cce9074e9b19afcf57670545fd4bfa66efb22204be9fa",
+        "tiree": false
+      },
+      {
+        "id": "env-351",
+        "citation": "Édouard Philippe veut d’abord garantir dans la durée, jusqu’en 2032, les financements de l’eau à Mayotte, où l’accès à une eau de qualité et en quantité suffisante reste un enjeu de santé publique.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "626b3a27ff2e5320422bd2feabfa5abc3dacd1d7065ecd22be5abe78dfe2e931",
+        "tiree": false
+      },
+      {
+        "id": "env-347",
+        "citation": "construire en France nos propres « Canadairs » contre les incendies",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "667c1adeff26ac19b1a6250a68ac4a4ea43962b506b2210836d31b51847725e4",
+        "tiree": false
+      },
+      {
+        "id": "env-340",
+        "citation": "Il veut aussi étendre le soutien du fonds chaleur aux réseaux de froid, pour rafraîchir notamment les EHPAD et les logements sociaux.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "6dc055afc465a7d86d9279505fc37fdca29f4c1db10c850ecf793f27604be40a",
+        "tiree": false
+      },
+      {
+        "id": "env-353",
+        "citation": "Édouard Philippe est convaincu qu’il est dans l’intérêt général de développer le ferroviaire à La Réunion et en Guyane, en repensant les projets.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "7fade4a9b5d2bbc817a7a39ffc1eafeaefeed8ea0216c93f3e38fe087aa35bcc",
+        "tiree": false
+      },
+      {
+        "id": "env-335",
+        "citation": "investir massivement dans la capture de carbone pour limiter l’ampleur du réchauffement climatique",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "878c99add8c2930f06485b86fb829f5cc279d93a0fe6b482895a8080b4d9744e",
+        "tiree": false
+      },
+      {
+        "id": "env-350",
+        "citation": "Il veut inscrire le développement agricole dans la Charte de l’environnement",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "892e55786d1ba63ff45c85f278c7ca0056809be5e1019812f173258087c49540",
+        "tiree": false
+      },
+      {
+        "id": "env-333",
+        "citation": "Lancer un grand plan fret ferroviaire : porter sa part à 20 % à la fin du quinquennat, contre moins de 10 % aujourd’hui.",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "8c44c6ff77d942c434b2174adab0209ae2b80999bffd2c0eb0be4c1d3b8f4dcd",
+        "tiree": false
+      },
+      {
+        "id": "env-346",
+        "citation": "Il veut aussi réutiliser 10 % des eaux usées traitées pour les usages qui ne demandent pas d’eau potable, contre moins de 1 % aujourd’hui.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "9087655b9f58d44531b215e9a1fb4705e513b1ee721fa7a197d357b5ee49ee85",
+        "tiree": false
+      },
+      {
+        "id": "env-352",
+        "citation": "À La Réunion, il veut accélérer la création de retenues collinaires pour stocker l’eau qui tombe.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "91e8799aeb16d51af814d68f70a3739d85c5735325c9b1e58e85ab2ff5f13b18",
+        "tiree": false
+      },
+      {
+        "id": "env-358",
+        "citation": "Édouard Philippe veut un moratoire sur les paliers de la RE2020",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "93e5c9e86f2c368d479694799a0caea95f8e55bd1f0fdbe00f3b3cb32bdf2619",
+        "tiree": false
+      },
+      {
+        "id": "env-331",
+        "citation": "Électrifier massivement nos usages pour sortir du pétrole et du gaz.",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "96cf7f7024eee1776b9de04f59efbd6d5c5e3ca42798a83ee738c406fcadab52",
+        "tiree": false
+      },
+      {
+        "id": "env-356",
+        "citation": "lancer un plan de protection des mangroves et des coraux",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "b4d9e89abba54e16494b853986e07675aefec7b3c0e40d48772fbe3db78234f7",
+        "tiree": false
+      },
+      {
+        "id": "env-355",
+        "citation": "relancer une conférence régionale sur les sargasses dans les Antilles",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "c1afacacee25eb4ee9598e5107121f0e2091158b2c7f1fc03c4b7bd868ef55c4",
+        "tiree": false
+      },
+      {
+        "id": "env-339",
+        "citation": "Édouard Philippe veut climatiser massivement les lieux qui accueillent des personnes fragiles.",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "c6ae725935dddd202f70826da2a3bb08644eebcd06f206d7891ad0aa771cef67",
+        "tiree": false
+      },
+      {
+        "id": "env-349",
+        "citation": "100 territoires de souveraineté alimentaire",
+        "url": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+        "empreinte": "c86fe21de2612acad4d38ff9be315d3a736d760adcc3a0a98e1144a11e934f31",
+        "tiree": false
+      },
+      {
+        "id": "env-336",
+        "citation": "Édouard Philippe veut verser la même aide pour l’achat d’une voiture électrique d’occasion que pour une neuve.",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "e502eccd57f5431ea9e097c6508f891263ce8212e848fd22f312d309bd321606",
+        "tiree": false
+      },
+      {
+        "id": "env-330",
+        "citation": "développer les renouvelables là où elles sont efficaces",
+        "url": "https://www.edouardphilippe.fr/programme/energie",
+        "empreinte": "fb2faed37349f8074993b1290490a732c8d7042dc4ccf754b9d77bbca984ddb0",
+        "tiree": false
+      }
+    ]
   }
 ]

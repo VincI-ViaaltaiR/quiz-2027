@@ -1669,5 +1669,49 @@
     "date": "2025-09-05",
     "citation": "Le dispositif de leasing social est une aide à la location d'une voiture électrique neuve pour une durée d’au moins trois ans",
     "verifie_le": "2026-12-11"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-2026-03",
+    "titre": "Géothermie",
+    "auteur": "Ministère de la Transition écologique",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/geothermie",
+    "date": "2026-03-04",
+    "citation": "La géothermie permet de produire différents types d'énergie en fonction de la température de la chaleur puisée dans le sous-sol.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-2026-10",
+    "titre": "Biogaz",
+    "auteur": "Ministère de la Transition écologique",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/biogaz",
+    "date": "2026-10-29",
+    "citation": "Les intrants de ces installations sont des déchets agricoles, de l’industrie, principalement agroalimentaire, et la partie biodégradable des déchets ménagers.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-banque-europeenne-d-investissement-2025-01",
+    "titre": "À propos de la BEI",
+    "auteur": "Banque européenne d'investissement",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://www.eib.org/fr/about/index",
+    "date": "2025-01-01",
+    "citation": "La Banque européenne d’investissement (BEI) est l’institution de financement de l’Union européenne.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-sante-fr-ministere-charge-de-la-sante-2026-08",
+    "titre": "Dans les coulisses des eaux de baignade",
+    "auteur": "Sante.fr (ministère chargé de la Santé)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.sante.fr/node/20084467",
+    "date": "2026-08-03",
+    "citation": "détecter d'éventuelles pollutions et d'en identifier l'origine, qu'elles soient liées à des rejets d'eaux usées",
+    "verifie_le": "2026-12-13"
   }
 ]
