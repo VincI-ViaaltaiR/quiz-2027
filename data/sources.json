@@ -1713,5 +1713,38 @@
     "date": "2026-08-03",
     "citation": "détecter d'éventuelles pollutions et d'en identifier l'origine, qu'elles soient liées à des rejets d'eaux usées",
     "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-cour-des-comptes-europeenne-2021-06",
+    "titre": "Rapport spécial 16/2021 : Politique agricole commune et climat",
+    "auteur": "Cour des comptes européenne",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://op.europa.eu/webpub/eca/special-reports/cap-and-climate-16-2021/fr/",
+    "date": "2021-06-01",
+    "citation": "Mécanisme subordonnant les paiements effectués en faveur des agriculteurs au respect d'exigences en matière d'environnement",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-office-francais-de-la-biodiversite-ofb-2025-01",
+    "titre": "Les zones humides",
+    "auteur": "Office français de la biodiversité (OFB)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://ofb.gouv.fr/les-zones-humides",
+    "date": "2025-01-01",
+    "citation": "terrains, exploités ou non, habituellement inondés ou gorgés d'eau douce, salée ou saumâtre",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-service-public-fr-dila-2023-05",
+    "titre": "Relations commerciales entre fournisseurs et distributeurs : ce que prévoit la loi Egalim 3",
+    "auteur": "Service-public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://entreprendre.service-public.gouv.fr/actualites/A16537?lang=fr",
+    "date": "2023-05-04",
+    "citation": "Les négociations commerciales entre fournisseurs et distributeurs ont lieu chaque année du 1er décembre au 1er mars.",
+    "verifie_le": "2026-12-13"
   }
 ]

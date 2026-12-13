@@ -5268,5 +5268,143 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-396",
+    "theme": "ecologie",
+    "texte_neutre": "Aligner les conditions environnementales des aides agricoles européennes 2028-2034 sur le niveau le moins exigeant des principaux pays voisins, en reconnaissant des équivalences.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "La future PAC 2028-2034 fusionne et allège ces exigences autour d’une conditionnalité fondée sur la gestion durable des exploitations, en laissant aux États membres une marge d’application accrue. La France mettra en œuvre ces règles de manière strictement proportionnée en recherchant un alignement systématique avec les niveaux d’exigence les moins contraignants appliqués par nos principaux voisins européens, y compris par la reconnaissance d’équivalences.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 17
+      }
+    ],
+    "explication": "Les aides de la politique agricole commune (PAC) sont versées aux agriculteurs à condition de respecter certaines règles environnementales. Pour la période 2028-2034, la France reprendrait le niveau le moins exigeant de ses principaux voisins. Elle reconnaîtrait aussi des pratiques différentes comme équivalentes.",
+    "sources": [
+      "src-cour-des-comptes-europeenne-2021-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-411",
+    "theme": "ecologie",
+    "texte_neutre": "Évaluer les résultats des exploitations, lors des reprises et installations agricoles, sur une moyenne de huit ans sans la meilleure ni la pire année.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous généraliserons l’usage d’une moyenne olympique calculée sur huit ans pour l’évaluation des références économiques lors des transmissions et installations, afin de lisser l’impact d’années exceptionnellement favorables ou défavorables.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 24
+      }
+    ],
+    "explication": "Quand quelqu'un reprend une ferme ou s'installe comme agriculteur, on mesurerait ce que rapporte l'exploitation en faisant la moyenne de ses résultats sur huit ans. On retirerait du calcul la meilleure et la pire année, pour qu'une saison exceptionnelle ne fausse pas l'évaluation.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-425",
+    "theme": "ecologie",
+    "texte_neutre": "Fonder la protection des zones humides sur la carte actuelle, qui couvre 0,75 % des terres agricoles.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "La protection des zones humides reposera sur la cartographie actuelle couvrant 0,75 % des terres agricoles, assurant stabilité et sécurité juridique pour les exploitants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 31
+      }
+    ],
+    "explication": "Les zones humides sont des terrains gorgés d'eau une partie de l'année, comme les marais ou certaines prairies inondables. Leur protection s'appuierait sur la carte actuelle, qui en compte sur 0,75 % des terres agricoles.",
+    "sources": [
+      "src-office-francais-de-la-biodiversite-ofb-2025-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-434",
+    "theme": "ecologie",
+    "texte_neutre": "Fixer au 31 décembre la fin des négociations commerciales et prévoir des contrats qui garantissent volumes, visibilité et investissements.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Les contrats devront sécuriser volumes, visibilité et investissement, avec une date butoir au 31 décembre pour clore les négociations commerciales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 34
+      }
+    ],
+    "explication": "Chaque année, les fournisseurs, comme les industriels de l'alimentation, négocient leurs prix avec les supermarchés. Ces négociations devraient être bouclées au 31 décembre. Les contrats signés garantiraient les quantités achetées et donneraient assez de visibilité aux producteurs pour qu'ils puissent investir.",
+    "sources": [
+      "src-service-public-fr-dila-2023-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

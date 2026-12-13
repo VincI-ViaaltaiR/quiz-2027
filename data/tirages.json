@@ -14172,5 +14172,744 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-ecologie",
+    "parti": "lr",
+    "theme": "ecologie",
+    "graine": "lr-ecologie-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "env-384",
+        "citation": "Nous engagerons une réforme constitutionnelle afin de rétablir la capacité de l’État à décider lorsque l’intérêt agricole et alimentaire est en jeu. Nous y inscrirons la notion d’intérêts fondamentaux de la Nation, et une loi organique précisera que l’agriculture en fait pleinement partie.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 11,
+        "empreinte": "01f582906fd82690a270cc20d84857dce632c117b4a76d9bd66448dfb8227608",
+        "tiree": true
+      },
+      {
+        "id": "env-411",
+        "citation": "Nous généraliserons l’usage d’une moyenne olympique calculée sur huit ans pour l’évaluation des références économiques lors des transmissions et installations, afin de lisser l’impact d’années exceptionnellement favorables ou défavorables.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 24,
+        "empreinte": "03493e8dd375f483dbbe289884e56fda83fb8dae6bad6b0b8ec616b0457812a1",
+        "tiree": true
+      },
+      {
+        "id": "env-425",
+        "citation": "La protection des zones humides reposera sur la cartographie actuelle couvrant 0,75 % des terres agricoles, assurant stabilité et sécurité juridique pour les exploitants.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 31,
+        "empreinte": "050791e94c524e12552e9fe658d20296c6e2572f3ade60bb132b2ea24a7423a5",
+        "tiree": true
+      },
+      {
+        "id": "env-434",
+        "citation": "Les contrats devront sécuriser volumes, visibilité et investissement, avec une date butoir au 31 décembre pour clore les négociations commerciales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 34,
+        "empreinte": "05b02ecab890f40823f9862448f89e3bb473126a09240398418f672dabeea54b",
+        "tiree": true
+      },
+      {
+        "id": "env-396",
+        "citation": "La future PAC 2028-2034 fusionne et allège ces exigences autour d’une conditionnalité fondée sur la gestion durable des exploitations, en laissant aux États membres une marge d’application accrue. La France mettra en œuvre ces règles de manière strictement proportionnée en recherchant un alignement systématique avec les niveaux d’exigence les moins contraignants appliqués par nos principaux voisins européens, y compris par la reconnaissance d’équivalences.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 17,
+        "empreinte": "08f4a37901c54250896ce3316a2f5f3b04b2d1b1293d3031fa5319dfed60dcf4",
+        "tiree": true
+      },
+      {
+        "id": "env-398",
+        "citation": "Nous reconnaîtrons explicitement les projets de stockage d’eau à usage agricole comme relevant de l’intérêt général majeur afin de sécuriser leur instruction et de limiter les contentieux.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 19,
+        "empreinte": "0c77cf5f2d0df0763d32066fabe77a78d799cba4935522c0ca321616cf4ff129",
+        "tiree": false
+      },
+      {
+        "id": "env-448",
+        "citation": "Nous mettrons fin aux soutiens publics aux nouvelles capacités solaires et éoliennes et reporterons les projets déjà autorisés lorsque la situation de surcapacité l’exigera, afin de préserver l’équilibre économique du mix électrique et d’éviter une destruction de valeur pour l’ensemble des acteurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 22,
+        "empreinte": "17183ce9bd788a30c1c02087251da8e553c6e7cf892975d7a515375dc6029dc7",
+        "tiree": false
+      },
+      {
+        "id": "env-361",
+        "citation": "nous encouragerons la constitution d’une filière industrielle nucléaire à l’échelle européenne, fondée sur la modularité des composants et la stabilisation de leur conception - afin que chaque nouveau réacteur bénéficie de l’expérience accumulée sur le précédent.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 14,
+        "empreinte": "17247567d1b3d14fb424eb60c3e0ce3ad7392f621021f921a925bea4c36344cb",
+        "tiree": false
+      },
+      {
+        "id": "env-406",
+        "citation": "L’État soutiendra des standards ouverts, la maîtrise des données par les agriculteurs et leur valorisation économique afin d’éviter toute dépendance excessive à des plateformes fermées ou à des acteurs extra-européens.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 22,
+        "empreinte": "18285ec4162047c1e49b79a87bebcfd5eb4ae40fc5306fb04b3cc9227e752431",
+        "tiree": false
+      },
+      {
+        "id": "env-375",
+        "citation": "Nous élargirons significativement les plages d’heures creuses, notamment en été. Dans le même temps, l’écart de prix entre heures pleines et heures creuses sera rendu plus incitatif.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 25,
+        "empreinte": "1cdc9c7bab0a424c33d47e1929d13b2cdde68e13977632d2eb0fa0f861415b27",
+        "tiree": false
+      },
+      {
+        "id": "env-418",
+        "citation": "Les dénominations issues de l’agriculture et de l’élevage seront juridiquement protégées. Les termes « viande », « steak », « saucisse », « escalope », « burger » ou équivalents ne pourront être utilisés que pour des produits issus des filières correspondantes, afin de protéger à la fois le consommateur et les filières contre toute captation abusive de valeur.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 27,
+        "empreinte": "1d0354cc857f61cb86388d4c20bb011c320040a4489ba8ce2bcc4bc32d67169c",
+        "tiree": false
+      },
+      {
+        "id": "env-364",
+        "citation": "Nous remettrons également à l’étude le projet de STEP de Redenat en Corrèze - 1 100 MW, 1 milliard d’euros - dont le site est déjà acquis et la galerie partiellement creusée, mais qui a été abandonné depuis 1982 faute de volonté politique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 16,
+        "empreinte": "1e790197cc7acc18673cf17ab34256ac8c6672d1fec633f037e01ae93f58fb75",
+        "tiree": false
+      },
+      {
+        "id": "env-450",
+        "citation": "La récupération de la chaleur fatale sera systématisée au-delà d’un seuil : non seulement vers les réseaux de chaleur urbains et l’industrie, mais aussi vers l’agriculture (serres), l’horticulture et la pisciculture.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 19,
+        "empreinte": "1ffcdc7661cc8ab955fb61cf6f598dd898db57e0aa1341530a618446116eda4d",
+        "tiree": false
+      },
+      {
+        "id": "env-429",
+        "citation": "Nous défendrons donc une PAC européenne, pluriannuelle et sanctuarisée, avec des enveloppes agricoles dédiées sous forme de plafonds nationaux garantis sur sept ans pour assurer la prévisibilité des aides.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 32,
+        "empreinte": "203216df251d3033c28c5d7aae6e5d2348c0d49c2d14112ec95d1bd7159230d4",
+        "tiree": false
+      },
+      {
+        "id": "env-422",
+        "citation": "Les marchés alimentaires seront plus systématiquement allotis lorsque cela est pertinent pour permettre aux agriculteurs, PME et ETI de répondre directement, et les formats simplifiés pour les achats récurrents.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 28,
+        "empreinte": "20f37c45a8e04b2c7d13648f657523c3e8582ec4ad450e16fd69450655086029",
+        "tiree": false
+      },
+      {
+        "id": "env-415",
+        "citation": "Les délais de recours seront strictement raccourcis afin d’empêcher le blocage prolongé des décisions administratives autorisant des projets agricoles, notamment les autorisations environnementales, les autorisations ICPE, les permis de construire ou d’extension de bâtiments agricoles et les décisions d’aides publiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 26,
+        "empreinte": "273645049bae86f4828f18ea34401a1bed9d828bb5e7114351b437b00c972212",
+        "tiree": false
+      },
+      {
+        "id": "env-360",
+        "citation": "Plutôt que de renouveler l’autorisation d’une centrale tous les 10 ans en se demandant à chaque fois si elle va continuer à exister, nous proposons de fixer d’emblée un horizon de 80 ans.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 11,
+        "empreinte": "28c85fd63a2d78c2788573e490bf853055f51db4562d9e5c5336723fed7c4846",
+        "tiree": false
+      },
+      {
+        "id": "env-430",
+        "citation": "Concrètement, la France fixera dans son plan stratégique national (déclinaison interne de la PAC) des objectifs mesurables par filière - part maximale d’importations, volumes produits, taux de transformation sur le territoire - afin d’orienter les aides vers la reconstruction de nos capacités agricoles.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 32,
+        "empreinte": "2d4a5cb85d862540d1e6f585c44ab509260ae3bba42816023fe9d58ddb59e1d8",
+        "tiree": false
+      },
+      {
+        "id": "env-416",
+        "citation": "Le juge exercera un contrôle limité à l’erreur manifeste d’appréciation et aux illégalités manifestes, sans se substituer à l’administration dans l’évaluation technique et économique des projets agricoles autorisés.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 27,
+        "empreinte": "2f068488a8a88c907e423a47d90b3634aa1aabf0181466a60d4a82cc209ee486",
+        "tiree": false
+      },
+      {
+        "id": "env-372",
+        "citation": "Cette loi de programmation énergétique actera la relance du nucléaire en France, incluant les réacteurs et les usines du cycle associées, en ancrant la stratégie française de traitement-recyclage des combustibles usés et en accélérant la progression vers la fermeture du cycle du combustible.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 22,
+        "empreinte": "30ff7063fa4cbd64dc75753a554ec073e322d30071f2f9ccf41a2733e2673d09",
+        "tiree": false
+      },
+      {
+        "id": "env-410",
+        "citation": "Nous généraliserons également les parcours de salariat agricole préalables à l’installation, via des contrats longs soutenus par un abaissement des charges et pleinement reconnus dans les dispositifs d’aide à l’installation.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 24,
+        "empreinte": "34f474fea1a9238ba91d96f95ba76af384f72dddb5ba43ca036e7e1122b0cbf6",
+        "tiree": false
+      },
+      {
+        "id": "env-389",
+        "citation": "Dans le même mouvement de reprise en main politique, l’Office français de la biodiversité (OFB) sera supprimé afin de revenir à une organisation plus lisible et plus efficace, fondée sur le fonctionnement antérieur entre l’Agence française pour la biodiversité (AFB) et l’Office national de la chasse et de la faune sauvage (ONCFS).",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 14,
+        "empreinte": "356a435c185c2f0e8a861b8372e2a02bc59faae32c9bfd60b06810173266d88b",
+        "tiree": false
+      },
+      {
+        "id": "env-436",
+        "citation": "Les enseignes opérant en France seront responsables des pratiques de leurs centrales d’achat européennes ou internationales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 35,
+        "empreinte": "38c5327a518cd81884e4a738f5ca5c71efa2d419faed1ecfffb59b2aea344030",
+        "tiree": false
+      },
+      {
+        "id": "env-446",
+        "citation": "Seuils des installations classées pour la protection de l’environnement (ICPE) Alignement sur les seuils européens en relevant les seuils de passage à l’Autorisation",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "39308d6f22498c555701bcdf74d008e858aa6bac4e3bf8c9bd2790cdac9413bb",
+        "tiree": false
+      },
+      {
+        "id": "env-383",
+        "citation": "Nous porterons les stocks stratégiques d’uranium naturel de la France à cinq ans de consommation.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 36,
+        "empreinte": "39f366a4c43f2d6e2c0d0e47427acfc0c40c01fc9bf205827de0c5dce67b12fe",
+        "tiree": false
+      },
+      {
+        "id": "env-394",
+        "citation": "Les bâtiments agricoles et leurs extensions sortiront définitivement du champ des règles d’artificialisation, afin de permettre l’adaptation et la modernisation des exploitations.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 16,
+        "empreinte": "3d7fbf40e0b285d51e65a966f971e0894bf1e8cd7252e89f51f5c43a3fd64704",
+        "tiree": false
+      },
+      {
+        "id": "env-376",
+        "citation": "Nous procéderons à la séparation fonctionnelle de la gestion des obligations d’achat d’électricité renouvelable.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 25,
+        "empreinte": "3e2a6c00a4e14da64927c2570f3e53021534b817b5c45d90bef290a997d8fbfc",
+        "tiree": false
+      },
+      {
+        "id": "env-395",
+        "citation": "Nous autoriserons de nouveau l’usage de certains néonicotinoïdes, dont l’acétamipride, selon un principe clair : dès lors qu’une substance est autorisée dans les autres pays au sein du marché unique européen, elle doit pouvoir l’être en France.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 17,
+        "empreinte": "3ed42a75a464033d68dd33f7f42e2fd067bdba505ceea733c786adf0b2dc6898",
+        "tiree": false
+      },
+      {
+        "id": "env-427",
+        "citation": "Dans le cadre des marges offertes par le plan stratégique national, nous réorienterons une part des aides directes afin de porter le forfait « petit agriculteur » de 1 250 euros à 3 000 euros, sans augmentation de l’enveloppe globale.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 32,
+        "empreinte": "443cd6c8d88bb657a66015455e7937fcbd56f66fda1b7776193b32df53fceb38",
+        "tiree": false
+      },
+      {
+        "id": "env-362",
+        "citation": "Si l’avancement des six premiers réacteurs s’avère satisfaisant, nous confirmerons la commande de huit EPR2 supplémentaires dès les deux premières années du mandat.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 14,
+        "empreinte": "477efa6d1cf91f3115ea94649fdc53f135da0491ede0eb30a63e1a3ffc9b5b5d",
+        "tiree": false
+      },
+      {
+        "id": "env-402",
+        "citation": "Nous réorienterons les financements publics aujourd’hui dispersés vers l’investissement productif, afin de concentrer les aides sur des résultats mesurables en matière de compétitivité, de réduction des intrants et d’adaptation climatique. Certains dispositifs existants, y compris une partie des crédits de la PAC - par exemple ceux alloués à la filière biologique pouvant atteindre jusqu’à 700 millions d’euros à partir de 2028 - constitueront des leviers de redéploiement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 21,
+        "empreinte": "4f058d6b04663531ac5af27c739a62d09176e548e435308bd9de8b6f8d2ff023",
+        "tiree": false
+      },
+      {
+        "id": "env-388",
+        "citation": "Nous appliquerons strictement et automatiquement le principe de reconnaissance mutuelle. Lorsqu’un produit a déjà été autorisé par des autorités sanitaires équivalentes dans plusieurs États membres de l’Union européenne, l’ANSES n’a pas vocation à recommencer une évaluation complète comme s’il s’agissait d’un dossier nouveau.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 14,
+        "empreinte": "53aa9b09d8e3b9c2a044e21546b04ae43e99db8d01fae31141b3a5cf1a430498",
+        "tiree": false
+      },
+      {
+        "id": "env-419",
+        "citation": "Aussi, le Rémunéra-score sera déployé afin de rendre visible la part de valeur effectivement reversée au producteur.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 27,
+        "empreinte": "5fee347593661f7a8aa45d9ecfd2459c8b4328a7a47f448db9eed66724731c0c",
+        "tiree": false
+      },
+      {
+        "id": "env-373",
+        "citation": "Nous inscrirons dans la loi le principe suivant : aucun réacteur nucléaire français en service ne peut être forcé à l’arrêt en raison d’une demande insuffisante sur le marché français.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 24,
+        "empreinte": "60b9b87a284079e67b3eff5cf5b8bcda3e3c1524db654018f54822c39e212f6e",
+        "tiree": false
+      },
+      {
+        "id": "env-442",
+        "citation": "Les objectifs de sobriété foncière seront définis dans le cadre des contrats territoriaux conclus entre le préfet et chaque intercommunalité (cf. proposition 2).",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 19,
+        "empreinte": "62d2a62fa83276881581ecac449731952afb83e53833d182df864a74334685e2",
+        "tiree": false
+      },
+      {
+        "id": "env-382",
+        "citation": "nous proposerons à nos voisins belges, suisses ou italiens des partenariats mutuellement avantageux : une connexion renforcée en échange d’une participation à la construction des nouveaux EPR.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 35,
+        "empreinte": "656dfe10360ad4360cfde1f57d5d0bc0e9a1882e240438dc32083eae21ac5ad0",
+        "tiree": false
+      },
+      {
+        "id": "env-437",
+        "citation": "Enfin, la DGCCRF et FranceAgriMer disposeront de moyens accrus pour contrôler et sanctionner les pratiques abusives, afin d’obtenir un changement de comportement mesurable de l’aval et de garantir une rémunération plus juste des producteurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 35,
+        "empreinte": "664fc73068aede1e2c70f387257f1f210816d42e4e882ae41cf60d5f73956573",
+        "tiree": false
+      },
+      {
+        "id": "env-386",
+        "citation": "Enfin, les nouvelles techniques génomiques (NGT) seront pleinement intégrées à la stratégie agricole française.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 13,
+        "empreinte": "69906e1ea30bf9db74c0134aead18f5c960d67070066ec14f44bd6ad9d2c266b",
+        "tiree": false
+      },
+      {
+        "id": "env-393",
+        "citation": "Le zéro artificialisation nette (ZAN), qu’aucun autre pays européen ne s’impose dans ces conditions, sera supprimé.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 16,
+        "empreinte": "6af197c7d02102f45ed49039a093e2f5c996ee7c706706f18a7096425b7db058",
+        "tiree": false
+      },
+      {
+        "id": "env-424",
+        "citation": "La protection des prairies permanentes en zone Natura 2000 reprendra les obligations légales minimales et non celles de la BCAE 6 actuellement en vigueur, afin de concilier préservation écologique et viabilité économique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 31,
+        "empreinte": "6ddb4de6f518f57c43a6e3f5656b62f0db82e08a832a443a68fdac4d1cee290e",
+        "tiree": false
+      },
+      {
+        "id": "env-428",
+        "citation": "Nous instaurerons la possibilité de mobiliser les aides surfaciques ou couplées sur une base pluriannuelle, afin de permettre leur versement anticipé et leur utilisation en une seule fois comme levier d’investissement pour des projets de modernisation.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 32,
+        "empreinte": "6fd2f74ce7d6287a9dee6e795ea1e90ffa5fda0a806fe27311bc14976b4b5e4c",
+        "tiree": false
+      },
+      {
+        "id": "env-401",
+        "citation": "Enfin, nous engagerons une remise à plat de la loi sur l’eau pour inscrire la politique hydrique dans une planification territoriale pluriannuelle intégrant les besoins agricoles et l’évolution climatique, afin d’anticiper les usages et de sécuriser les investissements.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 19,
+        "empreinte": "78d1bf3db29714b4afa7954108ecba9eb9f87f62f8c4af247e9d5bfa10b48f48",
+        "tiree": false
+      },
+      {
+        "id": "env-385",
+        "citation": "Sur les produits phytosanitaires, cela implique d’abandonner les trajectoires arbitraires, telles que l’objectif uniforme de réduction de 50 % fixé par la stratégie Ecophyto 2030, au profit d’une logique d’autorisation au cas par cas, fondée sur l’analyse scientifique des risques et des bénéfices.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 12,
+        "empreinte": "7dd24d20e71277dc0354fd575909f43dd3694de6dd2a13d97054fb367985321e",
+        "tiree": false
+      },
+      {
+        "id": "env-392",
+        "citation": "Dès le début du quinquennat, une ordonnance engagera une révision complète des seuils applicables aux élevages afin d’aligner durablement le droit français sur le socle européen et de mettre fin aux sur-transpositions.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 16,
+        "empreinte": "808b2a88bf2bf64ebcf3beb240665d51f9c31c4ec04613a9a279d8f8299df3fc",
+        "tiree": false
+      },
+      {
+        "id": "env-449",
+        "citation": "Dans le même esprit, le mécanisme d’ajustement carbone aux frontières sera renforcé et étendu aux produits transformés, afin de garantir une réciprocité climatique effective et de mettre fin au dumping environnemental.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 25,
+        "empreinte": "8375466c0aaf1a31de260762bf684f68dbbbf41564793c7fb494120ff33a78f2",
+        "tiree": false
+      },
+      {
+        "id": "env-390",
+        "citation": "L’ensemble des missions de police de l’environnement ne relevant pas de la chasse sera exercé par la gendarmerie nationale, afin de garantir une chaîne de commandement claire et une relation apaisée avec les acteurs du territoire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 15,
+        "empreinte": "85b290d3d47c2b0d4c4f0e4ae2882e40f84401ea70d262335762fcedf8aea84e",
+        "tiree": false
+      },
+      {
+        "id": "env-407",
+        "citation": "Près de 10 millions de tonnes de pertes et gaspillages alimentaires sont enregistrées chaque année en France, dont plus de 20 % au stade de la transformation. Ce gisement sera valorisé vers de nouvelles filières innovantes, notamment la production d’insectes et le compostage.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 22,
+        "empreinte": "8646b4e3612bc778c7806d129b86565ef7f5266472ec478f5742c8e6d6f5e3d2",
+        "tiree": false
+      },
+      {
+        "id": "env-440",
+        "citation": "Enfin, nous nous opposerons à l’intégration de l’Ukraine au marché agricole européen.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 36,
+        "empreinte": "87b614b4643ead40b1a1dadbe53e2d247266475499bcf6af4901936a7527b0ea",
+        "tiree": false
+      },
+      {
+        "id": "env-409",
+        "citation": "Nous faciliterons l’accès des jeunes au foncier en généralisant un mécanisme de dissociation entre le foncier et l’outil de production. Le foncier pourra être porté, par exemple, par la SAFER et mis à disposition via un bail rural de long terme, sur le modèle des baux réels solidaires (BRS), tandis que l’exploitant acquiert équipements et bâtiments.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 23,
+        "empreinte": "880392d08eee53088f748984314cf3d0c93529a57701795bc09b0fbebdb659db",
+        "tiree": false
+      },
+      {
+        "id": "env-405",
+        "citation": "la France défendra une évolution du cadre européen des biocarburants afin d’assouplir le plafond d’incorporation d’environ 7 %, aujourd’hui trop limitant pour le biodiesel compatible avec le parc existant.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 22,
+        "empreinte": "8c3b6c9da855ed53de335a1e8e7503c2263a8b35d10a3df4c6040cea41dd09c9",
+        "tiree": false
+      },
+      {
+        "id": "env-368",
+        "citation": "déclarerons infructueux les appels d’offres non encore attribués en matière de photovoltaïque et d’éolien en mer, et n’en lancerons plus - tant que la demande n’augmentera pas nettement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 21,
+        "empreinte": "8ea8b494b2597764a5296381469546ecd6c681cf47ecc5568da9cc4d1298d05b",
+        "tiree": false
+      },
+      {
+        "id": "env-400",
+        "citation": "Nous réformerons également la gouvernance des agences de l’eau afin de rééquilibrer la représentation des usagers et mieux intégrer les réalités économiques et agricoles des territoires.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 19,
+        "empreinte": "9456c106f31f58b518c980b19c684494e13b72f1cd7568c26b4b40b61036200b",
+        "tiree": false
+      },
+      {
+        "id": "env-363",
+        "citation": "Nous soutiendrons la modernisation des installations hydroélectriques existantes - d’une capacité totale de 26 GW, mais âgées en moyenne d’une soixantaine d’années - et le développement de nouvelles capacités.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 15,
+        "empreinte": "962d8bcc6ab9375f6eb995551ebde3a88f79c08a8c3ed2f74c3a4e263293b2a9",
+        "tiree": false
+      },
+      {
+        "id": "env-444",
+        "citation": "Principe général de non-régression Suppression pure et simple",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "9c53162621a25f4a51cdcf972f75f0dc6bfd7a275b40ecdea1424b77d2426453",
+        "tiree": false
+      },
+      {
+        "id": "env-447",
+        "citation": "Nous exigerons parallèlement une performance accrue du parc nucléaire existant. La prolongation de l’exploitation des réacteurs jusqu’à quatre-vingts ans, lorsque les conditions de sûreté le permettront, et une augmentation de la production annuelle vers 400 TWh permettront de mieux répartir les coûts fixes et d’abaisser durablement le coût économique du MWh.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 22,
+        "empreinte": "9d8dcc78fae1700d5adb8d45db8f0da949066ee15236f52d57c069e32c15afde",
+        "tiree": false
+      },
+      {
+        "id": "env-417",
+        "citation": "Nous renforcerons l’obligation d’étiquetage de l’origine des produits agricoles et agroalimentaires, y compris pour les produits transformés, avec l’indication claire de l’origine de tout ingrédient représentant 10 % ou plus de la composition du produit, sous peine d’une amende de 150 000 euros et d’un an d’emprisonnement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 27,
+        "empreinte": "a497e6f2f5aa9fed233a7222409b14e98ae6cfefe71128b48af67c54da1c1ea6",
+        "tiree": false
+      },
+      {
+        "id": "env-431",
+        "citation": "Les aides couplées seront mobilisées comme un levier stratégique pour soutenir les productions et les maillons prioritaires, qu’il s’agisse de réduire la dépendance aux protéines végétales importées, de relocaliser l’engraissement bovin ou de renforcer l’autonomie en volailles.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 32,
+        "empreinte": "aacb304da9f7097ef57a932f75e53e1d7bbfc26a869dc25b485e9d4271193e73",
+        "tiree": false
+      },
+      {
+        "id": "env-438",
+        "citation": "Les activités génératrices de revenus complémentaires seront encouragées : méthanisation, biocarburants, transformation à la ferme, circuits courts ou agriculture artisanale.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 35,
+        "empreinte": "adae93a37001d2501825019d05b9c022919175af555decb20f6724c3d28910cb",
+        "tiree": false
+      },
+      {
+        "id": "env-367",
+        "citation": "Nous abrogerons immédiatement le volet électricité de la PPE 3",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 21,
+        "empreinte": "b4199791d23a25cfb8f1fa71738b0b1b18802f4969733e93eca6dba3a287f296",
+        "tiree": false
+      },
+      {
+        "id": "env-378",
+        "citation": "Nous mettrons fin à cette incohérence en sortant l’électricité du périmètre des CEE et en réduisant d’autant le volume global des obligations nationales - sans transfert de charge vers les autres énergies -, en concentrant l’effort sur les opérations de sortie des fossiles les plus efficaces à l’euro investi. Cette décision permettra une baisse directe des factures d’électricité de 5 %.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 29,
+        "empreinte": "b635b2cee3b599d48e6b60f25c88cd5dcce91e847d1b4ed35d8f603375fd3b6b",
+        "tiree": false
+      },
+      {
+        "id": "env-370",
+        "citation": "Mais il s’agira bien de la fin des subventions pour les futurs projets photovoltaïques et éoliens, et non d’un moratoire. Les projets disposant d’un équilibre économique propre pourront être instruits et autorisés - jamais financés par la collectivité. Pas d’aide publique, pas de tarif garanti, pas de prise en charge des coûts de raccordement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 21,
+        "empreinte": "b6d7b917e23622af1f5ca809da0731ab81813063d9c3f8c38930ce386d71063d",
+        "tiree": false
+      },
+      {
+        "id": "env-445",
+        "citation": "Principe de précaution Remplacement du principe de précaution par un principe de responsabilité",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "be1f8631638ec9a9532b94dbcbbdc8608856b4f4b581b777e4df6e33a920442b",
+        "tiree": false
+      },
+      {
+        "id": "env-381",
+        "citation": "Nous constituerons une coalition d’États favorables au nucléaire afin d’imposer la neutralité technologique dans les politiques énergétiques européennes",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 35,
+        "empreinte": "bf06a71c5088aa087422f6bd2ee62bb9ba57ca54b6c1dba5cae75877badffe11",
+        "tiree": false
+      },
+      {
+        "id": "env-403",
+        "citation": "l’usage des drones agricoles sera autorisé et encadré pour des applications ciblées, notamment l’épandage de précision, la surveillance des cultures et la gestion des risques sanitaires.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 21,
+        "empreinte": "c0952757907647a3aebf611213dff767b1b0193624ced5bce889e4764bcb7e17",
+        "tiree": false
+      },
+      {
+        "id": "env-441",
+        "citation": "La réglementation environnementale RE2020, entrée en vigueur en 2022, constitue déjà l’un des cadres les plus exigeants au monde en matière de performance énergétique et carbone. Elle sera maintenue mais stabilisée. Les paliers de durcissement prévus en 2028 et 2031 ne seront pas appliqués.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 16,
+        "empreinte": "c2045e2a9c88e1bbb10b8eab4b9b43f5909a63223dac73b9b1a52a5b76d675dc",
+        "tiree": false
+      },
+      {
+        "id": "env-369",
+        "citation": "Nous supprimerons également, pour toute nouvelle installation photovoltaïque mise en service après la promulgation de notre loi de programmation, l’ensemble des avantages fiscaux et tarifaires associés : retour au taux normal de TV A à 20 %, suppression des exonérations de taxes pour l’autoconsommation avec revente de surplus sur le réseau, suppression des crédits d’impôt et des aides publiques à l’investissement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 21,
+        "empreinte": "c6597916e0acb61540a8ed4008c5ee6da3431155fdb439f81800a8e91b731dcd",
+        "tiree": false
+      },
+      {
+        "id": "env-443",
+        "citation": "Nous transformerons donc le diagnostic de performance énergétique en outil d’information et d’incitation, et non en instrument d’exclusion du marché locatif. Le DPE restera obligatoire et pleinement informatif pour les locataires et les acquéreurs, mais il ne pourra plus servir de fondement à une interdiction administrative de louer.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 30,
+        "empreinte": "c711f901303a61b15d6a37046e5b403a9016f0234983f671d3d5200a55e74e9b",
+        "tiree": false
+      },
+      {
+        "id": "env-423",
+        "citation": "La diversification des cultures sera privilégiée plutôt que la rotation par parcelle lorsque cela améliore la performance agronomique et économique des exploitations.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 31,
+        "empreinte": "ca81bdd09ef638a901b62277fb7011e26977fed3407dab893bbb34c2b6caea69",
+        "tiree": false
+      },
+      {
+        "id": "env-433",
+        "citation": "Les mécanismes de remises, pénalités ou services factices qui contournent le prix agricole seront neutralisés et sanctionnés.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 34,
+        "empreinte": "cae178dd52cc58c15617d213d96b46b4f6590b76fd145a55bb93013b6bfd5057",
+        "tiree": false
+      },
+      {
+        "id": "env-387",
+        "citation": "L’Agence nationale de sécurité sanitaire (ANSES) joue un rôle déterminant dans l’autorisation, la restriction ou l’interdiction de produits et de pratiques agricoles, sans évaluation suffisante des objectifs d’autonomie alimentaire et de continuité de production. Elle sera maintenue sous la tutelle des quatre ministères concernés mais une rationalisation des moyens sera engagée (170 millions d’euros de budget et 1 400 agents).",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 14,
+        "empreinte": "cbf1df3c0d8f179c8ce6181360104c953e4773d373dadfbd28968acd64d1d834",
+        "tiree": false
+      },
+      {
+        "id": "env-439",
+        "citation": "L’agriculture de conservation des sols sera soutenue pour améliorer rendements et stockage carbone.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 35,
+        "empreinte": "d6ac96c9c77c719dce320f911b1ac82c3598d88c26490c50a37197df9615a9f1",
+        "tiree": false
+      },
+      {
+        "id": "env-399",
+        "citation": "Les Projets de Territoire pour la Gestion de l’Eau (PTGE) seront supprimés et remplacés par une planification stratégique de l’eau, décisionnelle et opposable, issue d’une simplification du Schéma directeur d’aménagement et de gestion des eaux (SDAGE), organisée bassin par bassin et intégrant explicitement les besoins agricoles.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 19,
+        "empreinte": "d6fddffa8add42af2f380ca5ffc573835257d3f3c28a68aed1514c7ed1871a93",
+        "tiree": false
+      },
+      {
+        "id": "env-365",
+        "citation": "Nous accélérerons également le déploiement des Micro-STEP.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 17,
+        "empreinte": "d7521488fbbd06c69a94bcebe3753a820250f0737669e61223385b3f6275b6d9",
+        "tiree": false
+      },
+      {
+        "id": "env-366",
+        "citation": "Ce modèle est particulièrement pertinent dans les territoires ultramarins, où l’électricité est encore produite au diesel (300 à 400 euros par MWh, soit le double du prix attendu pour une Micro-STEP) ou, de plus en plus, à partir de biocarburants importés à base de tourteaux de soja (près de 600 euros par MWh) - un non-sens stratégique, budgétaire et environnemental, d’autant que ces territoires bénéficient d’un ensoleillement et de vents exceptionnels. Le développement du solaire et de l’éolien y est pertinent, à condition d’en assurer l’équilibrage. À l’image de ce qui se fait en Australie, en Chine ou en Inde, nous défendrons un mix batteries / Micro-STEP à cet effet",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 17,
+        "empreinte": "dbfc4cececa1b2e82fcd0e4f139a72521a4e214eea252a1f5c4e75bf79a2f6b7",
+        "tiree": false
+      },
+      {
+        "id": "env-420",
+        "citation": "Nous engagerons une réforme de la MSA visant à simplifier les assiettes et la lisibilité des cotisations, à renforcer l’accompagnement des exploitants face aux aléas économiques et humains.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 27,
+        "empreinte": "dd08b1349908270f0bb25c40212c54b0b69695d95eea90671665d770d182201e",
+        "tiree": false
+      },
+      {
+        "id": "env-414",
+        "citation": "notre réforme passera par une réécriture de l’article L. 141-2 du Code de l’environnement, afin de transformer l’agrément en un statut strict, sélectif et réversible, réservé à des associations justifiant d’une activité effective de protection de l’environnement, d’une représentativité réelle, d’un fonctionnement démocratique et d’un comportement loyal. L’agrément sera suspendu ou retiré en cas de recours abusifs, d’actions d’entrave, de manquements au contrat républicain ou de détournement militant de l’action contentieuse.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 26,
+        "empreinte": "df254d7e0d4b2381caa7c5bb30a670a1962af4cb0d284ad293a8a009c0a834ef",
+        "tiree": false
+      },
+      {
+        "id": "env-421",
+        "citation": "Dans le respect du droit européen, les acheteurs publics seront incités à valoriser la fraîcheur, la saisonnalité, la traçabilité, la continuité d’approvisionnement et la qualité sanitaire afin de soutenir les productions françaises et européennes sans clauses d’origine illégales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 28,
+        "empreinte": "e2044cbbfbe47f6c5a409b31dd5a9288ba8b22747f340374962eb50ca9e4980f",
+        "tiree": false
+      },
+      {
+        "id": "env-374",
+        "citation": "RTE déclenchera automatiquement une priorité de dispatch en faveur du nucléaire. Les autres moyens de production devront alors s’effacer, sans droit à compensation - cette contrainte étant réputée connue et intégrée dès la décision d’investissement pour toute nouvelle installation mise en service après l’entrée en vigueur de la loi. Aux frontières, RTE sera habilité à restreindre unilatéralement les capacités d’interconnexion pour limiter les importations dès l’activation de ce mécanisme.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 24,
+        "empreinte": "e45aee16f3fb23f2e2061a19bab49f9f7f28629b77d9d15febfb874f456e2206",
+        "tiree": false
+      },
+      {
+        "id": "env-404",
+        "citation": "Enfin, la sortie progressive du gazole non routier ne pourra intervenir sans alternatives viables.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 21,
+        "empreinte": "e51d1612298a823eb4589ec549ab8d927e98cc5586d050f06bb9280544223bd3",
+        "tiree": false
+      },
+      {
+        "id": "env-413",
+        "citation": "nous supprimerons toute subvention publique accordée à des structures qui pratiquent l’agribashing, soutiennent des actions d’entrave et ont recours à la violence pour bloquer des projets d’intérêt général.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 26,
+        "empreinte": "e5a1424766e920eaaea0df7777e9f0033ae42c6cecabef9693c7683c289fed8c",
+        "tiree": false
+      },
+      {
+        "id": "env-412",
+        "citation": "Les dispositifs d’assurance multirisque climatique et de mutualisation des risques seront renforcés et simplifiés pour sécuriser les reprises et stabiliser les trajectoires d’investissement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 24,
+        "empreinte": "e5ab22c8e225be19277ea36fa67a282922fe3eebfab3c6b265b24415c9f86405",
+        "tiree": false
+      },
+      {
+        "id": "env-377",
+        "citation": "Nous proposons un contrat pour différence bidirectionnel entre EDF et les fournisseurs d’électricité. Son fonctionnement est simple : un prix de référence est fixé par la CRE sur la base des coûts complets du parc nucléaire rénové, intégrant une marge pour financer la construction des nouveaux réacteurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 26,
+        "empreinte": "e6943ca44c6003172b5f7734f1b6b0574efbf4cc0c0ee14bfa5158a497bd2566",
+        "tiree": false
+      },
+      {
+        "id": "env-435",
+        "citation": "nous reverrons la définition du marché pertinent, dans ses dimensions produit et géographique, afin qu’elle reflète davantage la réalité du pouvoir d’achat des centrales à l’échelle européenne.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 34,
+        "empreinte": "e799e00662a4c531145215d50d4088a71504b191066103011870c25ce68d4d72",
+        "tiree": false
+      },
+      {
+        "id": "env-426",
+        "citation": "La France relèvera le seuil de dégressivité de 52 à 100 hectares afin de tenir compte de la réalité des exploitations.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 31,
+        "empreinte": "ec9fe5823c086911579af51e5b447052df5fc2058c7c8fb4a1ea17a124693e69",
+        "tiree": false
+      },
+      {
+        "id": "env-408",
+        "citation": "Nous encouragerons la valorisation systématique des coproduits, invendus et résidus agricoles - alimentation animale, méthanisation, compostage ou filières bio-sourcées - en levant les freins réglementaires injustifiés.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 22,
+        "empreinte": "ed4534edd66dc15aea456fbebe9e10aebc97c8dd22ed856fd699e22f7f5c5631",
+        "tiree": false
+      },
+      {
+        "id": "env-379",
+        "citation": "Le Conseil de politique nucléaire a décidé, le 12 mars 2026, de lancer une phase d’études de quatre ans, puis d’envisager, à l’horizon 2030, le lancement de la construction d’un premier réacteur à neutrons rapides. Nous accélérerons ce calendrier, rompant avec les hésitations passées, en relançant immédiatement, en complément des études d’ingénierie, les programmes de recherche expérimentale sur un démonstrateur, avec comme objectif la mise en service d’un premier réacteur de puissance en 2045, ainsi que ses usines de fabrication et de retraitement des combustibles.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 31,
+        "empreinte": "ef73d2be6a6e3336fc3b752aa7497ebb16b09c4ea6b1bd14ad90df39616fd513",
+        "tiree": false
+      },
+      {
+        "id": "env-432",
+        "citation": "Nous sanctuariserons la part non négociable liée aux matières premières en rendant pleinement opérante la logique de marche en avant des prix et en renforçant la contractualisation écrite.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 34,
+        "empreinte": "f55fdb3255855a2b66dbef061957970819fecccc92616e8d9ec4ae50b03b6bd4",
+        "tiree": false
+      },
+      {
+        "id": "env-397",
+        "citation": "nous soutiendrons les initiatives européennes de simplification, notamment le paquet « Omnibus » présenté le 16 décembre par la Commission européenne, afin d’accélérer l’accès aux biopesticides, d’assouplir le renouvellement des substances et de sécuriser l’autorisation des produits les moins dangereux.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 17,
+        "empreinte": "f7dae75c1eb783ea2b5623cf12c5831de543e2c72f691780a699eefdef3e92a2",
+        "tiree": false
+      },
+      {
+        "id": "env-391",
+        "citation": "Nous établirons explicitement une présomption de bonne foi pour les agriculteurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 15,
+        "empreinte": "f80c1876eda2bc1dde92a30165e9c76ade24185a46827d6f40119b8c4d94f89f",
+        "tiree": false
+      },
+      {
+        "id": "env-380",
+        "citation": "Nous nous opposons totalement au European Grid Package, programme porté par la Commission européenne prévoyant près de 730 milliards d’euros d’investissements dans de nouvelles interconnexions électriques transfrontalières.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 33,
+        "empreinte": "fa8ee8fcf0f6024039a214be6254c2818391df014d4917c2690e033131d51bfc",
+        "tiree": false
+      },
+      {
+        "id": "env-371",
+        "citation": "Nos territoires ultramarins, encore dépendants du diesel et de la biomasse importée, conserveront leurs mécanismes de soutien spécifiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 22,
+        "empreinte": "fd58bcaeb03249a282de34a11e142605024d617dac9eb5a5084fc692af774208",
+        "tiree": false
+      }
+    ]
   }
 ]
