@@ -16690,5 +16690,303 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-securite",
+    "parti": "horizons",
+    "theme": "securite",
+    "graine": "horizons-securite-2026-12-13",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-13",
+    "extraits": [
+      {
+        "id": "sec-223",
+        "citation": "Édouard Philippe veut lancer un grand plan munitions pour dépasser l’objectif actuel de 100 000 obus par an et atteindre l’échelle des 700 000 produits par l’Allemagne.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "04ba9e167e8efe7f1de4389d01d73d2e8c922023b769c165d0257946452a1f11",
+        "tiree": true
+      },
+      {
+        "id": "sec-215",
+        "citation": "Il veut aussi protéger les forces de l’ordre et tous les agents exposés contre la corruption des trafiquants, grâce à un criblage systématique des fonctions sensibles et à une réforme des habilitations de sécurité.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "063863ef175530ea5bb24ee9a52170e80b25f06b0bc5dd7d8cf9fa6355068860",
+        "tiree": true
+      },
+      {
+        "id": "sec-201",
+        "citation": "Un agent public poursuivi pour usage de stupéfiants sera systématiquement signalé à son employeur : on ne peut pas servir l’État et alimenter les trafics.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "1b8e74357173655d359825d1a9fcabe01a96040f67d9505685d5ff94e4c71cda",
+        "tiree": true
+      },
+      {
+        "id": "sec-200",
+        "citation": "Édouard Philippe veut-il punir les consommateurs de drogue ? Oui. Pour Édouard Philippe, chaque consommateur fait vivre les réseaux. Il propose des opérations « place nette » dans les boîtes de nuit et les festivals",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "2ce5bf16e181a5644fd0fa9029c69478e4f0c0985123d32e9c869c4b70e7ff0b",
+        "tiree": true
+      },
+      {
+        "id": "sec-199",
+        "citation": "Les grands trafiquants exécuteront leur peine comme des terroristes, et une liste noire européenne viserait les pays qui refusent de coopérer.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "3b1e34ef36b98b6b624fd514a0f56343ea17577960d8ef83e3e8f084c4e672c7",
+        "tiree": true
+      },
+      {
+        "id": "sec-233",
+        "citation": "augmenter les amendes pour les plateformes qui ne modèrent pas correctement les contenus",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "43a331b0190fbd2cbf766dcdbe47b21eba16367d3096a1eef3df562b63aff442",
+        "tiree": false
+      },
+      {
+        "id": "sec-228",
+        "citation": "Édouard Philippe veut doubler le nombre de navires de la Marine nationale aux Antilles, pour bloquer la drogue en mer et mieux sécuriser nos territoires.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "4d0d8ef9570bc99755f25d49f38f4ab9b6e78420511793400208ab99263c1357",
+        "tiree": false
+      },
+      {
+        "id": "sec-214",
+        "citation": "Édouard Philippe veut utiliser contre les casseurs les mêmes mesures de prévention que contre le terrorisme : un fichier dédié sur le modèle du FSPRT, les visites domiciliaires, les mesures individuelles de contrôle administratif et l’assignation à résidence lors des manifestations à risque.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "4e69ef0eaf4b204c89d70f2ce3c61f38411f9fbe1330104b9960575b20af82ba",
+        "tiree": false
+      },
+      {
+        "id": "sec-205",
+        "citation": "Des peines de prison courtes, dès la première infraction.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "56562721c21354000447ac9958bcdcd5069e8b206de842ee9e61497e067bac0b",
+        "tiree": false
+      },
+      {
+        "id": "sec-230",
+        "citation": "Édouard Philippe veut déployer un Bouclier Cyber et protéger le débat démocratique : investir dans des centres de protection cyber des administrations publiques, et lutter contre la désinformation et les ingérences étrangères.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "5ff30f2e4fd4ed31e102d22a1a1a8b0d223d5adda206d70295f8c9f288d60bd8",
+        "tiree": false
+      },
+      {
+        "id": "sec-221",
+        "citation": "Le service national obligatoire et universel que veut rétablir Édouard Philippe permettra aux jeunes Français de choisir entre une option militaire et plusieurs options civiles.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "6a0347e3d9eaf469d4b201856847f5076cf6f9b9fd0a5bd8db72477bcd18be6a",
+        "tiree": false
+      },
+      {
+        "id": "sec-219",
+        "citation": "Une loi de massification de nos armées pour avoir plus de soldats, de réservistes, de munitions et de drones.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "6f2eeaff83a32bb64bc5b7ed8eb965279e0a154a5e3b3f3a9ad249bf25201124",
+        "tiree": false
+      },
+      {
+        "id": "sec-207",
+        "citation": "Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "728c3fe6db0e2a7ea494b3063f0f697843c45b43f40e49fb3e97005bed4486a1",
+        "tiree": false
+      },
+      {
+        "id": "sec-202",
+        "citation": "Édouard Philippe veut lever l’excuse de minorité pour les faits liés au narcotrafic et créer la comparution immédiate des mineurs pour ces infractions.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "775e0510bd37779c81ed39f4885d896672bc699ae7047229c615faf85ed4fad2",
+        "tiree": false
+      },
+      {
+        "id": "sec-231",
+        "citation": "Édouard Philippe veut s’attaquer au proxénétisme en ligne en faisant fermer les sites qui le laissent prospérer en toute impunité.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "78268a11ba3e02095f7078a8a92cf55b1e21bd8243a347872ab2e83b870007d9",
+        "tiree": false
+      },
+      {
+        "id": "sec-225",
+        "citation": "Pour Édouard Philippe, l’Ukraine a vocation à intégrer l’OTAN",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "7d4b96f2c9ff047684087d2ea15f676bd87e07ad89031220c8b95fd9f4f0d0f2",
+        "tiree": false
+      },
+      {
+        "id": "sec-213",
+        "citation": "Oui, pour les délinquants condamnés. Édouard Philippe veut suspendre automatiquement leur RSA, sauf si le maire en décide autrement au terme d’un examen individuel de la situation.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "8da2ef708f6e380efe48c56e88884882cb4027f8704e2ace45960d89da240c32",
+        "tiree": false
+      },
+      {
+        "id": "sec-196",
+        "citation": "L’utilisation de la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "8edaf8868a501b9580a5374f318451dbef995dc6db596e2f922098e2a214f9a0",
+        "tiree": false
+      },
+      {
+        "id": "sec-224",
+        "citation": "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "99ed3ee701220eeec2777e7d44ab344a8725c3a0d81cf4c34db702f5135c7985",
+        "tiree": false
+      },
+      {
+        "id": "sec-222",
+        "citation": "Édouard Philippe veut massifier notre production et nos achats de drones tactiques, sur le modèle du programme américain de 300 000 drones.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "9c6b0418fc9f545e16c4273f05dc6a5162cc3c18e021b44c0cf11e5ee62afeec",
+        "tiree": false
+      },
+      {
+        "id": "sec-204",
+        "citation": "Édouard Philippe veut des peines minimales et certaines pour les infractions les plus graves, en particulier les atteintes aux personnes dépositaires de l’autorité publique, comme les pompiers, les policiers et les gendarmes, et les professeurs.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "9c9b9a1e7fc3a1a202b9acd0282228b56bcfe0dec8bbdd17779007fd23716223",
+        "tiree": false
+      },
+      {
+        "id": "sec-234",
+        "citation": "Édouard Philippe veut permettre aux préfets d’expulser de son logement social un occupant condamné pour des troubles graves à l’ordre public.",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "9d2d1d090ccb8e3fe8651088d576b668e7988203bf746be4bd40dd6bc346731d",
+        "tiree": false
+      },
+      {
+        "id": "sec-208",
+        "citation": "Il propose de créer un comité de simplification qui devra refondre le code de procédure pénale en 100 jours",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "9d6aa4a5a4d035ea62433c478c650a93b25b34153f6a950b2dc65fba917cdfd7",
+        "tiree": false
+      },
+      {
+        "id": "sec-220",
+        "citation": "Édouard Philippe veut porter le nombre de réservistes de 45 000 à 250 000.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "9fb0617f4b73481e3b4bffd859d808dc0bdd78a35422955eb36b8daa52af63f8",
+        "tiree": false
+      },
+      {
+        "id": "sec-216",
+        "citation": "de créer dans les communes des réserves de citoyens volontaires formés",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "a2f48d8cce80fe70c92a56fca9d7d98801fd0ca846a22a6161a1f97328b2c5fc",
+        "tiree": false
+      },
+      {
+        "id": "sec-217",
+        "citation": "d’organiser chaque année une journée nationale d’alerte, comme en Allemagne",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "a41c99765aa70be3c078d2ecddbe21c4e29e32a75b912c5dc1ae322ad8e142f2",
+        "tiree": false
+      },
+      {
+        "id": "sec-210",
+        "citation": "Édouard Philippe veut renforcer l’autorité du garde des Sceaux sur le parquet, notamment en lui permettant d’adresser des instructions individuelles aux procureurs.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "a98db572bfa097ab6497e12db17dbca9777b766b8c7f247f329eb3741bab89ba",
+        "tiree": false
+      },
+      {
+        "id": "sec-229",
+        "citation": "Plus largement, il veut développer la présence en mer de l’État et de nos armées dans tous les Outre-mer.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "ac9bbd514a66eab52c7b85101f79734345cf2e8181b6f33b13d632059e466041",
+        "tiree": false
+      },
+      {
+        "id": "sec-226",
+        "citation": "La France prendra toute sa part dans le soutien financier et opérationnel à l’Ukraine, dont la résistance est un intérêt de sécurité majeur pour notre pays.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "c4a30480840cceb7ab5a75433cea282820c2ade0a9d38ab8f7715c10bef60fe5",
+        "tiree": false
+      },
+      {
+        "id": "sec-197",
+        "citation": "La saisie de l’argent des trafiquants et des amendes plus fortes pour les consommateurs.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "c7934276308930e09c7eaa3ce658e05f3e59744310cf100b910ed7b3bbb21d10",
+        "tiree": false
+      },
+      {
+        "id": "sec-212",
+        "citation": "Le prélèvement des amendes impayées sur les aides sociales.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "c809fbf417cd7e9e0483fa7ee17db21e9ceccbb67d0be0147922431eabe297e7",
+        "tiree": false
+      },
+      {
+        "id": "sec-194",
+        "citation": "Il propose un « état d’urgence narco » dans les zones les plus touchées, qui permettra par exemple d’interpeller les trafiquants chez eux la nuit et d’étendre les garde à vue.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "cff642a3107d7ab5ed8d5801b21c70cdc97de49aad113aaabbbe37dc894114e6",
+        "tiree": false
+      },
+      {
+        "id": "sec-209",
+        "citation": "de déployer massivement l’intelligence artificielle pour accélérer l’instruction des dossiers",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "d1f889933315d19497387d971c493328b9ca41db93253ea98e731d1611d9db91",
+        "tiree": false
+      },
+      {
+        "id": "sec-206",
+        "citation": "La suppression du juge d’application des peines : une peine prononcée sera une peine exécutée.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "d463a63bfd9e12dde2c321384ad27ea50170cf00f1404398cb5fcb0c9504edff",
+        "tiree": false
+      },
+      {
+        "id": "sec-203",
+        "citation": "Il propose aussi des établissements de réinsertion et de soin pour les mineurs condamnés, afin de les sortir durablement de l’emprise des trafiquants.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "d6b4f92d3141b94ba466a6d30f55a22e86e5c1831469a95871464c2d2263bf25",
+        "tiree": false
+      },
+      {
+        "id": "sec-232",
+        "citation": "Il veut aussi renforcer la responsabilité des plateformes face aux contenus illicites : durcir leur responsabilité pénale pour les contenus pédopornographiques",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "d7d475517106c213e2131625a2e251334410253a78c433dd676cb7395776ac5a",
+        "tiree": false
+      },
+      {
+        "id": "sec-195",
+        "citation": "Édouard Philippe est-il pour la reconnaissance faciale ? Oui, de façon ciblée. Édouard Philippe l’envisage dans le cadre de l’état d’urgence contre le narcotrafic et en cas d’émeutes, donc seulement dans les zones les plus touchées et pour une durée limitée.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "db58542dc4eb0a13e27feea44936019cfce363ea76d116788e622d3bc571c5a4",
+        "tiree": false
+      },
+      {
+        "id": "sec-227",
+        "citation": "Une dissuasion nucléaire modernisée.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "f0179bb1e0af145b9f9735df731218e4274c3df4d06f17e345d0aca20a3041a6",
+        "tiree": false
+      },
+      {
+        "id": "sec-218",
+        "citation": "Il veut aussi former tous les Français aux premiers secours, pour que chacun sache réagir en attendant les secours.",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "f34b7dc8e8ad31ad5d33d48c06ddb719ab4d50cd35c7c361d2cb0677aabec1ec",
+        "tiree": false
+      },
+      {
+        "id": "sec-198",
+        "citation": "Les services secrets comme la DGSI seront mobilisés contre les trafiquants, une « fiche S financière »",
+        "url": "https://www.edouardphilippe.fr/programme/securite",
+        "empreinte": "f5f55ee024d39edf07c88c90c280d0669792d8659e987c08f9e77c759399e951",
+        "tiree": false
+      },
+      {
+        "id": "sec-211",
+        "citation": "Édouard Philippe veut donner aux maires un pouvoir de sanction pénale contre les incivilités qui pourrissent la vie de millions de Français.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "f76f2c4c7d166943632297c9d2f8d3d23a8732f99ac1ea28a88bdc29d807d110",
+        "tiree": false
+      }
+    ]
   }
 ]

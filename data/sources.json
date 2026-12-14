@@ -1988,5 +1988,38 @@
     "date": "2016-06-07",
     "citation": "Le Conseil européen est composé des chefs d'État ou de gouvernement des États membres",
     "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-sante-publique-france-2024-05",
+    "titre": "Drogues illicites : que prévoit la loi en cas de consommation de stupéfiant ?",
+    "auteur": "Santé publique France",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.santepubliquefrance.fr/index.php/drogues-illicites/que-prevoit-la-loi-en-cas-de-consommation-de-stupefiant",
+    "date": "2024-05-06",
+    "citation": "l'usage est un délit puni d'une peine maximale de 1 an d'emprisonnement et de 3 750 € d'amende",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-cnil-2023-04",
+    "titre": "Les enquêtes administratives de sécurité",
+    "auteur": "CNIL",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://cnil.fr/fr/les-enquetes-administratives-de-securite",
+    "date": "2023-04-04",
+    "citation": "avant la délivrance d’une autorisation, d’un agrément ou d’une habilitation, notamment pour accéder à des zones protégées (sites sensibles) ou à des informations classifiées.",
+    "verifie_le": "2026-12-13"
+  },
+  {
+    "id": "src-sante-publique-france-2024-05-b",
+    "titre": "Que prévoit la loi en cas de consommation de stupéfiant ?",
+    "auteur": "Santé publique France",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.santepubliquefrance.fr/drogues-illicites/que-prevoit-la-loi-en-cas-de-consommation-de-stupefiant",
+    "date": "2024-05-06",
+    "citation": "l'usage est un délit puni d'une peine maximale de 1 an d'emprisonnement et de 3 750 € d'amende",
+    "verifie_le": "2026-12-14"
   }
 ]

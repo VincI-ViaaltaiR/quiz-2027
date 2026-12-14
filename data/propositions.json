@@ -6158,5 +6158,115 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-200",
+    "theme": "securite",
+    "texte_neutre": "Sanctionner les consommateurs de drogue et mener des opérations de police antidrogue de grande ampleur dans les boîtes de nuit et les festivals.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut-il punir les consommateurs de drogue ? Oui. Pour Édouard Philippe, chaque consommateur fait vivre les réseaux. Il propose des opérations « place nette » dans les boîtes de nuit et les festivals",
+        "url": "https://www.edouardphilippe.fr/programme/securite"
+      }
+    ],
+    "explication": "En France, consommer de la drogue est déjà un délit. La mesure prévoit de sanctionner les consommateurs et de mener de grandes opérations de police contre la drogue dans les boîtes de nuit et les festivals.",
+    "sources": [
+      "src-sante-publique-france-2024-05-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-215",
+    "theme": "securite",
+    "texte_neutre": "Vérifier tous les agents en poste sensible, forces de l'ordre comprises, et réformer les habilitations de sécurité contre la corruption par les trafiquants.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Il veut aussi protéger les forces de l’ordre et tous les agents exposés contre la corruption des trafiquants, grâce à un criblage systématique des fonctions sensibles et à une réforme des habilitations de sécurité.",
+        "url": "https://www.edouardphilippe.fr/programme/securite"
+      }
+    ],
+    "explication": "Une habilitation de sécurité est une autorisation, donnée après une enquête, d'accéder à des informations ou à des lieux protégés. Toutes les personnes en poste sensible, policiers et gendarmes compris, seraient contrôlées, et les règles d'habilitation seraient revues pour empêcher les trafiquants de les corrompre.",
+    "sources": [
+      "src-cnil-2023-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-13",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-223",
+    "theme": "securite",
+    "texte_neutre": "Lancer un plan de production de munitions pour dépasser 100 000 obus par an et viser 700 000, le niveau de production de l'Allemagne.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut lancer un grand plan munitions pour dépasser l’objectif actuel de 100 000 obus par an et atteindre l’échelle des 700 000 produits par l’Allemagne.",
+        "url": "https://www.edouardphilippe.fr/programme/defense"
+      }
+    ],
+    "explication": "Un plan de production de munitions ferait passer la fabrication d'obus au-delà de 100 000 par an, avec pour objectif 700 000, le niveau de production de l'Allemagne.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-13",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
