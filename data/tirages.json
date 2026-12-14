@@ -16988,5 +16988,160 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-securite",
+    "parti": "lr",
+    "theme": "securite",
+    "graine": "lr-securite-2026-12-14",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-14",
+    "extraits": [
+      {
+        "id": "sec-244",
+        "citation": "Nous ferons de notre savoir-faire cyber un atout diplomatique en l’offrant à nos nations alliées - vers un véritable parapluie cyber français, qui étendra notre influence là où d’autres puissances avancent déjà leurs pions.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 37,
+        "empreinte": "066cb9e38957808ffd8704792ab8d0384d70ceb32069536d93494058d9453df0",
+        "tiree": true
+      },
+      {
+        "id": "sec-248",
+        "citation": "La France doit également refuser les doctrines qui nous désarment unilatéralement face à des adversaires qui, eux, poursuivront leurs programmes. Cela vaut notamment pour les usages des systèmes d’armes autonomes, y compris létales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 34,
+        "empreinte": "0f806f06d69b6797f0d6b5158480683d0dae3e9d5ab0679d5ac34e998d8044be",
+        "tiree": true
+      },
+      {
+        "id": "sec-240",
+        "citation": "Nous établirons donc une doctrine nationale de mise en sécurité numérique, pilotée par le SGDSN et l’ANSSI.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36,
+        "empreinte": "0fda6ac1c92d278b5de8cece759fb1aa8324b309fbb513f9ee96df7955b8e12b",
+        "tiree": true
+      },
+      {
+        "id": "sec-238",
+        "citation": "Nous accélérerons la transposition de la directive NIS 2, dans laquelle la France a pris un retard coupable.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36,
+        "empreinte": "175d087410ea9c16fe5a7493af99970899e590397c93703d444fd3b83c500ff6",
+        "tiree": true
+      },
+      {
+        "id": "sec-236",
+        "citation": "nous renforcerons l’ANSSI et l’Agence ministérielle pour l’IA de défense (AMIAD)",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 35,
+        "empreinte": "2241561f3a0c43e456ba58696d5cc9ea91cb8639be71407c2d7048464b1a18b9",
+        "tiree": true
+      },
+      {
+        "id": "sec-241",
+        "citation": "Chaque opérateur d’importance vitale, eau, paiements, transports, énergie, hôpitaux, devra disposer de dispositifs de coupure maîtrisée, capables d’isoler en un instant un réseau compromis.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36,
+        "empreinte": "4cc7914fce05136bc84cfb24ccc494ed963a4ddc09f4e960da74b833061f0929",
+        "tiree": false
+      },
+      {
+        "id": "sec-246",
+        "citation": "L’État commandera en priorité aux entreprises françaises et européennes les briques critiques de défense fondées sur l’IA : cyberdéfense, cryptographie, planification militaire, drones, robotique, outils d’aide à la décision, analyse du renseignement, navigation autonome et technologies quantiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 34,
+        "empreinte": "4d002f0c453b0e60d8e7e7c67c4daff5c90e21127461d4f473c742ad8a3f7450",
+        "tiree": false
+      },
+      {
+        "id": "sec-243",
+        "citation": "Nous nous appuierons aussi sur le règlement européen sur les services numériques (DSA) pour imposer aux plateformes le retrait accéléré des campagnes de manipulation coordonnées.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 37,
+        "empreinte": "575cee4eaabfa79bfe9c7455ba16375c2e488da8815d7b41c35e9dc65f0f6987",
+        "tiree": false
+      },
+      {
+        "id": "sec-237",
+        "citation": "Nous créerons, au sein de l’ANSSI et rapportant directement au Premier ministre, une inspection générale du numérique compétente sur l’État et ses établissements publics - sur le modèle des brigades de l’inspection générale des finances : entrée en fonction immédiate, audits flash, pouvoir de recommandation contraignante.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36,
+        "empreinte": "64f4e1333d8833d149bd7f8a6192dc5e011adcaa4efec01c72d8d4c5f2576fbe",
+        "tiree": false
+      },
+      {
+        "id": "sec-239",
+        "citation": "nous mènerons un plan ambitieux et pluriannuel de recrutement et de fidélisation des compétences cyber de l’État",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36,
+        "empreinte": "a2bae0cdaefac358f2cb656ae5cdea81b8e4b07e62f6aa2317ebced69691596f",
+        "tiree": false
+      },
+      {
+        "id": "sec-235",
+        "citation": "nous lancerons un plan d’urgence de sécurisation numérique sous pilotage de l’ANSSI - un plan Vauban numérique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 35,
+        "empreinte": "c090d2d808c2ded97c1dd938072f07997d3c7f0f85d04f0fde0837cd55bdf419",
+        "tiree": false
+      },
+      {
+        "id": "sec-242",
+        "citation": "VIGINUM, première initiative en ce sens, sera renforcée : nous la doterons d’équipes de réaction rapide et d’un véritable mandat juridique européen de riposte , et nous l’articulerons étroitement avec le ministère des Armées et le service européen d’action extérieure (SEAE).",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36,
+        "empreinte": "cbbe33bf61a24253060bf31ba99b8366fe0215f6de7c2a1d95642eea03d59980",
+        "tiree": false
+      },
+      {
+        "id": "sec-247",
+        "citation": "Nous multiplierons par cinq les moyens consacrés à l’IA de défense, en concentrant l’effort sur quatre priorités : la cybersécurité, les drones et systèmes autonomes, la robotisation et le calcul quantique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 34,
+        "empreinte": "dcfb72e18c271a2c65b1f9bfad8c18f9ed3c6665ba9a850939e26a442af2f6a9",
+        "tiree": false
+      },
+      {
+        "id": "sec-245",
+        "citation": "Sur le plan de la sécurité intérieure, nous autoriserons, dans un cadre légal et contrôlé, l’usage de la vision par ordinateur pour certains objectifs de sécurité et de protection : lutte contre les crimes et délits, lutte contre le terrorisme, détection d’incendies, protection des sites critiques, prévention des pollutions majeures, réaction plus rapide des services de secours. Les garanties - contrôle parlementaire, avis d’une autorité indépendante, durée de conservation limitée, interdiction de la reconnaissance faciale en temps réel dans l’espace public à des fins de surveillance de masse - seront robustes.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 37,
+        "empreinte": "e6b6d7d11954fb91dba6318f351f30ccd2a5c151605fdf31734a1edc14373b92",
+        "tiree": false
+      },
+      {
+        "id": "sec-251",
+        "citation": "les impayés de loyers feront l’objet d’une procédure rapide et responsabilisante. Lorsqu’un impayé sera constaté, une contravention de 5e classe pourra être prononcée et inscrite au registre fiscal ainsi qu’au casier judiciaire B3.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 36,
+        "empreinte": "e8e88c0e3a23ced705682d86583618a271c827b8e9c86e36e3aa2a425571c8b3",
+        "tiree": false
+      },
+      {
+        "id": "sec-252",
+        "citation": "Comme la France l’a fait pour les antennes Huawei, nous commencerons par auditer et neutraliser les risques immédiats : audit prioritaire des installations les plus critiques raccordées au réseau de transport, déconnexion des fonctions de télégestion à risque, calendrier de démantèlement progressif et contraint des équipements sensibles chinois. Comme la Lituanie l’a fait, nous interdirons simultanément toute gestion à distance par des fournisseurs issus de pays à risque au-delà d’un certain seuil de puissance.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 38,
+        "empreinte": "ed960ed706976854214155d1bfafde68950fdeecfab3ca4b498879e3627f6aa6",
+        "tiree": false
+      },
+      {
+        "id": "sec-249",
+        "citation": "Dans la police, la justice, la défense, le renseignement et l’administration centrale, la dépendance à des outils extra-européens sera progressivement éliminée. Nous publierons, dès le début du mandat, une liste des solutions critiques extra-européennes à remplacer en priorité sur le périmètre régalien, assortie d’un calendrier de substitution.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 30,
+        "empreinte": "eda4709496441ce85183254ab7d688e8bb31357b73eb9f0b2598b02b8ca4ba19",
+        "tiree": false
+      },
+      {
+        "id": "sec-250",
+        "citation": "les situations de squat feront l’objet d’une procédure administrative d’expulsion accélérée. Dès qu’une occupation illégale sera constatée par les forces de l’ordre ou par un commissaire de justice, la procédure sera engagée immédiatement et l’expulsion interviendra dans un délai maximal de dix jours",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 36,
+        "empreinte": "f70da0314c6d52a33cefcc70b6bf51b072400b237327c1af5e54623723fea973",
+        "tiree": false
+      }
+    ]
   }
 ]

@@ -6268,5 +6268,185 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-236",
+    "theme": "securite",
+    "texte_neutre": "Renforcer l'agence nationale de cybersécurité (ANSSI) et l'agence du ministère des Armées pour l'intelligence artificielle de défense (AMIAD).",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "nous renforcerons l’ANSSI et l’Agence ministérielle pour l’IA de défense (AMIAD)",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 35
+      }
+    ],
+    "explication": "Deux services de l'État recevraient plus de moyens. L'ANSSI (Agence nationale de la sécurité des systèmes d'information) protège les administrations et les entreprises vitales contre les cyberattaques. L'AMIAD aide l'armée à mettre au point et à utiliser l'intelligence artificielle.",
+    "sources": [
+      "src-anssi-data-gouv-fr-2026-12",
+      "src-senat-commission-des-affaires-etrangeres-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-14",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-238",
+    "theme": "securite",
+    "texte_neutre": "Accélérer l'intégration dans le droit français de la directive européenne NIS 2 sur la cybersécurité.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous accélérerons la transposition de la directive NIS 2, dans laquelle la France a pris un retard coupable.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36
+      }
+    ],
+    "explication": "La directive NIS 2 est un texte européen. Elle oblige beaucoup d'entreprises et d'administrations de secteurs clés, comme l'énergie, la santé ou les transports, à mieux se protéger contre les cyberattaques et à signaler les incidents. Chaque pays doit l'intégrer à ses propres lois. La France le ferait plus vite.",
+    "sources": [
+      "src-commission-europeenne-2026-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-14",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-240",
+    "theme": "securite",
+    "texte_neutre": "Établir une doctrine nationale de sécurité numérique, pilotée par les services de l'État chargés de la défense et de la cybersécurité (SGDSN et ANSSI).",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous établirons donc une doctrine nationale de mise en sécurité numérique, pilotée par le SGDSN et l’ANSSI.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36
+      }
+    ],
+    "explication": "Une doctrine est un ensemble de règles et de priorités communes. Celle-ci dirait comment l'État protège ses réseaux et ses données. Elle serait pilotée par l'ANSSI, l'agence chargée de la cybersécurité, et par le SGDSN (Secrétariat général de la défense et de la sécurité nationale), qui coordonne la défense pour le Premier ministre.",
+    "sources": [
+      "src-sgdsn-choisirleservicepublic-gouv-fr-2026-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-14",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-244",
+    "theme": "securite",
+    "texte_neutre": "Mettre le savoir-faire français en cybersécurité au service des pays alliés, afin de les protéger et d'étendre l'influence de la France.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous ferons de notre savoir-faire cyber un atout diplomatique en l’offrant à nos nations alliées - vers un véritable parapluie cyber français, qui étendra notre influence là où d’autres puissances avancent déjà leurs pions.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 37
+      }
+    ],
+    "explication": "La France mettrait ses compétences en cybersécurité à la disposition de ses pays alliés, pour les aider à se protéger. Elle renforcerait aussi son influence auprès d'eux.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-14",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-248",
+    "theme": "securite",
+    "texte_neutre": "Refuser que la France renonce seule à l'usage des systèmes d'armes autonomes, y compris létaux, quand d'autres pays poursuivent leurs programmes.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "La France doit également refuser les doctrines qui nous désarment unilatéralement face à des adversaires qui, eux, poursuivront leurs programmes. Cela vaut notamment pour les usages des systèmes d’armes autonomes, y compris létales.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 34
+      }
+    ],
+    "explication": "Une arme autonome peut choisir et attaquer une cible sans qu'un humain intervienne ; elle est dite létale quand elle peut tuer. Des discussions ont lieu à l'ONU pour encadrer ces armes. La France refuserait d'y renoncer tant que d'autres pays continuent d'en développer.",
+    "sources": [
+      "src-onu-info-nations-unies-2026-08",
+      "src-ministere-de-l-europe-et-des-affaires-et-2026-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-14",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-14",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

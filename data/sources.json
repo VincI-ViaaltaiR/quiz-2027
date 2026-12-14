@@ -2021,5 +2021,82 @@
     "date": "2024-05-06",
     "citation": "l'usage est un délit puni d'une peine maximale de 1 an d'emprisonnement et de 3 750 € d'amende",
     "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-anssi-data-gouv-fr-2026-12",
+    "titre": "Agence Nationale de la Sécurité des Systèmes d'Information (ANSSI) - présentation de l'organisation",
+    "auteur": "ANSSI (data.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.data.gouv.fr/organizations/5aaa439dc751df5dd457fc62/",
+    "date": "2026-12-14",
+    "citation": "Acteur majeur de la cyber sécurité, l’ANSSI apporte son expertise et son assistance technique aux administrations et aux entreprises avec une mission renforcée au profit des opérateurs d’importance vitale (OIV).",
+    "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-senat-commission-des-affaires-etrangeres-2026-07",
+    "titre": "La guerre des drones : l'urgence d'un sursaut stratégique français (rapport d'information n° 861, 2025-2026)",
+    "auteur": "Sénat, commission des affaires étrangères, de la défense et des forces armées",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r25-861/r25-861_mono.html",
+    "date": "2026-07-07",
+    "citation": "L'AMIAD a pour mission d'accélérer le déploiement de l'intelligence artificielle au sein du ministère des armées.",
+    "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-commission-europeenne-2026-11",
+    "titre": "Directive SRI 2",
+    "auteur": "Commission européenne",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://digital-strategy.ec.europa.eu/fr/policies/nis2-directive",
+    "date": "2026-11-23",
+    "citation": "La directive SRI 2 établit un cadre juridique unifié pour défendre la cybersécurité dans 18 secteurs critiques",
+    "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-sgdsn-choisirleservicepublic-gouv-fr-2026-12",
+    "titre": "Secrétariat Général de la Défense et de la Sécurité Nationale (SGDSN) - page employeur",
+    "auteur": "SGDSN (choisirleservicepublic.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://choisirleservicepublic.gouv.fr/employeurs/sgdnsn/",
+    "date": "2026-12-14",
+    "citation": "Placé au cœur de l’exécutif, le SGDSN assiste le Premier ministre dans l’exercice de ses responsabilités en matière de défense et de sécurité nationale.",
+    "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-bureau-des-affaires-de-desarmement-des-n-2026-12",
+    "titre": "Lethal Autonomous Weapon Systems",
+    "auteur": "Bureau des affaires de désarmement des Nations unies (UNODA)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://disarmament.unoda.org/en/our-work/emerging-challenges/lethal-autonomous-weapon-systems",
+    "date": "2026-12-14",
+    "citation": "Autonomous weapons systems require \"autonomy\" to perform their functions in the absence of direction or input from a human actor.",
+    "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-onu-info-nations-unies-2026-08",
+    "titre": "Armes autonomes : l’ONU veut empêcher les machines de décider qui meurt",
+    "auteur": "ONU Info (Nations unies)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://news.un.org/fr/story/2026/08/1159384",
+    "date": "2026-08-31",
+    "citation": "Réunis à Genève jusqu’au 4 septembre sous la présidence de l’ambassadeur néerlandais Robert in den Bosch, les États doivent poursuivre leurs discussions sur de nouvelles pistes pour encadrer le développement et l’utilisation de ces systèmes.",
+    "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-ministere-de-l-europe-et-des-affaires-et-2026-09",
+    "titre": "Organisations internationales - Réunion du groupe d'experts gouvernementaux sur les systèmes d'armes létaux autonomes",
+    "auteur": "Ministère de l'Europe et des Affaires étrangères",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/organisations-internationales-reunion-du-groupe-d-experts-gouvernementaux-sur-les-systemes-d-armes",
+    "date": "2026-09-10",
+    "citation": "Après trois ans de discussions, les 128 États parties à la Convention cadre sur certaines armes classiques (CCAC) se sont accordés sur un projet de rapport final du Groupe d’experts gouvernementaux (GGE) consacré aux systèmes d’armes létaux autonomes (SALA).",
+    "verifie_le": "2026-12-14"
   }
 ]
