@@ -2120,5 +2120,38 @@
     "date": "2023-11-23",
     "citation": "la flotte aérienne de la sécurité civile est désormais composée de 20 avions bombardiers d'eau",
     "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-senat-commission-des-finances-rapporteur-2025-05",
+    "titre": "Perspectives de financement des objectifs fixés par la loi de programmation militaire (rapport d'information n° 615, 2024-2025)",
+    "auteur": "Sénat, commission des finances (rapporteur Dominique de Legge)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-615/r24-6152.html",
+    "date": "2025-05-14",
+    "citation": "La trajectoire programmée prévoit ainsi un taux de croissance annuel moyen de 6,1 %",
+    "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-otan-1949-04",
+    "titre": "Le Traité de l'Atlantique Nord",
+    "auteur": "OTAN",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://www.nato.int/cps/fr/natohq/official_texts_17120.htm",
+    "date": "1949-04-04",
+    "citation": "Les parties conviennent qu'une attaque armée contre l'une ou plusieurs d'entre elles survenant en Europe ou en Amérique du Nord sera considérée comme une attaque dirigée contre toutes les parties",
+    "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-senat-commission-des-lois-rapporteur-fra-2017-12",
+    "titre": "Rapport n° 132 (2017-2018) sur la proposition de loi visant à réhabiliter la police de proximité",
+    "auteur": "Sénat, commission des lois (rapporteur François Grosdidier)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l17-132/l17-1321.html",
+    "date": "2017-12-06",
+    "citation": "La police de proximité a été supprimée au printemps 2003",
+    "verifie_le": "2026-12-18"
   }
 ]

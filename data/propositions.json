@@ -6484,5 +6484,107 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-254",
+    "theme": "securite",
+    "texte_neutre": "Rétablir la police de proximité.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Rétablissement de la police de proximité",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Une police de proximité a existé en France. Elle a été supprimée en 2003. La mesure propose de la recréer.",
+    "sources": [
+      "src-senat-commission-des-lois-rapporteur-fra-2017-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-255",
+    "theme": "securite",
+    "texte_neutre": "Geler le budget consacré à l'armée.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Fabien Roussel propose de geler les budgets militaires.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Le budget de l'armée resterait au même niveau d'une année sur l'autre, sans hausse. Une loi de programmation militaire prévoit déjà les moyens des armées sur plusieurs années, et la mesure reviendrait sur les hausses qu'elle prévoit.",
+    "sources": [
+      "src-senat-commission-des-finances-rapporteur-2025-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-256",
+    "theme": "securite",
+    "texte_neutre": "Faire sortir la France de l'OTAN, dont elle a réintégré le commandement militaire en 2009.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "L'OTAN (Organisation du traité de l'Atlantique Nord) est une alliance militaire qui réunit des pays d'Europe et d'Amérique du Nord. Ses membres s'engagent à se défendre entre eux si l'un d'eux est attaqué. La France quitterait l'organisation tout entière, et pas seulement son commandement militaire. Elle ne serait donc plus liée par cet engagement de défense commune.",
+    "sources": [
+      "src-otan-1949-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

@@ -17162,5 +17162,37 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "pcf-securite",
+    "parti": "pcf",
+    "theme": "securite",
+    "graine": "pcf-securite-2026-12-18",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-18",
+    "extraits": [
+      {
+        "id": "sec-254",
+        "citation": "Rétablissement de la police de proximité",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "04d91bd035038758d553afba063725d8c7130bff19e0a2ccaa384186086a02b7",
+        "tiree": true
+      },
+      {
+        "id": "sec-256",
+        "citation": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "0b2d4f506a52cf62cc04284983c016adbdeee6087027029938ec86b23dd64a09",
+        "tiree": true
+      },
+      {
+        "id": "sec-255",
+        "citation": "Fabien Roussel propose de geler les budgets militaires.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "b7d7cad49754bde1e3f69c9876ecb3c9cdb5f5f92ab90871778d5d1851c0e02d",
+        "tiree": true
+      }
+    ]
   }
 ]
