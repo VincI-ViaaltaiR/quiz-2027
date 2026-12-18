@@ -6720,5 +6720,170 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "imm-011",
+    "theme": "immigration",
+    "texte_neutre": "Fermer les centres de rétention administrative, où sont retenus les étrangers en attente d'expulsion, et les remplacer par un hébergement ouvert avec accompagnement juridique.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Fermer les centres de rétention administrative (CRA) en les remplaçant par des alternatives plus humaines et efficaces fondées sur l’accompagnement juridique, l’hébergement ouvert et le respect des libertés fondamentales",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3"
+      }
+    ],
+    "explication": "Les centres de rétention administrative sont des lieux fermés où l'administration garde des étrangers qu'elle veut expulser, le temps d'organiser leur départ. Ils seraient supprimés. Ces personnes seraient logées dans des lieux ouverts, où elles peuvent entrer et sortir, et des juristes les aideraient à faire valoir leurs droits.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2024-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-015",
+    "theme": "immigration",
+    "texte_neutre": "Garantir l'accès à la justice, aux soins et aux autres droits pour les femmes victimes de violences sexuelles pendant leur parcours migratoire.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Assurer l’accès aux droits (justice, santé, etc.) des femmes ayant subi des violences sexuelles dans le cadre de leur parcours migratoire",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3"
+      }
+    ],
+    "explication": "Pendant leur trajet vers la France, des femmes subissent des violences sexuelles. La mesure leur garantirait l'accès à la justice pour porter plainte, aux soins et à leurs autres droits.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-032",
+    "theme": "immigration",
+    "texte_neutre": "Faire du 2 août une journée de commémoration du génocide des Roms, Manouches, Sinti, Gitans, Yéniches et Voyageurs.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Instaurer le 2 août comme journée de commémoration du génocide des Roms, des Manouches, des Sinti, des Gitans, des Yéniches et des Voyageurs",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4"
+      }
+    ],
+    "explication": "Dans la nuit du 2 au 3 août 1944, les SS ont tué les derniers détenus roms et sinti du « camp des familles », une section du camp d'Auschwitz-Birkenau. Le 2 août deviendrait en France une journée pour rappeler le génocide de ces populations.",
+    "sources": [
+      "src-memorial-et-musee-d-etat-d-auschwitz-bir-2017-08",
+      "src-united-states-holocaust-memorial-museum-1944-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-035",
+    "theme": "immigration",
+    "texte_neutre": "Former à grande échelle les fonctionnaires au contact du public, notamment police, justice et santé, à repérer et combattre toute forme de racisme.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Former massivement les fonctionnaires au contact du public, notamment au sein de la police, la justice et la santé, à la reconnaissance et à la lutte contre toutes les formes de racisme",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4"
+      }
+    ],
+    "explication": "Les agents publics qui reçoivent ou accompagnent des usagers, comme les policiers, le personnel de justice ou les soignants, suivraient une formation pour repérer le racisme et y réagir. Elle concernerait un grand nombre d'agents.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-037",
+    "theme": "immigration",
+    "texte_neutre": "Mettre en place un plan pour prévenir et combattre les comportements racistes chez les policiers et les gendarmes, afin de garantir leur neutralité.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Établir un plan de prévention et de lutte contre les dérives racistes au sein des effectifs de police et de gendarmerie afin de garantir la neutralité républicaine des forces de sécurité",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4"
+      }
+    ],
+    "explication": "L'État lancerait un plan contre les comportements racistes dans la police et la gendarmerie. Le but est que les agents traitent tout le monde de la même façon, quelle que soit son origine.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

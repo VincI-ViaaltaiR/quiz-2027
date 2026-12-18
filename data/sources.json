@@ -2186,5 +2186,38 @@
     "date": "2026-03-03",
     "citation": "conduire les personnes en établissement hospitalier (souvent dans les services d'urgences)",
     "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-service-public-fr-direction-de-l-informa-2024-12",
+    "titre": "Centre de rétention administrative (CRA)",
+    "auteur": "Service-public.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11098",
+    "date": "2024-12-03",
+    "citation": "La rétention administrative permet de maintenir dans un lieu fermé (centre de rétention administrative) un étranger qui fait l'objet d'une décision d'éloignement, dans l'attente de son renvoi forcé.",
+    "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-memorial-et-musee-d-etat-d-auschwitz-bir-2017-08",
+    "titre": "Roma and Sinti Genocide Remembrance Day",
+    "auteur": "Mémorial et musée d'État d'Auschwitz-Birkenau",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.auschwitz.org/en/museum/news/roma-and-sinti-genocide-remembrance-day,1270.html",
+    "date": "2017-08-04",
+    "citation": "73 years ago, on the night of 2 to 3 August 1944, the Germans liquidated the so-called family camp for Gypsies",
+    "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-united-states-holocaust-memorial-museum-1944-08",
+    "titre": "Liquidation of “Gypsy Family Camp” at Auschwitz-Birkenau",
+    "auteur": "United States Holocaust Memorial Museum (Holocaust Encyclopedia)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/liquidation-of-gypsy-family-camp-at-auschwitz-birkenau",
+    "date": "1944-08-02",
+    "citation": "SS men then murder the remaining 2,897 inmates of the “Gypsy family camp” in the gas chambers at Birkenau.",
+    "verifie_le": "2026-12-18"
   }
 ]

@@ -17940,5 +17940,303 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-immigration",
+    "parti": "lfi",
+    "theme": "immigration",
+    "graine": "lfi-immigration-2026-12-18",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-18",
+    "extraits": [
+      {
+        "id": "imm-015",
+        "citation": "Assurer l’accès aux droits (justice, santé, etc.) des femmes ayant subi des violences sexuelles dans le cadre de leur parcours migratoire",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "0d4db95b417c13868f967d23bdf123bb5e12cf6988ce8f423fdf101bf00583ce",
+        "tiree": true
+      },
+      {
+        "id": "imm-037",
+        "citation": "Établir un plan de prévention et de lutte contre les dérives racistes au sein des effectifs de police et de gendarmerie afin de garantir la neutralité républicaine des forces de sécurité",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "1c9423f8e3a430b670a65c7906613df19f7529a7b5655fa405ea016e17c7b24b",
+        "tiree": true
+      },
+      {
+        "id": "imm-035",
+        "citation": "Former massivement les fonctionnaires au contact du public, notamment au sein de la police, la justice et la santé, à la reconnaissance et à la lutte contre toutes les formes de racisme",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "2331f3498afd7958740c3829eb735ac4a07a63b3df89c8de21093605401052d6",
+        "tiree": true
+      },
+      {
+        "id": "imm-032",
+        "citation": "Instaurer le 2 août comme journée de commémoration du génocide des Roms, des Manouches, des Sinti, des Gitans, des Yéniches et des Voyageurs",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "28a6cb960c81c3a711821f3eb4a80f8c25c5eb1abd9cc9bca604d6d59b37d276",
+        "tiree": true
+      },
+      {
+        "id": "imm-011",
+        "citation": "Fermer les centres de rétention administrative (CRA) en les remplaçant par des alternatives plus humaines et efficaces fondées sur l’accompagnement juridique, l’hébergement ouvert et le respect des libertés fondamentales",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "291a79067bee5f7d43b22f10dc21db975b1b81b70bd85396d5a69476b0cde1b0",
+        "tiree": true
+      },
+      {
+        "id": "imm-034",
+        "citation": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "2cb48adc3fe19b6bdadb77896b018694e9f5db78f649b2869e0866ca212dc4f6",
+        "tiree": false
+      },
+      {
+        "id": "imm-031",
+        "citation": "Reconnaître le massacre des Algériens du 17 octobre 1961 comme un crime d’État au cours d’une journée nationale de commémoration",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "344b73eb950fe223999619a319b2b846aebe8b25426982f5810ec9da6c4f1826",
+        "tiree": false
+      },
+      {
+        "id": "imm-014",
+        "citation": "assurer un accès effectif au soutien psychosocial pour les demandeurs d’asile",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "3557506588e4d552aadbc20b7656292f163bd28b55757bfca4c7137cd6ff5543",
+        "tiree": false
+      },
+      {
+        "id": "imm-010",
+        "citation": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "365a4f2db5522c269dbef7dbfdb91126179e5b4ea59a36321cc3b244a0593605",
+        "tiree": false
+      },
+      {
+        "id": "imm-009",
+        "citation": "Garantir l’indépendance administrative de l’Office français de protection des réfugiés et apatrides (Ofpra)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "3ffd9a68b35caf7b07517910cfe0b78954993d2b1d924058a11de30540bfaf3e",
+        "tiree": false
+      },
+      {
+        "id": "imm-012",
+        "citation": "Supprimer la liste des pays d’origine sûrs",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "4019e3833e8b25a3ed170ba5a6fd4ec1ecb1c073e3086b0ba538cc2e74285493",
+        "tiree": false
+      },
+      {
+        "id": "imm-019",
+        "citation": "Généraliser les campagnes de testing, pouvant donner lieu à des sanctions en cas de pratiques discriminatoires avérées",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "48a2a27e094e2c03e85a6316e93bc134f797e2f4589151f82fda379b10b8c598",
+        "tiree": false
+      },
+      {
+        "id": "imm-006",
+        "citation": "Refuser l’application du pacte européen sur la migration et l’asile",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "4a0498dd4d0cb4b1c4372ae311b083770a5cb440de302120501a082d0ed20185",
+        "tiree": false
+      },
+      {
+        "id": "imm-041",
+        "citation": "abolir l’enfermement des mineurs et familles avec enfants en rétention administrative",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "4a465732a84ca7baba8b2544df602eee51a9c031f2d9aa534b0b3d9abc2c0d66",
+        "tiree": false
+      },
+      {
+        "id": "imm-008",
+        "citation": "Prendre en charge les personnes migrantes grâce à des structures d’accueil et d’hébergement en nombre suffisant sur tout le territoire",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "5303db1744d56c240889daafc41744fd62b19904b23cb929b63fd93dcd34938f",
+        "tiree": false
+      },
+      {
+        "id": "imm-020",
+        "citation": "Expérimenter les dossiers anonymes dans l’accès à l’emploi, au logement, aux études supérieures, etc.",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "574e0933dae2dc55cde6caab19f652381281db28230a948a43364c9f20cc3a53",
+        "tiree": false
+      },
+      {
+        "id": "imm-040",
+        "citation": "faire respecter l’interdiction d’expulsion des enfants",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "592105fd7f6282f854d4cce42eaeacfd02761335412575e507ae2aa0ad6d763e",
+        "tiree": false
+      },
+      {
+        "id": "imm-039",
+        "citation": "Intégrer l’aide médicale d’État (AME) au régime général de la Sécurité sociale",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+        "empreinte": "619a0791095a8f9aa224b713f331bbe369c6d0afe9271fcc11d18eeee66f8552",
+        "tiree": false
+      },
+      {
+        "id": "imm-002",
+        "citation": "instituer la carte de séjour de dix ans comme titre de séjour de référence",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "61ccb7a517d7859384a5bb9648c7cb2ddcf762803032e274c33919e2b2ea20e4",
+        "tiree": false
+      },
+      {
+        "id": "imm-024",
+        "citation": "Renforcer les sanctions financières et pénales à l’encontre des entreprises ayant des pratiques discriminatoires, allant jusqu’au refus d’attribution de marchés publics",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "6c7eadb3637536130efd87f028c03be6a2aee06ef25595399bb175844a3f7ef1",
+        "tiree": false
+      },
+      {
+        "id": "imm-017",
+        "citation": "Créer un commissariat à l’égalité doté d’un observatoire des discriminations pour coordonner les politiques publiques de lutte contre les racismes",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "6d967950f87d4cb88c31e00e54b93c693fd2c44215a114eb66e77ec1378644ec",
+        "tiree": false
+      },
+      {
+        "id": "imm-029",
+        "citation": "Développer de manière pluridisciplinaire la recherche universitaire, la formation des enseignants et le contenu des programmes et manuels scolaires sur l’histoire de l’esclavage, de la colonisation et de l’immigration",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "70a446401d0a0864711a07917d8a8437ae5455eb54d24598da4c71c5aedf1c4b",
+        "tiree": false
+      },
+      {
+        "id": "imm-026",
+        "citation": "faciliter l’accès à la nationalité française",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "7d0818075718512d79e78a55b5a721a9bcdb5e43fff7630ab373c5f1ac2b1ea1",
+        "tiree": false
+      },
+      {
+        "id": "imm-003",
+        "citation": "Renforcer le Haut-Commissariat des Nations unies pour les réfugiés (HCR)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "82af0a634db07a4c7ad5935303d6a1421f0c5ffd543be672a159eb4c765e9944",
+        "tiree": false
+      },
+      {
+        "id": "imm-030",
+        "citation": "Ouvrir les archives sur les guerres de décolonisation",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "8ac2f74a026905d27644b4ce97c2ad0aedb661a5b97c630976163bb51b693daf",
+        "tiree": false
+      },
+      {
+        "id": "imm-027",
+        "citation": "Instituer le droit de vote des étrangers aux élections locales",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "8f74d9ba07208328edfa0985cc7c9880d66155d1e9deeedcbb71dfde44484464",
+        "tiree": false
+      },
+      {
+        "id": "imm-021",
+        "citation": "Créer un organisme indépendant dédié à la lutte contre les complotismes et contre les haines antisémites et islamophobes en ligne, placé sous l’égide de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), dont l’objectif sera notamment d’accompagner les victimes dans leurs démarches",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "901fb8e55fb4131be5ff2b824f9e88ec630c23d57bee830d26a973005c76231f",
+        "tiree": false
+      },
+      {
+        "id": "imm-016",
+        "citation": "Mettre en œuvre un plan d’action pour analyser, prévenir et lutter contre l’islamophobie, l’antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "9b2238e6e8f11b7fbd99bcf6aa7623d080e1c2b53bdfbef3144e5ca91e4346f9",
+        "tiree": false
+      },
+      {
+        "id": "imm-022",
+        "citation": "Mettre en place des règles contre les biais discriminatoires des intelligences artificielles et des technologies médicales, notamment sur la qualité des ensembles de données d’entraînement et les procédures d’essai pour la détection et la correction desdits biais",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "9bf9f0a739786849c7cbfa050265b7e62f750e9b4dd13db2965e0d617937fbd8",
+        "tiree": false
+      },
+      {
+        "id": "imm-018",
+        "citation": "Assurer la sécurité des lieux cultuels et culturels de notre pays en renforçant, si nécessaire, toutes les mesures de protection policières dont ils bénéficient, du fait des attaques et menaces contre des mosquées et des synagogues",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "9d42611471b9b1cdd5794e1ac3db9e6fa3ef04836f7c68d02a85242df072e619",
+        "tiree": false
+      },
+      {
+        "id": "imm-004",
+        "citation": "organiser une conférence annuelle sur les migrations",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "a36de44336e0947be8be8ece6d0cc9d40f50047d8cd988bc826b139cfe97aec1",
+        "tiree": false
+      },
+      {
+        "id": "imm-028",
+        "citation": "Instaurer le 4 février comme jour férié national en mémoire des victimes de l’esclavage et de leurs luttes s’ajoutant au jour de commémoration spécifique à chaque territoire d’Outre-mer",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "a6c01ed1276a83a020f5f8b41854cc4345e33fa9b61247a50085489656bd84c4",
+        "tiree": false
+      },
+      {
+        "id": "imm-023",
+        "citation": "Reconnaître officiellement le traumatisme psychique conséquent au vécu raciste, et permettre aux victimes de bénéficier d’une prise en charge et d’une réparation intégrale effective",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "b267d832d97a9d1c5151be9bb9e119460460e0d21d2b2779bc7c9dc8a71bc539",
+        "tiree": false
+      },
+      {
+        "id": "imm-036",
+        "citation": "Homologuer la formation à la lutte contre les discriminations par un brevet obligatoire pour les policiers",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "bae53d17bd45e4c208843c53c0b705c828266d66673f34765c797d5e3207dfd5",
+        "tiree": false
+      },
+      {
+        "id": "imm-033",
+        "citation": "Créer une commission d’enquête sur le massacre des tirailleurs sénégalais à Thiaroye le 1er décembre 1944",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "bc38447a891792dd545a96245e2f242669935b1dff07e43a68964546f31243a6",
+        "tiree": false
+      },
+      {
+        "id": "imm-013",
+        "citation": "Abroger les dernières lois sur l’asile et l’immigration, la circulaire dite « Retailleau » et l’ensemble des textes qui criminalisent les personnes étrangères et les personnes aidantes",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "bd62e10f1e81196596e2a9ad2207e4be76ac574c9717cb9dfd8d752bab76b2a8",
+        "tiree": false
+      },
+      {
+        "id": "imm-001",
+        "citation": "Faciliter l’accès aux visas",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "c1037b1db00d0a80b1d49fb9534ba30c01264e87457623ab9aac4085f8d8c5d7",
+        "tiree": false
+      },
+      {
+        "id": "imm-025",
+        "citation": "Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l’ensemble du territoire national",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "d08dbce3180e7e03a13e9c0f2324fae21460990440494b46ffe1e8a0ceb4757e",
+        "tiree": false
+      },
+      {
+        "id": "imm-005",
+        "citation": "Créer un statut de « détresse environnementale » apportant une protection temporaire, pouvant devenir durable en fonction de la gravité de la catastrophe ayant entraîné la migration",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "db821a2d8b64158b2ea38e21ae37026204f843c1916fe314d1e02f69966540b2",
+        "tiree": false
+      },
+      {
+        "id": "imm-007",
+        "citation": "Assumer notre devoir d’humanité envers les réfugiés en garantissant sans concession le droit d’asile",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "e3dcfe1c251b5e8529bd56f176124ff30b2dee75eb4575145e0b978b684f7145",
+        "tiree": false
+      },
+      {
+        "id": "imm-038",
+        "citation": "Créer un référent discriminations dans chaque hôpital",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+        "empreinte": "ea7258764adf5b1a87b4292df8e7409dee56a0586ff9c7e41905a575949db7db",
+        "tiree": false
+      }
+    ]
   }
 ]
