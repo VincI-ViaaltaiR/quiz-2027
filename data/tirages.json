@@ -17194,5 +17194,751 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-securite",
+    "parti": "dlf",
+    "theme": "securite",
+    "graine": "dlf-securite-2026-12-18",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-18",
+    "extraits": [
+      {
+        "id": "sec-352",
+        "citation": "Créer une formation obligatoire pour les personnels en contact avec les femmes victimes de violences (magistrats, médecins, forces de l’ordre).",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "038023e58f957b3ac42199beac3d2661af16cf686fa8c3c1128db76491761e5e",
+        "tiree": true
+      },
+      {
+        "id": "sec-335",
+        "citation": "Considérer l’arme cyber comme une arme opérationnelle à même de répondre à nos ennemis qui n’hésitent pas à l’utiliser à nos dépens.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "0826e9a7e54c93dba8359469b0d017743a39a73aed7bc341a9f8c54c88fe431a",
+        "tiree": true
+      },
+      {
+        "id": "sec-267",
+        "citation": "Concernant les ivresses publiques manifestes (IPM), les forces de l’ordre ne doivent plus être obligées de conduire les individus aux urgences",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "096c996ca087c15b322d4e7725be5919170d4c809d764bca522048a7a5cf3440",
+        "tiree": true
+      },
+      {
+        "id": "sec-257",
+        "citation": "Pour reprendre le contrôle du territoire là où il a été perdu et démanteler les réseaux mafieux des narcotrafiquants, l’état d’urgence pourra être mis en œuvre au cas par cas sur certaines zones géographiques.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "09e4078e8c23db684b1b7e59f7469d35926ec6210de3f82e64c74af57244c7da",
+        "tiree": true
+      },
+      {
+        "id": "sec-259",
+        "citation": "Renforcer les effectifs et augmenter nettement le taux de présence sur la voie publique des forces de l’ordre afin de reconquérir le terrain à travers une loi d’orientation et de programmation inédite",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "0d90598298810b3fc5f5ba9efb88b47bb39222d022d0598f9b43245b6e54e618",
+        "tiree": true
+      },
+      {
+        "id": "sec-323",
+        "citation": "Renforcer les capacités de veille et de surveillance des évolutions technologiques et des capacités des pays étrangers, notamment dans les domaines de la défense antimissiles, du déni d’accès, de la cyberdéfense et de l’espace extra-atmosphérique, afin de réduire les risques de « surprise technologique »",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "0e487db3bc5c773c90b3b80af58888c06f58e81d46fcd549ab663de25bef81ae",
+        "tiree": false
+      },
+      {
+        "id": "sec-337",
+        "citation": "Renforcer la prime de lien au service pour les spécialités connaissant les plus fortes tensions",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "0ea1a85ef3bb9bd83f431fbf7f97422e94a8427f7a7fbe7eeb781e9ca00eb08e",
+        "tiree": false
+      },
+      {
+        "id": "sec-284",
+        "citation": "Placer les maisons d’arrêt et les agents du service pénitentiaire sous l’autorité du ministère de l’Intérieur, pour une chaîne cohérente police‑justice‑pénitentiaire.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "154b75d0ea90b41ec7e3fb8185e46163892b963956092bf2020997b0a5f8b27f",
+        "tiree": false
+      },
+      {
+        "id": "sec-278",
+        "citation": "En zone police, renforcer les unités départementales (Compagnie DépartementaIe d’Intervention et BAC-D) et renforcer les effectifs de CRS en sécurisation des zones sensibles.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "163d7a5df113ba3f89cefe9c136ba700ca06428a49f54e2300272588d42e9040",
+        "tiree": false
+      },
+      {
+        "id": "sec-294",
+        "citation": "Développer le travail en prison, l’école en détention, les programmes de déradicalisation ciblés : la réinsertion n’est crédible que dans des établissements sûrs et fermes.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "18f77c396d0be8290f2c5695080cae73a0ebaafece54e184985f48dcf68866be",
+        "tiree": false
+      },
+      {
+        "id": "sec-361",
+        "citation": "Réformer la loi sur le droit au logement opposable (loi DALO) pour pouvoir résilier systématiquement le bail des locataires de logements sociaux reconnus coupables de trafic de stupéfiants ou de tout autre acte de délinquance.",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "1bb37a65f9ba7463397ccebc4c542192d08e12eae5b87ba9453be05d67a918db",
+        "tiree": false
+      },
+      {
+        "id": "sec-308",
+        "citation": "Renforcer le droit des victimes dans la procédure, notamment les frais d’avocat doivent être à la charge du condamné",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "1d5f4858c45a595515b147149e6796719c43ff5c1f0cc028a2b9fb6cb02f4230",
+        "tiree": false
+      },
+      {
+        "id": "sec-329",
+        "citation": "Augmenter la flotte de Rafale à 250 en 2030.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "1dbcf386ffc30e083836988052d1e23aedef67731e49d32c590b78ac4e26bd89",
+        "tiree": false
+      },
+      {
+        "id": "sec-340",
+        "citation": "Transformer la réserve opérationnelle en une véritable garde nationale de 100 000 réservistes.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "2535119582b4e7644d45e32f354e1719794dae220b29e0bb9fa72b6f9f8d2cd5",
+        "tiree": false
+      },
+      {
+        "id": "sec-338",
+        "citation": "Augmenter le parc de logements du ministère des Armées, notamment à Paris, pour mieux compenser les difficultés de logement qu’implique la mobilité des militaires.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "25489c4a6b423715be8475701f3df0fc63a962aaeaf8520f45939e601d602548",
+        "tiree": false
+      },
+      {
+        "id": "sec-354",
+        "citation": "Créer un centre d’hébergement d’urgence, par intercommunalité, pour répondre à la détresse des femmes victimes de violences.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "277c91f88644055ff17270521107d9700a79b6e750b5e7cd04344c967758e72c",
+        "tiree": false
+      },
+      {
+        "id": "sec-262",
+        "citation": "Élargir le champ d’action des polices municipales de façon à accroître leur efficacité et à être parfaitement interopérables avec les forces de la police nationale.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "2a17bc422e56e703de461b6f900cf414bd27dfeb7b3345660d617689ba12d11e",
+        "tiree": false
+      },
+      {
+        "id": "sec-274",
+        "citation": "Revenir à une politique crédible d’amendes en faisant en sorte qu’elles soient effectivement payées et par tous, pas uniquement par les honnêtes citoyens.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "2afde8f6e268364af75fe4875337d13a2f615843aa620c57a8b0f4c03a87d9d4",
+        "tiree": false
+      },
+      {
+        "id": "sec-292",
+        "citation": "créer un établissement ultra‑sécurisé en Guyane pour terroristes et barons du narcotrafic.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "30fe661c989decb4700d677128ae448778376f31b3df3ea429b581cd9ee1528a",
+        "tiree": false
+      },
+      {
+        "id": "sec-264",
+        "citation": "Mettre en place un plan national de rénovation des commissariats et casernes : locaux dignes, plateformes numériques modernes, guichets ouverts le soir et le week‑end, ainsi que du renouvellement massif du parc automobile et des équipements (casques lourds, gilets pare-balles lourds, boucliers, armes individuelles modernes et munitions).",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "32008467cae4fcdb81ebf394a93295f66526c8b9fd21198abe51921f19760892",
+        "tiree": false
+      },
+      {
+        "id": "sec-282",
+        "citation": "Recruter 20 000 surveillants supplémentaires",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "346e62437175378007058ff5d23e97336a6c91220e4d46c8f1534bcf3c5a883c",
+        "tiree": false
+      },
+      {
+        "id": "sec-268",
+        "citation": "Le placement direct en cellule de dégrisement doit être privilégié avec possibilité de consultation médicale aux frais des individus interpellés.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "35ce493405dbd1ba5b084337a4f6bb980c2dd2efb6476757d9168d1e75407d9c",
+        "tiree": false
+      },
+      {
+        "id": "sec-327",
+        "citation": "Passer de 15 à 20 frégates de premier rang",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "362695f33dc056d7973685456c5396b87ad44e5b1b3ea09f8170e52cb4a9d736",
+        "tiree": false
+      },
+      {
+        "id": "sec-331",
+        "citation": "Augmenter le nombre de nos lanceurs et de nos satellites de renseignement",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "3846421972168629e321b68f1a7ad13814142802ae02bae77a2074ff1d03bbd7",
+        "tiree": false
+      },
+      {
+        "id": "sec-349",
+        "citation": "Améliorer nos capacités de renseignement technique (imagerie, interceptions, cyber) et le traitement des données de masse (Big Data, IA).",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "3b7d65e8b0fbcc1dffad625d8447cfb23bb8eb07806c4cedc8e7e15167f703bd",
+        "tiree": false
+      },
+      {
+        "id": "sec-317",
+        "citation": "Revoir le rôle et les tâches des juges de l’application des peines afin d’éviter la dérive qui remet en cause des condamnations prononcées par les magistrats au nom du peuple français.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "3b81fd184bcb7583a780d6e83bae66db5559004139064d4c1af3690bc454a68e",
+        "tiree": false
+      },
+      {
+        "id": "sec-281",
+        "citation": "Créer 40 000 places de prison nouvelles et favoriser la dignité et la sécurité des conditions de détention",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "3ba96d41ed11689acf289da6047c3b74c6cdd73f336c3dfb37c58dcf3d3b1fad",
+        "tiree": false
+      },
+      {
+        "id": "sec-297",
+        "citation": "Poser comme principe, sauf cas exceptionnels, le mandat de dépôt à l’audience de jugement lorsqu’il y a condamnation à une peine de prison ferme.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "41959d826eebc3d044048b4e66321d1f4e310aa9710c07cc81c10eacf47d3e58",
+        "tiree": false
+      },
+      {
+        "id": "sec-346",
+        "citation": "Renforcer la place de l’État dans les grands groupes de défense afin d’améliorer la compétitivité de notre industrie et d’orienter les grandes dépenses stratégiques.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "44c497ccbcbc8748517e26132a07d297e13ad4195a937b6878bf8dfed335d3c6",
+        "tiree": false
+      },
+      {
+        "id": "sec-296",
+        "citation": "Abroger la loi du 23 mars 2019 de laxisme judiciaire, qui exonère de passage en prison toute peine de prison ferme inférieure à 1 an.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "4aa6e5d06d8f186a23c7d5de187742c721e9347d6a96e182c01fbd3ca9a1fe59",
+        "tiree": false
+      },
+      {
+        "id": "sec-263",
+        "citation": "Renforcer le renseignement de terrain et pour cela recréer un service de Renseignements généraux, avec pour mission majeure de recueillir des renseignements sur les secteurs sensibles du pays et sur leurs « membres agissants », afin d’informer précisément à propos des réseaux à grande échelle de stupéfiants, des mouvements séparatistes de déstabilisation et de radicalisation islamiste ainsi que de cybercriminalité.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "4c7f146bcc45b9faebf6806de1cb539836e9154cb370b83b24027501c42197c6",
+        "tiree": false
+      },
+      {
+        "id": "sec-301",
+        "citation": "Instaurer une peine de perpétuité réelle et non modifiable",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "4cbc3abb4f9cc9898ad55ba2a228b8b1358de53db1c9a4256452bb89da5e9dc4",
+        "tiree": false
+      },
+      {
+        "id": "sec-333",
+        "citation": "Développer nos capacités de projection cyber, nouveau champ de conflictualité décisif dans les affrontements à venir.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "4e8d8662c5c03fe95d291e67cc19c7047b108d33ab53348c282185bc84cd5aa3",
+        "tiree": false
+      },
+      {
+        "id": "sec-334",
+        "citation": "Veiller à maintenir l’excellence française reconnue au niveau mondial en matière de capacité défensive cyber (articulée autour de l’ANSSI et du Centre d’analyse de lutte informatique regroupés au sein d’un Ministère de l’intelligence économique ainsi que des moyens des services de renseignement et des armées) et à développer nos capacités offensives.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "50f6e2482c64a4b727ce70446c20af57546842869629e1de355570a3abd04b11",
+        "tiree": false
+      },
+      {
+        "id": "sec-321",
+        "citation": "Sortir du commandement intégré de l’OTAN pour regagner notre indépendance militaire et stratégique en ne poursuivant qu’un seul objectif : la défense de l’intérêt supérieur du pays, c’est-à-dire son intégrité territoriale en métropole et outre-mer, ses débouchés et approvisionnements et sa vision du monde.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "567ac6ed006b674f8febdbd71f95961329eca0b443bb3c714f4db40349ab81c0",
+        "tiree": false
+      },
+      {
+        "id": "sec-343",
+        "citation": "La France se retirera donc du projet de drone MALE européen, trop coûteux, mal défini et faisant une part trop belle aux intérêts allemands, pour confier à l’industrie nationale le développement d’un drone français correspondant à nos besoins",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "5984e1f4234a81cd66ec251c0dcd676cb205396eeb0d042aa0d531bbdb030ce3",
+        "tiree": false
+      },
+      {
+        "id": "sec-360",
+        "citation": "Instaurer une peine de 10 ans de prison et de 100 000 € d’amende pour les prédicateurs subversifs et séditieux",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "5e1010b62972dc4a75135b3e8b2881228ac45680b3a85c78975d477e74f86903",
+        "tiree": false
+      },
+      {
+        "id": "sec-276",
+        "citation": "Mettre fin aux peines purement symboliques en instaurant un « droit de timbre » automatique pour chaque condamnation, de 150 euros pour un rappel à la loi jusqu’à 500 euros pour une peine de prison avec sursis.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "5f6073d957bb92e4dab7b2a413f0981fec509ffdc07ccebf9a2fb8463023c51e",
+        "tiree": false
+      },
+      {
+        "id": "sec-351",
+        "citation": "Créer des tribunaux dédiés aux affaires de violences conjugales.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "66c4d0d191425cff58678bf5d20d7814a85216e4fa0357db4f97e4cea4f1e17d",
+        "tiree": false
+      },
+      {
+        "id": "sec-295",
+        "citation": "Chaque condamné travaillant en détention se verra prélevé jusqu’à 25 % de sa rémunération pour participer aux frais fixes (hébergement, énergie, cantine).",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "683775bb8fcffa6b53447e12e4ed137595f8b615386e516f74e6bab3b6b0cb4c",
+        "tiree": false
+      },
+      {
+        "id": "sec-356",
+        "citation": "Aider les femmes victimes des réseaux de prostitution à retrouver leur liberté (aide aux associations, lutte contre les trafics, etc.).",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "6a07cc57014471a2de80aefb9de09a35cd5ac9faabc0b576f0877ed352c582fd",
+        "tiree": false
+      },
+      {
+        "id": "sec-285",
+        "citation": "Rétablir l’uniforme de prisonnier pour garantir la neutralité, la fin des signes religieux et de la hiérarchie vestimentaire imposée par les caïds.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "7289bdd9a76af22fb65be261937b2be06e61c977b275eae44af6a817f69a67ee",
+        "tiree": false
+      },
+      {
+        "id": "sec-324",
+        "citation": "Doter la France de missiles hypersoniques opérationnels",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "7ee479a6367ea27ba63fa94b49ef666ee726dd35a3d867ea972ca90b32798bd7",
+        "tiree": false
+      },
+      {
+        "id": "sec-271",
+        "citation": "Reconquérir « les territoires perdus de la République » dans le cadre d’un plan global de reprise en main de notre souveraineté intérieure par la mise en place d’opérations multiformes, adaptées à chaque situation, combinant actions de terrain, judiciaires, financières et administratives, ciblant tous les niveaux, et s’appuyant, si nécessaire, sur un cadre juridique spécifique.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "801dbdb0ce477cbe38a38bc61a4aa31686d8e92deee3a7206c6aaeb75d7a986c",
+        "tiree": false
+      },
+      {
+        "id": "sec-266",
+        "citation": "Instaurer une présomption de légitime défense pour permettre aux policiers de se défendre contre des agresseurs.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "88b3a1c7ea3cf59ce7a018adb697087bb047f714c0aa040968f7d788c58c6439",
+        "tiree": false
+      },
+      {
+        "id": "sec-270",
+        "citation": "pour ne pas perdre un temps très précieux durant le délai de garde à vue, celles-ci pourront commencer même si l’avocat n’est pas présent.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "892521f74f4351d9683b259f8ba3bd8694e47373bdd65ecd9f1df561843b7975",
+        "tiree": false
+      },
+      {
+        "id": "sec-326",
+        "citation": "Accélérer le programme de remplacement du porte-avions Charles de Gaulle en prévoyant la construction de deux porte-avions afin d’assurer une disponibilité permanente à la mer de notre groupe aéronaval.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "8a3f733613c77af5d2ee0de228b27f215930a03dcc47e41b067877f0005c8d9f",
+        "tiree": false
+      },
+      {
+        "id": "sec-286",
+        "citation": "Installer systématiquement des dispositifs de brouillage intégral des téléphones et d’interception de drones.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "8a9dc3a572afde8fed98701e911774f5e3d0bfc07c1be3148b58fe8b9d1b38a2",
+        "tiree": false
+      },
+      {
+        "id": "sec-347",
+        "citation": "Conditionner la préférence européenne systématique dans les appels d’offres et contrats d’équipement lancés en matière militaire par les États européens.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "8be40b0f68d58808b9ceff4f96942f96f68a053e029b6f68c75ba3514fc2bfc6",
+        "tiree": false
+      },
+      {
+        "id": "sec-272",
+        "citation": "Systématiser la saisie des véhicules, lorsque ceux-ci sont utilisés contre la paix ou la sécurité publique : trafics de stupéfiants, délits de fuite, refus d’obtempérer, cortèges nuptiaux qui dégénèrent, occupations illicites de terrains par des gens du voyage, etc.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "8ebd2bcb5852ce30cb8ee1bff207b36fad72c8535cb3c601cf0969a8eedec7c9",
+        "tiree": false
+      },
+      {
+        "id": "sec-350",
+        "citation": "Mettre en place une réponse pénale immédiate pour les violences faites aux femmes sur le modèle espagnol.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "914fb8860fcabab5db0a3db590acd156c4f58c1ab91d2598c683ad2bbbab8de2",
+        "tiree": false
+      },
+      {
+        "id": "sec-283",
+        "citation": "mettre en place des passerelles police‑pénitentiaire pour dynamiser les carrières et la discipline.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "918a4ad70f3339e1033966ec9e5ea2d52e14bf7ad26ea558368a698e2cc5d861",
+        "tiree": false
+      },
+      {
+        "id": "sec-332",
+        "citation": "Veiller à améliorer le maintien en condition opérationnelle (MCO) afin de rompre avec le manque de disponibilité chronique de certains matériels et multiplier les entraînements.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "951c6689b462f290b518b8ac02b8ba3e40b81879ca803b866d6e66e57ec72a37",
+        "tiree": false
+      },
+      {
+        "id": "sec-293",
+        "citation": "Appliquer aux mineurs délinquants violents des mesures coercitives réelles et limitées dans le temps : isolement de courte durée, uniforme de prisonnier, accompagnement psychologique intensif après l’échec des dispositifs classiques.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "9c64163f7ccf59c6abea6e1b05d756307b3530659d24cfaab8023f38289543f8",
+        "tiree": false
+      },
+      {
+        "id": "sec-260",
+        "citation": "10 000 policiers et gendarmes supplémentaires nets en 5 ans.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "9cb8ada176ce957669fcf8c1f50c9f395f40ed00ab6cd1ea024748c544c49d1f",
+        "tiree": false
+      },
+      {
+        "id": "sec-313",
+        "citation": "Suspendre les aides sociales des familles de mineurs délinquants.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "9da3a7d5b456933bf6597f0d739fbcc8ffe0ffab85801b42651d98c480a61488",
+        "tiree": false
+      },
+      {
+        "id": "sec-258",
+        "citation": "Déployer l’armée aux frontières pour soulager les forces de l’ordre sur d’autres missions.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "9ebc95b8c0ed08770a021017cf7446db3923a6e8bbe62e699110c7c83da17299",
+        "tiree": false
+      },
+      {
+        "id": "sec-291",
+        "citation": "Poursuivre systématiquement en justice les détenus ayant commis des infractions en détention et imposer un transfert disciplinaire à chaque récidive.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "9f5bf31dde3be652060b1b34d7e1d98be56c18e1f9d830121b8b6bbbb2d11279",
+        "tiree": false
+      },
+      {
+        "id": "sec-307",
+        "citation": "Limiter le recours au sursis sans incarcération à deux condamnations : la troisième condamnation, quel qu’en soit le motif, entraînera automatiquement la résiliation du sursis même si la nature des faits est différente",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "a1a8c5c1a79e29bf7a7fbc38e8ef9fa08a5bd7105aa1651e5659976a94c85128",
+        "tiree": false
+      },
+      {
+        "id": "sec-325",
+        "citation": "Poursuivre le programme d’équipement permettant la simulation des essais des armes nucléaires.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "a35f925d57ef1bb7a74fa9468642a69c95650d1c415ed32fe9092f69768fc9f3",
+        "tiree": false
+      },
+      {
+        "id": "sec-273",
+        "citation": "Revitaliser la police administrative trop ignorée par rapport au judiciaire et souvent en mesure d’être efficace à son niveau : amendes ; expulsions locatives, retrait de titres, contrôle et application de l’obligation et de la responsabilité parentales, couvre-feu pour mineurs.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "a509879c63a5fc7714d504b7f2fab6ece95678e47faabc3327613e630d475419",
+        "tiree": false
+      },
+      {
+        "id": "sec-288",
+        "citation": "Supprimer le système foncièrement inégalitaire de cantine et d’épicerie de confort : les détenus travaillent s’ils veulent cantiner.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "a57e0cb00c8111243766125d4a202c71a94b40aa10659edcf6e1862540d23c44",
+        "tiree": false
+      },
+      {
+        "id": "sec-355",
+        "citation": "Généraliser le bracelet anti-rapprochement aux conjoints ou ex-conjoints violents.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "a6e7c33df9be1d80e97a16c83f1e0923a0d19eccca0a83e1ef32423fb4abd81d",
+        "tiree": false
+      },
+      {
+        "id": "sec-320",
+        "citation": "nous nous engageons à augmenter notre budget de défense pour atteindre le chiffre raisonnable de 2,5% du PIB",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "a7ec0760c0ac8ce0995cae5646bf665aed395a06ea6083963417b45c855c103f",
+        "tiree": false
+      },
+      {
+        "id": "sec-344",
+        "citation": "Mettons fin au SCAF",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "a7f83baecdf13e27a2a2b61adfb2ab57a0731868503ceb24358c2a952c334b6f",
+        "tiree": false
+      },
+      {
+        "id": "sec-290",
+        "citation": "maintenir les remises de peine pour bonne conduite après les trois quarts de la sanction.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "a96d8416f5a1af41079ca7a29487c62505499b59ba2dae7797870d8dc7c16db5",
+        "tiree": false
+      },
+      {
+        "id": "sec-265",
+        "citation": "Accroître la légitimité des forces de l’ordre en affirmant le principe suivant : tous les procès-verbaux ou rapports établis par les officiers et agents de police judiciaire font foi jusqu’à preuve du contraire et sanctionner durement les policiers établissant des PV mensongers.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "b2105d836d65b59b87a66425e9d985df05288bfe4a284155067c991dba139756",
+        "tiree": false
+      },
+      {
+        "id": "sec-359",
+        "citation": "Gagner la guerre contre le terrorisme islamiste et les narcotrafiquants en s’attaquant notamment aux flux financiers qui les nourrissent.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "b5b3061ee4166c5637f99700172ee7a6539cd784fd6c6f9a774b3adc2befbd26",
+        "tiree": false
+      },
+      {
+        "id": "sec-275",
+        "citation": "il appartiendra aux parents, en dépit de la question de « l’irresponsabilité parentale et de l’excuse », de régler les amendes et notes diverses pour leurs enfants mineurs.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "b83e383f10c8e31733facf8d5d65dc8a8218a806eefd2e3a75056dc514f56684",
+        "tiree": false
+      },
+      {
+        "id": "sec-298",
+        "citation": "Procéder dans les six mois à une refonte complète du Code de procédure pénale, conduite par une commission pluraliste (magistrats, policiers, représentants des associations de victimes, citoyens, parlementaires) placée sous l’autorité du Premier ministre et du garde des Sceaux. Le nouveau code sera soumis à référendum.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "b8a2ad56003360cff1adc507e054124277d36b9a2ff568759584364c2f32daa5",
+        "tiree": false
+      },
+      {
+        "id": "sec-289",
+        "citation": "Mettre fin aux aménagements de peine pour les multirécidivistes",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "b9e2cd44b0cc321000b42a5fc7c0f2755f71eba78cf6b58ae0e4aad153074462",
+        "tiree": false
+      },
+      {
+        "id": "sec-315",
+        "citation": "Enrichir la scolarité à l’École nationale de la magistrature (ENM) : stages obligatoires dans les quartiers difficiles et auprès des associations d’aide aux victimes.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "bb18bbb9e5119779d271314a3307f9b1db109bbbf275154004e47ca839996006",
+        "tiree": false
+      },
+      {
+        "id": "sec-300",
+        "citation": "Porter à 30 ans la prescription de l’action publique et des peines pour les crimes, et à 10 ans pour les délits.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "bbdbb11cfb03c06dff74b30be8225c4d1f95ad7d4a6591545293d95303e12ed9",
+        "tiree": false
+      },
+      {
+        "id": "sec-299",
+        "citation": "Prévoir une peine minimale de 10 ans de réclusion criminelle incompressibles pour détention d’armes de guerre liée au terrorisme, au grand banditisme ou au trafic de stupéfiants.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "bc4d4595137361e80541ea3651b8960c9128192e52e7733f3c6bab2def62b99f",
+        "tiree": false
+      },
+      {
+        "id": "sec-342",
+        "citation": "Être à nouveau en capacité de produire de façon autonome l’ensemble de nos armements, du fusil d’assaut au missile",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "c000b8e4d44147ac04162b729f61511146142975cb3604605f9c231668436786",
+        "tiree": false
+      },
+      {
+        "id": "sec-314",
+        "citation": "Plan d’urgence : augmenter le nombre de magistrats et de greffiers et doter notre système judiciaire des moyens nécessaires à ses missions pour rattraper notre retard.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "c164c27af71ed10fd3b665b925592bb58e46d2e9bd1da106514b95fe6fb09e4c",
+        "tiree": false
+      },
+      {
+        "id": "sec-339",
+        "citation": "Garantir une juste prise en charge des anciens combattants et de leurs familles avec une revalorisation des pensions, une indexation des pensions d’invalidité sur le coût de la vie et l’assurance d’un niveau de ressources décent pour les conjoints.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "c1c6191f155b68338a6e02432b4383d6d2cfbeb2c3627fb63427cb29637a3668",
+        "tiree": false
+      },
+      {
+        "id": "sec-279",
+        "citation": "Harmoniser par le haut les pouvoirs de saisie, de palpations de sécurité, de fouilles et de perquisitions des policiers nationaux, afin de lever les zones grises juridiques qui profitent aux voyous.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "c2057ecdd0e8b71d1ce197254493cf8285aefcca26dfc08368c9bb0139ebf4b8",
+        "tiree": false
+      },
+      {
+        "id": "sec-319",
+        "citation": "Un contrôle de performance des tribunaux devra être mis en place et une carte judiciaire de la France sera établie avec plusieurs indicateurs : délais moyens de traitement des affaires, stocks de dossiers, taux d’exécution des peines, etc.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "c31c294c4bca497347853665a5bb094491541acace0f078fa6c0a01aade92dd1",
+        "tiree": false
+      },
+      {
+        "id": "sec-306",
+        "citation": "Étendre la définition de la récidive pour qu’elle inclue toutes les infractions.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "c38af3a331cc51d27f058693fe03ab753edba1fc13d7dd16c342866678f5d22e",
+        "tiree": false
+      },
+      {
+        "id": "sec-310",
+        "citation": "Abroger l’ordonnance de 1945 concernant la justice des mineurs.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "c41d821240108d0596726a22541ef5b968c75d1147b114c489aa33f5a89d733f",
+        "tiree": false
+      },
+      {
+        "id": "sec-330",
+        "citation": "Poursuivre avec détermination la montée en puissance de la capacité de nos forces dans le domaine spatial",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "c503bfeed413d528b9555afa745bb21c49d6df6cb004b7bdbfe8f921d2cd8815",
+        "tiree": false
+      },
+      {
+        "id": "sec-348",
+        "citation": "Augmenter les moyens et les effectifs du renseignement extérieur comme intérieur et leur fixer des missions claires.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "c57bd9a9ae284547fee88468a26d83c578ddef2fa41404cf7c4f100e21eff5d3",
+        "tiree": false
+      },
+      {
+        "id": "sec-304",
+        "citation": "Les outrages à l’encontre des fonctionnaires de police ne doivent plus seulement faire l’objet d’un simple avertissement pénal probatoire mais d’une condamnation avec mise sous écrou, d’une très forte amende et d’une mention dans le casier judiciaire.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "c724d4f090d4f2eeed92301f7d46d08461c0f16213783b7ef4101aba5d9028c4",
+        "tiree": false
+      },
+      {
+        "id": "sec-277",
+        "citation": "Renforcer les BAC en appui des brigades de roulement pour une meilleure appréhension des auteurs de crimes ou délits.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "c80540f0817fb5c45b5ee003e1281b8e28c02bdd46530599d25e9e64e701b1bc",
+        "tiree": false
+      },
+      {
+        "id": "sec-353",
+        "citation": "Mettre en place des peines plancher d’une implacable sévérité envers les auteurs de violences physiques et psychologiques faites aux femmes.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "c8e5cf48bea1231897582bb262f51aadf066da9737a38c87d84970f7f1cfb838",
+        "tiree": false
+      },
+      {
+        "id": "sec-261",
+        "citation": "10 000 douaniers et policiers aux frontières supplémentaires nets en 5 ans pour reprendre le contrôle des points de passage.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "ceeeffe10cc88effcceb167acbfe9194d81e7b73c77f27f28ca7061cf0d0d5ed",
+        "tiree": false
+      },
+      {
+        "id": "sec-336",
+        "citation": "Renforcer les moyens humains consacrés au cyber via une politique de recrutement attractive pour faire face à la concurrence du privé.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "cf3423991422170ad6803b1b3a4871bfde9b574e0ff2b35cff2b906187f91d15",
+        "tiree": false
+      },
+      {
+        "id": "sec-357",
+        "citation": "Renforcer les sanctions contre les propos et images misogynes allant jusqu’à l’appel à la violence, notamment dans les chansons",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "d0162986fba47cd5cf47ab6d687753e337a934ade81bd0559375dca48a21760c",
+        "tiree": false
+      },
+      {
+        "id": "sec-311",
+        "citation": "Baisser la majorité pénale à 16 ans.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "d0b6b46b98461d822fff931ad5d66e07928088c3966038cf93a21adaf7f29c2f",
+        "tiree": false
+      },
+      {
+        "id": "sec-309",
+        "citation": "informer systématiquement les victimes en cas d’aménagement de peine ou de sortie anticipée du condamné.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "d1338b49c27b0aa47632cfaea214b0369aa6e3dea7b83c15ab34b8e634d2e086",
+        "tiree": false
+      },
+      {
+        "id": "sec-280",
+        "citation": "Lutter contre le blanchiment d’argent et les trafics illicites, avec fermeture administrative systématique, par décision préfectorale, des commerces se livrant à ces activités.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "d7986939da957b683ea9c89a57d46bded7e63aaafcdd76887292fd3d156c0740",
+        "tiree": false
+      },
+      {
+        "id": "sec-312",
+        "citation": "Supprimer la période de césure pour les mineurs.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "d9ce51f30d636ae502eb4fc664d1cebc5b35a176876126843ab9a488fb259d23",
+        "tiree": false
+      },
+      {
+        "id": "sec-316",
+        "citation": "Garantir la neutralité politique des magistrats. Remplacer les syndicats par des associations professionnelles",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "e0f848cae55aa100c5cef259075d5df4bd40f082f53e87efc94198877529c8b6",
+        "tiree": false
+      },
+      {
+        "id": "sec-269",
+        "citation": "Les gardes à vue ne doivent plus être subordonnées au passage systématique à l’hôpital ni au passage obligatoire du médecin qui pourra toujours se déplacer en cas de besoin et au cas par cas.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "e3ae78b0d5c5f3b1e993bb37da5e4918cb2d2f571eca1c17129ffdf5c05e5a08",
+        "tiree": false
+      },
+      {
+        "id": "sec-345",
+        "citation": "préparons dès à présent la nouvelle version du Rafale.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "e3e691993efe5c428c1740c6ecf8efb51c618993d87d92f42cbcc13b602d3151",
+        "tiree": false
+      },
+      {
+        "id": "sec-358",
+        "citation": "créer une amende spécifique dissuasive en plus des peines de prison contre le harcèlement, notamment dans la rue.",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/",
+        "empreinte": "ea983e6480e083532a205a65e74bb7dd949c82400ac655cfbd70ce029b960bb6",
+        "tiree": false
+      },
+      {
+        "id": "sec-302",
+        "citation": "soumettre à référendum le rétablissement de la peine de mort pour les meurtres d’enfants.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "eaa77fa04b7dfc614db28b8738dc061391acd099ba207691d30e05b572b54657",
+        "tiree": false
+      },
+      {
+        "id": "sec-322",
+        "citation": "Poursuivre notre effort de recherche nécessaire à la crédibilité de notre dissuasion nucléaire",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "f05f9571c82e724b56c2a3c847f51e22bcebcbe92c45fd9010a622aee51b722b",
+        "tiree": false
+      },
+      {
+        "id": "sec-341",
+        "citation": "Instaurer un service national civique obligatoire de trois mois avec option militaire d’une année pour retisser le lien armée-nation et développer un esprit de défense parmi les jeunes.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "f0eb9e71223fcbc2b432862fcb2d89b01d604d93fc42ddc0285df275499c6b0f",
+        "tiree": false
+      },
+      {
+        "id": "sec-305",
+        "citation": "Révoquer automatiquement sauf cas exceptionnels les sursis simples et avec mise à l’épreuve, ainsi que les contrôles judiciaires, quand le condamné n’aura pas respecté ses obligations.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "f3090861348284ad0fa37c3a634fc5a7fdc0ff0dd558cca72c8f66f7dba33a7e",
+        "tiree": false
+      },
+      {
+        "id": "sec-287",
+        "citation": "Remettre en vigueur les fouilles systématiques après chaque visite ; les colis extérieurs doivent être sous contrôle strict de l’administration.",
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "empreinte": "fc1c85074aa0d69a5492f104c2010ee6e98898cecd753540f290e3d7e18b30a0",
+        "tiree": false
+      },
+      {
+        "id": "sec-303",
+        "citation": "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants, soignants.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "fe11d309c38c5f1efb6016cad05fdb295abf04f791c593ee8fd7bf726c14790d",
+        "tiree": false
+      },
+      {
+        "id": "sec-328",
+        "citation": "Le programme de rééquipement sur cinq années concernera également le renouvellement des patrouilleurs, la remontée en puissance de la capacité amphibie, les moyens de reconnaissance et de patrouille maritime.",
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "empreinte": "ff0ec358d0e23030482737c76e325ced2bb3b44592b806a253e1e87f6950e35f",
+        "tiree": false
+      },
+      {
+        "id": "sec-318",
+        "citation": "Rétablir la cour d’assises avec jurys populaires systématiques et supprimer les cours criminelles départementales pour que les citoyens conservent le droit de rendre la justice.",
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "empreinte": "ffbc57bf150db6f769e5ccf0e58730d9e27e4d67e32bab05c88bbfa97236f5f7",
+        "tiree": false
+      }
+    ]
   }
 ]

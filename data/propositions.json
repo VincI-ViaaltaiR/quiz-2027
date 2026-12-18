@@ -6586,5 +6586,139 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-257",
+    "theme": "securite",
+    "texte_neutre": "Permettre de déclarer l'état d'urgence au cas par cas dans certaines zones, pour démanteler les réseaux de trafic de drogue.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Pour reprendre le contrôle du territoire là où il a été perdu et démanteler les réseaux mafieux des narcotrafiquants, l’état d’urgence pourra être mis en œuvre au cas par cas sur certaines zones géographiques.",
+        "url": "https://www.debout-la-france.fr/projet/securite/"
+      }
+    ],
+    "explication": "L'état d'urgence est un régime d'exception, prévu par une loi de 1955, qui donne aux autorités des pouvoirs plus larges que d'habitude. Il pourrait être déclaré seulement dans certaines zones, au cas par cas, pour démanteler les réseaux de trafic de drogue.",
+    "sources": [
+      "src-senat-1955-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-259",
+    "theme": "securite",
+    "texte_neutre": "Augmenter les effectifs des forces de l'ordre et leur présence sur la voie publique, par une loi d'orientation et de programmation.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Renforcer les effectifs et augmenter nettement le taux de présence sur la voie publique des forces de l’ordre afin de reconquérir le terrain à travers une loi d’orientation et de programmation inédite",
+        "url": "https://www.debout-la-france.fr/projet/securite/"
+      }
+    ],
+    "explication": "Une loi d'orientation et de programmation fixe des objectifs et les moyens prévus pour plusieurs années. Celle-ci servirait à recruter davantage de policiers et de gendarmes, et à les rendre plus présents dans la rue. Une loi de ce type a déjà été votée pour le ministère de l'Intérieur en 2023.",
+    "sources": [
+      "src-senat-commission-des-finances-rapporteur-2023-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-267",
+    "theme": "securite",
+    "texte_neutre": "Ne plus obliger les forces de l'ordre à emmener aux urgences les personnes interpellées pour ivresse dans un lieu public.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Concernant les ivresses publiques manifestes (IPM), les forces de l’ordre ne doivent plus être obligées de conduire les individus aux urgences",
+        "url": "https://www.debout-la-france.fr/projet/securite/"
+      }
+    ],
+    "explication": "Avant de placer en cellule de dégrisement une personne ivre dans un lieu public, policiers et gendarmes la font examiner par un médecin, à l'hôpital ou parfois sur place, au commissariat ou à la gendarmerie. Ils n'auraient plus l'obligation de l'emmener aux urgences.",
+    "sources": [
+      "src-assemblee-nationale-reponse-du-ministere-2026-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-352",
+    "theme": "securite",
+    "texte_neutre": "Créer une formation obligatoire pour les professionnels en contact avec les femmes victimes de violences, comme les magistrats, médecins, policiers et gendarmes.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Créer une formation obligatoire pour les personnels en contact avec les femmes victimes de violences (magistrats, médecins, forces de l’ordre).",
+        "url": "https://www.debout-la-france.fr/projet/combat-pour-les-femmes/"
+      }
+    ],
+    "explication": "Les professionnels qui reçoivent des femmes victimes de violences, comme les magistrats, les médecins, les policiers et les gendarmes, devraient suivre une formation obligatoire pour mieux les accueillir et les accompagner.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

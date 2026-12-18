@@ -2153,5 +2153,38 @@
     "date": "2017-12-06",
     "citation": "La police de proximité a été supprimée au printemps 2003",
     "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-senat-commission-des-finances-rapporteur-2023-11",
+    "titre": "Rapport général n° 128 (2023-2024), tome III, annexe 29 : Sécurités (Gendarmerie nationale - Police nationale - Sécurité et éducation routières)",
+    "auteur": "Sénat, commission des finances (rapporteur Bruno Belin)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l23-128-329-1/l23-128-329-11.html",
+    "date": "2023-11-23",
+    "citation": "garantir plus de proximité, de transparence et d'exemplarité, notamment en doublant la présence des forces de l'ordre sur le terrain d'ici 2030",
+    "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-senat-1955-04",
+    "titre": "Textes relatifs aux Pouvoirs Publics – Loi n° 55-385 du 3 avril 1955 relative à l'état d'urgence",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/reglement/pouvoirs_publics25.html",
+    "date": "1955-04-03",
+    "citation": "L'état d'urgence peut être déclaré sur tout ou partie du territoire métropolitain",
+    "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-assemblee-nationale-reponse-du-ministere-2026-03",
+    "titre": "Question écrite n° 10118 (17e législature) – réponse du ministère de l'Intérieur sur l'ivresse publique et manifeste",
+    "auteur": "Assemblée nationale (réponse du ministère de l'Intérieur)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10118",
+    "date": "2026-03-03",
+    "citation": "conduire les personnes en établissement hospitalier (souvent dans les services d'urgences)",
+    "verifie_le": "2026-12-18"
   }
 ]
