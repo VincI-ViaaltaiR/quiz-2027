@@ -17143,5 +17143,24 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "place-publique-securite",
+    "parti": "place-publique",
+    "theme": "securite",
+    "graine": "place-publique-securite-2026-12-18",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-18",
+    "extraits": [
+      {
+        "id": "sec-253",
+        "citation": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 milliard d’euros d’investissement, dès juin 2027, à la sécurité civile.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14,
+        "empreinte": "c238704cc425171f4ebd03c4ea0cbf4b3d18bebc9cd3a2598a5b48ea3ea49e41",
+        "tiree": true
+      }
+    ]
   }
 ]

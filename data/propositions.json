@@ -6448,5 +6448,41 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-253",
+    "theme": "securite",
+    "texte_neutre": "Investir 1 milliard d'euros dès juin 2027 dans la sécurité civile pour faire face aux canicules et aux incendies.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 milliard d’euros d’investissement, dès juin 2027, à la sécurité civile.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 14
+      }
+    ],
+    "explication": "La sécurité civile organise la protection des personnes face aux catastrophes. Elle dispose notamment d'une flotte d'avions bombardiers d'eau. La mesure prévoit d'y investir 1 milliard d'euros dès juin 2027, pour faire face aux canicules et aux incendies.",
+    "sources": [
+      "src-senat-2004-06",
+      "src-senat-2023-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-18",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-18",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

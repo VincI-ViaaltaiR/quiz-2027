@@ -2098,5 +2098,27 @@
     "date": "2026-09-10",
     "citation": "Après trois ans de discussions, les 128 États parties à la Convention cadre sur certaines armes classiques (CCAC) se sont accordés sur un projet de rapport final du Groupe d’experts gouvernementaux (GGE) consacré aux systèmes d’armes létaux autonomes (SALA).",
     "verifie_le": "2026-12-14"
+  },
+  {
+    "id": "src-senat-2004-06",
+    "titre": "Projet de loi de modernisation de la sécurité civile, texte adopté n° 97 (2003-2004)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/leg/tas03-097.html",
+    "date": "2004-06-17",
+    "citation": "la protection des personnes, des biens et de l'environnement contre les accidents, les sinistres et les catastrophes",
+    "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-senat-2023-11",
+    "titre": "Avis n° 134 (2023-2024), tome XIII, Sécurités : III. Les moyens nationaux de la sécurité civile : un indispensable renforcement peinant à se concrétiser",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/a23-134-13/a23-134-134.html",
+    "date": "2023-11-23",
+    "citation": "la flotte aérienne de la sécurité civile est désormais composée de 20 avions bombardiers d'eau",
+    "verifie_le": "2026-12-18"
   }
 ]
