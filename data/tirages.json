@@ -18238,5 +18238,86 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-immigration",
+    "parti": "renaissance",
+    "theme": "immigration",
+    "graine": "renaissance-immigration-2026-12-19",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-19",
+    "extraits": [
+      {
+        "id": "imm-045",
+        "citation": "Gabriel Attal écarte en revanche les centres de renvoi installés dans des pays tiers",
+        "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises",
+        "empreinte": "20f34f6c360edde3bba870ffb43782a8befa97c39c7ea0da8ba522a022ea51ff",
+        "tiree": true
+      },
+      {
+        "id": "imm-047",
+        "citation": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives.",
+        "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul",
+        "empreinte": "34726a6090a2cf990c02b0f4785cd31087651cedbbf3614689819e4d1bd365c1",
+        "tiree": true
+      },
+      {
+        "id": "imm-050",
+        "citation": "Gabriel Attal veut faire voter une loi d'urgence pour construire des prisons et des centres de rétention.",
+        "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+        "empreinte": "5974653f3ef23d84f9c42ce4de02400d100f81f4e96d0f879c731379a4af6045",
+        "tiree": true
+      },
+      {
+        "id": "imm-046",
+        "citation": "Gabriel Attal veut modifier la Constitution pour y inscrire une « préférence travail ». L'immigration familiale doit être réduite au profit de l'immigration professionnelle",
+        "url": "https://attalpresident.fr/programme/mesures/preference-travail-constitution",
+        "empreinte": "7548aba16a0ab539987a58c21d8e20fb03c7ffd7479fb98664b7fbea285ad9af",
+        "tiree": true
+      },
+      {
+        "id": "imm-049",
+        "citation": "Gabriel Attal veut que l'Europe parle d'une seule voix : l'aide au développement doit dépendre de la coopération des pays d'origine pour reprendre leurs ressortissants en situation irrégulière.",
+        "url": "https://attalpresident.fr/programme/mesures/aide-au-developpement-conditionnee-aux-retours",
+        "empreinte": "7f7502279ba40ae683faf403df233e08122ae45b88793aaee81938874e98e1cb",
+        "tiree": true
+      },
+      {
+        "id": "imm-042",
+        "citation": "Gabriel Attal veut durcir le regroupement familial : 24 mois de présence au lieu de 18, la maîtrise du français, des conditions de logement et de ressources renforcées.",
+        "url": "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial",
+        "empreinte": "8f8b08fb48703ce8dfdae137a49ffc2fde3ca98e307e6487f701c9f0e07ebee1",
+        "tiree": false
+      },
+      {
+        "id": "imm-044",
+        "citation": "Des quotas limitatifs par métier, zones géographiques et nationalités, définis avec les entreprises et les partenaires sociaux, puis votés par le Parlement et révisés tous les deux ans.",
+        "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises",
+        "empreinte": "b8ba101ab7084ce650f26faa57e02ab1290c4d98448c39ed81052fb86780e80d",
+        "tiree": false
+      },
+      {
+        "id": "imm-048",
+        "citation": "Gabriel Attal veut que tout délit commis par un étranger en situation irrégulière puisse entraîner une interdiction du territoire français.",
+        "url": "https://attalpresident.fr/programme/mesures/interdiction-territoire-delit-etranger-irregulier",
+        "empreinte": "d0456f815846a5b8bef79716147908608c70019f0117a014d5fc012ff25a890b",
+        "tiree": false
+      },
+      {
+        "id": "imm-043",
+        "citation": "Gabriel Attal veut mettre en place une immigration choisie par système à points, inspirée du système canadien. Les critères sont simples : une offre d'emploi stable, un logement, parler français, connaître et respecter nos valeurs.",
+        "url": "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points",
+        "empreinte": "de32d520f4ef6628888eff27e5e32f1d2495b8c526c4121a7400ad54441ff84e",
+        "tiree": false
+      },
+      {
+        "id": "imm-051",
+        "citation": "3 000 places de rétention en plus d'ici 2030",
+        "url": "https://attalpresident.fr/programme",
+        "empreinte": "f11309fee88e721b8aafb5a1f51aec3a2a57fea9ba15dd146ddb99f9b6b6d0ea",
+        "tiree": false
+      }
+    ]
   }
 ]

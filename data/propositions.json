@@ -6885,5 +6885,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "imm-045",
+    "theme": "immigration",
+    "texte_neutre": "Refuser de créer, dans des pays hors de l'Union européenne, des centres où envoyer les étrangers en attente d'expulsion.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal écarte en revanche les centres de renvoi installés dans des pays tiers",
+        "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises"
+      }
+    ],
+    "explication": "Il s'agit de centres installés dans des pays hors de l'Union européenne, où l'on enverrait des étrangers qui doivent quitter le territoire, en attendant leur expulsion. En juin 2026, un accord politique a été conclu sur un règlement européen sur le retour, qui prévoit la possibilité de créer de tels centres. La France refuserait d'en créer.",
+    "sources": [
+      "src-commission-europeenne-dg-migration-et-af-2026-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-046",
+    "theme": "immigration",
+    "texte_neutre": "Inscrire dans la Constitution une « préférence travail » et réduire l'immigration familiale au profit de l'immigration professionnelle.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut modifier la Constitution pour y inscrire une « préférence travail ». L'immigration familiale doit être réduite au profit de l'immigration professionnelle",
+        "url": "https://attalpresident.fr/programme/mesures/preference-travail-constitution"
+      }
+    ],
+    "explication": "Une « préférence travail » serait inscrite dans la Constitution, le texte qui fixe les règles de base de la République. Moins d'étrangers viendraient pour rejoindre leur famille, et davantage viendraient pour travailler.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-047",
+    "theme": "immigration",
+    "texte_neutre": "Renforcer la coordination dans l'espace Schengen pour qu'aucun pays membre ne puisse décider seul de régulariser un grand nombre d'étrangers en situation irrégulière.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives.",
+        "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul"
+      }
+    ],
+    "explication": "L'espace Schengen est un espace de libre circulation, sans contrôles aux frontières intérieures. Régulariser, c'est donner un titre de séjour à un étranger en situation irrégulière. Les pays membres se coordonneraient davantage, pour qu'aucun ne puisse décider seul de régulariser un grand nombre de personnes.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2025-10-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-049",
+    "theme": "immigration",
+    "texte_neutre": "Adopter une position commune des pays européens : faire dépendre l'aide au développement de la coopération des pays d'origine pour reprendre leurs ressortissants en situation irrégulière.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut que l'Europe parle d'une seule voix : l'aide au développement doit dépendre de la coopération des pays d'origine pour reprendre leurs ressortissants en situation irrégulière.",
+        "url": "https://attalpresident.fr/programme/mesures/aide-au-developpement-conditionnee-aux-retours"
+      }
+    ],
+    "explication": "L'aide au développement, c'est l'argent qu'un pays donne à un autre pour financer par exemple la santé ou l'école. Les pays européens adopteraient une règle commune. Un pays d'origine recevrait cette aide en fonction de sa coopération pour reprendre ses ressortissants en situation irrégulière.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-050",
+    "theme": "immigration",
+    "texte_neutre": "Faire voter une loi d'urgence pour construire des prisons et des centres de rétention, où sont retenus les étrangers en attente d'expulsion.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut faire voter une loi d'urgence pour construire des prisons et des centres de rétention.",
+        "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national"
+      }
+    ],
+    "explication": "Une loi votée en urgence lancerait la construction de nouvelles prisons et de nouveaux centres de rétention. Ces centres existent déjà en France : l'État y retient les étrangers qui doivent quitter le pays, le temps d'organiser leur départ.",
+    "sources": [
+      "src-senat-2025-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

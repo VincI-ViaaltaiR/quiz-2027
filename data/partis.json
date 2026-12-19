@@ -1128,6 +1128,41 @@
         "titre": "Mesure : Franchir le cap du 0 papier dans les juridictions",
         "url": "https://attalpresident.fr/programme/mesures/zero-papier-juridictions",
         "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Durcir les règles du regroupement familial",
+        "url": "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Instaurer un système à points pour l’immigration",
+        "url": "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Définir des quotas migratoires révisés tous les deux ans",
+        "url": "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Affirmer une préférence travail inscrite dans la Constitution",
+        "url": "https://attalpresident.fr/programme/mesures/preference-travail-constitution",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Aucune régularisation massive décidée seul dans l'espace Schengen",
+        "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : L'interdiction du territoire pour tout délit commis par un étranger en situation irrégulière",
+        "url": "https://attalpresident.fr/programme/mesures/interdiction-territoire-delit-etranger-irregulier",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Conditionner l'aide au développement aux retours",
+        "url": "https://attalpresident.fr/programme/mesures/aide-au-developpement-conditionnee-aux-retours",
+        "empreinte": "sha256:fictif"
       }
     ]
   },

@@ -2219,5 +2219,38 @@
     "date": "1944-08-02",
     "citation": "SS men then murder the remaining 2,897 inmates of the “Gypsy family camp” in the gas chambers at Birkenau.",
     "verifie_le": "2026-12-18"
+  },
+  {
+    "id": "src-senat-2025-10",
+    "titre": "Extension de la capacité d'accueil des centres de rétention administrative (rapport d'information n° 4, 2025-2026, Marie-Carole Ciuntu, commission des finances)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r25-004/r25-004_mono.html",
+    "date": "2025-10-01",
+    "citation": "la personne ne peut être placée ou maintenue en rétention que pour le temps strictement nécessaire à son départ",
+    "verifie_le": "2026-12-19"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2025-10-b",
+    "titre": "Espace Schengen : quelles sont les conditions d'entrée et de circulation ?",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1765?lang=fr",
+    "date": "2025-10-12",
+    "citation": "L'espace Schengen est un espace de libre circulation sans contrôles aux frontières intérieures",
+    "verifie_le": "2026-12-19"
+  },
+  {
+    "id": "src-commission-europeenne-dg-migration-et-af-2026-06",
+    "titre": "Commission welcomes political agreement on the Return Regulation",
+    "auteur": "Commission européenne (DG Migration et affaires intérieures)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://home-affairs.ec.europa.eu/news/commission-welcomes-political-agreement-return-regulation-2026-06-02_en",
+    "date": "2026-06-02",
+    "citation": "The Commission welcomes the political agreement reached between the European Parliament and the Council on 1 June 2026 [...] The Regulation also introduces the possibility to set up return hubs in third countries",
+    "verifie_le": "2026-12-19"
   }
 ]
