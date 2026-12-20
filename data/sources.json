@@ -2296,5 +2296,38 @@
     "date": "2025-10-15",
     "citation": "Il régit de manière complète les conditions de circulation et de séjour des personnes de nationalité algérienne.",
     "verifie_le": "2026-12-19"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-12",
+    "titre": "Allocations familiales (famille de 2 enfants ou plus)",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13213",
+    "date": "2026-12-01",
+    "citation": "Les allocations familiales sont versées aux personnes ayant au moins 2 enfants de moins de 20 ans à charge.",
+    "verifie_le": "2026-12-20"
+  },
+  {
+    "id": "src-conseil-d-etat-2022-12",
+    "titre": "Conseil d'État, 1ère - 4ème chambres réunies, 22 décembre 2022, n° 458724",
+    "auteur": "Conseil d'État",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-12-22/458724",
+    "date": "2022-12-22",
+    "citation": "si les ressortissants étrangers qui font l'objet d'une obligation de quitter le territoire français ou dont la demande d'asile a été définitivement rejetée et qui doivent ainsi quitter le territoire n'ont, en principe, pas vocation à bénéficier du dispositif d'hébergement d'urgence, ils relèvent néanmoins du champ d'application des dispositions précitées de l'article L. 345-2-2",
+    "verifie_le": "2026-12-20"
+  },
+  {
+    "id": "src-service-public-gouv-fr-direction-de-l-in-2026-12-b",
+    "titre": "Carte talent : carte de séjour pluriannuelle d'un étranger en France",
+    "auteur": "Service-public.gouv.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
+    "date": "2026-12-18",
+    "citation": "Vous pouvez obtenir une carte de séjour « talent-porteur de projet - parcours création d’entreprise » si vous remplissez les 4 conditions suivantes :",
+    "verifie_le": "2026-12-20"
   }
 ]

@@ -7219,5 +7219,110 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "imm-073",
+    "theme": "immigration",
+    "texte_neutre": "Réserver l'accès complet aux aides familiales aux étrangers qui justifient de cinq ans de résidence en France et d'un emploi.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Cela implique de poser des règles claires : pour bénéficier pleinement des dispositifs familiaux, les ressortissants étrangers devront justifier de cinq années de résidence en France et d’exercice d’une activité professionnelle",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 4
+      }
+    ],
+    "explication": "Les aides familiales sont les sommes versées aux familles, par exemple les allocations familiales. Un étranger ne les toucherait en totalité qu'après cinq ans de résidence en France, et seulement s'il a un emploi.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-20",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-20",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-20",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-074",
+    "theme": "immigration",
+    "texte_neutre": "Modifier le code de l'action sociale et des familles pour réserver l'hébergement d'urgence aux personnes en situation régulière.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous réviserons l’article L. 345-2-2 du code de l’action sociale et des familles pour conditionner l’hébergement d’urgence à la régularité du séjour.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 44
+      }
+    ],
+    "explication": "Le code de l'action sociale et des familles ouvre déjà l'hébergement d'urgence à toute personne sans abri en détresse médicale, psychique ou sociale, que son séjour soit régulier ou non. Ce code serait modifié pour que seules les personnes en situation régulière puissent être accueillies.",
+    "sources": [
+      "src-conseil-d-etat-2022-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-20",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-20",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-20",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-075",
+    "theme": "immigration",
+    "texte_neutre": "Créer un visa pour le secteur technologique, délivré en quelques semaines, afin d'attirer en France des ingénieurs, chercheurs et entrepreneurs de haut niveau.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous créerons un visa Talents Tech délivré dans des délais très courts - quelques semaines, pas plusieurs mois - afin d’attirer en France des ingénieurs, chercheurs et entrepreneurs de haut niveau.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 14
+      }
+    ],
+    "explication": "Il existe déjà une carte de séjour pluriannuelle « talent » pour certains profils qualifiés, par exemple les chercheurs ou les créateurs d'entreprise. Ce nouveau visa serait réservé au secteur technologique et délivré en quelques semaines. Il viserait à faire venir en France des ingénieurs, des chercheurs et des entrepreneurs de haut niveau.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-12-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-20",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-20",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-20",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

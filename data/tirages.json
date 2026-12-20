@@ -18477,5 +18477,40 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-immigration",
+    "parti": "lr",
+    "theme": "immigration",
+    "graine": "lr-immigration-2026-12-20",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-20",
+    "extraits": [
+      {
+        "id": "imm-075",
+        "citation": "Nous créerons un visa Talents Tech délivré dans des délais très courts - quelques semaines, pas plusieurs mois - afin d’attirer en France des ingénieurs, chercheurs et entrepreneurs de haut niveau.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 14,
+        "empreinte": "74cb7553a5ff6ef6a5eb3725bcb3bcd51a429ae00350ff077cbbee0b9a7c152a",
+        "tiree": true
+      },
+      {
+        "id": "imm-074",
+        "citation": "Nous réviserons l’article L. 345-2-2 du code de l’action sociale et des familles pour conditionner l’hébergement d’urgence à la régularité du séjour.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 44,
+        "empreinte": "b9ee1b677609eb91345f47c275b21a29cd1d61b90f89c22ea095f3847a8a8995",
+        "tiree": true
+      },
+      {
+        "id": "imm-073",
+        "citation": "Cela implique de poser des règles claires : pour bénéficier pleinement des dispositifs familiaux, les ressortissants étrangers devront justifier de cinq années de résidence en France et d’exercice d’une activité professionnelle",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Famille_vFinale.pdf",
+        "page": 4,
+        "empreinte": "da7b46f48b5897140c8af2a02bc9375b12fbd32861c4d7cbe2eadbe30fce40e7",
+        "tiree": true
+      }
+    ]
   }
 ]
