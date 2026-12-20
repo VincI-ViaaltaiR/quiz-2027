@@ -2252,5 +2252,49 @@
     "date": "2026-06-02",
     "citation": "The Commission welcomes the political agreement reached between the European Parliament and the Council on 1 June 2026 [...] The Regulation also introduces the possibility to set up return hubs in third countries",
     "verifie_le": "2026-12-19"
+  },
+  {
+    "id": "src-service-public-fr-direction-de-l-informa-2026-12-b",
+    "titre": "Autorisation de travail d'un salarié étranger en France",
+    "auteur": "Service-public.fr (Direction de l'information légale et administrative)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2734",
+    "date": "2026-12-01",
+    "citation": "L'employeur qui souhaite embaucher un salarié étranger non européen (UE + EEE + Suisse) en France doit préalablement obtenir une autorisation de travail.",
+    "verifie_le": "2026-12-19"
+  },
+  {
+    "id": "src-cour-administrative-d-appel-de-paris-pub-2026-02",
+    "titre": "CAA de Paris, 6ème chambre, 13 février 2026, n° 25PA03555",
+    "auteur": "Cour administrative d'appel de Paris (publié par le Conseil d'État, ArianeWeb)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.conseil-etat.fr/fr/arianeweb/CAA/decision/2026-02-13/25PA03555",
+    "date": "2026-02-13",
+    "citation": "Les étrangers titulaires d'un titre de séjour délivré par un des États membres peuvent, sous le couvert de ce titre ainsi que d'un document de voyage, ces documents étant en cours de validité, circuler librement pour une durée n'excédant pas 90 jours sur toute période de 180 jours sur le territoire des autres États membres",
+    "verifie_le": "2026-12-19"
+  },
+  {
+    "id": "src-direction-de-l-information-legale-et-adm-2024-11",
+    "titre": "Obligation de quitter le territoire français (OQTF) et autres décisions d'éloignement",
+    "auteur": "Direction de l'information légale et administrative (service-public.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18362",
+    "date": "2024-11-13",
+    "citation": "La décision d'éloignement ou d'obligation de quitter le territoire français est prise par le préfet",
+    "verifie_le": "2026-12-19"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-des-finan-2025-10",
+    "titre": "Rapport d'information sur les implications juridiques et budgétaires des accords bilatéraux conclus en matière de circulation, de séjour, de santé et d'emploi : l'exemple de l'Algérie",
+    "auteur": "Assemblée nationale, Commission des finances (rapporteur spécial Charles Rodwell)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L17B1963.html",
+    "date": "2025-10-15",
+    "citation": "Il régit de manière complète les conditions de circulation et de séjour des personnes de nationalité algérienne.",
+    "verifie_le": "2026-12-19"
   }
 ]

@@ -18319,5 +18319,163 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-immigration",
+    "parti": "horizons",
+    "theme": "immigration",
+    "graine": "horizons-immigration-2026-12-19",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-19",
+    "extraits": [
+      {
+        "id": "imm-060",
+        "citation": "Édouard Philippe propose un « verrou Schengen » : aucun État européen ne pourrait engager seul une régularisation massive au-delà d’un seuil défini ensemble, sans l’accord préalable de ses partenaires.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "0eee0477cb6b1207c0ccfc7872ea42bb4bdcd2f2759f212f8e8997afc146f6fa",
+        "tiree": true
+      },
+      {
+        "id": "imm-055",
+        "citation": "L’utilisation de « centres de retour » à l’étranger pour éloigner effectivement ceux qui n’ont rien à faire en France.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "0fb50493f49c5811b3eb4f8b3f745bde22fea6eea85e3400f327136a4d023070",
+        "tiree": true
+      },
+      {
+        "id": "imm-056",
+        "citation": "La dénonciation de l’accord franco-algérien de 1968.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "3cfdc60aea646d6b339fdf40fc5ae7acc54ae367742b73dc6dcc446bdc05b6bc",
+        "tiree": true
+      },
+      {
+        "id": "imm-053",
+        "citation": "Des quotas pour choisir l’immigration de travail.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "40339e3bc3cccad2c002c77e530e0ae68f74a1719db79127d6000255a6ea5230",
+        "tiree": true
+      },
+      {
+        "id": "imm-069",
+        "citation": "La suspension des nouvelles demandes d’asile à Mayotte et en Guyane pendant le quinquennat.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "47823dfa64389dda83193b76c647a5cb005f2b7c4b9e64efc8f27577a4ed8147",
+        "tiree": true
+      },
+      {
+        "id": "imm-057",
+        "citation": "Le retour de la double peine pour les étrangers délinquants.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "4c5291f152930d339b713477e2cc13d629c1e8aa318e3ff0223e4cdc5d158907",
+        "tiree": false
+      },
+      {
+        "id": "imm-063",
+        "citation": "Il veut aussi que l’Europe puisse suspendre les nouvelles demandes d’asile quand un État organise un chantage migratoire à nos frontières.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "676a1df26007491afd11b3a87fd29f16a1a397a89a8ddff127cdf60b8f1a5ed3",
+        "tiree": false
+      },
+      {
+        "id": "imm-068",
+        "citation": "Un moratoire total sur l’immigration à Mayotte pendant tout le quinquennat, y compris pour l’immigration familiale.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "7e1191465e04893dd4ad88996ee6ac6206371bfabd2e31dce2b4c82deff80670",
+        "tiree": false
+      },
+      {
+        "id": "imm-054",
+        "citation": "de suspendre le regroupement familial pendant le quinquennat",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "8f37f1da85794202ccd5954adb44857b84e9adcb7e7170167e40c945369578cc",
+        "tiree": false
+      },
+      {
+        "id": "imm-058",
+        "citation": "Les étrangers condamnés pour un délit perdront, eux, leurs aides sociales",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "8fe0fa9c0743800411d4072e9cd1e9f775bdcdb8e4ebf4f61f9dce91563b4392",
+        "tiree": false
+      },
+      {
+        "id": "imm-067",
+        "citation": "Sans revenir sur le droit du sol, Édouard Philippe veut que l’acquisition de la nationalité française ne soit plus jamais automatique.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "9305b6927705c77d88ff688af6fd1f279f541bac3a0c26c4f2c6b20f87e9d344",
+        "tiree": false
+      },
+      {
+        "id": "imm-072",
+        "citation": "Il demandera aussi que Frontex, l’agence européenne de garde-frontières aujourd’hui absente de Mayotte, aide à accélérer ces retours.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "9aaafb80f225b48985fea4837b860c2dbf31319138128225f14034f98b17d8e3",
+        "tiree": false
+      },
+      {
+        "id": "imm-064",
+        "citation": "Édouard Philippe veut aligner les aides sociales versées aux étrangers sur la moyenne européenne.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "ae3d7ac726a22e0f58665d393d6fdff17afe99d6f5939b855f0b33828975f1ca",
+        "tiree": false
+      },
+      {
+        "id": "imm-065",
+        "citation": "Édouard Philippe veut accueillir les étudiants étrangers avec des règles strictes. Il propose de vérifier qu’ils ont réellement les moyens de financer leurs études",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "bc91dc5fa84943b6c29378c525d4754a2d89041a62a6e6585d6bbc48267cc29d",
+        "tiree": false
+      },
+      {
+        "id": "imm-070",
+        "citation": "La suspension totale du droit du sol à Mayotte pendant plusieurs années.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "c890c7cf30c4c4f31aa2167277bfc2be8fc088764317c0a6ee56e4123614ddf5",
+        "tiree": false
+      },
+      {
+        "id": "imm-061",
+        "citation": "Le Parlement voterait chaque année la liste des pays considérés comme sûrs",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "d236c239c67e4a51bc005599ca0a69a42d71959eee292d1339d2bdc7873bcab5",
+        "tiree": false
+      },
+      {
+        "id": "imm-059",
+        "citation": "Il propose aussi un régime européen de sanctions contre les passeurs, avec gel des avoirs et interdiction de territoire, pour frapper les réseaux qui organisent l’immigration illégale.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "d4bf7bac73c3dcb325fb13fdd4c45735df2e9b5bec58aa9f21234ab14d75052c",
+        "tiree": false
+      },
+      {
+        "id": "imm-066",
+        "citation": "d’appliquer vraiment la hausse des droits d’inscription prévue pour les étudiants venus hors d’Europe",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "d6bf36bfe492ff873fd6e7ef763882d8335aa8409475a6540118625fb992981a",
+        "tiree": false
+      },
+      {
+        "id": "imm-052",
+        "citation": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "da97834b1bb90bb3be7b6b247eb4d53080809bba34f3e8415b29494517b16c09",
+        "tiree": false
+      },
+      {
+        "id": "imm-062",
+        "citation": "l’asile à vie serait supprimé",
+        "url": "https://www.edouardphilippe.fr/programme/immigration",
+        "empreinte": "dee2f8f52ca27c0509019c9cb2bf99318ceb1a611d5f171b615d1f40752619ca",
+        "tiree": false
+      },
+      {
+        "id": "imm-071",
+        "citation": "Un centre de retour français en Afrique de l’Est pour éloigner les étrangers en situation irrégulière à Mayotte.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "f6f7dd9f3f358ae340d2e18da4a7c4a2e9d145e80763a82fb25e3603c66bc052",
+        "tiree": false
+      }
+    ]
   }
 ]

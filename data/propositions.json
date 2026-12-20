@@ -7051,5 +7051,173 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "imm-053",
+    "theme": "immigration",
+    "texte_neutre": "Fixer des quotas pour choisir les étrangers admis à venir travailler en France.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Des quotas pour choisir l’immigration de travail.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      }
+    ],
+    "explication": "Un quota est un nombre maximal fixé à l'avance. La France déciderait combien d'étrangers peuvent venir y travailler, et lesquels. Aujourd'hui déjà, un étranger venu d'un pays hors de l'Union européenne a en général besoin d'une autorisation de travail.",
+    "sources": [
+      "src-service-public-fr-direction-de-l-informa-2026-12-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-055",
+    "theme": "immigration",
+    "texte_neutre": "Envoyer les étrangers qui doivent quitter la France dans des centres situés dans d'autres pays, pour que leur expulsion soit appliquée.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "L’utilisation de « centres de retour » à l’étranger pour éloigner effectivement ceux qui n’ont rien à faire en France.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      }
+    ],
+    "explication": "Un étranger qui doit quitter la France a reçu une obligation de quitter le territoire français (OQTF), une décision d'éloignement prise par le préfet. Il serait envoyé dans un centre situé dans un autre pays, pour que son expulsion soit bien appliquée.",
+    "sources": [
+      "src-direction-de-l-information-legale-et-adm-2024-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-056",
+    "theme": "immigration",
+    "texte_neutre": "Mettre fin à l'accord franco-algérien de 1968.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "La dénonciation de l’accord franco-algérien de 1968.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      }
+    ],
+    "explication": "L'accord franco-algérien fixe pour les Algériens des règles particulières de séjour, de circulation et de travail en France. La mesure y mettrait fin.",
+    "sources": [
+      "src-assemblee-nationale-commission-des-finan-2025-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-060",
+    "theme": "immigration",
+    "texte_neutre": "Interdire à un pays européen de régulariser des étrangers sans titre de séjour au-delà d'un seuil fixé en commun, sans l'accord préalable de ses partenaires.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe propose un « verrou Schengen » : aucun État européen ne pourrait engager seul une régularisation massive au-delà d’un seuil défini ensemble, sans l’accord préalable de ses partenaires.",
+        "url": "https://www.edouardphilippe.fr/programme/immigration"
+      }
+    ],
+    "explication": "Régulariser, c'est donner un titre de séjour à une personne qui vit dans le pays sans papiers. Au-delà d'un seuil décidé ensemble, un pays de l'Union européenne devrait obtenir l'accord des autres avant de le faire. Dans l'espace Schengen, un titre de séjour délivré par un pays permet aussi de voyager dans les autres pour de courts séjours.",
+    "sources": [
+      "src-cour-administrative-d-appel-de-paris-pub-2026-02"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-069",
+    "theme": "immigration",
+    "texte_neutre": "Suspendre les nouvelles demandes d'asile à Mayotte et en Guyane pendant les cinq ans du mandat présidentiel.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "La suspension des nouvelles demandes d’asile à Mayotte et en Guyane pendant le quinquennat.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer"
+      }
+    ],
+    "explication": "Pendant les cinq ans du mandat présidentiel, personne ne pourrait déposer de nouvelle demande d'asile à Mayotte ni en Guyane. Demander l'asile, c'est demander la protection de la France parce qu'on est menacé dans son pays.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-19",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-19",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
