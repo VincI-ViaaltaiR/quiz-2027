@@ -7324,5 +7324,173 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "imm-080",
+    "theme": "immigration",
+    "texte_neutre": "Condamner à de la prison ferme les étrangers en situation irrégulière ayant commis un délit, les priver d'aides sociales en argent et les expulser.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Condamner les étrangers en situation irrégulière et délictueuse à une peine de prison ferme, sans accès aux aides sociales financières, et les contraindre à quitter le territoire national.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+      }
+    ],
+    "explication": "Un étranger sans titre de séjour qui commet un délit serait condamné à de la prison ferme, c'est-à-dire sans sursis. Il perdrait aussi les aides sociales versées en argent et serait expulsé du pays.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-089",
+    "theme": "immigration",
+    "texte_neutre": "Réserver l'asile aux personnes qui le demandent dès la frontière, et le refuser aux demandes faites en France ou après plusieurs semaines de séjour irrégulier.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Limiter le droit d’asile aux personnes le demandant directement aux frontières et refuser toute attribution sur le territoire national ou après plusieurs semaines de clandestinité.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+      }
+    ],
+    "explication": "L'asile est la protection qu'un pays accorde à une personne menacée dans le sien. Il faudrait la demander dès l'arrivée à la frontière : une demande faite une fois en France, ou après plusieurs semaines sans titre de séjour, serait refusée.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-100",
+    "theme": "immigration",
+    "texte_neutre": "Créer une caisse sociale propre aux étrangers venus travailler en France, alimentée par des cotisations des entreprises qui les embauchent, sur le modèle de Singapour.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Créer une caisse d’assurance sociale pour les étrangers travaillant en France, afin de responsabiliser les entreprises qui recrutent cette main-d’œuvre. Comme à Singapour, ces entreprises cotiseront pour les nouveaux venus dans un régime social spécifique.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+      }
+    ],
+    "explication": "Les entreprises qui embauchent des travailleurs étrangers paieraient des cotisations à une caisse sociale à part, réservée à ces travailleurs. À Singapour, qui sert de modèle, les employeurs paient une taxe chaque mois pour les étrangers qui ont certains types de permis de travail, pas pour tous.",
+    "sources": [
+      "src-ministry-of-manpower-singapour-2026-07",
+      "src-ministry-of-manpower-singapour-2026-07-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-102",
+    "theme": "immigration",
+    "texte_neutre": "Supprimer le droit du sol par référendum, en gardant la possibilité de devenir Français par naturalisation.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Supprimer le droit du sol via un référendum, tout en maintenant la possibilité de devenir Français par naturalisation.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/"
+      }
+    ],
+    "explication": "Le droit du sol permet à un enfant né en France de parents étrangers de devenir Français, sous conditions de résidence, en général à sa majorité. Les Français voteraient par référendum pour le supprimer. Il resterait la naturalisation : une demande que l'administration examine et peut accepter ou refuser.",
+    "sources": [
+      "src-service-public-fr-dila-2025-08",
+      "src-service-public-fr-dila-2026-07-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "imm-107",
+    "theme": "immigration",
+    "texte_neutre": "Exiger de tout étranger 5 ans de résidence en France pour toucher les aides sociales qui ne dépendent pas de cotisations.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "conditionner les aides sociales non contributives à 5 ans de résidence pour tout étranger",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/"
+      }
+    ],
+    "explication": "Certaines aides sont versées sans avoir cotisé, comme le RSA ou le minimum vieillesse. Pour les toucher, un étranger, même européen, devrait vivre en France depuis 5 ans. Le RSA impose déjà une condition de ce type à la plupart des étrangers venus de pays hors Union européenne.",
+    "sources": [
+      "src-service-public-fr-dila-2026-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

@@ -2329,5 +2329,60 @@
     "date": "2026-12-18",
     "citation": "Vous pouvez obtenir une carte de séjour « talent-porteur de projet - parcours création d’entreprise » si vous remplissez les 4 conditions suivantes :",
     "verifie_le": "2026-12-20"
+  },
+  {
+    "id": "src-service-public-fr-dila-2025-08",
+    "titre": "Nationalité française d'un enfant né en France de parents étrangers",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F295",
+    "date": "2025-08-19",
+    "citation": "Si vous êtes né en France de parents étrangers, vous obtenez la nationalité française à l'âge de 18 ans.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-07-b",
+    "titre": "Naturalisation",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213",
+    "date": "2026-07-16",
+    "citation": "L'administration peut prendre une décision défavorable si votre demande est irrecevable ou inopportune.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-service-public-fr-dila-2026-04",
+    "titre": "Revenu de solidarité active (RSA) : conditions d'attribution",
+    "auteur": "Service-Public.fr (DILA)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19778",
+    "date": "2026-04-01",
+    "citation": "Avoir depuis au moins 5 ans un titre de séjour permettant de travailler en France",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-ministry-of-manpower-singapour-2026-07",
+    "titre": "What is the foreign worker levy",
+    "auteur": "Ministry of Manpower (Singapour)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.mom.gov.sg/passes-and-permits/work-permit-for-foreign-worker/foreign-worker-levy/what-is-the-foreign-worker-levy",
+    "date": "2026-07-01",
+    "citation": "The foreign worker levy, commonly known as “levy”, is a pricing mechanism to regulate the number of foreigners in Singapore. You must pay a monthly levy for Work Permit holders.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-ministry-of-manpower-singapour-2026-07-b",
+    "titre": "S Pass quota and levy",
+    "auteur": "Ministry of Manpower (Singapour)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/quota-and-levy",
+    "date": "2026-07-08",
+    "citation": "You are limited by a quota and must pay the monthly foreign worker levy for each S Pass holder you employ.",
+    "verifie_le": "2026-12-21"
   }
 ]

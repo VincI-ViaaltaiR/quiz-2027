@@ -18512,5 +18512,240 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-immigration",
+    "parti": "dlf",
+    "theme": "immigration",
+    "graine": "dlf-immigration-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "imm-080",
+        "citation": "Condamner les étrangers en situation irrégulière et délictueuse à une peine de prison ferme, sans accès aux aides sociales financières, et les contraindre à quitter le territoire national.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "013109830ce2e5c97901aee5070ee8dc254905570d4845c26a20e49bb5330b25",
+        "tiree": true
+      },
+      {
+        "id": "imm-089",
+        "citation": "Limiter le droit d’asile aux personnes le demandant directement aux frontières et refuser toute attribution sur le territoire national ou après plusieurs semaines de clandestinité.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "030d9345a07f8e9b9896caa7f906e75b123cc25694ca7498a4bb8b69e957bba8",
+        "tiree": true
+      },
+      {
+        "id": "imm-107",
+        "citation": "conditionner les aides sociales non contributives à 5 ans de résidence pour tout étranger",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "11e8c7470cc486c9b022f0683a8c07ca5fe8b71965293d54e4efd482cd08a0da",
+        "tiree": true
+      },
+      {
+        "id": "imm-102",
+        "citation": "Supprimer le droit du sol via un référendum, tout en maintenant la possibilité de devenir Français par naturalisation.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "182da242c7f72ae06d8c5f1db5b01299a50cfd22949b9a1d55686c986f7ce40c",
+        "tiree": true
+      },
+      {
+        "id": "imm-100",
+        "citation": "Créer une caisse d’assurance sociale pour les étrangers travaillant en France, afin de responsabiliser les entreprises qui recrutent cette main-d’œuvre. Comme à Singapour, ces entreprises cotiseront pour les nouveaux venus dans un régime social spécifique.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "1d21524e97c816876d575142e6a7f1a471fa316f8666d1ceb81b3550a331d93c",
+        "tiree": true
+      },
+      {
+        "id": "imm-090",
+        "citation": "Assigner à résidence les demandeurs d’asile afin de garantir à la fois leur sécurité et celle du pays, et permettre leur localisation effective.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "1db06a91b9b4cd4b41ed24bfac9c411b9c50ac164d88e05492bc0e2fe8498561",
+        "tiree": false
+      },
+      {
+        "id": "imm-079",
+        "citation": "Rendre la procédure d’éloignement plus rapide et efficace, en l’intégrant à la procédure pénale conformément à la loi.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "1dec407f8aa4b732005a1485906bf3eaa46325b75295e05d309aa2fb2cda4393",
+        "tiree": false
+      },
+      {
+        "id": "imm-105",
+        "citation": "Imposer un niveau suffisant, officiellement attesté (à l’identique du TOEFL américain) de connaissance du français à l’entrée des candidats étrangers à l’immigration légale.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "213d8bde68345e1ed74b19c2572d192698685794d127525d93c2bbfd72f56b8b",
+        "tiree": false
+      },
+      {
+        "id": "imm-093",
+        "citation": "Les réfugiés de guerre doivent retourner dans leur pays dès que la paix est rétablie.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "254fa48c5de6c31f606b5753830e4a25ceb5e77d95c9bf72fa359a1054268188",
+        "tiree": false
+      },
+      {
+        "id": "imm-098",
+        "citation": "Poursuivre et emprisonner ceux qui organisent et profitent de l’immigration illégale.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "397b3433694ad4260d9fefe792c330f680790bc284f4f9231e06ef922e4db123",
+        "tiree": false
+      },
+      {
+        "id": "imm-092",
+        "citation": "Réexaminer la protection subsidiaire issue de la CJUE, en réaffirmant la supériorité des lois nationales sur l’immigration et le traitement des étrangers.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "3b3fb65768217c30c782a3e0ab323bf9207673504b76edb8d619e45fa76baaa3",
+        "tiree": false
+      },
+      {
+        "id": "imm-082",
+        "citation": "Limiter strictement le regroupement familial",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "484ae8f8d044b884e705bf7afce2335fabaae09b609c2385d00ece1cfeb61fc7",
+        "tiree": false
+      },
+      {
+        "id": "imm-101",
+        "citation": "Instaurer une double peine automatique quelle que soit la situation familiale. Tout étranger condamné à une prison ferme sera expulsé dès sa sortie, avec retrait définitif de son titre de séjour, et les courtes peines seront remplacées par une expulsion immédiate avec interdiction de retour.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "4e4bac55b24c33859b8f8e5ac8af8e5f4676dee7035014647d4da8b736a501fb",
+        "tiree": false
+      },
+      {
+        "id": "imm-076",
+        "citation": "Rétablir le contrôle aux frontières en sortant de Schengen",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "59906d13b921c57b94f43eb6b3b7b950513bb0a2a35a6a60e8c29ad3dba00810",
+        "tiree": false
+      },
+      {
+        "id": "imm-081",
+        "citation": "Renforcer la coopération avec les autorités des pays d’origine, pour atteindre un taux de délivrance des laissez-passer consulaires de 100 %. Si ce taux n’est pas respecté, les aides financières et les transferts financiers vers ces pays, ainsi que la délivrance de visas, seront suspendus.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "6886f750d38afd3f57e3abf9d65b1325f8b0413edb3285d312c694ba3198827f",
+        "tiree": false
+      },
+      {
+        "id": "imm-096",
+        "citation": "Conditionner l’immigration économique au taux de chômage : si le chômage est élevé, cette immigration doit rester exceptionnelle.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "6b8d8f4db3d4c7691eeb9396b6359b5eb2badcac20e075701c11ee84aa61dd94",
+        "tiree": false
+      },
+      {
+        "id": "imm-104",
+        "citation": "Limiter le droit de vote aux seules personnes ayant la nationalité française, car la nationalité et le vote sont indissociables.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "6f21708d3ae263290dfd961d9544a23bc4f29a5faca70aedf1a612fe2601da24",
+        "tiree": false
+      },
+      {
+        "id": "imm-097",
+        "citation": "Les migrants en difficulté seront secourus en mer puis ramenés à leur point d’embarquement, où leur demande d’asile sera examinée.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "6fec448ac75ee57c0fff8948638d0c1b21aeb9746494e2c62a54247b75ad93db",
+        "tiree": false
+      },
+      {
+        "id": "imm-087",
+        "citation": "Créer des quotas d’étudiants étrangers par filière et par pays",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "719da0c03b98a1c4369dfc337cbc6a0120914b12bf0ccced0c5fcb511f5bad4c",
+        "tiree": false
+      },
+      {
+        "id": "imm-077",
+        "citation": "Rétablir le délit de séjour irrégulier puni d’emprisonnement ferme.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "7de43e033b934552d761b3bb1034766077dc5022b7efce9287394a323bee0a5e",
+        "tiree": false
+      },
+      {
+        "id": "imm-095",
+        "citation": "Remettre sans délai les mineurs isolés ou non accompagnés aux autorités de leur pays d’origine afin d’organiser leur retour auprès de leurs parents.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "8334c1d79b67125a33679b51795d32d625bece3c43246503f85dd6b7970e5741",
+        "tiree": false
+      },
+      {
+        "id": "imm-086",
+        "citation": "en interdisant toute régularisation ou naturalisation au titre de la vie privée et familiale.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "8438151cdc4eaf45dcdcc2f28290dccce69b493db31b07745cb59f8963c8802d",
+        "tiree": false
+      },
+      {
+        "id": "imm-103",
+        "citation": "Clarifier les conditions d’accès à la naturalisation en :\nExigeant 10 ans de résidence en France comme minimum pour évaluer l’assimilation réelle.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "8980de788ed32d9f062dc738c7b6c7acff6e9256608b43bcc8620e7e332b49f5",
+        "tiree": false
+      },
+      {
+        "id": "imm-084",
+        "citation": "supprimer la régularisation pour les étrangers en situation irrégulière",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "8c1e77937dc36b95cdfc9a0eaf61e7509c4f146fd1d40a6c9ee9eef2dc86f6d2",
+        "tiree": false
+      },
+      {
+        "id": "imm-088",
+        "citation": "en exigeant que les étudiants retournent dans leur pays à la fin de leurs études, sauf exception justifiée par la France.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "990a53051b8eb9a2dfa1281ac9bf0bfbe49ae142b8fb8d127eaad233bb12004b",
+        "tiree": false
+      },
+      {
+        "id": "imm-085",
+        "citation": "en conditionnant le rapprochement des conjoints au revenu, au logement, à l’assimilation des principes républicains et à la maîtrise de la langue",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "99e7a23a587693452d30957c6a342f02d448d3a591b0098ca819def21ee866ef",
+        "tiree": false
+      },
+      {
+        "id": "imm-078",
+        "citation": "Interdire les mariages avec des étrangers en situation irrégulière, en revenant notamment sur les décisions du Conseil constitutionnel de 1993 et 2003.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "b93284c4619525fc58b9328d0a31f01926ac8bc5014aba46d5b722f6023222cc",
+        "tiree": false
+      },
+      {
+        "id": "imm-106",
+        "citation": "Créer un visa spécial « IA et Tech » pour attirer les talents étrangers mais en garantissant une protection de nos avoirs et un retour économique sur l’écosystème français.",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "cfb5499945d475e830aa861c7d39900858a7bc6edf82dfe8735cb39ca18cb434",
+        "tiree": false
+      },
+      {
+        "id": "imm-099",
+        "citation": "Supprimer les aides sociales non contributives pour les étrangers (RSA, allocations familiales, aides au logement…).",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "d7586900d2335395332d0d875774c9f4dbccd0d9dbc002988d70d11361a15544",
+        "tiree": false
+      },
+      {
+        "id": "imm-091",
+        "citation": "Réaffirmer, en s’appuyant sur la Convention de Genève de 1951, que le droit d’asile n’est accordé qu’en cas de menace individuelle, et mettre fin à la jurisprudence de la CNDA qui étend sans fondement ce droit à des groupes sociaux (LGBT, mariages forcés, femmes afghanes, etc.).",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "dffc516486465e7f212af8fed5796d04e1b31a1f81f4a920d6fc427a5342fd77",
+        "tiree": false
+      },
+      {
+        "id": "imm-094",
+        "citation": "Aucune régularisation ne sera accordée aux demandeurs d’asile déboutés.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "e122762595c0abf1f3ba1b8afd5f473101cd4f3fc3ce0acf05eee104cca5870d",
+        "tiree": false
+      },
+      {
+        "id": "imm-083",
+        "citation": "supprimer le régime d’exception accordé aux Algériens, qui permet le regroupement pour des enfants recueillis par Kafala judiciaire, un dispositif contraire aux principes de laïcité.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "e128cd691ea9da5b7caf2f2fa0d77e163b0efd37ff07bf61f6223699d92e3a71",
+        "tiree": false
+      }
+    ]
   }
 ]
