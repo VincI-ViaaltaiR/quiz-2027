@@ -2384,5 +2384,38 @@
     "date": "2026-07-08",
     "citation": "You are limited by a quota and must pay the monthly foreign worker levy for each S Pass holder you employ.",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-presidence-de-la-republique-elysee-2026-01",
+    "titre": "Les titres honorifiques du président de la République",
+    "auteur": "Présidence de la République (Élysée)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.elysee.fr/les-titres-honorifiques-du-president-de-la-republique",
+    "date": "2026-01-19",
+    "citation": "Le titre de premier et unique chanoine honoraire de Saint-Jean-de-Latran est un honneur symbolique conféré au chef de l'État français, sans pouvoir religieux ou administratif.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-ministere-de-l-amenagement-du-territoire-2026-03",
+    "titre": "Engagement renforcé de l'État en faveur des collectivités : stabilité et solidarité au cœur de la DGF 2026",
+    "auteur": "Ministère de l'Aménagement du territoire et de la Décentralisation (communiqué de presse, ecologie.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/presse/engagement-renforce-letat-faveur-collectivites-stabilite-solidarite-coeur-dgf-2026",
+    "date": "2026-03-31",
+    "citation": "principal soutien financier de l’État aux collectivités territoriales et à leurs groupements",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-insee-2026-01",
+    "titre": "Communes nouvelles",
+    "auteur": "INSEE",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://insee.fr/fr/information/2549968",
+    "date": "2026-01-12",
+    "citation": "une procédure rénovée de regroupement, aboutissant à la création d’une « commune nouvelle »",
+    "verifie_le": "2026-12-21"
   }
 ]

@@ -7492,5 +7492,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "ins-040",
+    "theme": "institutions",
+    "texte_neutre": "Refuser que le président de la République reçoive le titre de chanoine de Latran, accordé par l'Église catholique.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "refuser l’attribution du titre de chanoine de Latran au président de la République",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1"
+      }
+    ],
+    "explication": "Par tradition, le chapitre de la basilique Saint-Jean-de-Latran, à Rome, donne au chef de l'État français le titre honorifique de premier chanoine. Le président refuserait ce titre, pour marquer la séparation entre l'État et les religions.",
+    "sources": [
+      "src-presidence-de-la-republique-elysee-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-052",
+    "theme": "institutions",
+    "texte_neutre": "Donner aux abonnés des journaux et aux usagers de l'audiovisuel public des droits sur la façon dont ces médias sont gouvernés.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Donner aux abonnés des journaux et aux usagers de l’audiovisuel public des droits sur la gouvernance de ces médias",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1"
+      }
+    ],
+    "explication": "La gouvernance d'un média, c'est la façon dont il est dirigé et dont il prend ses grandes décisions. Les abonnés d'un journal et le public de la télévision et de la radio publiques auraient des droits pour peser sur ces choix.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-056",
+    "theme": "institutions",
+    "texte_neutre": "Garantir aux médias locaux, notamment en Outre-mer, les moyens d'informer, pour éviter des zones privées d'information locale.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Garantir aux médias locaux, en particulier d’Outre-mer, les moyens d’assurer leur mission d’information afin d’éviter les déserts informationnels",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1"
+      }
+    ],
+    "explication": "Les journaux, radios et télévisions locaux, en particulier en Outre-mer, auraient les moyens de faire leur travail. Le but est qu'aucun territoire ne se retrouve sans nouvelles de ce qui s'y passe.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-061",
+    "theme": "institutions",
+    "texte_neutre": "Revoir la répartition de la dotation globale de fonctionnement (aide de l'État aux communes) pour réduire les écarts entre territoires, et l'indexer sur l'inflation.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Rééquilibrer la dotation globale de fonctionnement versée aux communes pour lutter contre les inégalités territoriales et l’indexer sur l’inflation",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3"
+      }
+    ],
+    "explication": "La dotation globale de fonctionnement est la principale somme que l'État verse chaque année aux communes pour faire tourner leurs services. Elle serait répartie autrement pour réduire les écarts entre territoires riches et pauvres, et augmenterait chaque année au même rythme que les prix.",
+    "sources": [
+      "src-ministere-de-l-amenagement-du-territoire-2026-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-062",
+    "theme": "institutions",
+    "texte_neutre": "Refuser les fusions de communes imposées sans leur accord.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Refuser les fusions forcées de communes",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3"
+      }
+    ],
+    "explication": "Une fusion de communes regroupe plusieurs communes en une seule. Avec cette mesure, aucune fusion ne pourrait être imposée à une commune qui ne l'a pas acceptée.",
+    "sources": [
+      "src-insee-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

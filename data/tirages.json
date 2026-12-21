@@ -18747,5 +18747,667 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-institutions",
+    "parti": "lfi",
+    "theme": "institutions",
+    "graine": "lfi-institutions-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "ins-056",
+        "citation": "Garantir aux médias locaux, en particulier d’Outre-mer, les moyens d’assurer leur mission d’information afin d’éviter les déserts informationnels",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "0017f5fdf7d55ec5ac06412fbc5693318885abf34bc4b7817b5ad9d1bb439907",
+        "tiree": true
+      },
+      {
+        "id": "ins-052",
+        "citation": "Donner aux abonnés des journaux et aux usagers de l’audiovisuel public des droits sur la gouvernance de ces médias",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "087c5569d170bbd48e797bedba04c2214661b3ed82cc9bea5dc5163f812c98e7",
+        "tiree": true
+      },
+      {
+        "id": "ins-040",
+        "citation": "refuser l’attribution du titre de chanoine de Latran au président de la République",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "0ff599a8636ad97bbd174bbb2e3cbe5b1f0268324cee0a372c327dae8c17a120",
+        "tiree": true
+      },
+      {
+        "id": "ins-061",
+        "citation": "Rééquilibrer la dotation globale de fonctionnement versée aux communes pour lutter contre les inégalités territoriales et l’indexer sur l’inflation",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "1009cebf8f42c52cf7f4bd13e8684e9e5119f778181eebcb880bab323c564bda",
+        "tiree": true
+      },
+      {
+        "id": "ins-062",
+        "citation": "Refuser les fusions forcées de communes",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "101bbff75a744cac9d9f11cc20d43c5beb9aaa3c92c3ad26e821bb9cbcaf5d49",
+        "tiree": true
+      },
+      {
+        "id": "ins-064",
+        "citation": "Revaloriser et rééquilibrer les indemnités des élus en tenant compte de leur temps de travail réel et des responsabilités exercées, plutôt que du seul nombre d’habitants",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "145fe5684c02aefa056bc1241c5a54bd5879bd281a3ae5440a506735d14fbbce",
+        "tiree": false
+      },
+      {
+        "id": "ins-020",
+        "citation": "Convoquer une Constituante pour passer à la 6e République",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "16e0b439257437b372c7ca3925757828242b969cb1b8aced5368f7dc78323e2b",
+        "tiree": false
+      },
+      {
+        "id": "ins-003",
+        "citation": "Reconnaître le vote blanc",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "1b062a3212a1aa78776036647dc5f4af05e43cc37f07e8b1be17545e775866a1",
+        "tiree": false
+      },
+      {
+        "id": "ins-079",
+        "citation": "Garantir une présence postale et des services bancaires accessibles dans toutes les collectivités",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "1b13da4f233443bf5acd1eacce5a4deb7626d6042c2b86487968658fb7188a28",
+        "tiree": false
+      },
+      {
+        "id": "ins-076",
+        "citation": "Développer des services publics itinérants (santé, administrations, culture) pour desservir les communes les plus isolées, en complément des structures fixes",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "1b4addec673f929af58b5d4a4e608adfca9f8186a37749357b6649b98e0c2bb5",
+        "tiree": false
+      },
+      {
+        "id": "ins-081",
+        "citation": "Instaurer un principe de faveur, de manière à garantir 50 % de recrutements locaux dans tous les corps de la fonction publique, et privilégier l’accès à l’emploi de cadre en direction des locaux",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "1bf446d17d0184154faa1970959d9494197264c5489c26cde34526732f6f567d",
+        "tiree": false
+      },
+      {
+        "id": "ins-065",
+        "citation": "Valoriser les métiers de secrétaires de mairies en favorisant le recrutement à temps complet et en développant des formations adaptées",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "1c01bdac07a262d65c88896d50244cc5c9a1c0e28717ec4c551a4d143c512905",
+        "tiree": false
+      },
+      {
+        "id": "ins-007",
+        "citation": "Interdire la sous-traitance des opérations de propagande électorale à des entreprises privées",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "1cf45fa8c0f336405a1ee31b11351c89f6b4706e28b4158558dddc9614591aaf",
+        "tiree": false
+      },
+      {
+        "id": "ins-016",
+        "citation": "Organiser la sortie du mandat : garantir un droit à la formation professionnelle pour les élus",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "1ed47be967d6a82397d7d64aeb033d9bc17348925a660fe32595cb9eb711cb7f",
+        "tiree": false
+      },
+      {
+        "id": "ins-014",
+        "citation": "Organiser l’accession de la Kanaky-Nouvelle-Calédonie à l’indépendance au 1er janvier 2028 par la convocation d’un référendum national ouvrant la voie à une consultation locale",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "27ad5260967ebc4030cbed808cf9bf9cacd88e102f9f6524ac4b348b8f7697c3",
+        "tiree": false
+      },
+      {
+        "id": "ins-054",
+        "citation": "Élire au Parlement les présidents de France Télévisions et de Radio France",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "29cca7d3575c486b2dc4f9528aaeb6ceae4cc4d0f5e5f1f4ddb2d630d4150339",
+        "tiree": false
+      },
+      {
+        "id": "ins-011",
+        "citation": "Affirmer les trois échelons de l’organisation décentralisée de l’État (communes, départements, éco-régions) pour mettre fin à la superposition d’échelons technocratiques (métropoles, intercommunalités géantes), qui éloignent les citoyens des prises de décision",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "2a977b4b2906b526e1e08764480aa355dc7d70d3280c3df37d822cd13db73ab7",
+        "tiree": false
+      },
+      {
+        "id": "ins-086",
+        "citation": "Garantir une budgétisation transparente qui prenne en compte le genre",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "2aab96c31aa4ffb915d3572228b2157e5a251a3f152f431d08d023b911439b53",
+        "tiree": false
+      },
+      {
+        "id": "ins-058",
+        "citation": "empêcher les procédures relatives à la liberté de la presse d’être jugées devant des tribunaux de commerce",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "32ea584b6b7917278fce134770d34a3e2cd57d999de7537f232001c9e403ce54",
+        "tiree": false
+      },
+      {
+        "id": "ins-075",
+        "citation": "Renforcer et réouvrir des accueils physiques dans les services publics",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "35777ebfa3af45765ab221fae2c7ea58e6707e63f294eeb34537a52083545193",
+        "tiree": false
+      },
+      {
+        "id": "ins-028",
+        "citation": "interdire l’entrée du Parlement aux lobbyistes et leurs cadeaux aux parlementaires, aux membres du gouvernement et à leurs cabinets",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "399c7c313ec37e11d5d41bc5145d60e650eed9ed09003fc771933feafdfc34c5",
+        "tiree": false
+      },
+      {
+        "id": "ins-005",
+        "citation": "instaurer un seuil de votes exprimés pour valider une élection",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "43409c1205c7cc1b94e0c9d3d29f9e077bfaf79d9ba0f2ddaf840f169f5be284",
+        "tiree": false
+      },
+      {
+        "id": "ins-068",
+        "citation": "Créer des éco-régions pour remplacer les régions actuelles, délimitées en cohérence avec les caractéristiques écologiques (bassins-­versants, façades maritimes, massifs montagneux, etc.) et chargées de mettre en œuvre la planification écologique et de protéger les communs (eau, air, sols)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "448ff2a9092bd55a6b595df7a0aae8d069e19786f92663487a471e40883c3cb8",
+        "tiree": false
+      },
+      {
+        "id": "ins-093",
+        "citation": "Créer un domaine public des données auquel appartiennent par défaut toutes les données numériques des services publics, administrations publiques et entreprises publiques françaises",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "44aa05747a60401db2d314dcc17b4c94c5f712a77caeefe021c043f0eb4524c3",
+        "tiree": false
+      },
+      {
+        "id": "ins-030",
+        "citation": "mettre en place un plan national de lutte contre la corruption et les délits de probité",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "464547de2f9aeff5a85f544965dae19c381cd288b471e528ce2031cb794e1b5a",
+        "tiree": false
+      },
+      {
+        "id": "ins-070",
+        "citation": "Réserver le statut de collectivité unique aux territoires insulaires et aux Outre-mer",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "46ea896960e7e42a91a671f5f91f1e637842c3e86de9e8ba34c5d3b1649ab417",
+        "tiree": false
+      },
+      {
+        "id": "ins-006",
+        "citation": "Instaurer une procédure de parrainages citoyens pour l’élection présidentielle à la place des 500 parrainages d’élus",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "48dd90b1e9024f416e9863d05d8547c07d267d3304ee62dc8f3de5a112ae7446",
+        "tiree": false
+      },
+      {
+        "id": "ins-066",
+        "citation": "Imposer la parité dans les exécutifs municipaux et communautaires : binôme maire-premier adjoint, présidences et vice-­présidences, sans exception",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "5240fe237112dea9f2ec137a627ec5362756c81c10a2114aca3c08bb56450f8d",
+        "tiree": false
+      },
+      {
+        "id": "ins-047",
+        "citation": "Empêcher le même groupe de posséder à la fois les infrastructures (réseaux, box, boutiques de vente) et la production des contenus (chaînes, programmes, droits sportifs), ce qui crée, de fait, des situations de monopole",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "53775d208d6425c3bea125e0364fcd2d41272afddc85f316f4cfe466871a2a9b",
+        "tiree": false
+      },
+      {
+        "id": "ins-088",
+        "citation": "Systématiser la publication en données ouvertes des informations publiques détenues par les collectivités",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "58e367a3d852429ace7d93f3ec03d64d6ac516bb077ff57581bf91a7e57a8d4a",
+        "tiree": false
+      },
+      {
+        "id": "ins-008",
+        "citation": "Présenter systématiquement au bureau de l’Assemblée nationale les propositions émises par les citoyens dans le cadre de conventions citoyennes ou d’assemblées créées à cet effet",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "61f3b541f83550068e9fd7ecc1b29baa38deae5787c9598bb4e8046ea9b3a1b9",
+        "tiree": false
+      },
+      {
+        "id": "ins-082",
+        "citation": "Donner plus de moyens au Défenseur des droits",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "645c98d9ecd016f03453a1036336847dfaee6556a6228602904eab749b2b31d6",
+        "tiree": false
+      },
+      {
+        "id": "ins-025",
+        "citation": "Obliger le gouvernement à rendre réellement des comptes devant le Parlement",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "66b8acbcbb403149daa679342c3e87f60f573d9ba128b15f3998737d869f327b",
+        "tiree": false
+      },
+      {
+        "id": "ins-044",
+        "citation": "Élargir les règles anti-concentration, sans tenir compte du support (quotidiens, hebdomadaires, presse locale ou nationale, plateformes ou contenus en ligne)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "678388477476d191c9fee5ea487920a8ace8de5338a14db65c38e288e36c6387",
+        "tiree": false
+      },
+      {
+        "id": "ins-027",
+        "citation": "Combattre l’influence des lobbys dans le débat parlementaire, notamment en imposant la transparence des agendas des membres des bureaux des chambres et du gouvernement",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "6b8630b75cbbe31a2e16bb4ff7e5f467476d1cb3c2ea71a13200c104e1125bc0",
+        "tiree": false
+      },
+      {
+        "id": "ins-072",
+        "citation": "Défendre et reconstruire un maillage dense et accessible de transports en commun et de services publics, notamment dans les départements ruraux, les quartiers populaires et les Outre-mer, afin de garantir une distance maximale (de 15 à 30 minutes en voiture ou en transport collectif) entre tout lieu d’habitation et les services publics essentiels (école, gare, hôpital, bureau de poste)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "6dcd0103dbe0af0202f80827a92d0a086fcedc8e1ee48704afaac1988a66d407",
+        "tiree": false
+      },
+      {
+        "id": "ins-060",
+        "citation": "Supprimer les métropoles technocratiques en abrogeant les lois ayant organisé la concentration des pouvoirs locaux et restituer aux communes leur libre choix d’association",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "6e5c5a7c0b1b386d4dfb5ce27b7b1466f0b096ce459bc972afdc0b8818b197c4",
+        "tiree": false
+      },
+      {
+        "id": "ins-018",
+        "citation": "Instaurer un moratoire sur les radiations des listes électorales",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "6f13f472b764ebb2e35c37952fe6a92974274b0d2b67d7d28e5f1be7da2fc020",
+        "tiree": false
+      },
+      {
+        "id": "ins-032",
+        "citation": "Allonger à dix ans la période d’interdiction d’exercice d’une fonction privée après avoir exercé une activité dans la fonction publique relative au même secteur",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "6f2cf838748990e528de3ee064058417b37805ce5eadee8bafb64772d4fbba3a",
+        "tiree": false
+      },
+      {
+        "id": "ins-022",
+        "citation": "Le projet de Constitution proposé par la Constituante sera soumis à référendum après ses travaux",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "7020cd70f77a22c76e09d6dac0203a20532d92ee0a1730210c66b0466a3d4168",
+        "tiree": false
+      },
+      {
+        "id": "ins-024",
+        "citation": "Élire l’Assemblée nationale au scrutin proportionnel",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "7043223cc91426f09840cc1d8951195ae09aa0d64945f201272386d1b0f5bff6",
+        "tiree": false
+      },
+      {
+        "id": "ins-026",
+        "citation": "Abolir les procédures de « votes forcés » du Parlement comme l’article 49.3 de la Constitution de la Ve République",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "7079556779aa20ebc1ff35f0104cabe0369b73eb12f283c5c5e88591243d79af",
+        "tiree": false
+      },
+      {
+        "id": "ins-033",
+        "citation": "Garantir des recrutements qui reflètent la diversité sociale dans les concours de la fonction publique",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "7271075f165146c9cf32138d88202021d33ef6d1bd94b2ceb7b85eb4c32a258b",
+        "tiree": false
+      },
+      {
+        "id": "ins-084",
+        "citation": "Donner un statut légal au baptême civil",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "73773ccf8212f8092672b36e3ba36d35e0401c560744a8c74b2726ceb1d42c3e",
+        "tiree": false
+      },
+      {
+        "id": "ins-057",
+        "citation": "Renforcer la liberté des journalistes en luttant contre les « procédures bâillons »",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "75efcd095861e3e9fe59397ed15aa9dae964e3a98ab0a0ab16fef792f91de8e7",
+        "tiree": false
+      },
+      {
+        "id": "ins-051",
+        "citation": "Réguler les plateformes en ligne pour garantir une information de qualité et lutter contre la désinformation, les ingérences étrangères et économiques",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "766f834c9887b469b4c6a7f39967de34e35ce097d8e7a35f75ecb37796eb1f7d",
+        "tiree": false
+      },
+      {
+        "id": "ins-053",
+        "citation": "Refonder le système des aides publiques à la presse pour mieux tenir compte de sa diversité (nouveaux médias, radios associatives, presse locale indépendante)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "76c1ce3f25e83172ab091eb1f0ac0a7dc59a7a77e55faebe11cd2ce3e490c961",
+        "tiree": false
+      },
+      {
+        "id": "ins-009",
+        "citation": "Obliger l’Assemblée nationale à débattre des pétitions qui ont recueilli plus de 500 000 signatures",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "77c857e635fe10998a21f752ee28e9bb8ca9603a3ec48c07ca7bd630bff57bea",
+        "tiree": false
+      },
+      {
+        "id": "ins-034",
+        "citation": "Réformer le financement de la vie politique et abaisser le plafond des dons individuels aux partis politiques",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "7b18a6e019290555c41cd620eec25d296c49a880211536f34e58b1e61a5a04ed",
+        "tiree": false
+      },
+      {
+        "id": "ins-036",
+        "citation": "Abolir la réforme Macron du corps préfectoral et diplomatique",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "7f5e400a08f16e8565e494fa31e1a30d157627ba4f922cdfb4e1209b9657a6e1",
+        "tiree": false
+      },
+      {
+        "id": "ins-035",
+        "citation": "Interdire la sous-traitance de la mise en œuvre et de l’évaluation des politiques publiques à des cabinets de conseils privés ainsi que la surfacturation de leurs prestations",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "81bacacd22fb097531fb383700383c45aa46d14d523b0d72001fb5d441bde87a",
+        "tiree": false
+      },
+      {
+        "id": "ins-031",
+        "citation": "Durcir les règles contre les conflits d’intérêts et interdire le pantouflage : tout haut fonctionnaire souhaitant travailler dans le privé devra démissionner de la fonction publique et rembourser le prix de sa formation s’il n’a pas servi au moins dix ans",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "840d18144d7640bf5359b35027c68177a452f1b1facc82f8c303b4d71e41d2d9",
+        "tiree": false
+      },
+      {
+        "id": "ins-002",
+        "citation": "Donner le droit de vote à 16 ans",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "84fadcb7e58c35e971a69f3bdea95fd3efd1bbfe137b500c55892b85ee92f15d",
+        "tiree": false
+      },
+      {
+        "id": "ins-045",
+        "citation": "Établir des règles anti-concentration horizontale (détenir en même temps des entreprises de presse, de télévision, de radio, etc.)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "86ef0e8908236eac2ecf7c924e18a298f810ccf9885b578aa54b240724956d04",
+        "tiree": false
+      },
+      {
+        "id": "ins-050",
+        "citation": "Protéger le secteur des intérêts financiers et politiques en adossant la convention collective aux chartes éthiques de la profession et en dotant les rédactions publiques et privées d’un statut juridique leur permettant d’exercer des droits collectifs tels que le droit d’agrément, le droit d’opposition, le droit de préemption en cas de cession ou encore la motion de défiance",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "8d43dc6f677bc517437aad679118bd251238e64c6d19d18d7851074375bc4251",
+        "tiree": false
+      },
+      {
+        "id": "ins-078",
+        "citation": "Instaurer un moratoire sur les fermetures d’écoles, de maternités, de bureaux de poste, de gares et de tous les services publics de proximité",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "91f49480193cbe52bcbec6518c53c3f96b784f6db2aa27788fe8b1ac33b87989",
+        "tiree": false
+      },
+      {
+        "id": "ins-042",
+        "citation": "Rétablir et augmenter les moyens et l’autonomie de la Mission interministérielle de vigilance et de lutte contre les dérives sectaires (Miviludes)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "925e6d0a4786fcfeadc1aa07cc65ed4b5705d69d231960b79e2e877f83866d6d",
+        "tiree": false
+      },
+      {
+        "id": "ins-087",
+        "citation": "Faire de l’audiovisuel public le premier financeur du cinéma français",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre3",
+        "empreinte": "929da7f5bfff878db18c466298216ccde1e968ff9b050fd20bdf248c66b0189c",
+        "tiree": false
+      },
+      {
+        "id": "ins-069",
+        "citation": "Supprimer les régions transfrontalières (ou eurorégions)",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "96479633188685e4c3e877113907cff6e72e0f1524d8712c595738d9f870bcd9",
+        "tiree": false
+      },
+      {
+        "id": "ins-046",
+        "citation": "lutter contre les regroupements entre filières de médias et autres industries culturelles, comme le cinéma, l’édition, les agences de publicité et d’influence",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "989c4c47d4549b96c05acfe7a714254434e078920dd5e13f661a67c05d7366f3",
+        "tiree": false
+      },
+      {
+        "id": "ins-048",
+        "citation": "Garantir l’indépendance, le pluralisme et le financement de l’audiovisuel public en instaurant une contribution audiovisuelle dédiée, universelle et progressive",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "99462afadf1888c46de9892086aba7941a1e31b2d3122762f24ec17352f091aa",
+        "tiree": false
+      },
+      {
+        "id": "ins-063",
+        "citation": "Augmenter l’enveloppe budgétaire des communes rurales par la création d’un fonds de soutien communal, notamment pour recruter et revaloriser les agents",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "995c3ef54326d8c6a84e4c13e7481c55f394d3217d23f2e328b4fbe426462150",
+        "tiree": false
+      },
+      {
+        "id": "ins-085",
+        "citation": "Imposer la parité entre les femmes et les hommes dans les institutions politiques et économiques, ainsi que dans les administrations, les syndicats et les associations",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre3",
+        "empreinte": "9cd16f0df353f0e0dc2dac606b245bb322d7a9302af17e9cb1110892bf59fd44",
+        "tiree": false
+      },
+      {
+        "id": "ins-004",
+        "citation": "mettre en place le vote obligatoire",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "9faca7c64a9844627f3fca05cd07dd7474b5681309101f4121ad758dabe84652",
+        "tiree": false
+      },
+      {
+        "id": "ins-021",
+        "citation": "Convoquer un référendum (article 11) pour engager le processus constituant et décider des modalités de composition de l’Assemblée constituante",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "a2999c64721f5045107f78fd2317aa51e207a00d7839bc49d71b921558bdae85",
+        "tiree": false
+      },
+      {
+        "id": "ins-077",
+        "citation": "Renforcer les dotations de l’État pour les collectivités en tenant compte de leurs inégalités sociales et économiques",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "a2a740b1afd9795bfba874a89f5180fec05b0f1c71cec0df7e274f30a4bf4f9f",
+        "tiree": false
+      },
+      {
+        "id": "ins-029",
+        "citation": "Faire appliquer la loi rendant inéligible toute personne condamnée pour corruption",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "a31a09080362dabf8d6c0e57aea528f41a4ce1949669a041b26c795e93d5ccae",
+        "tiree": false
+      },
+      {
+        "id": "ins-083",
+        "citation": "Adapter tous les services publics, procédures et documents administratifs aux handicaps",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "a49b12f6a52bb13e28db89d5e4eaa4348dfeab728b273769d2f91574431d91f6",
+        "tiree": false
+      },
+      {
+        "id": "ins-001",
+        "citation": "Instaurer le référendum d’initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "a4fb6a53c491b32e3b3d4988a686ff7e310db169dd7802848c24782c79b9bd94",
+        "tiree": false
+      },
+      {
+        "id": "ins-017",
+        "citation": "Faire voter une loi d’amnistie pour les syndicalistes, les Gilets jaunes, les militants pour la paix, les écologistes, les associatifs et les militants des différents mouvements sociaux dans les Outre-mer, condamnés pour leur participation à la vie publique",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "aea7e79eef25ae076517b5ab162222050eaa04bd6e45bc98667f9b2a33183b05",
+        "tiree": false
+      },
+      {
+        "id": "ins-012",
+        "citation": "Organiser une conférence sur l’avenir institutionnel des territoires insulaires et éloignés",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "b05ef1b9333ae6fac31099c4d65480d6024e9f5326b2e9623fdcd75e9b5ebda8",
+        "tiree": false
+      },
+      {
+        "id": "ins-073",
+        "citation": "Réaffirmer le rôle du département comme échelle pertinente pour organiser un maillage équilibré du territoire en services publics essentiels à la population",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "b243e1de45ce282b77686575bdb1cb51ab9fa6487fb16b00ea5f57cf1e7f86f2",
+        "tiree": false
+      },
+      {
+        "id": "ins-059",
+        "citation": "Interdire les sondages politiques avant que les candidats à une élection soient connus, les interdire également dans les jours précédant les élections et renforcer leur transparence en rendant obligatoire la publication des colonnes de redressement et des intervalles",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "b5cc61dcb931299c7b38401a6e342253faa276357848d8cd26f596d941e83778",
+        "tiree": false
+      },
+      {
+        "id": "ins-037",
+        "citation": "Abroger le concordat d’Alsace-Moselle et les divers statuts spécifiques en vigueur dans les Outre-mer",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "b76e7b68109a6d3c8085b3d53ddf4c3e53e35e274b8104e3a44382b478f20d3b",
+        "tiree": false
+      },
+      {
+        "id": "ins-067",
+        "citation": "Réformer le mode de désignation des conseils communautaires, afin de renforcer la parité au sein de leur exécutif",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "b865ce679f175c28ac52381c5304eec76a9a2fa70461117e947bbe1a3d017ace",
+        "tiree": false
+      },
+      {
+        "id": "ins-071",
+        "citation": "Mettre en place des assemblées citoyennes régionales pour débattre des projets d’aménagement et d’investissement en lien avec la planification écologique",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "c43e5158f83d83da891847ccff82e387ec20dd4f3ecb88f386a59e0f5f9e1c53",
+        "tiree": false
+      },
+      {
+        "id": "ins-080",
+        "citation": "Engager un plan pluriannuel d’investissement et de développement des services publics (transports, éducation, santé, logement, culture) en partant des propositions formulées par les mouvements sociaux ultramarins eux-mêmes, notamment en Guyane et à Mayotte",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "caebc240d3a9e9b1940c372fec799d544453c7e967e3a2833b0c2b868117b1bb",
+        "tiree": false
+      },
+      {
+        "id": "ins-074",
+        "citation": "Organiser des états généraux des quartiers populaires et des états généraux des espaces ruraux pour construire une véritable égalité territoriale, notamment dans les services publics",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+        "empreinte": "d4211f4b6dc656243012419e64b66df3477571f39a424ed6c39d3a16e5b648a4",
+        "tiree": false
+      },
+      {
+        "id": "ins-019",
+        "citation": "mettre en place un système d’inscription automatique sur les listes électorales pour éviter les radiations abusives",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "d7075eafd367c45ed86efef2876845700aa8c5907faf4eafc9bbc244fc2d63e9",
+        "tiree": false
+      },
+      {
+        "id": "ins-049",
+        "citation": "Transformer le Conseil de déontologie des médias créé en 2019 en véritable contre-pouvoir citoyen",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "dae39c7108c33dda5b151f77ce8f5f6536df494e9c4deff833f4de8f1d6d6954",
+        "tiree": false
+      },
+      {
+        "id": "ins-013",
+        "citation": "Donner à la Corse le statut garanti par un nouvel article de la Constitution, assorti d’un principe de non-régression sociale et environnementale",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "e03585a940fb8ff97f83dadb2621f22c2d204b984c65a9e4c10073ee6e863397",
+        "tiree": false
+      },
+      {
+        "id": "ins-041",
+        "citation": "Refuser les financements publics pour la construction d’édifices religieux et d’établissements confessionnels, ainsi que pour l’organisation et l’animation d’événements cultuels",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "e2185496ec2e98fb2e3e04fd023b5857d6412684ff1378de2738e3e823be9442",
+        "tiree": false
+      },
+      {
+        "id": "ins-039",
+        "citation": "Interdire aux élus locaux, parlementaires, ministres et préfets d’assister à des cérémonies religieuses au titre de leur fonction ou de recevoir des titres religieux",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "e484f2a5853b67abb902e3ed0b860e2403df4e49fe191450ab4b1684fe3686bc",
+        "tiree": false
+      },
+      {
+        "id": "ins-010",
+        "citation": "Rendre obligatoire le recours au référendum en cas de modification de la Constitution ou d’adoption d’un nouveau traité européen",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "e7a969975461381db548afb008d9940cb65afc419de886922926a2a422e6f6b5",
+        "tiree": false
+      },
+      {
+        "id": "ins-043",
+        "citation": "Adopter une loi anti-concentration dans les médias",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "e996686c130aae4f0d01476c7069f55aec4f6734eef31d483442e60b5b8ebe31",
+        "tiree": false
+      },
+      {
+        "id": "ins-092",
+        "citation": "Généraliser l’usage des logiciels libres dans les administrations publiques et l’Éducation nationale",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "eeb75ae11da2becc74d1887fdf94ebd55e4e74fb931c61c9f0278b08cc02216e",
+        "tiree": false
+      },
+      {
+        "id": "ins-089",
+        "citation": "Garantir le maintien de l’accès à des guichets physiques et à des formulaires papier malgré la dématérialisation des services publics",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "f0e0d96b79aa29842462772d5a55103b97d0daa2fca8cbf8dea6a8a2742a7feb",
+        "tiree": false
+      },
+      {
+        "id": "ins-091",
+        "citation": "Mettre en place une autorité de contrôle dédiée à l’accessibilité numérique, dotée de moyens pour sanctionner les organismes ne respectant pas les obligations légales",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "f1179ef0d84ef256f9319c03fe6e5f04a0bb00d8a2facb230fb16278eecf673e",
+        "tiree": false
+      },
+      {
+        "id": "ins-015",
+        "citation": "Rendre effectif le principe du non-cumul des mandats et des indemnités, y compris dans le temps",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "f14242cf9b4919787f3add18eddca5df62b0d56ee319369695b853e43ac4e6c5",
+        "tiree": false
+      },
+      {
+        "id": "ins-055",
+        "citation": "Revoir les missions et pouvoirs de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom), garantir l’attribution des fréquences aux médias locaux, associatifs et publics",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "f25f481d7008f8d681e72155e8b2d98827014946425097290adcb1cb9b1dcc42",
+        "tiree": false
+      },
+      {
+        "id": "ins-090",
+        "citation": "Garantir le droit à un interlocuteur humain dans les interactions avec toute organisation, publique ou privée",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "f281d194b3085b1361489386f5daaf2d656b9db0f213a5325789554bfb6fa196",
+        "tiree": false
+      },
+      {
+        "id": "ins-023",
+        "citation": "Passer à une 6e République, qui soit un régime parlementaire stable et d’intervention citoyenne",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "f29ae5de94ed77c779130eddaeab35b447a4e43ef3f748b96d2e1bbb81a42af4",
+        "tiree": false
+      },
+      {
+        "id": "ins-038",
+        "citation": "Rétablir l’Observatoire de la laïcité",
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "empreinte": "f2d0e4a36b7dbd426e29cf5707438a7419ffdae947c62cd68dd25b66d707387a",
+        "tiree": false
+      }
+    ]
   }
 ]
