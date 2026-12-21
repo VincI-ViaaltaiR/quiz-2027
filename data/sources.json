@@ -2560,5 +2560,16 @@
     "date": "2025-09-16",
     "citation": "moyen unifié d'authentification qui permet aux usagers de se connecter aux services publics avec les mêmes identifiants",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-conseil-constitutionnel-2008-06",
+    "titre": "Décision n° 2008-564 DC du 19 juin 2008",
+    "auteur": "Conseil constitutionnel",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.conseil-constitutionnel.fr/decision/2008/2008564DC.htm",
+    "date": "2008-06-19",
+    "citation": "que ces dispositions, comme l'ensemble des droits et devoirs définis dans la Charte de l'environnement, ont valeur constitutionnelle",
+    "verifie_le": "2026-12-21"
   }
 ]

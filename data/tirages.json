@@ -19786,5 +19786,24 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "place-publique-institutions",
+    "parti": "place-publique",
+    "theme": "institutions",
+    "graine": "place-publique-institutions-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "ins-141",
+        "citation": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution : l’article 1 dit aujourd’hui que la France est une République indivisible, laïque, démocratique et sociale. Elle sera aussi écologique.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 7,
+        "empreinte": "28881971d25db2ef5deb931d54cff8b22d57065f3de5b965cfc1ca28313bdc1d",
+        "tiree": true
+      }
+    ]
   }
 ]

@@ -8138,5 +8138,41 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "ins-141",
+    "theme": "institutions",
+    "texte_neutre": "Déclarer l’état d’urgence écologique et l’inscrire dans la Constitution, dont l’article 1er définirait aussi la France comme une République écologique.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution : l’article 1 dit aujourd’hui que la France est une République indivisible, laïque, démocratique et sociale. Elle sera aussi écologique.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 7
+      }
+    ],
+    "explication": "L'article 1er de la Constitution définit déjà la France comme une République « indivisible, laïque, démocratique et sociale » : le mot « écologique » s'y ajouterait. La Charte de l'environnement a déjà une valeur constitutionnelle. Modifier la Constitution demande l'accord des deux assemblées, puis un référendum ou un vote du Congrès.",
+    "sources": [
+      "src-conseil-constitutionnel-2024-03",
+      "src-conseil-constitutionnel-2008-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
