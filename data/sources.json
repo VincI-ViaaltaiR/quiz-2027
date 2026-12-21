@@ -2692,5 +2692,104 @@
     "date": "2025-09-24",
     "citation": "Tâches non externalisables, obligatoirement assurées par les services consulaires",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-rapport-d-information-n-190-2024-2-2024-12",
+    "titre": "Dérive normative de l'Union européenne",
+    "auteur": "Sénat (rapport d'information n° 190, 2024-2025)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-190/r24-19012.html",
+    "date": "2024-12-04",
+    "citation": "Le principe de primauté du droit de l'Union européenne a été consacré par la Cour de Justice de l'Union européenne, dans son célèbre arrêt « Costa c/ Enel » en 1964",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-organisation-internationale-du-travail-2026-10",
+    "titre": "A propos de la Déclaration",
+    "auteur": "Organisation internationale du travail",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://www.ilo.org/fr/node/5296/",
+    "date": "2026-10-28",
+    "citation": "l'abolition effective du travail des enfants",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-etude-d-impact-du-projet-de-loi-n-677-20-2013-06",
+    "titre": "Accord de libre-échange UE - République de Corée (étude d'impact)",
+    "auteur": "Étude d'impact du projet de loi n° 677 (2012-2013), publiée par le Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/leg/etudes-impact/pjl12-677-ei/pjl12-677-ei.html",
+    "date": "2013-06-19",
+    "citation": "consentent des efforts continus et soutenus en vue de ratifier les conventions fondamentales de l'OIT",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-programme-des-nations-unies-pour-l-envir-2007-01",
+    "titre": "transfert de technologie",
+    "auteur": "Programme des Nations unies pour l'environnement (définition reproduite par InforMEA)",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://www.informea.org/fr/knowledge/glossary/technology-transfer",
+    "date": "2007-01-01",
+    "citation": "désignent la transmission de savoir-faire, d'équipements et de produits aux pouvoirs publics, aux organisations et à d'autres parties prenantes.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-affaires-europeenne-2026-06",
+    "titre": "Proposition de résolution en application de l'article 73 quinquies C du Règlement, visant à préserver une politique agricole commune indépendante et dotée de moyens à la hauteur de ses ambitions après 2027 (rapport n° 792, 2025-2026)",
+    "auteur": "Sénat, commission des affaires européennes",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l25-792/l25-792_mono.html",
+    "date": "2026-06-25",
+    "citation": "L'hectare resterait l'unité principale de paiement",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-affaires-economique-2013-05",
+    "titre": "Proposition de résolution sur la réforme de la PAC (rapport n° 573, 2012-2013)",
+    "auteur": "Sénat, commission des affaires économiques",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l12-573/l12-573_mono.html",
+    "date": "2013-05-15",
+    "citation": "En application du traité de Lisbonne, la codécision s'applique désormais aussi en matière agricole. Le Parlement européen a donc été saisi de la réforme de la PAC, au même titre que le Conseil des ministres.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-rapport-d-information-n-104-2018-2-2018-10",
+    "titre": "Agence française de développement : pour une croissance équilibrée",
+    "auteur": "Sénat (rapport d'information n° 104, 2018-2019)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r18-104/r18-104_mono.html",
+    "date": "2018-10-31",
+    "citation": "L'AFD est avant tout une banque spécialisée dans le financement de projets de développement",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-finances-avis-n-529-2021-04",
+    "titre": "Projet de loi de programmation relatif au développement solidaire et à la lutte contre les inégalités mondiales",
+    "auteur": "Sénat, commission des finances (avis n° 529, 2020-2021)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/a20-529/a20-529_mono.html",
+    "date": "2021-04-13",
+    "citation": "la double nature de l'AFD, à savoir un établissement public industriel et commercial (EPIC) et une banque de développement",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-etude-de-legislation-comparee-n-24-2014-09",
+    "titre": "Les contrats de partenariat, une forme de partenariat public-privé",
+    "auteur": "Sénat (étude de législation comparée n° 246)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/lc/lc246/lc246_mono.html",
+    "date": "2014-09-01",
+    "citation": "une mission globale ayant pour objet la construction ou la transformation, l'entretien, la maintenance, l'exploitation ou la gestion d'ouvrages, d'équipements ou de biens immatériels nécessaires au service public, ainsi que tout ou partie de leur financement",
+    "verifie_le": "2026-12-21"
   }
 ]

@@ -8417,5 +8417,143 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eur-002",
+    "theme": "europe",
+    "texte_neutre": "N'appliquer en France une règle européenne que si elle améliore le droit national en matière de protection sociale, d'environnement et de droits humains.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "La France transcrira dans son droit national les règles européennes seulement si elles améliorent l’existant en matière de protection sociale, de protection de l’environnement et de respect des droits humains. Aucune norme européenne ne pourra donc s’appliquer si elle est moins ambitieuse qu’une norme nationale sur le plan social ou écologique.",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1"
+      }
+    ],
+    "explication": "Avant d'appliquer une règle européenne, la France la comparerait à son propre droit. Si la règle protège moins bien les droits sociaux, l'environnement ou les droits humains, elle serait écartée. En principe, le droit de l'Union européenne s'impose pourtant aux lois de ses États membres.",
+    "sources": [
+      "src-senat-rapport-d-information-n-190-2024-2-2024-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-010",
+    "theme": "europe",
+    "texte_neutre": "Réformer la politique agricole commune (PAC) de l'Union européenne pour qu'elle ne favorise plus l'agriculture industrielle.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Une réforme de la politique agricole commune (PAC) pour cesser de favoriser l’agriculture industrielle et destructrice",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1"
+      }
+    ],
+    "explication": "La PAC verse des aides aux agriculteurs européens, calculées en général selon la surface de leur exploitation. La mesure changerait ces règles pour que les aides n'avantagent plus l'agriculture industrielle. La France ne peut pas le décider seule : une réforme se négocie avec les autres pays de l'Union et le Parlement européen.",
+    "sources": [
+      "src-senat-commission-des-affaires-europeenne-2026-06",
+      "src-senat-commission-des-affaires-economique-2013-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-050",
+    "theme": "europe",
+    "texte_neutre": "Inclure dans les accords commerciaux le respect des règles fondamentales de l'Organisation internationale du travail (OIT).",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Intégrer le respect des règles fondamentales de l’Organisation internationale du travail (OIT) dans les accords commerciaux",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3"
+      }
+    ],
+    "explication": "L'Organisation internationale du travail est une agence des Nations unies. Ses règles fondamentales portent notamment sur l'interdiction du travail des enfants et du travail forcé, la liberté syndicale et la sécurité au travail. Des accords commerciaux de l'Union européenne y font déjà référence.",
+    "sources": [
+      "src-organisation-internationale-du-travail-2026-10",
+      "src-etude-d-impact-du-projet-de-loi-n-677-20-2013-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-053",
+    "theme": "europe",
+    "texte_neutre": "Agir contre les effets du changement climatique par des transferts de technologies, la coopération entre plusieurs pays et le soutien aux initiatives locales.",
+    "origines": [
+      {
+        "parti": "lfi",
+        "citation": "Agir contre les conséquences des bouleversements climatiques par des transferts de technologies, de la coopération multilatérale, et du soutien aux initiatives locales",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3"
+      }
+    ],
+    "explication": "Un transfert de technologies consiste à partager avec un autre pays des équipements et des savoir-faire, par exemple pour économiser l'eau ou prévoir les inondations. La mesure prévoit aussi que plusieurs pays agissent ensemble et que des projets menés sur place, par des habitants ou des communes, soient soutenus.",
+    "sources": [
+      "src-programme-des-nations-unies-pour-l-envir-2007-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

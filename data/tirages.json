@@ -20093,5 +20093,737 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lfi-europe",
+    "parti": "lfi",
+    "theme": "europe",
+    "graine": "lfi-europe-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "eur-053",
+        "citation": "Agir contre les conséquences des bouleversements climatiques par des transferts de technologies, de la coopération multilatérale, et du soutien aux initiatives locales",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "0029bb375a0c0315383d91f1d560fbbfc313592e4cc0df4744d88da9dacc7739",
+        "tiree": true
+      },
+      {
+        "id": "eur-060",
+        "citation": "Réformer l’aide au développement apportée par l’Agence française de développement (AFD) pour qu’elle ne serve pas les intérêts des régimes oligarchiques ni ceux d’entreprises intéressées aux partenariats public-privé ; décider de son allocation avec les sociétés civiles sur place, dans un objectif de renforcement des droits humains et des souverainetés populaires, et non de mise en dépendance néocoloniale",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "0044bc4325dcff514a8f216ea468bbd53edad7d92a130a57f95cdd387969ed40",
+        "tiree": true
+      },
+      {
+        "id": "eur-050",
+        "citation": "Intégrer le respect des règles fondamentales de l’Organisation internationale du travail (OIT) dans les accords commerciaux",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "03d0b0ed3ad2e37962fab50ca5df64cf333e7cdbcba405ea7e4db16b1d4eb906",
+        "tiree": true
+      },
+      {
+        "id": "eur-002",
+        "citation": "La France transcrira dans son droit national les règles européennes seulement si elles améliorent l’existant en matière de protection sociale, de protection de l’environnement et de respect des droits humains. Aucune norme européenne ne pourra donc s’appliquer si elle est moins ambitieuse qu’une norme nationale sur le plan social ou écologique.",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "07096a8cbcbd79dfdb9aea49051ff398b824d03365c227f955edee9cc5a830f7",
+        "tiree": true
+      },
+      {
+        "id": "eur-010",
+        "citation": "Une réforme de la politique agricole commune (PAC) pour cesser de favoriser l’agriculture industrielle et destructrice",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "0733b4965ba112c0d7423993871b3c9aa175d3e5263947363f83a48b54c93a71",
+        "tiree": true
+      },
+      {
+        "id": "eur-089",
+        "citation": "renforcer les coopérations et le transfert des techniques marines, notamment entre États européens, entre États méditerranéens, et entre les Outre-mer et leurs voisins",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "0c42a46043e791ae3988dd454eb5bcb5c43122709ed2ea58101be33b19a83c49",
+        "tiree": false
+      },
+      {
+        "id": "eur-044",
+        "citation": "lever les brevets sur les vaccins et autres moyens médicaux de lutte contre les pandémies",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "0cb53be1989c24c2658ba3958cb2fc61dad0298a71ee0bb3a486de74cdee2180",
+        "tiree": false
+      },
+      {
+        "id": "eur-027",
+        "citation": "Soutenir l’action de l’ONU, et notamment de l’UNRWA, l’agence en charge des réfugiés palestiniens, et le renforcement de la présence de l’ONU au Liban",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "0d292e3e99bc453863e4bb27a94050c3d3e936ed973fa47d679499469ee2c20a",
+        "tiree": false
+      },
+      {
+        "id": "eur-032",
+        "citation": "Défendre, conformément au droit international en vigueur, la souveraineté effective de l’État de Palestine sur l’ensemble des territoires palestiniens occupés depuis 1967",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "0f70e92a25d26f26bef040e141f2c4a9a452480fb0bc1db1263b16983e2c645a",
+        "tiree": false
+      },
+      {
+        "id": "eur-093",
+        "citation": "travailler, dans les cadres internationaux (OMI et OIT) à l’amélioration des rémunérations, de la protection sociale et des conditions de travail de tous les marins",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "1159a67c72e19b8eca7e866281a1c6661ba3c925bd45ca9379be60e64066ef9a",
+        "tiree": false
+      },
+      {
+        "id": "eur-040",
+        "citation": "Cesser tout soutien, direct ou indirect, aux forces paramilitaires au Soudan, apporter un soutien humanitaire immédiat à la population, obtenir un cessez-le-feu et juger l’ensemble des criminels de guerre",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "12ac0aacedc36dd5034318f45528b908a6a552f1a3c8a515f62af7729a12002d",
+        "tiree": false
+      },
+      {
+        "id": "eur-009",
+        "citation": "Des mécanismes d’harmonisation fiscale et sociale par le haut, par exemple en étendant la clause de l’Européenne la plus favorisée à tous les domaines",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "15f19ce4df77dc76d26fdd9707c790fd0ea9c27f1d40010887cd281beca46633",
+        "tiree": false
+      },
+      {
+        "id": "eur-067",
+        "citation": "Réviser les accords de défense passés avec les pays africains pour qu’ils soient conclus dans l’intérêt des peuples et empêchent toute ingérence dans leurs affaires intérieures",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "170ac77b58d9a713edb912756ee29f863946633880f093d739c57cfc8d37e266",
+        "tiree": false
+      },
+      {
+        "id": "eur-021",
+        "citation": "Rétablir le réseau diplomatique français et stopper son alignement sur l’atlantisme de l’UE",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "1979544d1fd92b2e0b692aad6f2b9e2bed251cade152c39c99a50c5664b95337",
+        "tiree": false
+      },
+      {
+        "id": "eur-016",
+        "citation": "La mise en place d’un protectionnisme écologique et solidaire, avec notamment une taxe kilométrique aux frontières de l’UE",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "213e34441909d242ec0cd6f234e14e75774639f68ee7371c561b2e6df5546d13",
+        "tiree": false
+      },
+      {
+        "id": "eur-015",
+        "citation": "La suppression du veto des paradis fiscaux européens en matière fiscale, qui siphonne nos recettes budgétaires et sape le consentement à l’impôt",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "2236ab917449e0670becb5510824e080aa7f58d1c24ce939fd20373db684ed51",
+        "tiree": false
+      },
+      {
+        "id": "eur-011",
+        "citation": "L’introduction de protections douanières et d’un impôt sur les multinationales dans le prochain budget européen",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "22b7d47039cf4b531086a4bd3abd77f36640e6b392d2cf9dd6efe68cfdba336e",
+        "tiree": false
+      },
+      {
+        "id": "eur-092",
+        "citation": "réserver le cabotage intracommunautaire aux navires battant pavillon d’États européens de 1er registre",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "22f000c36d891de0b0fc4b71b58afe2fc3e29b528236c9ce6063ddcfc4dd053b",
+        "tiree": false
+      },
+      {
+        "id": "eur-072",
+        "citation": "Renforcer les médias audiovisuels francophones",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "28622cf7ef0f5a14082944ac910c60ec72c3c4144dac2a05183954e91ecfa246",
+        "tiree": false
+      },
+      {
+        "id": "eur-019",
+        "citation": "La précision et l’organisation de la clause de défense mutuelle entre États membres",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "2e85e02431fdbb0f65a9b10de64b8f5518bcc4fb343336b32038a1be5814c27b",
+        "tiree": false
+      },
+      {
+        "id": "eur-012",
+        "citation": "La suspension de l’accord d’association UE-Israël",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "31ba54f6055c90b1f188a2c8a2759cab79c76fd89f40386d9efc8b040d3ec575",
+        "tiree": false
+      },
+      {
+        "id": "eur-057",
+        "citation": "Garantir la paix dans l’océan Indien en négociant des accords de co-souveraineté sur l’espace maritime partagé avec Maurice autour de Tromelin et avec Madagascar autour des îles Éparses",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "3240573b5efdba85aa045248bcb92ba15987fcee55deffdd68dfe11b8bff8cae",
+        "tiree": false
+      },
+      {
+        "id": "eur-101",
+        "citation": "Augmenter les financements internationaux pour les droits des femmes en rétablissant l’augmentation de l’aide publique au développement pour atteindre 0,7 % du revenu national brut (RNB) et en pérennisant le fonds de soutien aux organisations féministes (SOF)",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "324bfdac26f5bbd79de499203d5d42494692c3bc671c53b7b58165ea655138dc",
+        "tiree": false
+      },
+      {
+        "id": "eur-051",
+        "citation": "Œuvrer à un règlement collectif des dettes publiques, indépendamment des mécanismes du marché, dans le cadre de la résolution votée par l’Assemblée générale de l’ONU en 2015",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "328673906f5c50931ddb8449020b06f658dec9ed6c772ad2f84e2e7dbdc839fa",
+        "tiree": false
+      },
+      {
+        "id": "eur-028",
+        "citation": "Porter l’idée de la création d’une force d’intervention et de sécurité écologique sous l’égide de l’ONU",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "38ad583358ed98cd97c14638662025f057f96c2e8974d55b3a33c8269d07e3cd",
+        "tiree": false
+      },
+      {
+        "id": "eur-071",
+        "citation": "Faire une académie de la Francophonie, ouverte sur les évolutions et la créolisation de notre langue commune à travers le monde",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "3ae9478be8cde2d367c122cb848764c0974f8489baff4ff60dfa5eef6925bdea",
+        "tiree": false
+      },
+      {
+        "id": "eur-082",
+        "citation": "Lancer un « Erasmus de la mer » avec des échanges entre enseignants et étudiants français, européens et francophones pour un partage des savoirs et savoir-faire",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "3b89ed8e89cd0811aa65b02a653cfff4a776a84b863897291e3decb41b168346",
+        "tiree": false
+      },
+      {
+        "id": "eur-100",
+        "citation": "En Ukraine, agir pour créer un cadre diplomatique permettant d’obtenir un cessez-le-feu, le retrait des troupes russes et l’ouverture de négociations pour une paix durable reposant notamment sur des garanties de sécurité collective, entre belligérants et avec le reste de l’Europe ; tout accord sur une modification des frontières devra être validé par un vote des populations concernées",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "3e78214c7e05dc197bbcf5f61556a2b868c918050bb29e6cf6798c0404d5c98e",
+        "tiree": false
+      },
+      {
+        "id": "eur-061",
+        "citation": "organiser un réseau méditerranéen de l’enseignement professionnel",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "41494175b58cd0261fee5836d71a86591a2546686234acf7b87d6e8dfd4a8c08",
+        "tiree": false
+      },
+      {
+        "id": "eur-065",
+        "citation": "Créer une chaîne de télévision méditerranéenne émettant en plusieurs langues, diffusant ses programmes sur les deux rives de la Méditerranée et sur Internet",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "44eb0cdb35f39ac2430ea1e4384ad4a2b2a839b125d0eb0d6e3ff31556f20002",
+        "tiree": false
+      },
+      {
+        "id": "eur-078",
+        "citation": "Accroître la coopération internationale afin de lutter contre les pratiques illégales qui détruisent les forêts (trafic de bois, orpaillage et mines)",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "4914b80fd317b868e09864f45d35618f65c9825be5d6dd05bdf8cb61c1c315fc",
+        "tiree": false
+      },
+      {
+        "id": "eur-020",
+        "citation": "Renforcer le « Front du refus » contre la stratégie belliciste des États-Unis en étant le premier État membre permanent du Conseil de sécurité à le rejoindre",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "4ded5f0b01750e41ae5bbe70f82240d69a506fa75bba3d2e4e32cb5216f9ea71",
+        "tiree": false
+      },
+      {
+        "id": "eur-056",
+        "citation": "Rejoindre les coopérations régionales : la Communauté d’États latino-américains et caraïbes (CELAC) pour les Antilles et la Guyane française, l’Union africaine pour Mayotte, la Communauté de développement de l’Afrique australe (CDAA) pour La Réunion, qui participera activement aussi à l’Association des États riverains de l’océan Indien (IORA)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "4f326a11f5a189b309318a285a1c46ca4db481547b2bbeb27a782ecb6b8d16d3",
+        "tiree": false
+      },
+      {
+        "id": "eur-077",
+        "citation": "mettre fin aux accords commerciaux internationaux dont les conséquences affectent le climat et la biodiversité",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+        "empreinte": "504ad7b8d6e5518a9d0a06c83aabb0b10f8d41266e52df0320fbac52acbac8f2",
+        "tiree": false
+      },
+      {
+        "id": "eur-074",
+        "citation": "Participer à la création d’une revue scientifique francophone de premier plan au niveau mondial",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "516db102b5a0350957b7ff9799d831367bc1ab2f779c520a069ff33c370cf362",
+        "tiree": false
+      },
+      {
+        "id": "eur-076",
+        "citation": "Soutenir l’inclusion dans la Charte européenne des droits fondamentaux du droit à l’interruption volontaire de grossesse (IVG) et à la contraception, ainsi que leur accès gratuit pour toutes les personnes menstruées",
+        "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+        "empreinte": "53381802973ca7ee3a4db2aba72cf531c3c74bbfb8db91344ee142d2ec4e254e",
+        "tiree": false
+      },
+      {
+        "id": "eur-070",
+        "citation": "Défendre l’usage du français dans les institutions internationales",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "54585143f43d3b7740ca5cbbafa7e1c94f3a24eb85b72d0d8bdc91a317ce8bb2",
+        "tiree": false
+      },
+      {
+        "id": "eur-084",
+        "citation": "défendrons le pavillon français pour les services portuaires de remorquage et de lamanage face à l’attaque de la Commission européenne qui a démarré une procédure d’infraction pour non-respect de la concurrence libre et non faussée",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "5523175d41933896f75d52cefd60279e02b6413adc973c506405e2d66722bf14",
+        "tiree": false
+      },
+      {
+        "id": "eur-017",
+        "citation": "Le droit pour les États de venir librement en aide à des entreprises d’intérêt public ou de créer des monopoles publics dans des secteurs stratégiques",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "5830c0bd85bfb7d7b8dc615a88b1fd61269eacd5f241c0e1e82e3e187463e8bc",
+        "tiree": false
+      },
+      {
+        "id": "eur-024",
+        "citation": "œuvrer à ce que l’Organisation mondiale de la santé (OMS) s’affranchisse des intérêts de l’industrie pharmaceutique",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "5a21bec111ab096bb676ea9a1ace067f386a3299465a1855bc435b544ad6f853",
+        "tiree": false
+      },
+      {
+        "id": "eur-096",
+        "citation": "Renforcer la coopération internationale sur les disparitions de mineur·es et aider les adultes en recherche de leurs parents",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "5b85c818ed1e396cca854140543b8b3110bff9cc1efda9feb854b575ef673c8f",
+        "tiree": false
+      },
+      {
+        "id": "eur-022",
+        "citation": "rétablir l’autorité du Comité d’état-major des Nations unies",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "5c1f902c8dff18ae28e15dd8bfea6495aba14afd9d59f31421f3656a32a551b1",
+        "tiree": false
+      },
+      {
+        "id": "eur-046",
+        "citation": "Soutenir le projet d’un traité de non-prolifération des énergies fossiles",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "63eb29773fcb24dc4b2887d4a2380566918772afba98da960f970a2ec4f10aec",
+        "tiree": false
+      },
+      {
+        "id": "eur-099",
+        "citation": "Renforcer la présence des femmes dans les instances internationales et les postes diplomatiques à responsabilité",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "648be51b89fcd30b9d2e02fe81d86b9c4cec9de2211c61f2dc5bb0c73ca8e7b4",
+        "tiree": false
+      },
+      {
+        "id": "eur-094",
+        "citation": "Faire du respect de la Convention internationale des droits de l’enfant un objectif de la diplomatie française",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "6925e3d1db6999e4e18cd50ef8317d4b206616a133d5e1a70eb2b12ad9a10f59",
+        "tiree": false
+      },
+      {
+        "id": "eur-031",
+        "citation": "S’opposer à la guerre d’agression menée par Israël au Liban et à ses velléités d’annexion de pans entiers du territoire libanais",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "6b6d08a88f0f0d78e905c61b564baefcb101418faf7d62889aba41d8ea7fafb9",
+        "tiree": false
+      },
+      {
+        "id": "eur-045",
+        "citation": "Soutenir activement les négociations en cours d’un traité contraignant les multinationales à respecter les droits humains et l’environnement",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "6c724e087fb65b0f484ff5fd0906ed439c81fae829ce27a318e39919c761250d",
+        "tiree": false
+      },
+      {
+        "id": "eur-029",
+        "citation": "Appuyer le droit international et la justice internationale pour que les mandats d’arrêt émis par la Cour pénale internationale (CPI) ainsi que les mesures conservatoires décrétées par la Cour internationale de justice (CIJ) soient appliqués, et que tous les criminels de guerre soient jugés",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "6d0bff3089775d7371e55e7a7ed6a3c1509f7789a4c4a14b1af46190d821c18a",
+        "tiree": false
+      },
+      {
+        "id": "eur-014",
+        "citation": "Une BCE placée sous contrôle démocratique et mobilisée pour financer la bifurcation écologique et sociale des États",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "6f971920c5aa63c157b84945b41994457070b3c93147de73f630952d4dc1c6ff",
+        "tiree": false
+      },
+      {
+        "id": "eur-018",
+        "citation": "La mise en place d’une autorité éthique indépendante pour contrôler les conflits d’intérêts et empêcher la corruption des dirigeants européens",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "718381749e7ec3a426c4f7bc8684cb5cb68c669de0dbff53c8cd4136aadcaa80",
+        "tiree": false
+      },
+      {
+        "id": "eur-006",
+        "citation": "Tant qu’un accord de changement des traités n’est pas acquis, nous négocions avec nos partenaires et désobéissons aux règles bloquantes en parallèle.",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "72264f0bd13f657087bb685f13cc8b2838f29a984ecdf23cf987a3681f04cf0c",
+        "tiree": false
+      },
+      {
+        "id": "eur-023",
+        "citation": "Créer une organisation mondiale de l’environnement",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "765565dffaad64f265c8ab21fe45b46be45be643a34668edccb069e031e54e32",
+        "tiree": false
+      },
+      {
+        "id": "eur-058",
+        "citation": "Consacrer 0,7 % du revenu national brut à une aide publique au développement débarrassée du carcan néolibéral",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "7e70a684c251488efc244b43b0bc44c85b90552489fd0617f7cb2485e9514c5b",
+        "tiree": false
+      },
+      {
+        "id": "eur-049",
+        "citation": "réinvestir la Conférence des Nations unies sur le commerce et le développement (CNUCED)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "7f7a153cb3b5578e0b11c35616e057a9cb30f3fa27d20b6d9996d48ad282595a",
+        "tiree": false
+      },
+      {
+        "id": "eur-083",
+        "citation": "Favoriser la coopération entre les États pour développer des solutions numériques émancipées des GAFAM",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7",
+        "empreinte": "822e3be03b93500ef3f2db64cc5f3a8d8c5b6b6e2d1991e4096f46deec8eb5a0",
+        "tiree": false
+      },
+      {
+        "id": "eur-085",
+        "citation": "nous poursuivrons le programme Extraplac et sa déclinaison Polyplac qui doivent permettre à la France d’étendre sa souveraineté sur les fonds marins et les sous-sols au-delà des 200 milles nautiques",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "823352739c700a9e28144908f3db8298b17b731f1dd5939ccb67613b14f005a5",
+        "tiree": false
+      },
+      {
+        "id": "eur-007",
+        "citation": "La suspension pour tous des règles budgétaires des 3 % de déficit, comme pendant la crise du Covid-19",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "827cfdf0b11e27125202fcd741c16c931eb7d2b141c6627c8599871f21375378",
+        "tiree": false
+      },
+      {
+        "id": "eur-048",
+        "citation": "Entamer, dans le cadre de l’ONU, des négociations en vue d’aboutir à un traité encadrant les usages de l’intelligence artificielle",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "8605b673d2266691919567a1bef55b1308c011be13cf6ed4527c83990bf453d7",
+        "tiree": false
+      },
+      {
+        "id": "eur-038",
+        "citation": "Entamer des négociations dans le cadre de l’ONU en vue d’un nouvel accord sur le nucléaire iranien",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "8bd3772b6f87f6860eb2b93cc2b768bf411447c738d2c540864f6577739a6f68",
+        "tiree": false
+      },
+      {
+        "id": "eur-055",
+        "citation": "Faire des Outre-mer des pôles régionaux de codéveloppement : transfert de technologies auprès des pays voisins, aide logistique et scientifique, établissement de formations de haut niveau bénéficiant à la fois aux étudiants ultramarins et à ceux des pays voisins, coopération militaire de maintien de la paix",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "8ca462c87493443648bd3c77f26f50ad8ab9c6f0a70a916b42ece27a5fbd4999",
+        "tiree": false
+      },
+      {
+        "id": "eur-036",
+        "citation": "faire appliquer le mandat d’arrêt contre le Premier ministre israélien ainsi que les autres responsables israéliens visés",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "8d0008dbdb61828471426c317b7899e6ecc1c30460de2fc885318095e8deec52",
+        "tiree": false
+      },
+      {
+        "id": "eur-068",
+        "citation": "Œuvrer, aux côtés des pays africains concernés, à mettre un terme à la double monnaie CFA au profit d’une monnaie souveraine dont ils seront les seuls maîtres",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "9a03abbd23223ca9c4ed8eee5ed978bd48420cd75308488a1264dc663b837565",
+        "tiree": false
+      },
+      {
+        "id": "eur-080",
+        "citation": "Mettre les moyens français comme la Marine nationale au service de l’application du droit international de la mer et du nouveau traité sur la haute mer",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "9b468f3bfec4479d789dab782019fe069bdf58958fdf44e70e8c6796b07505dd",
+        "tiree": false
+      },
+      {
+        "id": "eur-030",
+        "citation": "Imposer un cessez-le-feu durable et réel en Palestine, la fin immédiate du blocus et de l’évacuation de la bande de Gaza ainsi que de la colonisation et de l’annexion de la Cisjordanie, de Jérusalem-Est et du plateau du Golan, préalables à une paix juste et durable",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "9befc9a844666b0be4a4a79a40b7f32322583e8398e42e2903535ba0c8b40c67",
+        "tiree": false
+      },
+      {
+        "id": "eur-043",
+        "citation": "Créer un tribunal international de justice économique pour juger les crimes financiers transnationaux, car ils contreviennent, par essence, à l’intérêt général humain",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "9e8368673e6322f17bed25d99e7d4fce6dc94e6354fedc1bf3869e1c4ee4c654",
+        "tiree": false
+      },
+      {
+        "id": "eur-064",
+        "citation": "Étendre à la Méditerranée les normes écologiques applicables dans la mer Baltique, notamment en matière de limitation des émissions liées au trafic maritime",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "a7b7e281aa78fed2c0345b9447d31d31e419d2b9c63371f40e0843fbc99ebee7",
+        "tiree": false
+      },
+      {
+        "id": "eur-066",
+        "citation": "Renforcer l’aide au développement au Sahel et la conditionner au respect des droits humains, démocratiques, sociaux et écologiques des peuples concernés",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "a93b54bf5e13cb46d4db9c69c87da894fa85fa63446e05b67949448e6f77d3ce",
+        "tiree": false
+      },
+      {
+        "id": "eur-026",
+        "citation": "Réformer l’Organisation des Nations unies pour l’agriculture et l’alimentation (FAO) afin de favoriser la souveraineté alimentaire, la régulation des marchés et la conversion écologique de l’agriculture",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "a9d626c67378edaa29553707bdd52f5c8892e631690695782f225a13f095d0af",
+        "tiree": false
+      },
+      {
+        "id": "eur-091",
+        "citation": "agir pour imposer un socle social, fiscal et de sécurité renforcé et harmonisé au niveau européen selon les clauses de la nation la plus favorisée et de non-régression sociale pour combattre les pavillons de complaisance",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "aa15b362752f2b269aa6c5e496778f33284103073281523d0e8fd583bfaf73be",
+        "tiree": false
+      },
+      {
+        "id": "eur-087",
+        "citation": "instaurer une université francophone des métiers de la mer",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "aef08a442481a0c198fa82d56f524432ea0863876d3d2dfd4307eab82e423411",
+        "tiree": false
+      },
+      {
+        "id": "eur-047",
+        "citation": "Défendre la gestion des pôles arctique et antarctique comme des biens communs de l’humanité, protégés des activités militaires et économiques, qui pourraient détruire leur écosystème par le pillage de leurs ressources",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "aff74f6a0ddfed06d8a6ac244684d610f67550e58048f03456c0e4f493470466",
+        "tiree": false
+      },
+      {
+        "id": "eur-090",
+        "citation": "intégrer les marchandises étrangères entrant en France par des ports non français dans le mécanisme de protectionnisme écologique et solidaire",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "b3da270c78d7128405c09994a7bf27edec7885e732857e316b02f3b775d4b124",
+        "tiree": false
+      },
+      {
+        "id": "eur-013",
+        "citation": "Nous mettrons sur la table des propositions pour fonder de nouveaux traités :\nLa souveraineté budgétaire des parlements nationaux",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "b412af881c647bedc854084a4ee92fe015ea850a7156451b021bcbb11d745fb2",
+        "tiree": false
+      },
+      {
+        "id": "eur-073",
+        "citation": "Renforcer l’Assemblée parlementaire de la Francophonie (APF)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "b95fe1869e0f5aa3e0f47a78f11b173ba1d1343b46169abfdd8aeec27ad60b48",
+        "tiree": false
+      },
+      {
+        "id": "eur-095",
+        "citation": "S’assurer que le protectionnisme solidaire prohibe l’importation de biens issus de l’exploitation des enfants",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "bc592ec114a23cb0b83ce010a2966ed68783a4699e0dde2197c804f85944fc42",
+        "tiree": false
+      },
+      {
+        "id": "eur-103",
+        "citation": "Instaurer un bouclier douanier en faveur des productions locales à faible empreinte écologique\nAppliquer une préférence commerciale pour les produits ultramarins vers l’Hexagone et nouer des partenariats commerciaux équilibrés avec les voisins régionaux",
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+        "empreinte": "be45de56e4dc2c664e8963517ed7fe005c5f932cbd116119b6fec110a7130e32",
+        "tiree": false
+      },
+      {
+        "id": "eur-025",
+        "citation": "Agir pour une réforme du Conseil de sécurité et de l’Assemblée générale de l’ONU afin que l’organisation fondée en 1945 soit représentative du monde actuel",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "c4283a563db033f609227156c04ebb3ed6ffce3e93cbb1dc1acb8149c912b7fd",
+        "tiree": false
+      },
+      {
+        "id": "eur-052",
+        "citation": "Interdire l’exportation de pesticides interdits en Europe",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "ca9b3bcf966938429d0b9414887bc11084e2cd36700435711563ae985dbcbe2d",
+        "tiree": false
+      },
+      {
+        "id": "eur-069",
+        "citation": "Annuler les dettes « odieuses » de certains pays africains, c’est-à-dire les dettes contractées par des dictatures dans le seul but d’enrichir le clan au pouvoir ou d’engager des actions allant à l’encontre de l’intérêt général",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "cb4b8d1d843b77b5ab19e2748944bcf84174e5026169a68cbd7fd68d9bd3d258",
+        "tiree": false
+      },
+      {
+        "id": "eur-079",
+        "citation": "Œuvrer à l’approfondissement d’un droit international de la biodiversité marine, notamment dans les grands fonds",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "cdbfee4aecd59476333af4359dcb52dd95fff1eed3bb5207afa29a71cfb79e96",
+        "tiree": false
+      },
+      {
+        "id": "eur-098",
+        "citation": "Pousser l’adoption de la clause de l’Européenne la plus favorisée pour harmoniser par le haut la protection des droits des femmes",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+        "empreinte": "d1ec85d11a2a24daa41726259d78353d091a51ab941485228c10525aec134a65",
+        "tiree": false
+      },
+      {
+        "id": "eur-086",
+        "citation": "agir pour un règlement pacifique des conflits et pour l’élaboration de règles internationales face à la fonte des glaces en Arctique en ouvrant une aire spécifique pour ce dialogue",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "d207a035af3c6c2416b3c4338348b04163766019175ae8e84f4570e20aaaba0d",
+        "tiree": false
+      },
+      {
+        "id": "eur-003",
+        "citation": "Ce principe nous permettra de refuser l’application :\nDes grands plans de dérégulation dits « omnibus », qui détruisent les rares progrès permis par le droit européen et mettent en danger les travailleurs, la santé et l’environnement, tel celui adopté sur le devoir de vigilance des multinationales, ou celui sur les pesticides, qui réautorise la mise sur le marché de nombreux produits hier interdits",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "d2f38f4e64de75b78de271b88d1b7668e6b8c7ffe7b078b9a57147e543867c18",
+        "tiree": false
+      },
+      {
+        "id": "eur-001",
+        "citation": "la France ne sortira ni de l’Union, ni de la zone euro",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "d5ca66430d831959148a7fdc89e98c3a11d57240d2916c42a449a6bd31e57ac7",
+        "tiree": false
+      },
+      {
+        "id": "eur-004",
+        "citation": "Le Parlement français votera sur la suspension de certaines règles de fonctionnement de l’UE, le temps que ces règles soient révisées, dès lors que cette suspension est indispensable à l’application du programme choisi majoritairement par le peuple français.",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "d5fe7f17fbd889d8f61620177166c1bec91a90efdd464eb6da0233dfa49a556d",
+        "tiree": false
+      },
+      {
+        "id": "eur-054",
+        "citation": "Construire des politiques internationales à partir des Outre-mer : préservation de l’Amazonie, aide aux peuples autochtones menacés par la montée des eaux et la sécheresse",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "d8e3fa06dcd30acd6a016b2ee0f8dc9e50399d76301d8d21a0f131daa24832a9",
+        "tiree": false
+      },
+      {
+        "id": "eur-097",
+        "citation": "Renforcer les dispositifs internationaux alerte-enlèvement",
+        "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+        "empreinte": "dcd04bc53e42166812b8cd2aa55681a49cb3af15fdcf1c0b1dcaccdd672b119d",
+        "tiree": false
+      },
+      {
+        "id": "eur-088",
+        "citation": "proposer la construction de la première station sous-marine permanente dérivante, sur le modèle de la Station spatiale internationale",
+        "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+        "empreinte": "de3fda053fa25df8c39c500618b480ba4d88954784dc980f2a7c67fa9eb9846f",
+        "tiree": false
+      },
+      {
+        "id": "eur-042",
+        "citation": "Soutenir la création d’un tribunal international de justice climatique et environnementale",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "dfbde51d061f42c345195b2290746d50924266157a41beac3767a96f0b41c039",
+        "tiree": false
+      },
+      {
+        "id": "eur-063",
+        "citation": "Mettre en place une structure commune de lutte contre les pollutions et de gestion de la dépollution de l’écosystème de la mer Méditerranée",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "e03f45a5a41ab592765d5c5b9733635212a8d6bf3a6408b6735643974a30d407",
+        "tiree": false
+      },
+      {
+        "id": "eur-075",
+        "citation": "Recréer des espaces d’expressions culturelles francophones (les scènes nationales, par exemple)",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "e31c825fd3781e1044303fd3b2714197376ae43956c5aa9b8f0de341355b5c68",
+        "tiree": false
+      },
+      {
+        "id": "eur-062",
+        "citation": "Créer une force méditerranéenne d’intervention et de sécurité civile pour lutter contre les incendies et pour le secours en mer en cas de catastrophes naturelles",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "e8cb2d5891c66c42f5497c9f0b4bf75fc49f6ff7579bd94cf6d139cb667df560",
+        "tiree": false
+      },
+      {
+        "id": "eur-041",
+        "citation": "Reconnaître le crime d’écocide",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "ee695decc53515cf818cb5991a6a760570f7c2516aedefb977bf9ab652d55628",
+        "tiree": false
+      },
+      {
+        "id": "eur-059",
+        "citation": "Soutenir le projet de monnaie commune mondiale face au dollar",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+        "empreinte": "ef7f8c2b61b9fe31c8e581aa9c43ebfc4e33126893d85111fa1f10631f7925de",
+        "tiree": false
+      },
+      {
+        "id": "eur-033",
+        "citation": "Prendre en compte les autres possibilités d’assurer les droits individuels et collectifs internationalement reconnus des Palestiniens (État binational égalitaire, par exemple) mises en avant, notamment par la société civile palestinienne",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "ef8d8a423c468a6b14bed83ebcd855e20d2ae489e4694d26e2df119ca3a4dff6",
+        "tiree": false
+      },
+      {
+        "id": "eur-037",
+        "citation": "obtenir un cessez-le-feu dans la région du golfe Arabo-Persique",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "f3fcd006a0feeed2d5a5ec6e8ec2941ccf8fd1c34a861f047c027d7217277bcb",
+        "tiree": false
+      },
+      {
+        "id": "eur-081",
+        "citation": "Créer en France un institut Océan de l’université des Nations unies et le doter d’un navire-université pour l’enseignement et la recherche",
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5",
+        "empreinte": "f57bd33358a0e50e610c32912f4e11421df8fceb1363b059dfaa4e97a7090009",
+        "tiree": false
+      },
+      {
+        "id": "eur-035",
+        "citation": "Mettre en place des sanctions contre le gouvernement Netanyahou",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "f636883938431d602d2d124a2319a20b8c20d6dd7025956c2c2b0a963dc47ba6",
+        "tiree": false
+      },
+      {
+        "id": "eur-005",
+        "citation": "Ce moratoire concernera notamment :\nLe semestre européen, qui met sous surveillance budgétaire les États membres et les contraint à des politiques d’austérité perpétuelles",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "f6eb5617ee8aa82d3dd6ede189612a5c234e54ef2050159964a78f746f34f3ac",
+        "tiree": false
+      },
+      {
+        "id": "eur-008",
+        "citation": "La sortie coordonnée du marché européen de l’énergie",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "f71e0bf0119299341ed1c0555dace45d571deb081e9abbbf35b2501397584e6b",
+        "tiree": false
+      },
+      {
+        "id": "eur-102",
+        "citation": "Nous utiliserons pour cela tous les leviers pour faire valoir notre position au Conseil européen (droit de veto sur les accords de libre-échange ou projet d’élargissement, conditionnement de la contribution française au budget européen etc.).",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+        "empreinte": "fde52e0dded5d74d651946680a8f893569a7e083cdac84a7940ab39d45663eff",
+        "tiree": false
+      },
+      {
+        "id": "eur-039",
+        "citation": "Reconvoquer la conférence de Paris pour une nouvelle Europe et rétablir, une fois la paix revenue en Ukraine, l’Organisation pour la sécurité et la coopération en Europe (OSCE) comme cadre paneuropéen stable et pérenne, offrant des garanties de sécurité crédibles à l’ensemble des pays d’Europe centrale et orientale et facilitant les coopérations au bénéfice des populations",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "fe53916f54ca17e429e7ccbdc130d0e99fe971ad8879c54898050e8cd31003e2",
+        "tiree": false
+      },
+      {
+        "id": "eur-034",
+        "citation": "Soutenir l’élection d’une assemblée et la formation d’un unique gouvernement palestinien administrant l’ensemble des territoires palestiniens, y compris Jérusalem-Est et la bande de Gaza",
+        "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+        "empreinte": "fef0659caf0d0c5fc150ec492ae6fe20effd0e41341b00b284190944418a1bca",
+        "tiree": false
+      }
+    ]
   }
 ]
