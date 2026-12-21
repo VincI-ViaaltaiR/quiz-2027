@@ -8244,5 +8244,178 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "ins-153",
+    "theme": "institutions",
+    "texte_neutre": "Créer un statut de l’élu avec une formation au mandat et, pour les salariés du privé, des garanties de retour à l’emploi et de retraite.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Mettre en place un statut de l’élu, incluant une formation à l’exercice du mandat, une garantie de retour à l’emploi et une garantie de retraite pour les salariés du secteur privé souhaitant s’investir dans la vie publique.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/"
+      }
+    ],
+    "explication": "Les élus suivraient une formation à leur mandat. Ceux qui sont salariés du privé auraient des garanties pour retrouver un emploi après leur mandat et pour leur retraite. Une loi a déjà créé un statut de l’élu local, avec notamment un accompagnement au retour à l’emploi et une bonification de retraite.",
+    "sources": [
+      "src-direction-generale-des-collectivites-loc-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-157",
+    "theme": "institutions",
+    "texte_neutre": "Ne plus créer de collectivités à statut particulier, c’est-à-dire dotées de règles différentes de celles des autres collectivités.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Mettre un terme non seulement à la dérive de création de collectivités à statut particulier qui mine, à terme, le caractère unitaire du pays définit par l’article premier de la Constitution, « La France est une République indivisible », mais aussi la nécessaire cohésion nationale.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/"
+      }
+    ],
+    "explication": "La Corse et la métropole de Lyon, par exemple, ont déjà un statut particulier : leur organisation et leurs compétences diffèrent de celles des régions ou des départements ordinaires. Avec cette mesure, aucun autre territoire n’obtiendrait un statut de ce type.",
+    "sources": [
+      "src-senat-2017-01",
+      "src-senat-2022-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-158",
+    "theme": "institutions",
+    "texte_neutre": "Renforcer l’autorité et améliorer le statut des maires et élus municipaux : indemnités, pouvoirs de police renforcés, protection fonctionnelle en cas de menaces et d’agressions.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Renforcer l’autorité et améliorer le statut des maires et des élus municipaux (indemnités, renforcement des pouvoirs de police, protection fonctionnelle en cas de menaces et d’agressions).",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/"
+      }
+    ],
+    "explication": "La mesure porte sur les indemnités des élus municipaux, sur les pouvoirs de police, qui permettent au maire de faire respecter l’ordre public dans sa commune, et sur la protection fonctionnelle. Cette protection existe déjà : la commune soutient l’élu menacé ou agressé dans le cadre de son mandat, et peut par exemple prendre en charge ses frais d’avocat.",
+    "sources": [
+      "src-senat-reponse-du-ministere-de-l-amenagem-2025-05",
+      "src-direction-generale-des-collectivites-loc-2026-01",
+      "src-senat-reponse-du-ministere-de-l-interieu-2023-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-164",
+    "theme": "institutions",
+    "texte_neutre": "Augmenter les dotations de fonctionnement versées aux communes de moins de 5 000 habitants, en concentrant l’effort sur celles de moins de 1 000.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Revaloriser les dotations de fonctionnement pour les communes de moins de 5 000 habitants en concentrant l’effort sur celles de moins de 1 000, qui ne peuvent plus entretenir leur patrimoine.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/"
+      }
+    ],
+    "explication": "Les dotations de fonctionnement sont des sommes que l’État verse déjà aux communes pour leurs dépenses courantes, comme les salaires des agents ou l’achat de fournitures. Elles augmenteraient pour les communes de moins de 5 000 habitants, surtout pour celles de moins de 1 000.",
+    "sources": [
+      "src-ministere-charge-de-l-amenagement-du-ter-2022-08"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-168",
+    "theme": "institutions",
+    "texte_neutre": "Limiter aux services les plus simples ce que les consulats peuvent confier à des prestataires extérieurs.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Limiter la sous-traitance des services consulaires aux services les plus simples.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/"
+      }
+    ],
+    "explication": "Les consulats confient déjà à des entreprises une partie de leurs tâches. Pour les visas, ces entreprises traitent la grande majorité des demandes reçues par la France, mais l’examen des dossiers et la décision restent aux consulats. Avec cette mesure, ils ne pourraient plus leur confier que les services les plus simples.",
+    "sources": [
+      "src-senat-commission-des-finances-rapport-d-2025-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

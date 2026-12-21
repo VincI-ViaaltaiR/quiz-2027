@@ -2615,5 +2615,82 @@
     "date": "2025-11-24",
     "citation": "Le ministère met également en avant une augmentation des recettes de France Télévisions et Radio France, d'environ 35 millions d'euros, grâce à une hausse de leurs recettes publicitaires.",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-2017-01",
+    "titre": "Projet de loi ratifiant les ordonnances complétant et précisant les règles budgétaires, financières, fiscales et comptables applicables à la collectivité de Corse, portant diverses mesures institutionnelles relatives à la collectivité de Corse",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/a16-306/a16-306_mono.html",
+    "date": "2017-01-18",
+    "citation": "Il s'agit d'une « collectivité à statut particulier au sens de l'article 72 de la Constitution », qui se substitue à la collectivité territoriale de Corse et aux départements de Corse-du-Sud et de Haute-Corse.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-2022-12",
+    "titre": "Métropole de Lyon - Communes : le pari d'un destin commun",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r22-190/r22-190_mono.html",
+    "date": "2022-12-07",
+    "citation": "Une collectivité à statut particulier exerçant sur son territoire les compétences de la communauté urbaine de Lyon",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-direction-generale-des-collectivites-loc-2026-01",
+    "titre": "Un nouveau statut de l'élu local",
+    "auteur": "Direction générale des collectivités locales (collectivites-locales.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.collectivites-locales.gouv.fr/actualites/un-nouveau-statut-de-lelu-local",
+    "date": "2026-01-09",
+    "citation": "Bonification d’un trimestre de retraite par mandat complet, dans la limite de 3 trimestres",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-reponse-du-ministere-de-l-amenagem-2025-05",
+    "titre": "Protection juridique des maires de petites communes",
+    "auteur": "Sénat (réponse du ministère de l'Aménagement du territoire et de la décentralisation)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241000304.html",
+    "date": "2025-05-15",
+    "citation": "aux frais d'avocat qui pourraient résulter de la mise en oeuvre de la protection fonctionnelle",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-reponse-du-ministere-de-l-interieu-2023-09",
+    "titre": "Situations de conflit entre exercice du pouvoir de police du maire et intérêt personnel",
+    "auteur": "Sénat (réponse du ministère de l'Intérieur et des outre-mer)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/questions/base/2022/qSEQ221003361.html",
+    "date": "2023-09-14",
+    "citation": "le maire est chargé d'assurer le bon ordre, la sûreté, la sécurité et la salubrité publiques sur le territoire de la commune",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-ministere-charge-de-l-amenagement-du-ter-2022-08",
+    "titre": "Budget et dotations des collectivités locales",
+    "auteur": "Ministère chargé de l'aménagement du territoire (ecologie.gouv.fr)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/budget-dotations-collectivites-locales",
+    "date": "2022-08-10",
+    "citation": "Chaque année, il attribue aux communes, aux intercommunalités, aux départements et aux régions",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-finances-rapport-d-2025-09",
+    "titre": "Sur la délivrance des visas",
+    "auteur": "Sénat (commission des finances, rapport d'information n° 904)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-904/r24-90410.html",
+    "date": "2025-09-24",
+    "citation": "Tâches non externalisables, obligatoirement assurées par les services consulaires",
+    "verifie_le": "2026-12-21"
   }
 ]

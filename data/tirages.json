@@ -19830,5 +19830,268 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-institutions",
+    "parti": "dlf",
+    "theme": "institutions",
+    "graine": "dlf-institutions-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "ins-158",
+        "citation": "Renforcer l’autorité et améliorer le statut des maires et des élus municipaux (indemnités, renforcement des pouvoirs de police, protection fonctionnelle en cas de menaces et d’agressions).",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "00a239c1549bad2a528acf0f626764199f4d149f2ff1b7d6ac9ba7d740fce01d",
+        "tiree": true
+      },
+      {
+        "id": "ins-153",
+        "citation": "Mettre en place un statut de l’élu, incluant une formation à l’exercice du mandat, une garantie de retour à l’emploi et une garantie de retraite pour les salariés du secteur privé souhaitant s’investir dans la vie publique.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "04c780c8e12164ec949e0388999f5a2b3371792a685bd81e437bc26f8f149f82",
+        "tiree": true
+      },
+      {
+        "id": "ins-157",
+        "citation": "Mettre un terme non seulement à la dérive de création de collectivités à statut particulier qui mine, à terme, le caractère unitaire du pays définit par l’article premier de la Constitution, « La France est une République indivisible », mais aussi la nécessaire cohésion nationale.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "07bf839b44ccf05c87f1012b6c7cc5cc95aa5ec7b71d14a5e77fc00547486a28",
+        "tiree": true
+      },
+      {
+        "id": "ins-168",
+        "citation": "Limiter la sous-traitance des services consulaires aux services les plus simples.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "1ae6d43ff2906d9c672d71fd06812ca28845faf21752712c75c4ff751373f3ab",
+        "tiree": true
+      },
+      {
+        "id": "ins-164",
+        "citation": "Revaloriser les dotations de fonctionnement pour les communes de moins de 5 000 habitants en concentrant l’effort sur celles de moins de 1 000, qui ne peuvent plus entretenir leur patrimoine.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "1e5c272e64ca3977f3ea344c5a9bdc8314d8b473d37b69c6c7562efe4173f210",
+        "tiree": true
+      },
+      {
+        "id": "ins-163",
+        "citation": "Délocaliser des villes préfectures et sous-préfectures, les administrations nationales et régionales dont la présence n’est pas nécessaire dans les métropoles, qui aujourd’hui absorbent la quasi-totalité des crédits publics.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "24ca9651d2ffcb9b1d7634efc4d6db43e63498cc252c9a00dec457b00874c053",
+        "tiree": false
+      },
+      {
+        "id": "ins-169",
+        "citation": "Uniformiser la procédure d’envoi des nouveaux passeports et des nouvelles cartes d’identité par voie postale, dans tous les pays où la réception de tels documents peut être garantie.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "26d52f5230f0e281e71af8801cd7f13a7217362cb5281e3e7a32a94df8aea6ae",
+        "tiree": false
+      },
+      {
+        "id": "ins-144",
+        "citation": "Instaurer le référendum d’initiative citoyenne constituant (RIC) pour rendre les citoyens acteurs de l’élaboration des lois et maîtres de leur Constitution. Les Français pourront soumettre au référendum une modification de la loi ou de la Constitution dès qu’un million d’inscrits sur les listes électorales soutiendra leur pétition. Le scrutin sera précédé d’un débat équitable de six mois pour permettre aux votants de se forger une opinion éclairée.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "2aefe7eba90d0c3e547fda00ec3e2ef2da5815318e63e793297a8286fbe57f4a",
+        "tiree": false
+      },
+      {
+        "id": "ins-151",
+        "citation": "Imposer un casier judiciaire vierge obligatoire pour tous les élus.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "36c0941b3e32c93b41c6bc7f56ed3895c242e2c5b6c8d7080c62bd03b009711c",
+        "tiree": false
+      },
+      {
+        "id": "ins-155",
+        "citation": "Redonner au département sa clause de compétence générale, c’est-à-dire sa capacité d’action et de coordination, en liaison avec l’État, au plus proche du terrain et des citoyens.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "37d7e6a4398a6b4efac81d51ad60bc637ca2f7c95f33554e45c157cdfcae8f5a",
+        "tiree": false
+      },
+      {
+        "id": "ins-172",
+        "citation": "Conditionner l’ouverture d’une mosquée à la signature du Serment de fidélité à la République française par l’imam et le président de l’association cultuelle.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "3ed165588ac4581e7aae1e7436d155afda8d8fb6645132698e37a45e78f78994",
+        "tiree": false
+      },
+      {
+        "id": "ins-174",
+        "citation": "Fermer immédiatement toutes les associations ou lieux de culte qui refusent de signer la Charte de conformité de l’Islam.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "479eb91433cd66df116d4101e8c706d8183a93bc5246a117e8fc93cdc72de9f6",
+        "tiree": false
+      },
+      {
+        "id": "ins-173",
+        "citation": "Suspendre les aides sociales pour les personnes récidivistes qui enfreignent les principes de laïcité.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "48cd1e7693e23dac6e624ca4c23366a74e35ac24dc08007c04d20f58cc4be6b4",
+        "tiree": false
+      },
+      {
+        "id": "ins-147",
+        "citation": "Favoriser la participation des citoyens aux scrutins en conditionnant l’activation de la carte Vitale à la participation au vote.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "4f42c525c65b57d5b5aa78e7936b2b7df7e1ec77f149331588a3e75edddb417e",
+        "tiree": false
+      },
+      {
+        "id": "ins-166",
+        "citation": "Faciliter les démarches d’aménagement pour les seniors souhaitant rester dans leur logement en :\ncréant un guichet unique au niveau des préfectures pour les orienter et les informer sur les aides disponibles",
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "empreinte": "52d777ddfb0c6c1f0881d63ab55449204d0ae2af9d7bd8d00e21b5fc9f22ed4b",
+        "tiree": false
+      },
+      {
+        "id": "ins-152",
+        "citation": "Supprimer le Conseil économique, social et environnemental (CESE).",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "586fe831378afad4986d38b0b827713df79b6d08a0f27feac69ab3c552bc49c9",
+        "tiree": false
+      },
+      {
+        "id": "ins-171",
+        "citation": "Les entreprises pourront également interdire dans leur règlement intérieur le port de signes religieux ostentatoires.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "65cbce447d24058cce4ef0b1df0876fd4aafe1d704297f2a63e3e489be07798e",
+        "tiree": false
+      },
+      {
+        "id": "ins-162",
+        "citation": "Permettre sur la seule base du volontariat la fusion des communes et la fusion des départements grâce à une augmentation significative des dotations de l’État.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "74e2ebaf2c6bd52b96c1b441933fe914912d93ab9f55be3b0edd0462a4acdb8c",
+        "tiree": false
+      },
+      {
+        "id": "ins-156",
+        "citation": "Supprimer les grandes régions désincarnées et les conseils régionaux. Leurs compétences seront réparties entre les départements et l’État.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "78d87c19fad2ba1f39692812804fa79adad1f87b7f9a16d3d9dd73d3ec1db5e6",
+        "tiree": false
+      },
+      {
+        "id": "ins-159",
+        "citation": "Revoir la loi NOTRe afin de rétablir la liberté de choix des communes pour appartenir à des intercommunalités, elles-mêmes redéfinies autour de projets concrets.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "881ac8e468ea787d431c39ea06c542ff392ad14310c823a69bf196f85ca25b35",
+        "tiree": false
+      },
+      {
+        "id": "ins-178",
+        "citation": "Renforcer FranceConnect pour vous assister dans vos démarches administratives.\nAjouter une section permettant à tout Français de l’Étranger de mieux comprendre ses droits ainsi que les diverses formalités administratives à remplir en France, ou auprès de son ambassade ou consulat.\nCréer une section spécifique visant à faciliter le retour des Français expatriés sur le territoire français, en facilitant les démarches administratives précédant leur retour (impôts, scolarité, prestations sociales, etc.), et par la mise en place d’un point de contact unique leur offrant une assistance personnalisée dans les 12 mois suivant leur retour.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "8924b9fcd1db140fe61c480548ee387f3c80b3e8800b375abc65548b12a8d4b3",
+        "tiree": false
+      },
+      {
+        "id": "ins-176",
+        "citation": "Revoir la culture de l’Open source et de l’Open data de nos laboratoires et de l’État qui, intégrant nos talents mathématiques et algorithmiques, représente une perte de propriété valorisable, monétisable, au profit d’acteurs étrangers sachant en tirer parti commercialement (données exposées, entre autres, par data.gouv.fr).",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "925cab8fc469b7089f2a6d1d63b9e1846f5277bdcb4fa856e57c680a9755d726",
+        "tiree": false
+      },
+      {
+        "id": "ins-165",
+        "citation": "Améliorer le réseau des Maisons France Service, notamment par l’ouverture d’une maison dans chaque préfecture et sous-préfecture.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "992b7e6bda50ab874faebc038f1364e33a4acf614af674b3e5c0235d21fb0041",
+        "tiree": false
+      },
+      {
+        "id": "ins-160",
+        "citation": "Interdire les fusions forcées d’intercommunalités et exiger l’accord des Conseils municipaux concernés pour intégrer des regroupements qui devront correspondre à des bassins de vie que seuls les élus locaux sont capables d’apprécier.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "9cdd59876ee6ea1d5894176024e51861c3978ff39a63e3caf02157f89e465105",
+        "tiree": false
+      },
+      {
+        "id": "ins-167",
+        "citation": "Stopper les coupes budgétaires et assurer la continuité du service public à l’étranger via nos ambassades et nos consulats.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "a4196d6b2e452ccf7a11b4f068664a02e5918840be50314cd4a74cfae58e61e5",
+        "tiree": false
+      },
+      {
+        "id": "ins-149",
+        "citation": "Rendre aux communes leur autonomie en abrogeant la loi NOTRe de 2015.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "ab086cb465a17bca928f970e1481c3e20dae496d85546dd588243851f0c3d5b2",
+        "tiree": false
+      },
+      {
+        "id": "ins-154",
+        "citation": "Rémunérer les élus des assemblées en fonction de leur présence effective.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "b77655d5823f99542780f5b4c19706ac48bdfceab714faea41d61c7fc27cea1e",
+        "tiree": false
+      },
+      {
+        "id": "ins-145",
+        "citation": "Rendre le référendum obligatoire pour toute modification affectant la Constitution, l’indépendance nationale ou l’intégrité du territoire.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "bb0a8aeeb33af5cbfb2bd9eb15f8076cab6687089506d0186d90e15a72fe08ac",
+        "tiree": false
+      },
+      {
+        "id": "ins-148",
+        "citation": "Prendre en compte le vote blanc dans les résultats des élections pour respecter le sentiment populaire. Si le vote blanc est majoritaire, le scrutin est reporté et les candidats battus ne peuvent pas se représenter.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "cebb6dd42d66b043fdb762173ffa32dc509852093df70516d47b4ff5645f6152",
+        "tiree": false
+      },
+      {
+        "id": "ins-146",
+        "citation": "Revenir au septennat avec la possibilité d’un référendum révocatoire d’initiative citoyenne à mi-mandat.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "d314ab079a7746cb5c55f57220c2da102c9da0d15144e0b22daa1a16af8535ab",
+        "tiree": false
+      },
+      {
+        "id": "ins-161",
+        "citation": "Maintenir un seuil minimum de représentation au sein des Conseils communautaires nouvelle formule pour les petites communes sous-représentées aujourd’hui, puisque l’on prend aujourd’hui seulement en compte le nombre d’habitants.",
+        "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "empreinte": "d4e4366afd1134576b25dbf5a357e8fbbb78a88427e6ad3e9999794be538b281",
+        "tiree": false
+      },
+      {
+        "id": "ins-175",
+        "citation": "Recréer un écosystème de logiciels sous licences gratuites et maîtrises d’œuvre étatiques françaises (du système d’exploitation aux suites bureautiques en passant par les messageries et outils collaboratifs) et ce, d’abord pour nos administrations et le maximum de structures publiques et privées nationales.",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "dc68254af9edf30a1e851ce58662fce2df5969f9c3f9b85c2831db4dab19d385",
+        "tiree": false
+      },
+      {
+        "id": "ins-150",
+        "citation": "Supprimer les privilèges et avantages indus des anciens présidents et autres élus.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "eb21202e2d9f6607cfc98b82f252b85110650bba7784281485f698b0568d9b3e",
+        "tiree": false
+      },
+      {
+        "id": "ins-179",
+        "citation": "Faciliter la participation des Français de l’Étranger à toutes les élections.\nAugmenter le nombre de bureaux de vote.\nRéviser le mode de scrutin électronique, en lui apportant toutes les garanties de sécurité et de transparence.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "ed5e7d957210dee970ea6a5f270725e9eebf538f966be184812dbed3b7c32919",
+        "tiree": false
+      },
+      {
+        "id": "ins-170",
+        "citation": "Interdire tous les signes religieux visibles dans le service public, notamment dans les universités et les hôpitaux, et refuser tout accommodement.",
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "empreinte": "f2de0c558eab40327e283ed6d8ae0f02935462520cf7d4431a5ed3001a0a6d27",
+        "tiree": false
+      },
+      {
+        "id": "ins-177",
+        "citation": "Diminuer le nombre de parlementaires et réduire leurs indemnités de 25 % :\nPasser de 577 à 500 députés.\nPasser de 348 à 300 sénateurs.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "ffb647666a18fa0c9eb7c5e0f0eee0d1eb0220d0564aebfef045e5c23498afa5",
+        "tiree": false
+      }
+    ]
   }
 ]
