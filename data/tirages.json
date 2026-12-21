@@ -19409,5 +19409,170 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-institutions",
+    "parti": "renaissance",
+    "theme": "institutions",
+    "graine": "renaissance-institutions-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "ins-108",
+        "citation": "Gabriel Attal veut soumettre au vote des Français une réforme institutionnelle qu'il présente comme la plus importante depuis 1958.",
+        "url": "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum",
+        "empreinte": "01dcd46175d1d67d9fb8224d007737b629fe1e1ffeca520b0ee6e02efbe07232",
+        "tiree": true
+      },
+      {
+        "id": "ins-099",
+        "citation": "Le maire disposera d'un droit de veto sur la fermeture d'un service public dans sa commune.",
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+        "empreinte": "052050d99a456a67ce08272169ba9f624aa44a8fd22d215eb434dfd51318a15a",
+        "tiree": true
+      },
+      {
+        "id": "ins-098",
+        "citation": "Gabriel Attal propose d'instaurer chaque année, à date fixe, une journée référendaire sur les grands choix du pays. Les Français y répondront à plusieurs questions à choix multiples, préparées avec les citoyens, les partis politiques et les partenaires sociaux.",
+        "url": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+        "empreinte": "1e1ad2f3650e800296c1b5b4705f6f04e3f1985b6b57e15f8c20092a8899a2e8",
+        "tiree": true
+      },
+      {
+        "id": "ins-115",
+        "citation": "Recourir au référendum pour transformer la justice en profondeur si les blocages persistent.",
+        "url": "https://attalpresident.fr/programme/mesures/referendum-transformer-justice-si-blocages",
+        "empreinte": "23873c0e36cd943a8d4e02c9d75f0e263befa857a13aac6fc2d6a0e6a15b8f1e",
+        "tiree": true
+      },
+      {
+        "id": "ins-101",
+        "citation": "Gabriel Attal veut que le maire ait la maîtrise de l'attribution des logements sociaux de sa commune.",
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+        "empreinte": "31b1441bb6538c8aa277ef082d17a12285bd14eddb76edfbb9cd88c6e476939b",
+        "tiree": true
+      },
+      {
+        "id": "ins-094",
+        "citation": "Gabriel Attal veut supprimer une strate de collectivités. Les compétences seront transférées à des collectivités uniques issues de fusions.",
+        "url": "https://attalpresident.fr/programme/mesures/big-bang-territorial",
+        "empreinte": "4fd588b2ef2223b79a3134b52d65169612f25f64ef961400b54c1bb00794c6bf",
+        "tiree": false
+      },
+      {
+        "id": "ins-102",
+        "citation": "Gabriel Attal veut renforcer les pouvoirs de police du maire pour qu'il puisse agir vite contre les incivilités et les troubles à la tranquillité publique.",
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+        "empreinte": "5298086c21fae96e923a961dbf8f2aa7633bcfea63442b6405f4b0f201e2ad0d",
+        "tiree": false
+      },
+      {
+        "id": "ins-105",
+        "citation": "Chaque jeune donne un mois de son temps aux autres ou à la collectivité avant ses 25 ans, par un service civique obligatoire.",
+        "url": "https://attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes",
+        "empreinte": "65846040f521c8e4e67c2903e9aeb708c1aacdc108dce7da7b2c2d007abeebc1",
+        "tiree": false
+      },
+      {
+        "id": "ins-103",
+        "citation": "Nommer un ministre d'État chargé des Outre-mer, appuyé par un secrétariat général placé auprès du Premier ministre.",
+        "url": "https://attalpresident.fr/programme/mesures/ministre-d-etat-charge-des-outre-mer",
+        "empreinte": "6ae6863aef8a34b18eb0bc0c77686aa7a825b8d9b538c57ab513af9eb8ef966a",
+        "tiree": false
+      },
+      {
+        "id": "ins-113",
+        "citation": "Réduire le nombre de députés de 577 à 350 et celui des sénateurs de 348 à 200",
+        "url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+        "empreinte": "77cde3d404d46ed433bd7f399c0c521c69ed96bb181d1982cf44c39ccb44f68b",
+        "tiree": false
+      },
+      {
+        "id": "ins-097",
+        "citation": "Gabriel Attal veut que les hauts fonctionnaires soient formés aux réalités ultramarines.",
+        "url": "https://attalpresident.fr/programme/mesures/former-hauts-fonctionnaires-realites-ultramarines",
+        "empreinte": "7e95a511ef8fee6397b5a247ddd833c30550a4e799e841e88aad1c26e1e17618",
+        "tiree": false
+      },
+      {
+        "id": "ins-100",
+        "citation": "Gabriel Attal veut que le maire décide de ce qui se construit dans sa commune.",
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+        "empreinte": "9b187488ea0926ba9a16e19de178c6073d42bf153a9241891bca992b22318c07",
+        "tiree": false
+      },
+      {
+        "id": "ins-095",
+        "citation": "Chaque compétence sera confiée à un seul niveau de collectivité. Celui qui décide assume le financement.",
+        "url": "https://attalpresident.fr/programme/mesures/big-bang-territorial",
+        "empreinte": "a0770574eb5595e7c3f55989c1977262e64a0c8ed0ab081061d977d34635dad9",
+        "tiree": false
+      },
+      {
+        "id": "ins-104",
+        "citation": "Réduire les niveaux hiérarchiques de l'administration et donner plus d'autonomie aux chefs de terrain, comme les directeurs d'école et les présidents de tribunal, évalués sur leurs résultats.",
+        "url": "https://attalpresident.fr/programme/mesures/moins-d-echelons-chefs-de-terrain",
+        "empreinte": "afc75d3bf79575d0c6117d8287c7b4e3ddc3ca7195aab8c6e6257afb8c7c39e1",
+        "tiree": false
+      },
+      {
+        "id": "ins-110",
+        "citation": "Il veut réformer les missions et la composition du Conseil supérieur de la magistrature. Des représentants des associations de victimes y siégeront et son président sera auditionné chaque année par le Parlement.",
+        "url": "https://attalpresident.fr/programme/mesures/reformer-conseil-superieur-magistrature",
+        "empreinte": "c4dceb7ea82230ea6fed934837781c25966c188a1ea615e06af04180d3bf8777",
+        "tiree": false
+      },
+      {
+        "id": "ins-106",
+        "citation": "Un projet ne pourra plus faire l'objet que d'un seul recours, portant sur sa globalité et la décision deviendra définitive au bout de dix-huit mois au maximum.",
+        "url": "https://attalpresident.fr/programme/mesures/plafond-dix-huit-mois-procedures",
+        "empreinte": "c6336ab7824f7f390714ebc071bde454db036c1d1d4700e5ccd9145c4d87d218",
+        "tiree": false
+      },
+      {
+        "id": "ins-109",
+        "citation": "Gabriel Attal veut réformer les règles de nomination aux plus hautes fonctions de l'État pour restaurer la confiance. La réforme s'accompagne d'un « spoil system à la française » : les responsables placés à la tête des administrations recevront un mandat clair, appliquer le programme choisi par les Français.",
+        "url": "https://attalpresident.fr/programme/mesures/reforme-nominations-hautes-fonctions",
+        "empreinte": "e07e1789c2f761d4506f780a0e2db2ba81b51f10313f0c8d01354d977fb2055b",
+        "tiree": false
+      },
+      {
+        "id": "ins-114",
+        "citation": "Pour couper le robinet des normes, il veut aussi un printemps de la simplification chaque année au Parlement.",
+        "url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+        "empreinte": "e0dd1830b1538bd64f9739fc54bd3c364ea3b0d5d9c0815a9119736ff0c8434a",
+        "tiree": false
+      },
+      {
+        "id": "ins-112",
+        "citation": "si la trajectoire budgétaire dérive pendant trois années consécutives hors période de crise majeure, le Premier ministre et son gouvernement doivent présenter automatiquement leur démission.",
+        "url": "https://attalpresident.fr/programme/mesures/responsabilite-budgetaire-gouvernement",
+        "empreinte": "e40ee6137d7231bdc06a2193a8e5b7922c6fd4e58cffd1bba7ab86de2f41955a",
+        "tiree": false
+      },
+      {
+        "id": "ins-096",
+        "citation": "Gabriel Attal veut inscrire dans la Constitution un principe de rapidité, avec un délai maximal de deux mois pour répondre aux porteurs de projets, de logement ou de PME par exemple. En l'absence de réponse, le silence vaudra accord.",
+        "url": "https://attalpresident.fr/programme/mesures/delai-deux-mois-porteurs-projets",
+        "empreinte": "e58254f060e7e6eb6527749e84db83ed2c96f2d7c446860bd22a10535b9e5f0e",
+        "tiree": false
+      },
+      {
+        "id": "ins-111",
+        "citation": "Un Ministre ou un directeur d'administration centrale incapable de tenir l'enveloppe qui lui est allouée doit quitter immédiatement ses fonctions.",
+        "url": "https://attalpresident.fr/programme/mesures/responsabilite-budgetaire-gouvernement",
+        "empreinte": "f1d7de0df29f367cf39d07f3549cb60f12c44c61e198cff632aaa210bc1e555b",
+        "tiree": false
+      },
+      {
+        "id": "ins-107",
+        "citation": "Gabriel Attal veut alléger les seuils et les procédures du référendum local, pour en faire un outil courant de la décision.",
+        "url": "https://attalpresident.fr/programme/mesures/referendums-locaux-facilites",
+        "empreinte": "fc332223178e25a1d4f7fb57108cb08a2b34f59c8693328afc1a6ba0e6d72eda",
+        "tiree": false
+      }
+    ]
   }
 ]

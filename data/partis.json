@@ -1163,6 +1163,71 @@
         "titre": "Mesure : Conditionner l'aide au développement aux retours",
         "url": "https://attalpresident.fr/programme/mesures/aide-au-developpement-conditionnee-aux-retours",
         "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Instaurer une journée référendaire par an pour que les Français tranchent les grandes orientations du pays",
+        "url": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Faciliter les référendums locaux",
+        "url": "https://attalpresident.fr/programme/mesures/referendums-locaux-facilites",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Réformer les nominations aux hautes fonctions de l'État",
+        "url": "https://attalpresident.fr/programme/mesures/reforme-nominations-hautes-fonctions",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Faire du maire l'élu le plus puissant de France",
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Soumettre une réforme institutionnelle par référendum",
+        "url": "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
+        "url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Limiter à deux mois maximum le délai pour répondre à un porteur de projet",
+        "url": "https://attalpresident.fr/programme/mesures/delai-deux-mois-porteurs-projets",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Moins d'échelons, plus de pouvoir aux chefs de terrain",
+        "url": "https://attalpresident.fr/programme/mesures/moins-d-echelons-chefs-de-terrain",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Contrôler les financements étrangers des lieux de culte dès 1 000 euros",
+        "url": "https://attalpresident.fr/programme/mesures/controle-financements-etrangers-lieux-de-culte",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Un ministre d'État chargé des Outre-mer",
+        "url": "https://attalpresident.fr/programme/mesures/ministre-d-etat-charge-des-outre-mer",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Former les hauts fonctionnaires aux réalités ultramarines",
+        "url": "https://attalpresident.fr/programme/mesures/former-hauts-fonctionnaires-realites-ultramarines",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Plafonner à dix-huit mois toute procédure bloquant un projet",
+        "url": "https://attalpresident.fr/programme/mesures/plafond-dix-huit-mois-procedures",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Un mois de service civique obligatoire avant 25 ans",
+        "url": "https://attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes",
+        "empreinte": "sha256:fictif"
       }
     ]
   },

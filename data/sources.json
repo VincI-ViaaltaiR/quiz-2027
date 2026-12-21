@@ -2417,5 +2417,38 @@
     "date": "2026-01-12",
     "citation": "une procédure rénovée de regroupement, aboutissant à la création d’une « commune nouvelle »",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-2023-10",
+    "titre": "Proposition de loi visant à renforcer le rôle des maires dans l'attribution des logements sociaux",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l23-009/l23-0091.html",
+    "date": "2023-10-05",
+    "citation": "du maire ou de son représentant qui dispose d'une voix prépondérante en cas d'égalité des voix",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-assemblee-nationale-1958-10",
+    "titre": "4 octobre 1958 - La Constitution de 1958 et l'instauration de la Ve République",
+    "auteur": "Assemblée nationale",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/cinquieme-republique/la-constitution-de-1958-et-l-instauration-de-la-ve-republique",
+    "date": "1958-10-04",
+    "citation": "La Constitution, promulguée le 4 octobre 1958 et publiée au Journal officiel le lendemain, institue la Ve République.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-conseil-constitutionnel-2024-03",
+    "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+    "auteur": "Conseil constitutionnel",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+    "date": "2024-03-08",
+    "citation": "Le Président de la République, sur proposition du Gouvernement pendant la durée des sessions ou sur proposition conjointe des deux Assemblées, publiées au Journal Officiel, peut soumettre au référendum tout projet de loi portant sur l'organisation des pouvoirs publics",
+    "verifie_le": "2026-12-21"
   }
 ]

@@ -7658,5 +7658,171 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "ins-098",
+    "theme": "institutions",
+    "texte_neutre": "Organiser chaque année, à date fixe, des référendums à choix multiples sur les grands choix du pays, préparés avec citoyens, partis et partenaires sociaux.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal propose d'instaurer chaque année, à date fixe, une journée référendaire sur les grands choix du pays. Les Français y répondront à plusieurs questions à choix multiples, préparées avec les citoyens, les partis politiques et les partenaires sociaux.",
+        "url": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle"
+      }
+    ],
+    "explication": "Lors de ces référendums, les électeurs choisiraient entre plusieurs options, au lieu de répondre seulement par oui ou par non. Le vote aurait lieu chaque année à la même date, et des citoyens, les partis et les partenaires sociaux (syndicats et organisations d'employeurs) participeraient à sa préparation.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-099",
+    "theme": "institutions",
+    "texte_neutre": "Donner au maire le droit de s'opposer à la fermeture d'un service public dans sa commune, par un droit de veto.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Le maire disposera d'un droit de veto sur la fermeture d'un service public dans sa commune.",
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant"
+      }
+    ],
+    "explication": "Un droit de veto permet de bloquer une décision. Si la fermeture d'un service public était prévue dans sa commune, le maire pourrait donc s'y opposer et l'empêcher.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-101",
+    "theme": "institutions",
+    "texte_neutre": "Confier au maire la maîtrise de l'attribution des logements sociaux de sa commune.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut que le maire ait la maîtrise de l'attribution des logements sociaux de sa commune.",
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant"
+      }
+    ],
+    "explication": "Le maire déciderait à qui vont les logements sociaux de sa commune. Il participe déjà à ce choix : la commune siège à la commission du bailleur social qui attribue les logements, aux côtés d'autres membres.",
+    "sources": [
+      "src-senat-2023-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-108",
+    "theme": "institutions",
+    "texte_neutre": "Soumettre à référendum une réforme des institutions, présentée par ses auteurs comme la plus importante depuis 1958.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut soumettre au vote des Français une réforme institutionnelle qu'il présente comme la plus importante depuis 1958.",
+        "url": "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum"
+      }
+    ],
+    "explication": "Les institutions, ce sont les règles qui organisent les pouvoirs du président, du gouvernement et du Parlement. Les électeurs diraient par référendum s'ils acceptent de les réformer. L'année 1958 est celle de la Constitution actuelle, qui a fondé la Ve République.",
+    "sources": [
+      "src-assemblee-nationale-1958-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-115",
+    "theme": "institutions",
+    "texte_neutre": "Recourir au référendum pour réformer la justice en profondeur si les blocages persistent.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Recourir au référendum pour transformer la justice en profondeur si les blocages persistent.",
+        "url": "https://attalpresident.fr/programme/mesures/referendum-transformer-justice-si-blocages"
+      }
+    ],
+    "explication": "Si la réforme de la justice restait bloquée, elle serait soumise directement au vote des électeurs. La Constitution permet déjà le référendum, mais seulement sur certains sujets et selon des procédures précises.",
+    "sources": [
+      "src-conseil-constitutionnel-2024-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
