@@ -7962,5 +7962,181 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "ins-128",
+    "theme": "institutions",
+    "texte_neutre": "Permettre, sous l'autorité de l'État, d'adapter localement une règle nationale quand son application uniforme gêne inutilement un projet productif, en gardant les objectifs fixés.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Lorsque l’application uniforme d’une règle nationale entrave inutilement un projet productif, des adaptations locales pourront être décidées, sous l’autorité de l’État, afin d’atteindre les objectifs fixés sans bloquer l’activité.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 15
+      }
+    ],
+    "explication": "Une usine ou un atelier pourrait suivre une règle adaptée à sa situation locale, à condition de respecter le but de la règle nationale. L'État garderait la décision. Les préfets peuvent déjà déroger à certaines normes nationales, mais seulement pour des décisions non réglementaires, c'est-à-dire sans créer de règle générale.",
+    "sources": [
+      "src-conseil-d-etat-2022-03",
+      "src-senat-commission-des-lois-rapport-n-665-2025-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-129",
+    "theme": "institutions",
+    "texte_neutre": "Mener un audit général des agences et structures administratives, pouvant conduire à supprimer celles jugées éloignées du service public pour des raisons militantes ou idéologiques.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "un audit général des agences et structures administratives sera conduit et pourra aboutir à la suppression de celles dont l’action s’est éloignée de leur mission de service public au profit de logiques militantes ou idéologiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 15
+      }
+    ],
+    "explication": "Les agences sont des organismes publics auxquels l'État confie une mission précise, comme verser des aides ou contrôler un secteur. L'audit passerait en revue leur activité. Celles dont l'action serait jugée guidée par des idées militantes plutôt que par le service public pourraient être supprimées.",
+    "sources": [
+      "src-senat-2025-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-132",
+    "theme": "institutions",
+    "texte_neutre": "Créer pour chaque Français un assistant numérique pour ses démarches administratives, afin de les simplifier, de réduire les délais et de faciliter l'accès à l'État.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous créerons, pour chaque Français, un assistant administratif numérique - nous l’appellerons « Marianne ». Elle simplifiera les démarches, réduira les délais et rendra l’État plus accessible.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 28
+      }
+    ],
+    "explication": "Chaque Français aurait un assistant numérique pour l'aider dans ses démarches avec l'administration. Des services en ligne existent déjà : Service-Public informe sur les démarches et permet d'en faire certaines, et FranceConnect permet de se connecter à plusieurs sites publics avec un même compte.",
+    "sources": [
+      "src-senat-rapport-d-information-n-895-2025-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-133",
+    "theme": "institutions",
+    "texte_neutre": "Fournir à chaque agent public un assistant d'intelligence artificielle sécurisé, en généralisant des dispositifs engagés aux impôts (93 000 agents) ou testés auprès de 10 000 personnes.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Côté agents, chacun disposera d’un assistant IA sécurisé : nous généraliserons ce que la DGFiP engage pour ses 93 000 agents et ce que la DINUM n’expérimente aujourd’hui qu’auprès de 10 000 testeurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 28
+      }
+    ],
+    "explication": "Un assistant d'intelligence artificielle est un logiciel qui peut, par exemple, résumer un document, rédiger un brouillon ou chercher une information. « Sécurisé » veut dire que les données saisies par les agents seraient protégées. La mesure étendrait à tous les agents publics des outils déjà lancés ou testés auprès d'une partie d'entre eux.",
+    "sources": [
+      "src-assemblee-nationale-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-134",
+    "theme": "institutions",
+    "texte_neutre": "Créer un ministère de plein exercice chargé de l'intelligence artificielle, directement associé aux arbitrages économiques, administratifs, industriels et stratégiques de l'État.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous créerons un ministère de plein exercice chargé de l’intelligence artificielle, placé au cœur de l’État et directement impliqué dans les arbitrages économiques, administratifs, industriels et stratégiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 28
+      }
+    ],
+    "explication": "Un ministère de plein exercice a son propre ministre, qui ne dépend pas d'un autre membre du gouvernement. Celui-ci participerait directement aux grandes décisions de l'État sur l'économie, l'administration, l'industrie et la stratégie. L'intelligence artificielle a déjà été confiée à des membres du gouvernement, mais rattachés à un autre ministère.",
+    "sources": [
+      "src-senat-2024-10-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

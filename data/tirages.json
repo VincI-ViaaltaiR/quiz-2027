@@ -19655,5 +19655,136 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-institutions",
+    "parti": "lr",
+    "theme": "institutions",
+    "graine": "lr-institutions-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "ins-129",
+        "citation": "un audit général des agences et structures administratives sera conduit et pourra aboutir à la suppression de celles dont l’action s’est éloignée de leur mission de service public au profit de logiques militantes ou idéologiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 15,
+        "empreinte": "1335bbe23b7e0d367591d64dd9a83537c91deabbd3d5a22ffc8ea646fa73b0cb",
+        "tiree": true
+      },
+      {
+        "id": "ins-132",
+        "citation": "Nous créerons, pour chaque Français, un assistant administratif numérique - nous l’appellerons « Marianne ». Elle simplifiera les démarches, réduira les délais et rendra l’État plus accessible.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 28,
+        "empreinte": "1ba622d26fddc9994b66c30cc6168a99b89a962818806de7b6361f61cffbbe06",
+        "tiree": true
+      },
+      {
+        "id": "ins-133",
+        "citation": "Côté agents, chacun disposera d’un assistant IA sécurisé : nous généraliserons ce que la DGFiP engage pour ses 93 000 agents et ce que la DINUM n’expérimente aujourd’hui qu’auprès de 10 000 testeurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 28,
+        "empreinte": "20e813505f55d4b9e332c19e0fc25f320c24204df7bc914b8c3fbe5f0451fb15",
+        "tiree": true
+      },
+      {
+        "id": "ins-134",
+        "citation": "Nous créerons un ministère de plein exercice chargé de l’intelligence artificielle, placé au cœur de l’État et directement impliqué dans les arbitrages économiques, administratifs, industriels et stratégiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 28,
+        "empreinte": "2f07a219d9b5800b32c424d2261ac6c8e95e8707c8945e6278be80997d49048d",
+        "tiree": true
+      },
+      {
+        "id": "ins-128",
+        "citation": "Lorsque l’application uniforme d’une règle nationale entrave inutilement un projet productif, des adaptations locales pourront être décidées, sous l’autorité de l’État, afin d’atteindre les objectifs fixés sans bloquer l’activité.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 15,
+        "empreinte": "32b14d8b0e8c169ffa062d3b1627fbc302ac55f59aa51ef49250739cb0e7a9cb",
+        "tiree": true
+      },
+      {
+        "id": "ins-140",
+        "citation": "À mesure que la pression DALO s’efface, le contingent préfectoral correspondant sera progressivement restitué aux maires.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 44,
+        "empreinte": "3f003d2d136bade57da1f406873dc212b3866cefa73d077111102ef97bc45df6",
+        "tiree": false
+      },
+      {
+        "id": "ins-131",
+        "citation": "nous recentrerons la CNIL sur ses missions essentielles. Son action doit mieux distinguer ce qui protège effectivement les personnes de ce qui bloque de façon disproportionnée l’entraînement des modèles et l’innovation data en France. Un audit complet de son action sera conduit et ses priorités redéfinies. Elle concentrera ses moyens sur la protection des mineurs, des familles, des publics vulnérables et sur les abus manifestes des grandes plateformes.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 17,
+        "empreinte": "4ebec2ec43e9d5a570d4363a5dbcbbd82ebd1fda38ad16cf19f73e24c868bb45",
+        "tiree": false
+      },
+      {
+        "id": "ins-138",
+        "citation": "Lorsque la compétence est intercommunale, le maire de la commune concernée restera systématiquement le signataire final.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 13,
+        "empreinte": "561c28de30df3d1085bf5d8c31cbe56969a40f568347d8982f864cfeeee43ed6",
+        "tiree": false
+      },
+      {
+        "id": "ins-139",
+        "citation": "Les commissions d’attribution seront simplifiées et présidées par l’intercommunalité compétente en matière d’habitat, en associant bailleurs, État et communes - sauf en zones denses, où elles seront communales. Aucune attribution ne pourra être décidée sans l’avis favorable du maire.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 41,
+        "empreinte": "61311c09dc7176154bf498e4f59d22dbeb464d338a962d793f5df5270a716e76",
+        "tiree": false
+      },
+      {
+        "id": "ins-130",
+        "citation": "nous reviendrons sur la loi Sapin 2. Le délit de favoritisme ne pourra être retenu qu’en cas de comportements frauduleux intentionnels, afin de lever la paralysie actuelle des acheteurs publics.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 28,
+        "empreinte": "64b63a005e349b57c087c72d2cfb16864f8852e2526fa1007f826b9b3d3bcce4",
+        "tiree": false
+      },
+      {
+        "id": "ins-126",
+        "citation": "Les mesures nécessitant une intervention législative seront regroupées dans une loi annuelle de simplification ciblée, construite autour d’un article unique et d’annexes précisant, pour chaque suppression ou modification, la règle de référence.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 11,
+        "empreinte": "7a4115698b2dfb15f712fddfdd2e0b3999d83b9e9bb78e34b5d97d661b416daa",
+        "tiree": false
+      },
+      {
+        "id": "ins-137",
+        "citation": "Nous rationaliserons les directions des systèmes d’information ministérielles, aujourd’hui éclatées et redondantes, sous l’autorité du directeur technologique de l’État",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 36,
+        "empreinte": "981e02c3224011ba37945391e433b2626f5ef5dee5eb8c7299ce6b02d0b529ad",
+        "tiree": false
+      },
+      {
+        "id": "ins-135",
+        "citation": "Un budget de transformation numérique sera centralisé au service de tous les ministères.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 29,
+        "empreinte": "a790b15ac7fd32d44de86ee3d10c7bff1f8b84d095c96fb2d35a3df5d3ecb04d",
+        "tiree": false
+      },
+      {
+        "id": "ins-136",
+        "citation": "Le score des principaux outils de l’État sera rendu public et tenu à jour, comme une étiquette, afin que chacun sache ce que l’administration maîtrise vraiment.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 32,
+        "empreinte": "cea4df40596802642bcd86f9d6a11dc3216ad57cfb44f82166bd827c654dee57",
+        "tiree": false
+      },
+      {
+        "id": "ins-127",
+        "citation": "Enfin, la loi - y compris existante - sera recentrée sur les principes essentiels. Le reste relèvera du règlement, pour être plus aisément modifiable et adaptable.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 14,
+        "empreinte": "e76cda768841ad31cf302857d19958a3fe08b9ee3ca630c3c0e12d30a9e1a681",
+        "tiree": false
+      }
+    ]
   }
 ]

@@ -2494,5 +2494,71 @@
     "date": "2002-07-03",
     "citation": "comprend à la fois les magistrats du siège et du parquet",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-2025-07",
+    "titre": "Agencification : une méthodologie repensée pour une action publique renforcée - Rapport et annexes",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-807-1/r24-807-111.html",
+    "date": "2025-07-01",
+    "citation": "Selon le cas, l'agence aura un rôle plus ou moins étendu : organiser des appels d'offres ou des appels à manifestation d'intérêt, instruire des dossiers de demande d'aide, attribuer une aide, la verser et la contrôler",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-assemblee-nationale-2026-07",
+    "titre": "Rapport fait au nom de la commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l'indépendance de la France (Tome I)",
+    "auteur": "Assemblée nationale",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3054-t1.html",
+    "date": "2026-07-08",
+    "citation": "l’assistant IA, un outil généraliste à destination des agents, construit sur les modèles Mistral AI en environnement SecNumCloud, qui doit être déployé auprès de 10 000 agents publics en juin 2026.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-2024-10-b",
+    "titre": "Investissements coordonnés pour l'intelligence artificielle",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/questions/base/2024/qSEQ241000728.html",
+    "date": "2024-10-03",
+    "citation": "attire l'attention de Mme la secrétaire d'État auprès du ministre de l'enseignement supérieur et de la recherche, chargée de l'intelligence artificielle et du numérique",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-conseil-d-etat-2022-03",
+    "titre": "Décision n° 440871",
+    "auteur": "Conseil d'État",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-03-21/440871",
+    "date": "2022-03-21",
+    "citation": "à des normes arrêtées par l'administration pour prendre des décisions non réglementaires",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-lois-rapport-n-665-2025-05",
+    "titre": "Proposition de loi visant à renforcer et sécuriser le pouvoir préfectoral de dérogation afin d'adapter les normes aux territoires",
+    "auteur": "Sénat (commission des lois, rapport n° 665)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l24-665/l24-6656.html",
+    "date": "2025-05-28",
+    "citation": "des décisions non réglementaires relevant de leur compétence",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-rapport-d-information-n-895-2025-09",
+    "titre": "Faciliter l'accès aux services publics : restaurer le lien de confiance entre les administrations et les administrés",
+    "auteur": "Sénat (rapport d'information n° 895)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-895/r24-89510.html",
+    "date": "2025-09-16",
+    "citation": "moyen unifié d'authentification qui permet aux usagers de se connecter aux services publics avec les mêmes identifiants",
+    "verifie_le": "2026-12-21"
   }
 ]
