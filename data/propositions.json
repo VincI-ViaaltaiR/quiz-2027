@@ -7824,5 +7824,143 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "ins-116",
+    "theme": "institutions",
+    "texte_neutre": "Supprimer le Conseil économique, social et environnemental (CESE), assemblée consultative qui rend des avis au gouvernement et au Parlement.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "la suppression du CESE",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics"
+      }
+    ],
+    "explication": "Le CESE donne son avis sur des projets de loi et des questions économiques, sociales ou environnementales. Le gouvernement et le Parlement ne sont pas obligés de suivre ces avis. Comme ce conseil est inscrit dans la Constitution, il faudrait la réviser pour le supprimer.",
+    "sources": [
+      "src-conseil-constitutionnel-2024-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-118",
+    "theme": "institutions",
+    "texte_neutre": "Interdire aux magistrats de se syndiquer.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut interdire aux magistrats de se syndiquer.",
+        "url": "https://www.edouardphilippe.fr/programme/justice"
+      }
+    ],
+    "explication": "Les magistrats sont les juges et les procureurs. Ils ont aujourd'hui le droit de créer un syndicat ou d'y adhérer, pour défendre leurs intérêts professionnels. La mesure leur retirerait ce droit.",
+    "sources": [
+      "src-conseil-d-etat-2023-05",
+      "src-senat-commission-des-lois-christian-coin-2002-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-119",
+    "theme": "institutions",
+    "texte_neutre": "Faciliter la saisine directe, par les justiciables, du Conseil supérieur de la magistrature, chargé notamment de la discipline des magistrats.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "faciliter la saisine directe du Conseil supérieur de la magistrature par les justiciables",
+        "url": "https://www.edouardphilippe.fr/programme/justice"
+      }
+    ],
+    "explication": "Un justiciable est une personne concernée par une affaire en justice. Il peut déjà se plaindre du comportement d'un magistrat devant ce Conseil, à certaines conditions. La mesure rendrait cette démarche plus facile.",
+    "sources": [
+      "src-conseil-constitutionnel-2024-03",
+      "src-senat-2010-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-123",
+    "theme": "institutions",
+    "texte_neutre": "Lancer un grand plan de transformation des services publics à l'aide de l'intelligence artificielle.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut lancer un grand plan de transformation des services publics grâce à l’intelligence artificielle, pour mieux servir les Français.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+      }
+    ],
+    "explication": "L'intelligence artificielle désigne des logiciels capables, par exemple, de résumer un dossier ou de répondre à une question. L'État s'en servirait pour changer la façon de travailler des administrations. Certaines utilisent déjà ce type d'outils.",
+    "sources": [
+      "src-cour-des-comptes-2026-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

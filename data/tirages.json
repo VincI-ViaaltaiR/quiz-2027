@@ -19574,5 +19574,86 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-institutions",
+    "parti": "horizons",
+    "theme": "institutions",
+    "graine": "horizons-institutions-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "ins-116",
+        "citation": "la suppression du CESE",
+        "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+        "empreinte": "0e54fa6368592988062d8a03414707acd240cb4c0d8d44a8e56a27c90b1c7846",
+        "tiree": true
+      },
+      {
+        "id": "ins-123",
+        "citation": "Édouard Philippe veut lancer un grand plan de transformation des services publics grâce à l’intelligence artificielle, pour mieux servir les Français.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "2d88e224e07b47f39f7f9e83d28052d3a1d26c282b7eef8365dd0d103f579d73",
+        "tiree": true
+      },
+      {
+        "id": "ins-118",
+        "citation": "Édouard Philippe veut interdire aux magistrats de se syndiquer.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "3be3cb2c1ad6e6d2abbfd8712fc3b3de728013009efbc03e9d92cc400fcda7ac",
+        "tiree": true
+      },
+      {
+        "id": "ins-125",
+        "citation": "confier aux maires la responsabilité pleine et entière de mettre en place ou non l’encadrement des loyers, d’attribuer les logements sociaux, de distribuer les aides à la rénovation énergétique et les aides à la pierre",
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "empreinte": "6805c2c6355c5de5df60c668a9711e14e0293ba39a7aa3d27731c59f0e50bea6",
+        "tiree": true
+      },
+      {
+        "id": "ins-119",
+        "citation": "faciliter la saisine directe du Conseil supérieur de la magistrature par les justiciables",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "6e4a65d4d080ceaa9ada34ea3cc8b0005879901031be497aa2ad1bb208b09945",
+        "tiree": true
+      },
+      {
+        "id": "ins-120",
+        "citation": "doter les chefs de juridiction d’un pouvoir disciplinaire de premier niveau",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "78344daf6f913d377017b197b7f5dc8972349c46d7625c17829a1db6c1b9a362",
+        "tiree": false
+      },
+      {
+        "id": "ins-122",
+        "citation": "Le retour des juges de paix : une justice civile plus rapide et plus proche.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "7ca88b1db9df2a3d751cf219702566cba6849ea47519c66595fb1b6d17abb2df",
+        "tiree": false
+      },
+      {
+        "id": "ins-117",
+        "citation": "supprimer la Commission nationale du débat public (CNDP)",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "9c2097773d34eba316954d5a926593a00ff07540fd3f5ff5e2a32f0e8852dacb",
+        "tiree": false
+      },
+      {
+        "id": "ins-124",
+        "citation": "Édouard Philippe veut une première réponse de la MDPH sous deux mois, puis une décision définitive sous trois mois, sauf situation exceptionnellement complexe et motivée.",
+        "url": "https://www.edouardphilippe.fr/programme/handicap",
+        "empreinte": "bc2158fc423d114afbd936a944e9d786087a486f9243faf41d116237e9181748",
+        "tiree": false
+      },
+      {
+        "id": "ins-121",
+        "citation": "Édouard Philippe veut revoir la formation et la sélection des magistrats, et ouvrir davantage la profession à des personnes qui ont déjà exercé d’autres métiers du droit comme les avocats par exemple.",
+        "url": "https://www.edouardphilippe.fr/programme/justice",
+        "empreinte": "e3df77092a6c0ebbf9e329e2137508546f2807c77945c0e2c362eb8ee52f339e",
+        "tiree": false
+      }
+    ]
   }
 ]

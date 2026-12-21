@@ -2450,5 +2450,49 @@
     "date": "2024-03-08",
     "citation": "Le Président de la République, sur proposition du Gouvernement pendant la durée des sessions ou sur proposition conjointe des deux Assemblées, publiées au Journal Officiel, peut soumettre au référendum tout projet de loi portant sur l'organisation des pouvoirs publics",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-2010-04",
+    "titre": "Projet de loi organique relatif à l'application de l'article 65 de la Constitution (texte de la commission n° 393, 2009-2010)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/leg/pjl09-393.html",
+    "date": "2010-04-07",
+    "citation": "ne peut être présentée après l'expiration d'un délai d'un an",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-cour-des-comptes-2026-01",
+    "titre": "France Travail et l'intelligence artificielle",
+    "auteur": "Cour des comptes",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ccomptes.fr/fr/publications/france-travail-et-lintelligence-artificielle",
+    "date": "2026-01-08",
+    "citation": "En 2025, plus de la moitié de ses agents déclarent recourir à des outils d’IA.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-conseil-d-etat-2023-05",
+    "titre": "Avis sur un projet de loi organique relatif à l'ouverture, la modernisation et la responsabilité de la magistrature",
+    "auteur": "Conseil d'État",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://conseil-etat.fr/avis-consultatifs/derniers-avis-rendus/au-gouvernement/avis-sur-un-projet-de-loi-organique-relatif-a-l-ouverture-la-modernisation-et-la-responsabilite-de-la-magistrature",
+    "date": "2023-05-03",
+    "citation": "le droit syndical est garanti aux magistrats qui peuvent librement créer des organisations syndicales, y adhérer et y exercer des mandats",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-lois-christian-coin-2002-07",
+    "titre": "L'évolution des métiers de la justice",
+    "auteur": "Sénat, commission des lois (Christian Cointat, rapporteur)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r01-345/r01-34519.html",
+    "date": "2002-07-03",
+    "citation": "comprend à la fois les magistrats du siège et du parquet",
+    "verifie_le": "2026-12-21"
   }
 ]
