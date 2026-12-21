@@ -8555,5 +8555,177 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eur-111",
+    "theme": "europe",
+    "texte_neutre": "Préparer les conditions d'un retour du Royaume-Uni dans l'Union européenne, si les Britanniques le souhaitent et dans le respect des règles de l'Union.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal veut ouvrir une nouvelle étape entre l'Union européenne et le Royaume-Uni, avec un objectif clair : préparer les conditions d'une future réadhésion. Elle devra être voulue par les Britanniques eux-mêmes et respecter les règles de l'Union.",
+        "url": "https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne"
+      }
+    ],
+    "explication": "Le Royaume-Uni a quitté l'Union européenne en 2020. S'il voulait revenir, il devrait déposer une candidature comme tout autre pays, négocier son adhésion, puis obtenir l'accord de tous les États membres.",
+    "sources": [
+      "src-senat-rapport-n-340-2019-2020-2020-02",
+      "src-senat-projet-de-loi-n-9-2018-2019-citant-2018-10",
+      "src-assemblee-nationale-rapport-n-588-citant-2013-01"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-112",
+    "theme": "europe",
+    "texte_neutre": "Dépasser la règle de l'unanimité dans l'Union européenne, pour que les États volontaires puissent avancer ensemble, thème par thème.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Gabriel Attal propose de dépasser la règle de l'unanimité, qui conduit trop souvent à des compromis minimaux, pour bâtir une « Europe des coalitions » : les États volontaires avancent ensemble, thème par thème.",
+        "url": "https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne"
+      }
+    ],
+    "explication": "Pour certaines décisions européennes, comme la fiscalité ou la politique étrangère, un seul pays peut tout bloquer en votant contre. Ici, les pays d'accord entre eux avanceraient sans attendre les autres. Les traités européens le permettent déjà sous conditions, avec les « coopérations renforcées ».",
+    "sources": [
+      "src-senat-rapport-d-information-n-885-2022-2-2023-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-118",
+    "theme": "europe",
+    "texte_neutre": "Créer une agence internationale de l'intelligence artificielle, chargée de prévenir les risques que cette technologie pose pour la sécurité mondiale.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Il veut aussi créer une agence internationale de l'IA pour en prévenir les risques de sécurité globale.",
+        "url": "https://attalpresident.fr/programme/mesures/regulation-internationale-ia"
+      }
+    ],
+    "explication": "Cette agence réunirait plusieurs pays autour des dangers que l'intelligence artificielle peut représenter pour la sécurité mondiale, par exemple son usage dans des cyberattaques. Sa création demanderait un accord entre les États qui voudraient y participer.",
+    "sources": [
+      "src-office-parlementaire-d-evaluation-des-ch-2024-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-119",
+    "theme": "europe",
+    "texte_neutre": "Utiliser les avoirs russes gelés en Europe, plus de 200 milliards d'euros, pour financer le soutien à l'Ukraine et sa reconstruction.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Mobiliser les plus de 200 milliards d'euros d'avoirs russes gelés en Europe pour financer le soutien à l'Ukraine et sa reconstruction.",
+        "url": "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles"
+      }
+    ],
+    "explication": "Ces avoirs sont surtout des réserves de la banque centrale russe, bloquées en Europe depuis l'invasion de l'Ukraine en 2022. L'Union européenne utilise déjà une partie des revenus que produit cet argent pour aider l'Ukraine. La mesure porte sur les avoirs eux-mêmes.",
+    "sources": [
+      "src-assemblee-nationale-commission-des-finan-2026-05"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-121",
+    "theme": "europe",
+    "texte_neutre": "Créer une loi Egalim à l'échelle européenne pour lutter contre les contournements.",
+    "origines": [
+      {
+        "parti": "renaissance",
+        "citation": "Il veut aussi une loi Egalim européenne contre les contournements.",
+        "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles"
+      }
+    ],
+    "explication": "En France, les lois Egalim encadrent les négociations entre agriculteurs, industriels et supermarchés, pour mieux protéger le revenu des agriculteurs. Certains distributeurs négocient leurs achats depuis un autre pays européen, ce qui peut leur permettre d'échapper à ces règles. Une loi européenne fixerait un cadre commun à tous les pays de l'Union.",
+    "sources": [
+      "src-assemblee-nationale-commission-des-affai-2024-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

@@ -300,6 +300,11 @@
         "empreinte": "sha256:fictif"
       },
       {
+        "titre": "Programme complet en PDF (72 pages, 10 décembre 2026)",
+        "url": "https://doc.attal.app/programme.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
         "titre": "Chantier éducation",
         "url": "https://attalpresident.fr/programme/education",
         "empreinte": "sha256:fictif"
@@ -1227,6 +1232,36 @@
       {
         "titre": "Mesure : Un mois de service civique obligatoire avant 25 ans",
         "url": "https://attalpresident.fr/programme/mesures/mois-engagement-civique-jeunes",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Bâtir les États-Unis d'Europe",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Préparer le retour du Royaume-Uni dans l'Union européenne",
+        "url": "https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Les matières premières au cœur de notre diplomatie",
+        "url": "https://attalpresident.fr/programme/mesures/matieres-premieres-diplomatie",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Mener une politique européenne commune de l'intelligence artificielle",
+        "url": "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Multiplier par sept la puissance de calcul européenne pour la porter à vingt pour cent du niveau mondial",
+        "url": "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Mesure : Créer une agence internationale de l'IA et des règles communes",
+        "url": "https://attalpresident.fr/programme/mesures/regulation-internationale-ia",
         "empreinte": "sha256:fictif"
       }
     ]

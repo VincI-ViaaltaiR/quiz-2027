@@ -20825,5 +20825,149 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "renaissance-europe",
+    "parti": "renaissance",
+    "theme": "europe",
+    "graine": "renaissance-europe-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "eur-112",
+        "citation": "Gabriel Attal propose de dépasser la règle de l'unanimité, qui conduit trop souvent à des compromis minimaux, pour bâtir une « Europe des coalitions » : les États volontaires avancent ensemble, thème par thème.",
+        "url": "https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne",
+        "empreinte": "020a11ae6f8370e16c908f3ae85f1a10cf7a7f0e327638af8a4b03ee34c7dbbe",
+        "tiree": true
+      },
+      {
+        "id": "eur-118",
+        "citation": "Il veut aussi créer une agence internationale de l'IA pour en prévenir les risques de sécurité globale.",
+        "url": "https://attalpresident.fr/programme/mesures/regulation-internationale-ia",
+        "empreinte": "098890f1dc37d333efb40b47873a13158162362293582357ab5f4877985cea5c",
+        "tiree": true
+      },
+      {
+        "id": "eur-111",
+        "citation": "Gabriel Attal veut ouvrir une nouvelle étape entre l'Union européenne et le Royaume-Uni, avec un objectif clair : préparer les conditions d'une future réadhésion. Elle devra être voulue par les Britanniques eux-mêmes et respecter les règles de l'Union.",
+        "url": "https://attalpresident.fr/programme/mesures/retour-royaume-uni-union-europeenne",
+        "empreinte": "1f832351dc7cd17dea3a01b1a79f5f2f9a0c4f3fea85674f4e9ed09b4f77fcb9",
+        "tiree": true
+      },
+      {
+        "id": "eur-121",
+        "citation": "Il veut aussi une loi Egalim européenne contre les contournements.",
+        "url": "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles",
+        "empreinte": "25fb832a684571249019a1cf3567bcf33eab2d421cc71e61c91f83c2656f7aea",
+        "tiree": true
+      },
+      {
+        "id": "eur-119",
+        "citation": "Mobiliser les plus de 200 milliards d'euros d'avoirs russes gelés en Europe pour financer le soutien à l'Ukraine et sa reconstruction.",
+        "url": "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles",
+        "empreinte": "375912fd30213180bdaf1e0b47856249c555f3e7b1eb0047c4b3e07c27f39b9a",
+        "tiree": true
+      },
+      {
+        "id": "eur-110",
+        "citation": "Les citoyens élisent directement le président des États-Unis d'Europe.",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "38cd63b1cf2839ea1c214a86b851660abb1c181cab05f73277af3eceb7183049",
+        "tiree": false
+      },
+      {
+        "id": "eur-115",
+        "citation": "Il demande aussi une révision en profondeur de l'AI Act, qui freine nos entreprises face à leurs concurrentes américaines et chinoises.",
+        "url": "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune",
+        "empreinte": "3ff746e650249bebaa1cce64b58a79fe85834a3853d3dab6db29e9d1146ffa6c",
+        "tiree": false
+      },
+      {
+        "id": "eur-114",
+        "citation": "Gabriel Attal propose une politique IA commune, la PIAC, bâtie sur le modèle de la politique agricole commune et financée par le budget européen et un endettement commun.",
+        "url": "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune",
+        "empreinte": "57d85a08eb4e87696e045929d2ed9a93799013551c1b8fb991bf4979e709f469",
+        "tiree": false
+      },
+      {
+        "id": "eur-106",
+        "citation": "Ils auront un budget commun, avec un Trésor européen capable d'emprunter pour financer les grands projets.",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "583ad91220020370209fd4eb6a5738215f2ee56144927c0e7804ce7130525056",
+        "tiree": false
+      },
+      {
+        "id": "eur-108",
+        "citation": "Ils mèneront une seule politique industrielle, avec une commande publique massive et une préférence européenne assumée et concentreront leurs forces sur douze grands projets technologiques, de l'intelligence artificielle à l'espace et à la santé.",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "5f5bd2b2879fc9f513c3468bd07ae34d33fb7eb275feb0470389f185b59ee702",
+        "tiree": false
+      },
+      {
+        "id": "eur-104",
+        "citation": "Engager une fusion économique, technologique et écologique avec un noyau dur de pays européens volontaires.",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "6e6a16dd235f3c0825a479197d2887d727d5639ef91db76d3abae10158276d80",
+        "tiree": false
+      },
+      {
+        "id": "eur-116",
+        "citation": "Multiplier par sept la puissance de calcul européenne pour la porter à vingt pour cent du niveau mondial",
+        "url": "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne",
+        "empreinte": "7c1fb46e4b80597c09e8be63136d47bc05a159e245207db3fb240cf16c16912a",
+        "tiree": false
+      },
+      {
+        "id": "eur-122",
+        "citation": "Il veut aussi des aides de la PAC réservées à ceux qui travaillent la terre, pas seulement calculées à l'hectare.",
+        "url": "https://attalpresident.fr/programme/mesures/pac-moyens-renforces",
+        "empreinte": "8f56bade670bfe0e3dbab946829b4f3947b6751f036b076a289edf2610735550",
+        "tiree": false
+      },
+      {
+        "id": "eur-117",
+        "citation": "Gabriel Attal défend une régulation internationale de l'IA, sur le modèle de la coopération construite pour le nucléaire, pour fixer des règles communes sans entraver l'innovation.",
+        "url": "https://attalpresident.fr/programme/mesures/regulation-internationale-ia",
+        "empreinte": "9da47bd2939517ab77e151007af04e19b0bc602a7ea17ab3d86367db4f2be26e",
+        "tiree": false
+      },
+      {
+        "id": "eur-105",
+        "citation": "Cette économie européenne unique ne comptera aucune barrière intérieure. Les pays volontaires feront converger leurs principaux impôts, se doteront d'un droit du travail commun et d'un droit des affaires unique, fusionneront les banques et les opérateurs télécoms et unifieront les normes agricoles et économiques.",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "9ec490012a9ba045ee047ecc1e995b9a4a658adeb918dab99893e4a1ef9f8c18",
+        "tiree": false
+      },
+      {
+        "id": "eur-113",
+        "citation": "Gabriel Attal veut intégrer l'accès aux matières stratégiques à la politique diplomatique et à la politique de développement de la France.",
+        "url": "https://attalpresident.fr/programme/mesures/matieres-premieres-diplomatie",
+        "empreinte": "ab1fdc4eed3dc58168910265f642f00e58610082bfa88ff1b77326447d1a6336",
+        "tiree": false
+      },
+      {
+        "id": "eur-120",
+        "citation": "Gabriel Attal veut poursuivre le soutien à l'Ukraine",
+        "url": "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles",
+        "empreinte": "ce1ca180750599e5a398f437f4d65894da8ce8a861a399201696f4e1b1709cf3",
+        "tiree": false
+      },
+      {
+        "id": "eur-107",
+        "citation": "Ils construiront une union bancaire, une union des marchés de capitaux, un régulateur et un produit d'épargne européens.",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "d27bc965f6f1d963a7bd6a50ca38f53f4ad206d830de6d7143fa3dc4b104d5d9",
+        "tiree": false
+      },
+      {
+        "id": "eur-109",
+        "citation": "Les États-Unis d'Europe bâtiront un « éco-continent » : interconnexions et stockage de l'énergie, sécurité des approvisionnements, économie circulaire et dette commune pour financer l'adaptation au dérèglement climatique.",
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "empreinte": "eb0896599ebe82784ff72a31e8ecf7c121cb8860263053d460012a1c86359e8c",
+        "tiree": false
+      }
+    ]
   }
 ]

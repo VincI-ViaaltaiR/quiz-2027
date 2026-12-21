@@ -2791,5 +2791,82 @@
     "date": "2014-09-01",
     "citation": "une mission globale ayant pour objet la construction ou la transformation, l'entretien, la maintenance, l'exploitation ou la gestion d'ouvrages, d'équipements ou de biens immatériels nécessaires au service public, ainsi que tout ou partie de leur financement",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-rapport-n-340-2019-2020-2020-02",
+    "titre": "Proposition de résolution en application de l'article 73 quinquies du Règlement, relative au mandat de négociation en vue d'un nouveau partenariat Union européenne-Royaume-Uni",
+    "auteur": "Sénat (rapport n° 340, 2019-2020)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l19-340/l19-340_mono.html",
+    "date": "2020-02-19",
+    "citation": "Le retrait du Royaume-Uni de l'Union européenne étant effectif depuis le 31 janvier 2020,",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-projet-de-loi-n-9-2018-2019-citant-2018-10",
+    "titre": "Mesures de préparation au retrait du Royaume-Uni de l'UE",
+    "auteur": "Sénat (projet de loi n° 9, 2018-2019, citant l'article 50 du traité sur l'Union européenne)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/leg/pjl18-009.html",
+    "date": "2018-10-03",
+    "citation": "Si l'État qui s'est retiré de l'Union demande à adhérer à nouveau, sa demande est soumise à la procédure visée à l'article 49.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-assemblee-nationale-rapport-n-588-citant-2013-01",
+    "titre": "Rapport sur le projet de loi autorisant la ratification du traité relatif à l'adhésion de la République de Croatie à l'Union européenne",
+    "auteur": "Assemblée nationale (rapport n° 588, citant l'article 49 du traité sur l'Union européenne)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/14/rapports/r0588.asp",
+    "date": "2013-01-16",
+    "citation": "est soumis à la ratification par tous les États contractants",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-rapport-d-information-n-885-2022-2-2023-07",
+    "titre": "Comment donner suite à la Conférence sur l'avenir de l'Europe ?",
+    "auteur": "Sénat (rapport d'information n° 885, 2022-2023)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r22-885/r22-885_mono.html",
+    "date": "2023-07-12",
+    "citation": "Selon le traité de Lisbonne, les coopérations renforcées ne peuvent être lancées qu'en dernier ressort et doivent associer au moins neuf des États membres.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-office-parlementaire-d-evaluation-des-ch-2024-11",
+    "titre": "ChatGPT, et après ? Bilan et perspectives de l'intelligence artificielle",
+    "auteur": "Office parlementaire d'évaluation des choix scientifiques et technologiques (Sénat, rapport n° 170, 2024-2025)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r24-170/r24-170_mono.html",
+    "date": "2024-11-28",
+    "citation": "L'IA facilite les attaques à grande échelle, à travers la création de logiciels malveillants ou la capture de données sensibles.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-des-finan-2026-05",
+    "titre": "Rapport sur la proposition de loi instituant un mécanisme de saisie des avoirs souverains étrangers gelés (n° 1706)",
+    "auteur": "Assemblée nationale (commission des finances, rapport n° 2756)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B2756.html",
+    "date": "2026-05-06",
+    "citation": "sur l’utilisation des recettes exceptionnelles générées par les avoirs de la Banque centrale de la fédération de Russie",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-assemblee-nationale-commission-des-affai-2024-12",
+    "titre": "Rapport sur la proposition de résolution européenne visant à créer un cadre européen pour les relations contractuelles entre les centrales d'achat de la grande distribution et les producteurs (n° 619)",
+    "auteur": "Assemblée nationale (commission des affaires européennes, rapport n° 716)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B0716.html",
+    "date": "2024-12-11",
+    "citation": "Or, lorsque ces centrales d'achat sont établies à l'étranger, le plus souvent en Belgique ou en Espagne, la négociation peut simplement s'affranchir des règles mises en place par les lois Egalim.",
+    "verifie_le": "2026-12-21"
   }
 ]
