@@ -2571,5 +2571,49 @@
     "date": "2008-06-19",
     "citation": "que ces dispositions, comme l'ensemble des droits et devoirs définis dans la Charte de l'environnement, ont valeur constitutionnelle",
     "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-finances-rapport-n-2024-10",
+    "titre": "Proposition de loi organique portant réforme du financement de l'audiovisuel public",
+    "auteur": "Sénat, commission des finances (rapport n° 40, 2024-2025, Jean-Raymond Hugonet)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l24-040/l24-040_mono.html",
+    "date": "2024-10-16",
+    "citation": "Le principe constitutionnel d'annualité budgétaire implique que le Parlement vote annuellement le montant des ressources accordées aux sociétés d'audiovisuel public : il n'est pas possible d'envisager une trajectoire pluriannuelle contraignante sans révision constitutionnelle.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-finances-alain-marc-2026-11",
+    "titre": "Projet de loi de finances pour 2027 : Médias, livre et industries culturelles",
+    "auteur": "Sénat, commission des finances (Alain Marc)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l26-156-319/l26-156-319_mono.html",
+    "date": "2026-11-19",
+    "citation": "Nous avons adopté il y a deux ans la loi organique portant réforme du financement de l'audiovisuel public, modifiant la loi organique relative aux lois de finances afin de permettre aux sociétés d'audiovisuel public de bénéficier de l'affectation d'un montant d'impôt d'État, en l'occurrence la TVA.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-de-la-culture-rapport-n-2023-06",
+    "titre": "Proposition de loi relative à la réforme de l'audiovisuel public et à la souveraineté audiovisuelle",
+    "auteur": "Sénat, commission de la culture (rapport n° 693, 2022-2023, Jean-Raymond Hugonet)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l22-693/l22-693_mono.html",
+    "date": "2023-06-07",
+    "citation": "Radio France est déjà soumis à un plafonnement qui ne tient toutefois pas compte des supports digitaux, tandis que France Télévisions a pour seule obligation de ne pas faire de publicité après 20 heures, une contrainte que l'entreprise contourne en multipliant les parrainages avant 21 heures.",
+    "verifie_le": "2026-12-21"
+  },
+  {
+    "id": "src-senat-commission-des-finances-jean-raymo-2025-11",
+    "titre": "Projet de loi de finances pour 2026 : Médias, livre et industries culturelles",
+    "auteur": "Sénat, commission des finances (Jean-Raymond Hugonet)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l25-139-318/l25-139-318_mono.html",
+    "date": "2025-11-24",
+    "citation": "Le ministère met également en avant une augmentation des recettes de France Télévisions et Radio France, d'environ 35 millions d'euros, grâce à une hausse de leurs recettes publicitaires.",
+    "verifie_le": "2026-12-21"
   }
 ]

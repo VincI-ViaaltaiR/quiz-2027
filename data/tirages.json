@@ -19805,5 +19805,30 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "pcf-institutions",
+    "parti": "pcf",
+    "theme": "institutions",
+    "graine": "pcf-institutions-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "ins-142",
+        "citation": "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "35103eed1f85ec5e6ed949769010e800e194af0349c139e38ef514f6fca0f724",
+        "tiree": true
+      },
+      {
+        "id": "ins-143",
+        "citation": "défend une télévision et une radio publiques qui investissent dans des programmes accessibles à tous, avec moins de publicité",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "d29c3c7244db30e362b8c4ff52738f8dec0abd201ac3ab5d3c00e31907623a7f",
+        "tiree": true
+      }
+    ]
   }
 ]

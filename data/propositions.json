@@ -8174,5 +8174,75 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "ins-142",
+    "theme": "institutions",
+    "texte_neutre": "Augmenter le financement de France Télévisions et de Radio France, et le garantir dans la durée, sans qu'il dépende du budget voté chaque année.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "Depuis la suppression de la redevance télé, ces chaînes et ces radios publiques sont financées par une part de la TVA, dont le montant est voté chaque année par le Parlement. La mesure augmenterait cet argent et le fixerait pour plusieurs années, afin que France Télévisions et Radio France connaissent leurs moyens à l'avance.",
+    "sources": [
+      "src-senat-commission-des-finances-rapport-n-2024-10",
+      "src-senat-commission-des-finances-alain-marc-2026-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "ins-143",
+    "theme": "institutions",
+    "texte_neutre": "Faire investir la télévision et la radio publiques dans des programmes accessibles à tous, et y réduire la publicité.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "défend une télévision et une radio publiques qui investissent dans des programmes accessibles à tous, avec moins de publicité",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "La publicité est déjà limitée sur les chaînes et les radios publiques, par exemple en soirée sur France Télévisions. La mesure la réduirait davantage. Comme la publicité rapporte de l'argent à ces médias, en diffuser moins diminuerait cette recette.",
+    "sources": [
+      "src-senat-commission-de-la-culture-rapport-n-2023-06",
+      "src-senat-commission-des-finances-jean-raymo-2025-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
