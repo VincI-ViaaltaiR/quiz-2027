@@ -9173,5 +9173,146 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eur-153",
+    "theme": "europe",
+    "texte_neutre": "Donner la priorité au droit français sur le droit européen.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Rétablir la primauté du droit national sur le droit européen pour redonner vie à notre démocratie.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/"
+      }
+    ],
+    "explication": "Aujourd'hui, quand une loi française contredit une règle de l'Union européenne, le juge applique la règle européenne. La mesure inverserait cet ordre : en cas de conflit, la loi française l'emporterait.",
+    "sources": [
+      "src-conseil-d-etat-2017-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-160",
+    "theme": "europe",
+    "texte_neutre": "Reconstruire un corps diplomatique professionnel et donner au ministère des Affaires étrangères les moyens de mener une diplomatie politique et économique.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Affirmer notre outil diplomatique tout d’abord en rebâtissant un corps diplomatique professionnel, solide et efficace et en assurant au ministère des Affaires étrangères les moyens nécessaires pour conduire une diplomatie active, tant politique qu’économique.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/"
+      }
+    ],
+    "explication": "Une réforme récente a fermé deux corps de diplomates à tout nouveau recrutement. Les diplomates qui le choisissent passent dans le corps des administrateurs de l'État, commun à la haute fonction publique ; les autres restent dans leur ancien corps. La mesure recréerait un corps propre aux diplomates et donnerait plus de moyens au ministère des Affaires étrangères.",
+    "sources": [
+      "src-senat-2022-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-163",
+    "theme": "europe",
+    "texte_neutre": "Défendre la souveraineté de la Grèce et de Chypre pour stabiliser la Méditerranée orientale.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Défendre la souveraineté de la Grèce et de Chypre pour stabiliser la Méditerranée orientale.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/"
+      }
+    ],
+    "explication": "La France soutiendrait la Grèce et Chypre lorsque leurs frontières, notamment maritimes, sont contestées dans l'est de la Méditerranée. Elle a déjà signé avec la Grèce un partenariat stratégique en matière de défense et de sécurité.",
+    "sources": [
+      "src-ministere-de-l-europe-et-des-affaires-et-2026-10"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-170",
+    "theme": "europe",
+    "texte_neutre": "Multiplier les partenariats bilatéraux avec les pays d'Amérique latine et nouer des alliances stratégiques avec des pays comme le Brésil ou le Mexique.",
+    "origines": [
+      {
+        "parti": "dlf",
+        "citation": "Multiplier les partenariats bilatéraux avec les pays d’Amérique latine et bâtir une nouvelle vision stratégique et mondiale autour d’alliances avec des pays comme le Brésil ou le Mexique",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/"
+      }
+    ],
+    "explication": "Un partenariat bilatéral est un accord passé directement entre deux pays. La France en signerait davantage avec les pays d'Amérique latine et chercherait des alliances durables avec des pays comme le Brésil, avec lequel elle a déjà un partenariat stratégique, ou le Mexique.",
+    "sources": [
+      "src-presidence-de-la-republique-2024-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

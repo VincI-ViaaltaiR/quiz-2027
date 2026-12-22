@@ -21229,5 +21229,233 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "dlf-europe",
+    "parti": "dlf",
+    "theme": "europe",
+    "graine": "dlf-europe-2026-12-22",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-22",
+    "extraits": [
+      {
+        "id": "eur-163",
+        "citation": "Défendre la souveraineté de la Grèce et de Chypre pour stabiliser la Méditerranée orientale.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "0ad3a1b24b3e6b72464e5a94480867cb5138410300c3650dc4b6f7a9f1146673",
+        "tiree": true
+      },
+      {
+        "id": "eur-152",
+        "citation": "Supprimer la contribution nette de la France et la réattribuer à des secteurs clés de notre pays : agriculture, santé, pouvoir d’achat. Nous donnons 25 milliards d’euros par an au budget de l’UE et ne récupérons que 15 milliards (dont 9 de la PAC), soit 10 milliards de contribution nette de la France !",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "empreinte": "1916422f0aff1cc57779227d654b581360d91b48a11bca036c2d0f133cf6f809",
+        "tiree": true
+      },
+      {
+        "id": "eur-160",
+        "citation": "Affirmer notre outil diplomatique tout d’abord en rebâtissant un corps diplomatique professionnel, solide et efficace et en assurant au ministère des Affaires étrangères les moyens nécessaires pour conduire une diplomatie active, tant politique qu’économique.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "1b362bdc650684d2efc981b2a1083f4dfe24fbf3fc3f7f54f953e4de305ba0df",
+        "tiree": true
+      },
+      {
+        "id": "eur-170",
+        "citation": "Multiplier les partenariats bilatéraux avec les pays d’Amérique latine et bâtir une nouvelle vision stratégique et mondiale autour d’alliances avec des pays comme le Brésil ou le Mexique",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "232b7c3c984eb623ee74d3676e2129ea1e157430cfeb68895b0951bad6138678",
+        "tiree": true
+      },
+      {
+        "id": "eur-153",
+        "citation": "Rétablir la primauté du droit national sur le droit européen pour redonner vie à notre démocratie.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "empreinte": "24c8c7a088100b1ae948f2b1965cd2de2bdb05e7e0e0e055f30da74026e7dac7",
+        "tiree": true
+      },
+      {
+        "id": "eur-155",
+        "citation": "En finir avec le portefeuille numérique, le carnet de santé numérique, le permis de conduire numérique et l’euro numérique.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "empreinte": "28476f6ff4e201095533cb8db42ff6005e4856c87b9fcc1eb166126d940afdde",
+        "tiree": false
+      },
+      {
+        "id": "eur-172",
+        "citation": "placer l’AFD sous le contrôle direct du ministre des Affaires étrangères",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "284e48beb6bcc2f92769e51980430e13b1e2b3f8b18585077cf24b6acb714982",
+        "tiree": false
+      },
+      {
+        "id": "eur-174",
+        "citation": "Renforcer les partenariats entre RFI, France 24 et TV5 Monde, pour créer un grand média de la francophonie qui ferait résonner la culture française dans le monde entier.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "2a04e931240f04d43cdad57fed8dfb73ae4b7161d2db46ccba2467c302e26e9d",
+        "tiree": false
+      },
+      {
+        "id": "eur-179",
+        "citation": "Émuler une coopération stratégique avec les pays francophones, notamment africains, pour enrichir les sources de données et favoriser une synergie de développement alternative au tout asiatique ou américain.",
+        "url": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+        "empreinte": "333441d9847298463f5a07712ba9ea08b6af7f80645b3156b5d7f30d81575c26",
+        "tiree": false
+      },
+      {
+        "id": "eur-151",
+        "citation": "La France, si le peuple l’accepte par référendum, quittera l’Union européenne.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "empreinte": "4869776b6f34d50142f243d0d53f0f1e1bc876d757f5c83a097eeacea155102e",
+        "tiree": false
+      },
+      {
+        "id": "eur-178",
+        "citation": "Sortir de l’Union européenne pour rapatrier nos compétences au niveau national, seul cadre de l’exercice de notre démocratie.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "4c15d1ec979f95ab144aef6ca0e9d22ba34554c4c3a54ebc074ff1ab6dc0d641",
+        "tiree": false
+      },
+      {
+        "id": "eur-154",
+        "citation": "Préserver les libertés individuelles fondamentales en annulant l’application nationale des projets de surveillance numérique instaurés par la Commission européenne et garantir la liberté d’expression.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "empreinte": "57b675440f80289afc3a12399286782ee8569078f8b6d06a012bcae07044dbbd",
+        "tiree": false
+      },
+      {
+        "id": "eur-181",
+        "citation": "Faire respecter avec intransigeance le statut du français langue officielle et de travail dans diverses institutions internationales, européennes au premier chef, plus encore depuis le Brexit. Ne plus utiliser que le français dans les échanges officiels, tout en maîtrisant les autres langues.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "599c212b135d947947f4c20b59291bf68036043590f4b411c6a09b32102d7a6c",
+        "tiree": false
+      },
+      {
+        "id": "eur-175",
+        "citation": "Maintenir le niveau de crédits à la langue française comme outil d’influence (écoles et lycées ; filières universitaires ; instituts et centres de langue et de culture, de recherche et de soins, Alliances françaises et importantes ONG aux buts analogues).",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "67fb73390c8119ff894910362f6200ac3380059cd77bbdcedc9b82835dde95cc",
+        "tiree": false
+      },
+      {
+        "id": "eur-169",
+        "citation": "Donner la priorité au renforcement des liens avec nos parents et amis du Québec (francophonie, culture, économie…)",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "7e28771cd6185e1176f88dd1fd8e6808ed9a6ad5603dda0aa47c63ae1bccb356",
+        "tiree": false
+      },
+      {
+        "id": "eur-166",
+        "citation": "Renforcer notre coopération avec les pays africains qui le souhaitent, afin de favoriser la transformation sur place des matières premières et éviter l’explosion des flux migratoires dans les prochaines décennies",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "88bb0cc4fd67258820ef31a9ae631ba83416a31ea82092de109b758cd28741b0",
+        "tiree": false
+      },
+      {
+        "id": "eur-157",
+        "citation": "Réunir les pays qui, comme la France, auront quitté l’Union européenne pour bâtir, sur la base du volontariat, des projets concrets à l’image d’Airbus, d’Ariane et d’Erasmus, pilotés exclusivement par les pays membres.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "empreinte": "8b35a1ff0c85453ca4b184bed4087ab42a92ad2e1faeaed271fe4fd1fd843b16",
+        "tiree": false
+      },
+      {
+        "id": "eur-176",
+        "citation": "Maintenir nos efforts, au sein des organisations internationales (ONU, OMC, UNESCO) pour défendre ce que nous estimons être nos objectifs et nos intérêts, comme par exemple l’exception culturelle française, qui protège le secteur culturel d’un libre-échange qui serait dévastateur.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "9535444c300af32604c01562b4a74665ca5614967edff8c62d69cc1136866b94",
+        "tiree": false
+      },
+      {
+        "id": "eur-165",
+        "citation": "Sortir de l’impasse de la repentance et de la culpabilisation postcoloniale par un dialogue franc permettant de régler les questions passées pour aller de l’avant et défendre nos intérêts communs",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "96d5cff933b1de5622edceb0b4ebee00ad2f1ad68a3b85393efe8f513c450ff7",
+        "tiree": false
+      },
+      {
+        "id": "eur-158",
+        "citation": "Sortir de l’UE et économiser ainsi les 15 milliards d’euros de notre solde contributeur.",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "99875dcbc925126519d2c99fb160ecca6ccc312425172d79a071c197b49deeaf",
+        "tiree": false
+      },
+      {
+        "id": "eur-159",
+        "citation": "Renforcer la francophonie (1 Md€/an)",
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "empreinte": "a8c6828179f01b9c370e54e5da58ce4091faccf34f4f3d081e190646e9a4cfe0",
+        "tiree": false
+      },
+      {
+        "id": "eur-167",
+        "citation": "Affirmer la présence française dans la zone Asie-Pacifique, nouvel enjeu du monde, face à la montée en puissance d’autres nations et développer notre coopération avec l’Inde, la Chine et l’Indonésie de façon à soutenir l’équilibre régional.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "a9b396c4edc69abd72dc88f1d8ebcc5639ed16ba77af855446b16e943b21e8f2",
+        "tiree": false
+      },
+      {
+        "id": "eur-180",
+        "citation": "Rassembler les pays européens volontaires attachés à leur souveraineté nationale pour reconstruire une Europe des nations libres et des coopérations concrètes. Pendant les négociations avec ses partenaires, la France stoppera sa contribution financière à l’UE, contrôlera ses frontières, rétablira la supériorité du droit national sur le droit européen et n’appliquera plus le droit communautaire. Au terme du moratoire d’un an, les Français seront consultés par référendum sur la sortie et le nouveau traité de coopération entre les peuples européens.",
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "empreinte": "aa77e731a368a123fafa93b2e79804139f1b4be3040a600ce5c8bb2a49be510e",
+        "tiree": false
+      },
+      {
+        "id": "eur-171",
+        "citation": "Concentrer l’aide française au développement sur les pays francophones et francisants, notamment d’Afrique",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "aaaa817cc7841fc527b544c4ea76584cd901c40b998fb99515cecf549fad5a6d",
+        "tiree": false
+      },
+      {
+        "id": "eur-156",
+        "citation": "Supprimer le « Digital Services Act » et l’ensemble des mesures liberticides imposées par la Commission européenne (réseaux sociaux, presse, lanceurs d’alerte).",
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "empreinte": "bce395d90cf12b1a69bc6b01026a4dbe3de110c7b1ce9f9fd137d5e69d53e577",
+        "tiree": false
+      },
+      {
+        "id": "eur-161",
+        "citation": "En finir avec cette Union européenne technocratique et autoritaire pour reconstruire avec les États volontaires une Europe des Nations libres et des coopérations concrètes, à la carte.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "d188a6af7f905a2e214d2031c58b4bd052aa6e5fad7edfc209af7914b5fe9dd0",
+        "tiree": false
+      },
+      {
+        "id": "eur-177",
+        "citation": "La remise à niveau budgétaire, pour tripler le nombre de bourses, sera financée par des économies sur les milliards dépensés par l’Agence Française de Développement (AFD), en réexaminant les aides vers des pays comme la Chine, qui n’en ont plus besoin.",
+        "url": "https://www.debout-la-france.fr/projet/francais-de-l-etranger/",
+        "empreinte": "e96ce2db7223f32316eac5e4a157ad2041acc65d9fe232ae890181986bab2766",
+        "tiree": false
+      },
+      {
+        "id": "eur-164",
+        "citation": "Donner du poids à l’Union Méditerranéenne entre les pays francophones (France, Liban, Maroc, Algérie, Tunisie), latins (Espagne, Italie) et francophiles (Malte, Croatie, Grèce, Égypte) afin de réaliser une politique de codéveloppement",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "e9f73dfead26c8902b86cca06028f255f9f9d0d91de99bc2637e461f79943b64",
+        "tiree": false
+      },
+      {
+        "id": "eur-162",
+        "citation": "Réussir la paix en Ukraine et relancer un partenariat avec la Russie tant nos intérêts sont communs et nos atouts sont complémentaires.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "f8ede6933a760f1f7becbda29effc98977308c5b0094d94e06c55165ba30ffda",
+        "tiree": false
+      },
+      {
+        "id": "eur-168",
+        "citation": "Développer, dans le cadre de la francophonie, la coopération avec le Vietnam, le Cambodge et le Laos.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "f9ef4debd7ec97358496adbd9e25dd0e232e24e5ebdbe67c89b3130c1204629e",
+        "tiree": false
+      },
+      {
+        "id": "eur-173",
+        "citation": "mettre fin aux gaspillages de l’aide multilatérale financée par la France mais gérée par l’Union européenne.",
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "empreinte": "fe90d465a389a13f5bb15c679d97a702d942f19f82fa8f3e92e170bbe5a735b4",
+        "tiree": false
+      }
+    ]
   }
 ]

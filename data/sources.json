@@ -2989,5 +2989,60 @@
     "date": "2026-11-09",
     "citation": "La taxe sur le transport aérien de passagers est due par toute entreprise de transport aérien public",
     "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-senat-commission-des-finances-rapport-n-2026-11",
+    "titre": "Projet de loi de finances pour 2027 : Affaires européennes",
+    "auteur": "Sénat, commission des finances (rapport n° 156)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l26-156-22/l26-156-22_mono.html",
+    "date": "2026-11-19",
+    "citation": "atteignant - 9,5 milliards d'euros selon la méthode comptable",
+    "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-conseil-d-etat-2017-10",
+    "titre": "Conseil d'État, Assemblée, 20 octobre 1989, Nicolo",
+    "auteur": "Conseil d'État",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-du-conseil-d-etat/conseil-d-etat-assemblee-20-octobre-1989-nicolo",
+    "date": "2017-10-20",
+    "citation": "même lorsque la loi est postérieure à l’acte international en cause",
+    "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-presidence-de-la-republique-2024-03",
+    "titre": "Nouveau plan d'action du partenariat stratégique France-Brésil",
+    "auteur": "Présidence de la République",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.elysee.fr/emmanuel-macron/2024/03/28/nouveau-plan-daction-du-partenariat-strategique-france-bresil",
+    "date": "2024-03-28",
+    "citation": "Ayant à l'esprit leur intérêt mutuel à actualiser le Plan d'action pour la mise en œuvre du partenariat stratégique entre",
+    "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-senat-2022-10",
+    "titre": "Suppression du corps diplomatique (question écrite n° 00039, réponse du ministère de l'Europe et des affaires étrangères)",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/questions/base/2022/qSEQ220700039.html",
+    "date": "2022-10-20",
+    "citation": "Pour garantir à leurs membres qui n'opteront pas pour le corps des administrateurs de l'État un déroulement de carrière",
+    "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-ministere-de-l-europe-et-des-affaires-et-2026-10",
+    "titre": "Grèce - Politique et économie",
+    "auteur": "Ministère de l'Europe et des affaires étrangères (France Diplomatie)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/grece/politique-et-economie",
+    "date": "2026-10-23",
+    "citation": "La France et la Grèce ont signé le 28 septembre 2021 un accord de partenariat stratégique dans le domaine de la sécurité et de la défense.",
+    "verifie_le": "2026-12-22"
   }
 ]
