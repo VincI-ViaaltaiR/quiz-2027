@@ -2967,5 +2967,27 @@
     "date": "2024-06-21",
     "citation": "La production nette d’électricité d’origine nucléaire s’est élevée à 384 TWh en 2016, soit 72.3 % de la production totale.",
     "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-parlement-europeen-observatoire-legislat-2022-11",
+    "titre": "La stratégie d'emprunt destinée à financer Next Generation EU, l'instrument de l'Union pour la relance",
+    "auteur": "Parlement européen (Observatoire législatif, procédure 2021/2076(INI))",
+    "categorie": "international",
+    "usage": "fait",
+    "url": "https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1724989",
+    "date": "2022-11-22",
+    "citation": "la Commission est habilitée à emprunter sur les marchés des capitaux, au nom de l’Union",
+    "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-ministere-de-la-transition-ecologique-dg-2026-11",
+    "titre": "Taxes aéronautiques",
+    "auteur": "Ministère de la Transition écologique (DGAC)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/taxes-aeronautiques",
+    "date": "2026-11-09",
+    "citation": "La taxe sur le transport aérien de passagers est due par toute entreprise de transport aérien public",
+    "verifie_le": "2026-12-22"
   }
 ]

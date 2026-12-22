@@ -9071,5 +9071,75 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eur-148",
+    "theme": "europe",
+    "texte_neutre": "Sous 100 jours, supprimer l'exonération fiscale du carburant des vols intérieurs, augmenter la taxe sur les billets d'avion et défendre ces mesures dans l'UE.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion. Nous porterons aussi ces combats au niveau européen.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 8
+      }
+    ],
+    "explication": "Dans les 100 premiers jours, le carburant des vols entre deux villes françaises perdrait son exonération fiscale. La taxe qui s'applique déjà à chaque billet d'avion augmenterait. La France défendrait aussi ces mesures au sein de l'Union européenne.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-dg-2026-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-149",
+    "theme": "europe",
+    "texte_neutre": "Négocier avec les autres pays européens de nouveaux moyens de financer la transition écologique, dont un emprunt commun européen de grande ampleur.",
+    "origines": [
+      {
+        "parti": "place-publique",
+        "citation": "nous engagerons avec nos partenaires européens des négociations en vue de créer de nouveaux outils de financement de la transition écologique au niveau européen, notamment un grand emprunt écologique européen.",
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "page": 9
+      }
+    ],
+    "explication": "La France proposerait aux autres pays européens de trouver ensemble de nouvelles sources d'argent pour réduire les émissions de gaz à effet de serre. L'une d'elles serait un grand emprunt commun : l'Union européenne emprunte au nom de tous ses pays, comme elle l'a déjà fait pour son plan de relance après le Covid.",
+    "sources": [
+      "src-parlement-europeen-observatoire-legislat-2022-11"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
