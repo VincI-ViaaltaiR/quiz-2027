@@ -9141,5 +9141,37 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eur-150",
+    "theme": "europe",
+    "texte_neutre": "Bâtir une sécurité européenne indépendante, fondée sur la coopération et la sécurité collective, non sur l'affrontement des grandes puissances et la course aux armements.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Il plaide pour une sécurité européenne indépendante, fondée sur la coopération et la sécurité collective plutôt que sur l'affrontement entre grandes puissances et la course aux armements.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    ],
+    "explication": "L'Europe organiserait sa propre sécurité en misant sur la coopération entre pays, plutôt que sur l'affrontement entre grandes puissances et la course aux armements. La sécurité collective veut dire que les pays assurent leur sécurité ensemble, par des règles et des engagements communs, plutôt que chacun de son côté.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

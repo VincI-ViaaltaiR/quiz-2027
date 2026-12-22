@@ -21211,5 +21211,23 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "pcf-europe",
+    "parti": "pcf",
+    "theme": "europe",
+    "graine": "pcf-europe-2026-12-22",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-22",
+    "extraits": [
+      {
+        "id": "eur-150",
+        "citation": "Il plaide pour une sécurité européenne indépendante, fondée sur la coopération et la sécurité collective plutôt que sur l'affrontement entre grandes puissances et la course aux armements.",
+        "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "empreinte": "1dbac17ef4c9147370bd30703c6279ed94ec5ee92fff8f9a1a2043ff552ef165",
+        "tiree": true
+      }
+    ]
   }
 ]
