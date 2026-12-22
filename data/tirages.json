@@ -20969,5 +20969,65 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "horizons-europe",
+    "parti": "horizons",
+    "theme": "europe",
+    "graine": "horizons-europe-2026-12-21",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-21",
+    "extraits": [
+      {
+        "id": "eur-123",
+        "citation": "Édouard Philippe veut achever en priorité l’Union des marchés de capitaux pour permettre aux entreprises françaises et européennes de trouver des sources de financement plus facilement et permettre à l’épargne européenne de financer l’innovation européenne.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "1cadb5891eea5f5c48d24ca63febc5c7e88fe1c81cd5c9ef3797a81a9cf363a7",
+        "tiree": true
+      },
+      {
+        "id": "eur-125",
+        "citation": "Édouard Philippe veut simplifier le cadre juridique européen applicable à l’IA, pour que nos entreprises puissent innover.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "2775f3aa402b2b4d31f507f632c1ab0ad5a5935515999de2c0205a591ff45813",
+        "tiree": true
+      },
+      {
+        "id": "eur-128",
+        "citation": "Pour Édouard Philippe, l’Ukraine a vocation à intégrer l’OTAN et à être arrimée solidement à l’Union européenne.",
+        "url": "https://www.edouardphilippe.fr/programme/defense",
+        "empreinte": "2e6c62775db295dfaca2c1834ace5081e4a434af472e2f23fc04ea731d6ce21b",
+        "tiree": true
+      },
+      {
+        "id": "eur-124",
+        "citation": "Il veut aussi achever le marché unique en supprimant les spécifications nationales qui agissent comme des droits de douane cachés.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises",
+        "empreinte": "4104130ddf011df28e3ef49c2f10a7f2fd2a7067672dc60e5f3c7c49ea50d2e9",
+        "tiree": true
+      },
+      {
+        "id": "eur-127",
+        "citation": "Il défend aussi une régulation européenne de l’intelligence artificielle qui protège les enfants.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+        "empreinte": "6fdfd4ebcc1bab531daaaf7db98ceb1db61594d797c70f38f121aa77fef25981",
+        "tiree": true
+      },
+      {
+        "id": "eur-126",
+        "citation": "Édouard Philippe veut développer une infrastructure d’intelligence artificielle européenne souveraine, en soutenant nos champions comme Mistral et en faisant de la France le leader européen de la puissance de calcul.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+        "empreinte": "af9eb39b5474e769ce2ed76b4345461f4927492f1a57e317a8d60da56bec7ac0",
+        "tiree": false
+      },
+      {
+        "id": "eur-129",
+        "citation": "Il ne tolérera aucune ingérence et mobilisera tous les leviers, de l’aide au développement aux visas, en passant par les accords de coopération et les transferts de fonds, contre tout État qui voudrait faire de Mayotte un moyen de pression sur la France.",
+        "url": "https://www.edouardphilippe.fr/programme/outre-mer",
+        "empreinte": "dd24f58006324cb5d607a888a749701c1bed3c98d9d87abfc1479b82042aae87",
+        "tiree": false
+      }
+    ]
   }
 ]

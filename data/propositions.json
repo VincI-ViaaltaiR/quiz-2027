@@ -8727,5 +8727,176 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eur-123",
+    "theme": "europe",
+    "texte_neutre": "Terminer en priorité l'union des marchés de capitaux de l'Union européenne, pour aider les entreprises à se financer et diriger l'épargne européenne vers l'innovation.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut achever en priorité l’Union des marchés de capitaux pour permettre aux entreprises françaises et européennes de trouver des sources de financement plus facilement et permettre à l’épargne européenne de financer l’innovation européenne.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      }
+    ],
+    "explication": "L'union des marchés de capitaux est un chantier européen lancé en 2015. Il vise à faire circuler l'épargne et l'investissement dans toute l'Union. La mesure demande de le terminer en priorité, pour aider les entreprises à se financer et pour orienter l'épargne des Européens vers l'innovation.",
+    "sources": [
+      "src-commission-europeenne-2015-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-124",
+    "theme": "europe",
+    "texte_neutre": "Terminer le marché unique européen en supprimant les normes propres à chaque pays qui freinent la vente des produits dans les autres États membres.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Il veut aussi achever le marché unique en supprimant les spécifications nationales qui agissent comme des droits de douane cachés.",
+        "url": "https://www.edouardphilippe.fr/programme/entreprises"
+      }
+    ],
+    "explication": "Le marché unique permet aux produits de circuler librement entre les pays de l'Union. Une règle, la reconnaissance mutuelle, permet déjà en principe de vendre dans un autre pays un produit vendu légalement dans le sien. Mais certaines normes nationales freinent encore ces ventes. La mesure les supprimerait.",
+    "sources": [
+      "src-parlement-europeen-et-conseil-de-l-union-2019-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-125",
+    "theme": "europe",
+    "texte_neutre": "Simplifier les règles européennes sur l'intelligence artificielle pour faciliter l'innovation des entreprises.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Édouard Philippe veut simplifier le cadre juridique européen applicable à l’IA, pour que nos entreprises puissent innover.",
+        "url": "https://www.edouardphilippe.fr/programme/intelligence-artificielle"
+      }
+    ],
+    "explication": "L'Union européenne encadre l'intelligence artificielle par un règlement. Une première simplification de ce texte, appelée « omnibus sur l'IA », est déjà entrée en vigueur. La mesure irait plus loin en allégeant encore ces règles, pour que les entreprises puissent innover plus facilement.",
+    "sources": [
+      "src-parlement-europeen-et-conseil-de-l-union-2026-07"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-127",
+    "theme": "europe",
+    "texte_neutre": "Soutenir une réglementation européenne de l'intelligence artificielle qui protège les enfants.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Il défend aussi une régulation européenne de l’intelligence artificielle qui protège les enfants.",
+        "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance"
+      }
+    ],
+    "explication": "L'Union a déjà adopté un règlement sur l'intelligence artificielle. La France pousserait pour que les règles européennes protègent mieux les enfants face à ces outils, par exemple les assistants conversationnels ou les applications qu'ils utilisent.",
+    "sources": [
+      "src-commission-europeenne-2026-11-b"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-128",
+    "theme": "europe",
+    "texte_neutre": "Soutenir l'adhésion de l'Ukraine à l'OTAN et son rattachement étroit à l'Union européenne.",
+    "origines": [
+      {
+        "parti": "horizons",
+        "citation": "Pour Édouard Philippe, l’Ukraine a vocation à intégrer l’OTAN et à être arrimée solidement à l’Union européenne.",
+        "url": "https://www.edouardphilippe.fr/programme/defense"
+      }
+    ],
+    "explication": "L'OTAN est une alliance militaire dont les membres s'engagent à se défendre entre eux en cas d'attaque. La France soutiendrait l'entrée de l'Ukraine dans cette alliance. L'Ukraine est déjà candidate à l'entrée dans l'Union européenne, et la France soutiendrait des liens plus étroits avec elle.",
+    "sources": [
+      "src-otan-1949-04",
+      "src-commission-europeenne-conclusions-du-con-2022-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-21",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-21",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
