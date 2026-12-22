@@ -21029,5 +21029,160 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "lr-europe",
+    "parti": "lr",
+    "theme": "europe",
+    "graine": "lr-europe-2026-12-22",
+    "n": 5,
+    "regle": "graine = « parti-thème-date du relevé » ; pour chaque citation, empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)",
+    "date_tirage": "2026-12-22",
+    "extraits": [
+      {
+        "id": "eur-134",
+        "citation": "Nous nous opposerons au Conseil européen à tout projet d’infrastructure ou de régulation portant atteinte à notre souveraineté énergétique",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 35,
+        "empreinte": "0e9f6748cb20d93c6b32961e7737f7b15bc6fc26fa0b6d6ffda7a5d800da9eea",
+        "tiree": true
+      },
+      {
+        "id": "eur-137",
+        "citation": "Nous porterons au niveau européen leur consolidation sous une marque politique unifiée - EuroDatas, le marché européen des données publiques et privées - afin de doter le continent d’un actif équivalent à ce que le GSM fut pour les télécommunications.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 10,
+        "empreinte": "4374be1de82c30403f24cc331b4a284f8576af04ddc7fa39f7437f3593567fad",
+        "tiree": true
+      },
+      {
+        "id": "eur-141",
+        "citation": "Loi anti-gaspillage pour une économie circulaire (AGEC) et interdiction plastiques/PFAS Moratoire immédiat sur toute interdiction allant au-delà des règlements européens",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10,
+        "empreinte": "48b2afc8eff496de0ac1e78ee8abc329d454db2ce9361175c9520a60279a1c33",
+        "tiree": true
+      },
+      {
+        "id": "eur-130",
+        "citation": "Nous imposerons par une loi organique l’interdiction ferme de toute sur-transposition française des directives européennes dans tous les domaines, y compris l’agriculture, en s’inspirant des mécanismes adoptés avec succès par l’Italie. La France cessera d’ajouter des contraintes nationales aux règles européennes, sauf nécessité impérieuse clairement justifiée et assumée devant le Parlement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 16,
+        "empreinte": "54ea532d3a0a9f55b4d8c01fd55500a6854c657b1124bb3f6b7545ce67ad67cc",
+        "tiree": true
+      },
+      {
+        "id": "eur-144",
+        "citation": "Enfin, nous refuserons résolument toute évolution européenne conduisant à diluer l’avantage comparatif de la France en matière électrique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 23,
+        "empreinte": "6740434a937f2ac9bd7283ef6f1eda5530a7a7473466cab628e9279dc3211242",
+        "tiree": true
+      },
+      {
+        "id": "eur-133",
+        "citation": "La France portera au niveau européen l’imposition systématique de clauses de réciprocité dans tous les accords commerciaux et un changement de méthode des contrôles.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 35,
+        "empreinte": "69a4b94ad67a5b42f84e06fbdf9114ac2faa28186b865295602167486fa76395",
+        "tiree": false
+      },
+      {
+        "id": "eur-147",
+        "citation": "Par ailleurs, dans la construction comme dans l’ensemble de la production normative, nous mettrons fin à la pratique française de surtransposition des règles européennes. Une loi organique interdira désormais d’imposer des exigences supérieures à celles prévues par le droit de l’Union européenne.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "page": 16,
+        "empreinte": "6b42ef89b7f8829081f9a24d6f0b84b6d46a06b6ebf898744beed4f5630df141",
+        "tiree": false
+      },
+      {
+        "id": "eur-143",
+        "citation": "À cette fin, la France mettra en place une cellule de veille réglementaire à Bruxelles, chargée d’identifier le plus en amont possible les textes européens en préparation, d’en analyser les impacts économiques potentiels et d’alerter précocement les administrations françaises compétentes ainsi que les fédérations professionnelles concernées, afin de permettre une mobilisation et une action en amont sur leur contenu.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 16,
+        "empreinte": "af1c16a6314bdb7a8e4f4473a3f546ce0af8463d85b653d884403926b229ee1d",
+        "tiree": false
+      },
+      {
+        "id": "eur-135",
+        "citation": "Nous saisirons la Cour de justice de l’Union européenne lorsque la Commission excédera ses compétences.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 35,
+        "empreinte": "afcdc6a773df4551426d5fd09c75537377f56ca0d341654c543b99d8c51150e2",
+        "tiree": false
+      },
+      {
+        "id": "eur-145",
+        "citation": "La France portera au niveau européen l’imposition systématique de clauses de réciprocité dans tous les accords commerciaux.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 24,
+        "empreinte": "b604df2f1adeb70dd1951a2bebe2a6c12fdd4a6cc2ff03471d5725b3178da396",
+        "tiree": false
+      },
+      {
+        "id": "eur-132",
+        "citation": "Nous porterons une évolution du droit européen pour soumettre ces centrales aux mêmes exigences de transparence, de loyauté et de sanction que celles applicables en France.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 35,
+        "empreinte": "ba791a50ae6a9204cf071f61278b874423f48918af5d8126bb967cfae1632d71",
+        "tiree": false
+      },
+      {
+        "id": "eur-140",
+        "citation": "Premièrement, nous demanderons au niveau européen des exceptions ciblées au droit de la concurrence afin de permettre les rapprochements industriels nécessaires dans le cloud, les logiciels critiques, les data centers, les infrastructures de calcul et les couches applicatives stratégiques.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 18,
+        "empreinte": "bd514e7177aae4b96125b77c544872539229a8dbc52a08b615ace2885ad430d2",
+        "tiree": false
+      },
+      {
+        "id": "eur-139",
+        "citation": "Troisièmement, nous instaurerons un régime expérimental de dérogation, pour une durée de trois ans, du RGPD et de l’AI Act lorsqu’ils entravent directement des projets de recherche, de test ou d’innovation à fort enjeu stratégique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 17,
+        "empreinte": "d6616cf39fff107680dc2fc9ab5f3142f31a95c55a6bf432cf2c28cc0e55ea22",
+        "tiree": false
+      },
+      {
+        "id": "eur-138",
+        "citation": "Premièrement, nous appliquerons à l’IA le principe général que nous défendons pour toute la production française : la France n’imposera jamais plus que ce que l’Europe exige.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 17,
+        "empreinte": "dcef52e101427cbbf8e2b9f2357685087a877b9d3eb24d0ad88c5f535d5427bd",
+        "tiree": false
+      },
+      {
+        "id": "eur-142",
+        "citation": "La France se dotera par ailleurs d’un principe d’action intangible : elle n’imposera jamais plus que ce que l’Europe exige.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 15,
+        "empreinte": "e0c154553f2d64532f3e2132553caacdeddfd74d7e46740ce8d11bdf6a8d2d0b",
+        "tiree": false
+      },
+      {
+        "id": "eur-131",
+        "citation": "Nous défendrons également le maintien de règles communes européennes fortes afin d’éviter toute distorsion de concurrence entre agriculteurs.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 31,
+        "empreinte": "ed2137b3b7354afad8cbc85906af88659339d89b10676f020c1873069264ae9e",
+        "tiree": false
+      },
+      {
+        "id": "eur-146",
+        "citation": "Nous défendrons également, fermement, une Europe qui conditionne davantage l’accès à son marché à une production sur son sol.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 25,
+        "empreinte": "f30c317bf3e2c1361fc69e6be9dfb6bdfa597b8cc0b5800335c2f2f5cb9042a7",
+        "tiree": false
+      },
+      {
+        "id": "eur-136",
+        "citation": "Nous défendrons au Conseil européen un programme industriel ambitieux - gigafactories, unités de transformation des matières actives - assorti de préférences d’achat pour les productions européennes dans les marchés publics de défense et d’énergie.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 37,
+        "empreinte": "fb0141a420564ca5c2949a2a5f48a0cf18845f21d29deb6bf421e50802848715",
+        "tiree": false
+      }
+    ]
   }
 ]

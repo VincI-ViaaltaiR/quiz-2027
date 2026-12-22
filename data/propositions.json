@@ -8898,5 +8898,178 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "eur-130",
+    "theme": "europe",
+    "texte_neutre": "Interdire par une loi organique d'ajouter des règles françaises aux directives européennes, agriculture comprise, sauf nécessité impérieuse justifiée devant le Parlement.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous imposerons par une loi organique l’interdiction ferme de toute sur-transposition française des directives européennes dans tous les domaines, y compris l’agriculture, en s’inspirant des mécanismes adoptés avec succès par l’Italie. La France cessera d’ajouter des contraintes nationales aux règles européennes, sauf nécessité impérieuse clairement justifiée et assumée devant le Parlement.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+        "page": 16
+      }
+    ],
+    "explication": "Quand la France reprend une directive européenne dans son droit, elle y ajoute parfois des règles plus strictes. Une loi organique, un texte de rang supérieur aux lois ordinaires, l'interdirait, agriculture comprise. Une exception ne serait possible qu'en cas de nécessité impérieuse, justifiée devant le Parlement.",
+    "sources": [
+      "src-senat-commission-des-affaires-europeenne-2018-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-134",
+    "theme": "europe",
+    "texte_neutre": "S'opposer au Conseil européen à tout projet d'infrastructure ou de réglementation qui réduirait l'indépendance énergétique de la France.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous nous opposerons au Conseil européen à tout projet d’infrastructure ou de régulation portant atteinte à notre souveraineté énergétique",
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+        "page": 35
+      }
+    ],
+    "explication": "Le Conseil européen réunit les chefs d'État et de gouvernement de l'Union. La France s'y opposerait à tout projet d'infrastructure ou de règle qui réduirait sa capacité à produire elle-même l'énergie qu'elle consomme.",
+    "sources": [
+      "src-union-europeenne-journal-officiel-de-l-u-2016-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-137",
+    "theme": "europe",
+    "texte_neutre": "Proposer au niveau européen de regrouper les données publiques et privées en un marché européen unique, présenté sous une marque commune.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Nous porterons au niveau européen leur consolidation sous une marque politique unifiée - EuroDatas, le marché européen des données publiques et privées - afin de doter le continent d’un actif équivalent à ce que le GSM fut pour les télécommunications.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
+        "page": 10
+      }
+    ],
+    "explication": "La France proposerait à l'Union européenne de réunir dans un seul marché européen les données des administrations et celles des entreprises, pour qu'elles puissent s'échanger d'un pays à l'autre. Ce marché serait présenté sous une marque commune.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-141",
+    "theme": "europe",
+    "texte_neutre": "Suspendre immédiatement toute interdiction allant au-delà des règlements européens, qu'elle vienne de la loi anti-gaspillage ou vise les plastiques et les PFAS (substances chimiques persistantes).",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Loi anti-gaspillage pour une économie circulaire (AGEC) et interdiction plastiques/PFAS Moratoire immédiat sur toute interdiction allant au-delà des règlements européens",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 10
+      }
+    ],
+    "explication": "Les interdictions françaises plus strictes que les règlements européens seraient suspendues tout de suite. Sont visées celles de la loi anti-gaspillage et celles qui portent sur les plastiques et les PFAS, des substances chimiques qui se dégradent très lentement et qu'on surnomme « polluants éternels ».",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-2026-04"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "eur-144",
+    "theme": "europe",
+    "texte_neutre": "S'opposer à toute évolution européenne qui réduirait l'avantage dont la France dispose sur l'électricité par rapport aux autres pays.",
+    "origines": [
+      {
+        "parti": "lr",
+        "citation": "Enfin, nous refuserons résolument toute évolution européenne conduisant à diluer l’avantage comparatif de la France en matière électrique.",
+        "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+        "page": 23
+      }
+    ],
+    "explication": "La France produit une grande partie de son électricité dans des centrales nucléaires. Elle s'opposerait à tout changement des règles européennes, par exemple sur le marché de l'électricité, qui réduirait l'avantage qu'elle en tire face aux autres pays.",
+    "sources": [
+      "src-ministere-de-la-transition-ecologique-2024-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-22",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-22",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]
