@@ -1460,6 +1460,16 @@
         "titre": "Nos propositions, en 20 mesures",
         "url": "https://fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
         "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Plan Jeunesse 2027-2032",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Résumé du Plan Climat Empreinte2050",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "empreinte": "sha256:fictif"
       }
     ]
   },
@@ -1572,6 +1582,11 @@
       {
         "titre": "Projet 2027 : Automobilistes et motards",
         "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+        "empreinte": "sha256:fictif"
+      },
+      {
+        "titre": "Projet 2027 : Santé",
+        "url": "https://www.debout-la-france.fr/projet/sante/",
         "empreinte": "sha256:fictif"
       }
     ]
