@@ -88,6 +88,24 @@ thème coché suffit au visiteur ; et le quiz reste autour de 30 à 45 questions
 - Pas de remplacement : si deux mesures tirées sont regroupées à l'étape 4, le parti en garde 4.
 - Les fiches déjà `rejete` (doublons regroupés, cas du pilote tiré après coup) ne participent pas.
 
+### Lot complémentaire (décision du 22/12/2026)
+
+Pour un document déclaré **après** la livraison d'un parti × thème. Le lot livré n'est jamais rouvert :
+son `tirage.json` et ses fiches ne bougent pas.
+
+- **Dossier** : `travail/<lot>-complement` (puis `-complement-2`…), un parti × thème comme tout lot.
+- **Étape 1** : l'extracteur ne reçoit **que les nouveaux documents**. Avant `creer`, retirer de
+  `etape-1-sortie.json` les mesures déjà relevées pour ce parti et ce thème, ou relevées dans un autre
+  thème (même règle des doublons, y compris la même mesure avec une autre phrase).
+- **`tirer`** (une seule fois, comme toujours) repère seul le complément : graine
+  `parti-thème-date du relevé-cK` (K = 1, 2…), n = places libres = 5 moins les mesures déjà tirées
+  pour ce parti et ce thème. Une citation déjà présente dans un tirage précédent est refusée.
+- **Places libres** : les mesures tirées passent les étapes 2 à 8 comme dans un lot ordinaire.
+- **Aucune place libre** (n = 0) : rien n'est tiré, pas d'étapes 2 à 8 ; `livrer` publie seulement
+  le tirage. Ses citations apparaissent dans « tout voir » dès qu'une mesure du premier tirage est validée.
+- `valider.py` contrôle les rangs (un premier tirage, puis -c1, -c2… sans trou), le n de chaque
+  complément et l'absence de citation en double d'un tirage à l'autre.
+
 ### Étapes 2 à 8 : un cycle identique
 
 1. `py tools/chaine.py masquer N travail/<lot>` ;

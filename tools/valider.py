@@ -13,6 +13,7 @@ Ce script ne modifie AUCUN fichier : il lit et rapporte.
 """
 
 import argparse
+import re
 import sys
 
 from regles import (CATEGORIES, DATA, EMPREINTE_FICTIVE, MOTS_MAX_EXPLICATION, RE_EMPREINTE,
@@ -315,6 +316,8 @@ def valider_propositions(propositions, ids_partis, sources_par_id, motif, rappor
 
 # --- tirages.json ---------------------------------------------------------
 
+# Fin de graine : la date du relevé, puis « -cK » pour un tirage complémentaire (K ≥ 1).
+RE_SUITE_GRAINE = re.compile(r"^(\d{4}-\d{2}-\d{2})(?:-c([1-9]\d*))?$")
 CHAMPS_TIRAGE = ("lot", "parti", "theme", "graine", "n", "regle", "date_tirage", "extraits")
 CHAMPS_EXTRAIT = ("id", "citation", "url", "empreinte", "tiree")
 
@@ -353,8 +356,8 @@ def valider_extraits(t, ou, urls_du_parti, rapport):
         bons.append(x)
 
     # On refait le tirage : les n plus petites empreintes, et elles seules, sont « tiree ».
-    n = t.get("n")
-    if isinstance(n, int) and n > 0 and len(bons) == len(extraits):
+    n = t.get("n")  # 0 possible : complément sans place libre, aucune mesure tirée
+    if isinstance(n, int) and n >= 0 and len(bons) == len(extraits):
         # On trie sur l'empreinte RECALCULÉE, pas sur celle écrite dans le fichier.
         recalcul = lambda x: empreinte_tirage(t["graine"], x["citation"])  # noqa: E731
         attendues = {x["id"] for x in sorted(bons, key=recalcul)[:n]}
@@ -371,7 +374,8 @@ def valider_tirages(tirages, partis, propositions, rapport):
     urls_par_parti = {p.get("id"): {d.get("url") for d in p.get("documents", []) if isinstance(d, dict)}
                       for p in partis if isinstance(p.get("documents"), list)}
     props_par_id = {p.get("id"): p for p in propositions}
-    cles, vus = set(), set()
+    vus = set()
+    par_paire = {}  # (parti, thème) → [(tirage, rang du complément ou 0)], contrôlés après la boucle
     for t in tirages:
         ou = f"tirages.json [{t.get('parti', '?')} × {t.get('theme', '?')}]"
         verifier_champs(t, CHAMPS_TIRAGE, ou, rapport)
@@ -380,20 +384,22 @@ def valider_tirages(tirages, partis, propositions, rapport):
             rapport.erreur(ou, f"parti inconnu « {parti} »")
         if theme not in THEMES:
             rapport.erreur(ou, f"thème inconnu « {theme} »")
-        # Graine = « parti-thème-date du relevé » : rien d'autre, pour qu'on ne puisse pas
-        # essayer plusieurs graines jusqu'à obtenir le tirage voulu.
+        # Graine = « parti-thème-date du relevé », suivie de « -cK » pour le K-ième tirage
+        # complémentaire : rien d'autre, pour qu'on ne puisse pas essayer plusieurs graines
+        # jusqu'à obtenir le tirage voulu (K lui-même est contrôlé plus bas : 1, 2… sans trou).
         prefixe = f"{parti}-{theme}-"
-        if not (isinstance(graine, str) and graine.startswith(prefixe)
-                and est_date_iso(graine[len(prefixe):])):
-            rapport.erreur(ou, f"graine « {graine} » : format attendu {prefixe}AAAA-MM-JJ")
+        m = (RE_SUITE_GRAINE.match(graine[len(prefixe):])
+             if isinstance(graine, str) and graine.startswith(prefixe) else None)
+        if not (m and est_date_iso(m[1])):
+            rapport.erreur(ou, f"graine « {graine} » : format attendu {prefixe}AAAA-MM-JJ "
+                               "(ou …-AAAA-MM-JJ-cK pour un tirage complémentaire)")
             continue  # sans graine fiable, recalculer les empreintes n'aurait pas de sens
-        if not (isinstance(t.get("n"), int) and t["n"] > 0):
-            rapport.erreur(ou, "n doit être un entier positif")
+        rang = int(m[2] or 0)
+        if not (isinstance(t.get("n"), int) and t["n"] >= (1 if rang == 0 else 0)):
+            rapport.erreur(ou, "n doit être un entier positif (0 admis pour un tirage complémentaire)")
         if not est_date_iso(t.get("date_tirage")):
             rapport.erreur(ou, "date_tirage doit être une date AAAA-MM-JJ")
-        if (parti, theme) in cles:
-            rapport.erreur(ou, "deux tirages pour le même parti et le même thème")
-        cles.add((parti, theme))
+        par_paire.setdefault((parti, theme), []).append((t, rang))
 
         for x in valider_extraits(t, ou, urls_par_parti.get(parti), rapport):
             ou_x = f"{ou} [{x.get('id')}]"
@@ -412,6 +418,42 @@ def valider_tirages(tirages, partis, propositions, rapport):
             elif not any(isinstance(o, dict) and o.get("citation") == x.get("citation")
                          for o in prop.get("origines") or []):
                 rapport.avertir(ou_x, "la citation tirée ne figure pas dans les origines de la proposition")
+
+    for (parti, theme), liste in par_paire.items():
+        valider_complements(parti, theme, liste, rapport)
+
+
+def valider_complements(parti, theme, liste, rapport):
+    """Plusieurs tirages pour un même parti × thème : un premier, puis des compléments (documents
+    déclarés après la livraison). Le premier ne change jamais ; chaque complément ne pourvoit que
+    les places encore libres. Tout se déduit des tirages précédents : rien n'est laissé au choix."""
+    ou = f"tirages.json [{parti} × {theme}]"
+    liste = sorted(liste, key=lambda paire: paire[1])
+    rangs = [rang for _, rang in liste]
+    if rangs != list(range(len(liste))):
+        rapport.erreur(ou, f"tirages attendus : un premier (graine sans « -cK »), puis -c1, -c2… "
+                           f"sans trou ni doublon (trouvés : {rangs})")
+        return
+    premier = liste[0][0]
+    tirees, citations = 0, set()
+    for t, rang in liste:
+        extraits = [x for x in t.get("extraits") or [] if isinstance(x, dict)]
+        if rang > 0:
+            date_premier, date_ici = premier["graine"][-10:], t["graine"].rsplit("-c", 1)[0][-10:]
+            if date_ici < date_premier:
+                rapport.erreur(ou, f"complément « {t['graine']} » : relevé antérieur au premier tirage")
+            libres = max(0, premier.get("n", 0) - tirees) if isinstance(premier.get("n"), int) else None
+            if libres is not None and t.get("n") != libres:
+                rapport.erreur(ou, f"complément « {t['graine']} » : n = {t.get('n')}, attendu {libres} "
+                                   "(places encore libres après les tirages précédents)")
+        # Une même citation dans deux tirages aurait deux chances d'être tirée. (Deux citations
+        # identiques DANS un même tirage sont un autre problème, déjà connu du pilote.)
+        for x in extraits:
+            if x.get("citation") in citations:
+                rapport.erreur(f"{ou} [{x.get('id')}]", "citation déjà présente dans un tirage "
+                                                         "précédent de ce parti et de ce thème")
+        citations |= {x.get("citation") for x in extraits}
+        tirees += sum(1 for x in extraits if x.get("tiree") is True)
 
 
 def sources_orphelines(propositions, sources_par_id, rapport):

@@ -29,24 +29,50 @@ function libelleDocument(parti, extrait) {
   return extrait.page ? `${titre}, page ${extrait.page}` : titre;
 }
 
+// Rang d'un tirage pour son parti × thème : 0 pour le premier, K pour le complément « -cK »
+// (fait plus tard, quand un document a été publié ou repéré après la première livraison).
+const rangComplement = (tirage) => Number(/-c(\d+)$/.exec(tirage.graine)?.[1] ?? 0);
+
+// « 1 mesure relevée », « 3 mesures relevées » : le s s'ajoute au nom ET au participe.
+const accord = (n) => (n > 1 ? "s" : "");
+
+// Une phrase par tirage, pour que chacun puisse refaire le calcul avec la bonne graine.
+function phraseTirage(tirage) {
+  const r = tirage.extraits.length;
+  const t = tirage.extraits.filter((x) => x.tiree).length;
+  const quand = formaterDate(tirage.date_tirage);
+  const graine = `(graine « ${tirage.graine} »)`;
+  if (rangComplement(tirage) === 0) {
+    return `${r} mesure${accord(r)} relevée${accord(r)}, ${t} tirée${accord(t)} au sort ` +
+      `pour le quiz le ${quand} ${graine}.`;
+  }
+  const debut = `Ajout du ${quand} : ${r} mesure${accord(r)} relevée${accord(r)} ` +
+    "dans un document publié ou repéré plus tard.";
+  if (tirage.n === 0) {
+    return `${debut} Les places du quiz étaient déjà prises : aucune n'a été tirée ${graine}.`;
+  }
+  const places = tirage.n > 1 ? `les ${tirage.n} places restantes` : "la place restante";
+  return `${debut} ${t} tirée${accord(t)} au sort pour ${places} ${graine}.`;
+}
+
 // Un bloc repliable par parti × thème : 140 citations dépliées d'un coup seraient illisibles.
-function blocTirage(tirage, parti) {
-  const nonTirees = tirage.extraits
+// Un même parti × thème peut avoir plusieurs tirages (le premier, puis des compléments) :
+// ils forment un seul bloc, avec une phrase par tirage.
+function blocTirage(tirages, parti) {
+  tirages.sort((a, b) => rangComplement(a) - rangComplement(b));
+  const nonTirees = tirages.flatMap((t) => t.extraits)
     .filter((x) => !x.tiree)
     // Ordre des id = ordre du relevé, donc à peu près celui du document.
     .sort((a, b) => a.id.localeCompare(b.id));
-  const nbTirees = tirage.extraits.length - nonTirees.length;
 
   const details = creer("details");
   const n = nonTirees.length;
   details.append(creer("summary", {
-    texte: `${libelleTheme(tirage.theme)} : ${n} mesure${n > 1 ? "s" : ""} non tirée${n > 1 ? "s" : ""}`,
+    texte: `${libelleTheme(tirages[0].theme)} : ${n} mesure${n > 1 ? "s" : ""} non tirée${n > 1 ? "s" : ""}`,
   }));
-  details.append(creer("p", {
-    classe: "discret",
-    texte: `${tirage.extraits.length} mesures relevées, ${nbTirees} tirées au sort pour le quiz ` +
-      `le ${formaterDate(tirage.date_tirage)} (graine « ${tirage.graine} »).`,
-  }));
+  for (const t of tirages) {
+    details.append(creer("p", { classe: "discret", texte: phraseTirage(t) }));
+  }
 
   const liste = creer("ol", { classe: "liste-mesures" });
   for (const x of nonTirees) {
@@ -93,8 +119,14 @@ function afficher({ partisParId, tirages }) {
     const parti = partisParId.get(id);
     const section = creer("section");
     section.append(creer("h2", { texte: parti ? `${parti.nom} (${parti.candidat})` : id }));
-    for (const t of parParti.get(id).sort((a, b) => rang(a.theme) - rang(b.theme))) {
-      section.append(blocTirage(t, parti));
+    // Regroupement par thème : Map thème → ses tirages (le premier et ses compléments).
+    const parTheme = new Map();
+    for (const t of parParti.get(id)) {
+      if (!parTheme.has(t.theme)) parTheme.set(t.theme, []);
+      parTheme.get(t.theme).push(t);
+    }
+    for (const theme of [...parTheme.keys()].sort((a, b) => rang(a) - rang(b))) {
+      section.append(blocTirage(parTheme.get(theme), parti));
     }
     zone.append(section);
   }

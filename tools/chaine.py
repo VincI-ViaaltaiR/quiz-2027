@@ -9,6 +9,7 @@ Un LOT = un dossier travail/<nom>/ (un programme, un thème). Il contient :
 Commandes (depuis le dossier du projet) :
     py tools/chaine.py creer       travail/lot-x            # étape 1 → fiches.json
     py tools/chaine.py tirer       travail/lot-x            # tirage des N mesures traitées → tirage.json
+                                                            # (complément si le parti × thème a déjà un tirage)
     py tools/chaine.py masquer 2   travail/lot-x [--ids a,b | --retours]  # → etape-2-entree.json
     py tools/chaine.py controler 2 travail/lot-x            # vérifie etape-2-sortie.json
     py tools/chaine.py integrer 2  travail/lot-x            # contrôle PUIS verse la réponse dans fiches.json
@@ -61,6 +62,14 @@ N_TIRAGE = 5
 REGLE_TIRAGE = ("graine = « parti-thème-date du relevé » ; pour chaque citation, "
                 "empreinte = SHA-256 (UTF-8) de « graine + retour à la ligne + citation » ; "
                 "on garde les N plus petites empreintes (ordre alphabétique des chiffres hexadécimaux)")
+# Tirage complémentaire (décision du 22/12/2026) : un document déclaré APRÈS la livraison
+# d'un parti × thème. Le premier tirage n'est jamais touché ; les nouvelles citations ont
+# leur propre tirage, qui ne pourvoit que les places encore libres (N moins les déjà tirées).
+REGLE_COMPLEMENT = ("tirage complémentaire : graine = « parti-thème-date du relevé-cK » "
+                    "(K = rang du complément : 1, 2…) ; même calcul d'empreinte ; "
+                    "n = places encore libres (N moins les mesures déjà tirées pour ce parti et ce thème), "
+                    "0 si elles sont toutes prises ; les tirages précédents ne changent pas")
+RE_COMPLEMENT = re.compile(r"-c[1-9]\d*$")
 CHEMIN_TIRAGES = DATA / "tirages.json"
 
 # Explication sans source (décision du 06/12/2026) : elle redevient « sobre ».
@@ -209,6 +218,26 @@ def commande_creer(ctx):
 # Une empreinte SHA-256 est imprévisible (changer une lettre change tout) mais toujours
 # la même pour le même texte : c'est un « dé » que tout le monde peut relancer.
 # Le calcul lui-même (empreinte_tirage) est dans regles.py : valider.py le refait.
+#
+# Tirage complémentaire : si ce parti × thème a DÉJÀ un tirage (publié, ou dans un autre lot),
+# ce lot est un complément. Pourquoi ne pas simplement ajouter les citations au premier
+# tirage ? Parce qu'en refaisant le calcul, une nouvelle citation à petite empreinte
+# chasserait une mesure déjà livrée (et peut-être relue). Le premier tirage reste donc tel
+# quel, et le complément ne remplit que les places libres. Rien n'est laissé au choix :
+# K (rang du complément) et n (places libres) se déduisent des tirages précédents.
+
+
+def tirages_connus(ctx):
+    """Tirages déjà faits, tous lots confondus : ceux publiés dans data/tirages.json, plus ceux
+    des AUTRES lots pas encore livrés (leur tirage.json). Une même graine n'est comptée qu'une fois."""
+    connus = {}
+    sources = [CHEMIN_TIRAGES] if CHEMIN_TIRAGES.exists() else []
+    sources += [c for c in sorted((RACINE / "travail").glob("*/tirage.json"))
+                if c.parent.resolve() != ctx.dossier.resolve()]
+    for chemin in sources:
+        for t in charger_json(chemin):
+            connus.setdefault(t["graine"], t)
+    return list(connus.values())
 
 
 def commande_tirer(ctx):
@@ -224,11 +253,30 @@ def commande_tirer(ctx):
         if f.get("statut") != "rejete":
             groupes.setdefault((f["origines"][0]["parti"], f["theme"]), []).append(f)
 
+    connus = tirages_connus(ctx)
     tirages = []
     for (parti, theme), membres in sorted(groupes.items()):
         # Date du relevé = date de « creer », première ligne de l'historique.
         date_releve = min(f["historique"][0]["date"] for f in membres)
-        graine = f"{parti}-{theme}-{date_releve}"
+        graine, n, regle = f"{parti}-{theme}-{date_releve}", N_TIRAGE, REGLE_TIRAGE
+        precedents = [t for t in connus if (t["parti"], t["theme"]) == (parti, theme)]
+        if precedents:
+            # Une citation déjà relevée aurait sinon deux billets : on la retire avant tirage.
+            deja = {x["citation"] for t in precedents for x in t["extraits"]}
+            doublons = [f["id"] for f in membres if f["origines"][0]["citation"] in deja]
+            if doublons:
+                sys.exit(f"ERREUR : {parti} × {theme} : citation(s) déjà dans un tirage précédent : "
+                         f"{', '.join(doublons)}. Retirez ces extraits de l'étape 1, puis recréez le lot.")
+            # Le premier tirage est celui dont la graine n'a pas de suffixe « -cK ».
+            premier = next((t for t in precedents if not RE_COMPLEMENT.search(t["graine"])), None)
+            if premier is None:
+                sys.exit(f"ERREUR : {parti} × {theme} : tirages précédents sans premier tirage "
+                         "(graine sans « -cK ») : à signaler à l'éditeur.")
+            deja_tirees = sum(x["tiree"] for t in precedents for x in t["extraits"])
+            graine = f"{graine}-c{len(precedents)}"
+            n, regle = max(0, premier["n"] - deja_tirees), REGLE_COMPLEMENT
+            print(f"{parti} × {theme} : tirage complémentaire n° {len(precedents)} "
+                  f"({deja_tirees} mesure(s) déjà tirée(s) : {n} place(s) libre(s)).")
         extraits = []
         for f in membres:
             o = f["origines"][0]
@@ -239,9 +287,9 @@ def commande_tirer(ctx):
             extraits.append(x)
         extraits.sort(key=lambda x: x["empreinte"])  # la plus petite empreinte en tête
         for rang, x in enumerate(extraits):
-            x["tiree"] = rang < N_TIRAGE   # moins de N mesures : toutes sont tirées
+            x["tiree"] = rang < n   # moins de n mesures : toutes sont tirées ; n = 0 : aucune
         tirages.append({"lot": ctx.dossier.name, "parti": parti, "theme": theme, "graine": graine,
-                        "n": N_TIRAGE, "regle": REGLE_TIRAGE, "date_tirage": date.today().isoformat(),
+                        "n": n, "regle": regle, "date_tirage": date.today().isoformat(),
                         "extraits": extraits})
         tirees = [x["id"] for x in extraits if x["tiree"]]
         print(f"{parti} × {theme} : {len(tirees)} mesure(s) tirée(s) sur {len(extraits)} "
@@ -250,7 +298,12 @@ def commande_tirer(ctx):
     ecrire_json(chemin, tirages)
     print(f"\nTirage enregistré dans {chemin} (publié dans data/tirages.json par « livrer »).")
     print("Seules les mesures tirées passent les étapes 2 à 8 ; les autres restent dans le lot.")
-    print(f"Étape suivante : py tools/chaine.py masquer 2 {ctx.dossier.as_posix()}")
+    if any(x["tiree"] for t in tirages for x in t["extraits"]):
+        print(f"Étape suivante : py tools/chaine.py masquer 2 {ctx.dossier.as_posix()}")
+    else:
+        # Complément sans place libre : rien ne passe par les agents 2 à 8.
+        print("Aucune mesure tirée : pas d'étapes 2 à 8. Les citations iront à « tout voir ».")
+        print(f"Étape suivante : py tools/chaine.py livrer {ctx.dossier.as_posix()}")
 
 
 def ids_tires(ctx):
@@ -939,6 +992,16 @@ def publier_tirage(ctx):
 def commande_livrer(ctx, partiel):
     """Copie les fiches neutre_ok dans data/propositions.json, sans les champs de travail.
     Le statut « valide » reste à poser par l'éditeur, après relecture."""
+    if not ids_tires(ctx):
+        # Tirage complémentaire sans place libre (n = 0) : aucune fiche à livrer, mais le
+        # tirage doit être publié, sinon ses citations n'apparaîtraient jamais dans « tout voir ».
+        publier_tirage(ctx)
+        print("Aucune mesure tirée dans ce lot : seul le tirage est publié (citations pour « tout voir »).")
+        print("\nÀ faire par l'éditeur : relire les citations du tirage (citation ↔ document),")
+        print("reporter l'empreinte des documents traités dans partis.json, py tools/valider.py, puis committer :")
+        for url in sorted({x["url"] for t in charger_json(ctx.fichier("tirage.json")) for x in t["extraits"]}):
+            print(f"  py tools/empreinte.py calculer {url}")
+        sys.exit(lancer_valider())
     fiches = charger_json(ctx.fichier("fiches.json"))
     en_jeu = fiches_en_jeu(ctx, fiches)  # les mesures non tirées ne sont jamais livrées
     pretes = [f for f in en_jeu if f.get("statut") == "neutre_ok" and not f.get("retour")]

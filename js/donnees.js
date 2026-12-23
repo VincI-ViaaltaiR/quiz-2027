@@ -86,9 +86,15 @@ export async function chargerTirages() {
   ]);
   // Un Set répond à « cet id est-il dedans ? » sans parcourir toute la liste.
   const idsValides = new Set(propositions.filter((p) => p.statut === "valide").map((p) => p.id));
+  const releve = (t) => t.extraits.some((x) => x.tiree && idsValides.has(x.id));
+  // Un tirage complémentaire sans place libre (n = 0) n'a aucune mesure tirée à valider :
+  // il suit alors le premier tirage du même parti × thème, et s'affiche dès que celui-ci l'est.
+  const cle = (t) => `${t.parti}|${t.theme}`;
+  const pairesVisibles = new Set(tirages.filter(releve).map(cle));
+  const sansTiree = (t) => !t.extraits.some((x) => x.tiree);
   return {
     partisParId: new Map(partis.map((p) => [p.id, p])),
-    tirages: tirages.filter((t) => t.extraits.some((x) => x.tiree && idsValides.has(x.id))),
+    tirages: tirages.filter((t) => releve(t) || (sansTiree(t) && pairesVisibles.has(cle(t)))),
   };
 }
 
