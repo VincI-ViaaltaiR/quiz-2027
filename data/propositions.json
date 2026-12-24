@@ -9314,5 +9314,112 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "env-519",
+    "theme": "ecologie",
+    "texte_neutre": "Agrandir les usines qui enrichissent et ré-enrichissent l'uranium, fabriquent le combustible nucléaire neuf et retraitent le combustible usé, pour moins dépendre de l'extérieur.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Pour assurer un approvisionnement en combustible autonome et résilient, les capacités des usines d’enrichissement et de ré-enrichissement de l’uranium, de fabrication en combustibles neufs et de retraitement du combustible usé seront étendues.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12
+      }
+    ],
+    "explication": "Le combustible usé des centrales nucléaires est déjà retraité à La Hague. Les usines de toute la chaîne seraient agrandies : celles qui enrichissent et ré-enrichissent l'uranium, celles qui fabriquent le combustible neuf et celles qui retraitent le combustible usé. Le but est de moins dépendre de l'extérieur.",
+    "sources": [
+      "src-assemblee-nationale-opecst-2026-06",
+      "src-senat-commission-des-affaires-economique-2026-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-521",
+    "theme": "ecologie",
+    "texte_neutre": "Déployer des réacteurs nucléaires à neutrons rapides, qui réutilisent le combustible usé, pour ne plus avoir besoin d'uranium naturel.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Enfin, pour s’émanciper du besoin en uranium naturel et ainsi rendre le nucléaire durable, une stratégie de fermeture du cycle fondée sur les réacteurs à neutrons rapides sera résolument déployée.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12
+      }
+    ],
+    "explication": "Les réacteurs à neutrons rapides peuvent fonctionner avec le plutonium et l'uranium tirés du combustible usé des centrales actuelles, ainsi qu'avec l'uranium appauvri déjà stocké. La France en a déjà exploité par le passé, comme Superphénix. L'idée est de construire une nouvelle série de ces réacteurs pour ne plus avoir à acheter d'uranium extrait des mines.",
+    "sources": [
+      "src-office-parlementaire-d-evaluation-des-ch-2023-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "env-535",
+    "theme": "ecologie",
+    "texte_neutre": "Agrandir l'Agence nationale de l'habitat, qui aide à rénover les logements, et porter progressivement son budget à 30 milliards d'euros par an.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "une grande ANAH dont le budget sera progressivement porté à 30 Mds d’€ par an",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15
+      }
+    ],
+    "explication": "L'Agence nationale de l'habitat est un organisme public qui existe déjà : elle verse notamment MaPrimeRénov', l'aide aux travaux d'isolation et de chauffage. Elle aurait plus de moyens et de personnel, et son budget monterait peu à peu jusqu'à 30 milliards d'euros par an.",
+    "sources": [
+      "src-service-public-gouv-fr-direction-de-l-in-2026-09",
+      "src-cour-des-comptes-2021-09"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

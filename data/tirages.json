@@ -21457,5 +21457,480 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "pcf-ecologie-complement",
+    "parti": "pcf",
+    "theme": "ecologie",
+    "graine": "pcf-ecologie-2026-12-24-c1",
+    "n": 3,
+    "regle": "tirage complémentaire : graine = « parti-thème-date du relevé-cK » (K = rang du complément : 1, 2…) ; même calcul d'empreinte ; n = places encore libres (N moins les mesures déjà tirées pour ce parti et ce thème), 0 si elles sont toutes prises ; les tirages précédents ne changent pas",
+    "date_tirage": "2026-12-24",
+    "extraits": [
+      {
+        "id": "env-535",
+        "citation": "une grande ANAH dont le budget sera progressivement porté à 30 Mds d’€ par an",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "05a67e006a48d3101db77ae2408728cf88311cd8a65147edc29ab29348b31652",
+        "tiree": true
+      },
+      {
+        "id": "env-521",
+        "citation": "Enfin, pour s’émanciper du besoin en uranium naturel et ainsi rendre le nucléaire durable, une stratégie de fermeture du cycle fondée sur les réacteurs à neutrons rapides sera résolument déployée.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12,
+        "empreinte": "105e4bde7e503898c5682e5002be48ca86abaa3e00208c55b187ac78be85411b",
+        "tiree": true
+      },
+      {
+        "id": "env-519",
+        "citation": "Pour assurer un approvisionnement en combustible autonome et résilient, les capacités des usines d’enrichissement et de ré-enrichissement de l’uranium, de fabrication en combustibles neufs et de retraitement du combustible usé seront étendues.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12,
+        "empreinte": "11ef71fe9efaba8b4b9dc177568eb2b3515fe4a957d5c91f06fed2a2ee460968",
+        "tiree": true
+      },
+      {
+        "id": "env-513",
+        "citation": "La révolution vers l’agro-écologie implique de forts changements des usages des sols et des pratiques agricoles : recours à des fertilisants et amendements naturels",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 8,
+        "empreinte": "12503ed96de8276a433a9caa773029cdcf6bc12ddfd05fc6d7dc10f07c8a70ab",
+        "tiree": false
+      },
+      {
+        "id": "env-558",
+        "citation": "Dans la cadre d’une augmentation du risque de retrait-gonflement des argiles, Empreinte 2050 porte le développement d’une recherche publique sur les solutions d’adaptation, ainsi qu’un développement des aides à l’adaptation, généralisées à l’ensemble du territoires et portées à 1 Mds d’€ par an au sein de la grande ANAH mentionnée précédemment.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "13e81fa2c14e3c9406da8e9f62c6dc648cbcf241fd384bc8f37351607243dd7d",
+        "tiree": false
+      },
+      {
+        "id": "env-520",
+        "citation": "Pour assurer un entreposage durable des déchets ultimes préservant les générations futures, la construction du centre de stockage géologique profond CIGEO sera réalisée.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12,
+        "empreinte": "1ef70a052d441da723c34b4e4d23c00e33c1b2384bf7954f0bd882f62b7edf89",
+        "tiree": false
+      },
+      {
+        "id": "env-546",
+        "citation": "la création d’un régime public d’assurance, de prévention et de gestion des risques climatiques, sanitaires et environnementaux",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "2453429483c60bd24a10d7c07bd142adeee8c294db5503ad14cfe5c88a501b25",
+        "tiree": false
+      },
+      {
+        "id": "env-524",
+        "citation": "Concernant la production renouvelable d’électricité, Empreinte 2050 vise la reconstruction de filières françaises de l’installation, de la maintenance et du recyclage des panneaux photovoltaïques et éoliennes.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 13,
+        "empreinte": "245f38e56a40a56385965082659d9c6e5f6d75c1732124e2b2a82f601c775bb3",
+        "tiree": false
+      },
+      {
+        "id": "env-538",
+        "citation": "Face à l’évolution du risque d’inondation, nous renforcerons le zonage réglementaire en mettant les PPRI (Plan Prévention des Risques Inondations) au niveau de la TRACC et en créant de nouveaux PPRI quand cela est nécessaire.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "34343da3dee06f13babb24a837a6cc549bb2cc5a53f09e6f5fcd1a946045b097",
+        "tiree": false
+      },
+      {
+        "id": "env-547",
+        "citation": "Pour le nucléaire, Empreinte 2050 propose de renforcer le plan ADAPT d’adaptation des installations de production d’électricité au changement climatique d’EDF concernant les équipements et les procédures, d’étudier au cas par cas l’installation de tours aéroréfrigérantes ou, si nécessaire, le remplacement par des réacteurs conçus pour mieux supporter les vagues de chaleur.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "37e3aa08d6416541c475558744a7226a7240f304f6a6675748c6653e47d11fb8",
+        "tiree": false
+      },
+      {
+        "id": "env-514",
+        "citation": "renoncement à des pratiques d’élevages très intensives en intrants et équipements",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 8,
+        "empreinte": "3b281388555f2d118db2b6fcc7b310c9a5006bb03cfc8000a08eb6f1caef265a",
+        "tiree": false
+      },
+      {
+        "id": "env-511",
+        "citation": "Le report du fret routier vers les frets ferroviaire et fluvial sera imposé, une fois les infrastructures construites, pour les marchandises adaptées (denrées non périssables, combustibles, biomasse, produits manufacturés).",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 7,
+        "empreinte": "4aeff5fc0b5e010ec25cd3834757413ffe7c41e44a0c836878aefc16bf405a9f",
+        "tiree": false
+      },
+      {
+        "id": "env-548",
+        "citation": "Pour l’hydraulique, il propose d’optimiser les installations, d’augmenter les capacités de stockage saisonnier et de développer des modèles régionaux de prévision de la ressource en eau.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "4b8bac4cd830bc1cfd264c430baf7d72d6be1d14b177669bdb3f8faabfcc488c",
+        "tiree": false
+      },
+      {
+        "id": "env-549",
+        "citation": "Le réseau électrique, les équipements photovoltaïques et éoliens doivent également être renforcés face aux températures élevées.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "5032e314d789dd652c10bbd8b9b64803f128541cb2ca0d36f638cb2e73a83168",
+        "tiree": false
+      },
+      {
+        "id": "env-534",
+        "citation": "nous planifierons le déploiement et la généralisation des solutions de rafraîchissement, avec des réseaux de froid pour les zones urbaines denses et ailleurs avec des pompes à chaleur agissant comme climatiseur réversibles.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "5087f88f7449f8b00f856cb95b5114ba558f55ba38373ca4e837803197ba7921",
+        "tiree": false
+      },
+      {
+        "id": "env-540",
+        "citation": "Nous déploierons, de façon complémentaires à ce plan de relocalisation, les solutions fondées sur la Nature, notamment avec le développement de milieux favorisant l’infiltration (haies, zones humides, forêt) et la création de zone tampon à l’abord des rivières",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "5258d412b11274a0180203d5ca6b6d623006b39650c253ffecf2072db205beda",
+        "tiree": false
+      },
+      {
+        "id": "env-517",
+        "citation": "La géothermie et la chaleur solaire pour le chauffage des bâtiments sont à encourager partout",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 11,
+        "empreinte": "53ed087e538868cf9db80965651d38d200d7c01671cbe81e9203cbc678ad42c6",
+        "tiree": false
+      },
+      {
+        "id": "env-522",
+        "citation": "le classement définitif du stock national d’uranium appauvri en matière valorisable",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12,
+        "empreinte": "5c1dc85600ec289e8e5d59b500848d70199d612627a436ea43d434f2d7a0010d",
+        "tiree": false
+      },
+      {
+        "id": "env-559",
+        "citation": "Face à la fonte des glaciers, Empreinte 2050 propose l’instauration d’un cadre juridique plaçant sous protection 100 % des écosystèmes glaciaires et émergeant du retrait glaciaire. Cette protection sera confiée à des entités publiques dotées de moyens de gestion et de police.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 18,
+        "empreinte": "61647f2c6fefb90ebe28c2078c8fc595d44ceb30349db09d351e01e5da9d40d2",
+        "tiree": false
+      },
+      {
+        "id": "env-541",
+        "citation": "Face au recul du trait de côte nous mettrons également en place un grand plan de relocalisation, basé sur le principe de solidarité nationale. Il prendra la forme de construction de logements hors des zones exposés, financé un fond national dédié.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "6a92786050e8fcc351ef2c7553546c72b11e29beb696c6b6b1b2c78fd49df87c",
+        "tiree": false
+      },
+      {
+        "id": "env-556",
+        "citation": "soutenir le sylvopastoralisme et relancer le gemmage dans les forêts de pins maritimes",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "6bca0e52be09cf1b4db5f5647860fdaf051855babd0cfc5a485efc3a0ab7df74",
+        "tiree": false
+      },
+      {
+        "id": "env-555",
+        "citation": "privilégier les forêts irrégulières et les coupes ponctuelles plutôt que les coupes rases",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "75d38a1a22731f846fafe7901598738c6da14382dfc0d2e749018b0c1d4113ec",
+        "tiree": false
+      },
+      {
+        "id": "env-516",
+        "citation": "augmentation des surfaces dédiées aux arbres, haies et bosquets de 1,7 millions d’hectares",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 8,
+        "empreinte": "7d3b4dcf655b9ac54539f65f9d3b5a1ba431ec5b796ad65e3038988c6977ab4a",
+        "tiree": false
+      },
+      {
+        "id": "env-509",
+        "citation": "Ainsi, le fioul ne sera plus utilisé pour le chauffage d’ici 2030 et le gaz naturel d’ici 2050.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 6,
+        "empreinte": "7d7949fac2d17edc2127a6a65840b80645497a3ba2d2d596d8b470f1704a8d65",
+        "tiree": false
+      },
+      {
+        "id": "env-515",
+        "citation": "développement de l’agroforesterie et de la polyculture-elevage",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 8,
+        "empreinte": "81227b3bcae9a448fd4f815dca1b7e9cab6f94e62636a9843d3ed378e180d3d1",
+        "tiree": false
+      },
+      {
+        "id": "env-543",
+        "citation": "En élevage, nous nous appuierons sur les espèces prairiales résistantes à la sécheresse.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "834b91bbbd14954562815bda31bc39ccf19bc303c8be4365360a8aa5c73d15ca",
+        "tiree": false
+      },
+      {
+        "id": "env-528",
+        "citation": "Des centrales thermiques alimentées au biogaz seront également prévues pour compenser l’intermittence du solaire et de l’éolien, en particulier lors des pointes de consommation.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 13,
+        "empreinte": "87a2ae710bddc518b653b42e41c52ae70d3456433748cb7290d1831f9a5a547b",
+        "tiree": false
+      },
+      {
+        "id": "env-508",
+        "citation": "Un minimum de 640 000 logements seront rénovés annuellement, dont 110 000 profondément, afin d’assurer des conditions sanitaires dignes, réduire la demande énergétique et répondre aux exigences d’adaptation au réchauffement à climatique. Cet objectif pourra être porté à 1 million par an afin d’améliorer sensiblement les conditions de vie.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 6,
+        "empreinte": "8e5b967645c63f7a19be39d872af4daec5dc098c13d594beb1eac2c8d2e2afae",
+        "tiree": false
+      },
+      {
+        "id": "env-523",
+        "citation": "la constitution d’une réserve stratégique et transparente de plutonium pour réaliser la transition vers un nouveau parc dès la décennie 2050",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12,
+        "empreinte": "8f2a7fa3cf3a7bed24ff5d7e3e6e86f5b5275927174a217e0a3d35aed6ef6b85",
+        "tiree": false
+      },
+      {
+        "id": "env-510",
+        "citation": "Concernant les mobilités, la priorité sera accordée au ferroviaire, alimenté à l’électricité, tant pour les passagers·ères que pour les marchandises.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 7,
+        "empreinte": "933cb56df1612baed8b2395b7b5d2e7f56a295070b9ad65e7ffdfc3989634877",
+        "tiree": false
+      },
+      {
+        "id": "env-542",
+        "citation": "Les solutions fondées sur la Nature (en particulier la restauration et le maintien des écosystèmes dunaires et forêts côtières) seront déployées de façon complémentaire.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "a568a061b0c71a04a6e8569a53b2dc82e9982a9828a8b50c1e26f8429551c00a",
+        "tiree": false
+      },
+      {
+        "id": "env-512",
+        "citation": "Les véhicules seront toutefois électrifiés dans leur intégralité d’ici 2050.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 7,
+        "empreinte": "a76889ffb5bb030c36fbfb5f5b8c36bf172d7a99ec1a2760a23051dbf8cf7d95",
+        "tiree": false
+      },
+      {
+        "id": "env-518",
+        "citation": "Pour assurer au mieux la transition entre l’ancien et le nouveau nucléaire, les centrales historiques seront prolongées jusqu’à un minimum de 70 ans de fonctionnement sous le contrôle de l’Autorité Nationale de Sûreté et de Radioprotection.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 12,
+        "empreinte": "aae2bb0264f57dc9e36d31f970751903433e8a9d62b4a1da09a9396d2d70cb52",
+        "tiree": false
+      },
+      {
+        "id": "env-550",
+        "citation": "Nous défendrons également des changements structurels de la consommation en eau dans le domaine privé. Cela passera notamment par un renvoi en régie publique la compétence eau",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "ab74e231bb348db4ea0c1ff8a38ee6bd2ac56fc075c8952c3ea213cf31168861",
+        "tiree": false
+      },
+      {
+        "id": "env-561",
+        "citation": "Les programmes Perma France et PAPROG seront reconduits et amplifiés, les effectifs et les moyens matériels augmentés, et les missions aujourd’hui sous-traitées au privé réinternalisées.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 18,
+        "empreinte": "ad99c81610a0e726ae1622dab30380489dbb8cba9393ed874c626b8af0f8166d",
+        "tiree": false
+      },
+      {
+        "id": "env-560",
+        "citation": "Pour prévenir les risques, nous renforcerons les organismes publics de recherche, de surveillance satellitaire et d’intervention en montagne, notamment le service de Restauration des terrains de montagne de l’ONF .",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 18,
+        "empreinte": "af2545474acda6ba1677513ad835e5b409f6cf2d6bc6301aec9c81d078effbf5",
+        "tiree": false
+      },
+      {
+        "id": "env-539",
+        "citation": "un grand plan de relocalisation des logements et des activités situées dans les nouvelles zones inondables entièrement pris en charge par l’État avec des constructions de logements en zone non-inondable",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "bd5f85f06556328c9563f447214fc989a0faea9c7d336d26ba941f930d4ae813",
+        "tiree": false
+      },
+      {
+        "id": "env-544",
+        "citation": "il est essentiel de conserver et valoriser la diversité génétique des ressources végétales actuelles dans chaque espèce, ce qui implique un accès libre à ces ressources.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "bf31d0ac29c83b31888f50cd6cf45c22c0e5a138dc334a0be57ecfd576f7a264",
+        "tiree": false
+      },
+      {
+        "id": "env-532",
+        "citation": "Empreinte 2050 limitera l’exposition solaire par un grand plan volet qui rendra systématique la pose de volet.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "c4a9f097187bc227befd7e8ba28527e0c8479fecad873f5ce26f38d4a645722b",
+        "tiree": false
+      },
+      {
+        "id": "env-529",
+        "citation": "La France doit se doter d’un outil  de suivi  en continu du climat et de ses impacts.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 14,
+        "empreinte": "ce8fea7dd8dcc82bb8cef06b6040985942b6e2547e30be694da5e20ef67e23c9",
+        "tiree": false
+      },
+      {
+        "id": "env-545",
+        "citation": "Pour certaines cultures, nous soutiendrons l’irrigation gravitaire qui permet un écoulement lent de l’eau sur la parcelle ce qui favorise son infiltration.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 16,
+        "empreinte": "cf7305236560cc1037390116105c75acf8f0ee0cc98133fbb460a47758bd6204",
+        "tiree": false
+      },
+      {
+        "id": "env-507",
+        "citation": "L’industrie doit se décarboner par une électrification massive de sa fourniture en chaleur à basse et moyenne température.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 5,
+        "empreinte": "d02c8e4da18cae0696fb08553d43eef5d78a21da4d3f9ec3fb8cc9a9ae2c1d53",
+        "tiree": false
+      },
+      {
+        "id": "env-506",
+        "citation": "Le plan climat Empreinte2050 expose une voie vers la sortie des énergies fossiles en 2050",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 3,
+        "empreinte": "d40b43374eb0bd13eee41af8c2e950a2a5e76d173e42adb093a2ebed80f3e343",
+        "tiree": false
+      },
+      {
+        "id": "env-557",
+        "citation": "Pour piloter cette politique, le PCF propose un grand service public forestier, compétent sur les forêts publiques et privées, doté de 2 000 agents fonctionnaires et travaillant avec des conférences forestières territoriales.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "d4d6073bc43043db0eb40078eb0abb415ba5132fd7e9c7d093cef372183f50f5",
+        "tiree": false
+      },
+      {
+        "id": "env-526",
+        "citation": "de nouvelles Stations de Transfert d’Energie par Pompage (STEP) seront construites pour doubler la puissance totale de pompage-turbinage (soit 10 GW) et porter la capacité totale de stockage à 110 GWh (contre 80 GWh aujourd’hui).",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 13,
+        "empreinte": "da9c231755580880b9d0ac0cf5bb4c768276ce4bdeac956548db3a267631445b",
+        "tiree": false
+      },
+      {
+        "id": "env-554",
+        "citation": "La prévention passe aussi par une transformation de la gestion forestière : diversifier les essences, réduire la densité des peuplements",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "df201e781cce5baf2588dfbba6f37330041a933185190e7c986a46935a70698a",
+        "tiree": false
+      },
+      {
+        "id": "env-536",
+        "citation": "Des rénovations similaires auront lieu dans les lieux d’enseignements (écoles, collèges, lycée), grâce à une hausse de la part dédiée du Fond Vert à 10 Mds d’€ par an. Ces rénovations seront également déployées dans les lieux de travail, les hôpitaux, les prisons.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "e1f93b4ebfa8062eb0af3c09b99508d9aaf1f0698ad43d4207c9fd74cf25c802",
+        "tiree": false
+      },
+      {
+        "id": "env-527",
+        "citation": "Les projets approuvés de batteries stationnaires seront menés à leur terme, portant leur puissance à 12 GW et leur capacité à 60 GWh.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 13,
+        "empreinte": "e525076b47ce89543fb9e60d1e19a09348ec1b3e2532d2a152682681209eaffd",
+        "tiree": false
+      },
+      {
+        "id": "env-553",
+        "citation": "Pour limiter les déclenchement de feux, souvent d’origine humaine, il développe une acculturation au risque de feu, notamment à destination des jeunes.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "e67d84748bf8f920d0313d07260e0f967874606be468077f9ee140f9e3ed26a7",
+        "tiree": false
+      },
+      {
+        "id": "env-533",
+        "citation": "Nous favoriserons le déploiement des brasseurs d’air.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "e8c8463c0ffb40ff47589651fa62d75e7c2483ab93d17fbcd8363d87f7503f54",
+        "tiree": false
+      },
+      {
+        "id": "env-562",
+        "citation": "Face à la réémergence de maladies avec le réchauffement climatique, Empreinte 2050 porte un service public vétérinaire pour assurer la vaccination des animaux d’élevage.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 18,
+        "empreinte": "ebf1375540dad9a55bc75d667d764fb488f0794eb4444d7743599a2286891556",
+        "tiree": false
+      },
+      {
+        "id": "env-525",
+        "citation": "Les rythmes actuels d’installations de panneaux photovoltaïques et d’éoliennes seront maintenus pour atteindre en 2050 82 GW de panneaux photovoltaïques, 53 GW d’éolien terrestre et 33 GW d’éolien en mer.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 13,
+        "empreinte": "edf47920dc0e6154f7285c10d3b5d2adf64873c9ebf629152431f4da76c760c3",
+        "tiree": false
+      },
+      {
+        "id": "env-563",
+        "citation": "Le circuit 3 finance la gratuité des transports publics et la baisse des billets",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 22,
+        "empreinte": "efdf5c5c1156d416be78e7597ab9000de8d655c00c07c8d3edcdcd9b2acc4001",
+        "tiree": false
+      },
+      {
+        "id": "env-537",
+        "citation": "les bâtiments d’élevage seraient conçus ou rénovés pour mieux supporter la chaleur, en limitant les dispositifs très consommateurs d’eau.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "f28762017e106a354a810730a6de1f2d2026d528b6cf8e8f9499bea5efe24188",
+        "tiree": false
+      },
+      {
+        "id": "env-551",
+        "citation": "un grand plan de rénovation des canalisations pour limiter les pertes",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "f2dc4e0033b3914bf2aad609f1cdeb281bcae85aa91548daa0d1e6b01a13fe34",
+        "tiree": false
+      },
+      {
+        "id": "env-531",
+        "citation": "Empreinte 2050 propose de lutter contre l’effet d’îlot de chaleur urbain en promouvant la végétalisation des villes et la plantation de centaines de milliers d’arbres si possible de hautes tiges.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "f31c59c431ef13401f1032af54747be8ffb5a406526f5b5ec684563e0af843f1",
+        "tiree": false
+      },
+      {
+        "id": "env-552",
+        "citation": "Le stockage de l’eau durant la période hiver-automne en vue de la période estivale passera notamment par un meilleur usage des nappes superficielles mais aussi par la construction de retenues de stockage publiques.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "fce9ac8cc152b68b791e5f3df732f45ef8e7752b482f56869fa770316d7743dc",
+        "tiree": false
+      },
+      {
+        "id": "env-530",
+        "citation": "Le volet adaptation d’Empreinte 2050 vise à adapter la France au niveau de la TRACC (Trajectoire de Référence pour l’Adaptation au Changement Climatique) c’est-à-dire à +4°C à l’horizon 2100",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "fd38178a8f7e20c64fa06713c6c7235e1ef95fae55e0ebe15a6545244c9314c9",
+        "tiree": false
+      }
+    ]
   }
 ]

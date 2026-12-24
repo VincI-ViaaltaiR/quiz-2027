@@ -3044,5 +3044,49 @@
     "date": "2026-10-23",
     "citation": "La France et la Grèce ont signé le 28 septembre 2021 un accord de partenariat stratégique dans le domaine de la sécurité et de la défense.",
     "verifie_le": "2026-12-22"
+  },
+  {
+    "id": "src-office-parlementaire-d-evaluation-des-ch-2023-12",
+    "titre": "Le développement des réacteurs nucléaires innovants en France (rapport n° 217, 2023-2024)",
+    "auteur": "Office parlementaire d'évaluation des choix scientifiques et technologiques (Assemblée nationale et Sénat)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/r23-217/r23-217_mono.html",
+    "date": "2023-12-14",
+    "citation": "du réacteur de puissance Superphénix, de 1 200 mégawatts électriques, qui a été arrêté en 1997.",
+    "verifie_le": "2026-12-24"
+  },
+  {
+    "id": "src-cour-des-comptes-2021-09",
+    "titre": "Premiers enseignements du déploiement du dispositif MaPrimeRénov'",
+    "auteur": "Cour des comptes",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.ccomptes.fr/fr/publications/premiers-enseignements-du-deploiement-du-dispositif-maprimerenov",
+    "date": "2021-09-30",
+    "citation": "Le pilotage du programme est confié à l’Agence nationale de l’habitat (Anah).",
+    "verifie_le": "2026-12-24"
+  },
+  {
+    "id": "src-assemblee-nationale-opecst-2026-06",
+    "titre": "Compte rendu n° 229 de l'Office parlementaire d'évaluation des choix scientifiques et technologiques : audition de la Commission nationale d'évaluation (CNE2) sur son rapport annuel",
+    "auteur": "Assemblée nationale (OPECST)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2026PO273589N229.html",
+    "date": "2026-06-30",
+    "citation": "l’uranium issu du retraitement du combustible usé à La Hague",
+    "verifie_le": "2026-12-24"
+  },
+  {
+    "id": "src-senat-commission-des-affaires-economique-2026-12",
+    "titre": "Rapport n° 223 (2026-2027) sur le projet de loi portant diverses dispositions relatives au secteur nucléaire",
+    "auteur": "Sénat (commission des affaires économiques)",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l26-223/l26-2231.html",
+    "date": "2026-12-02",
+    "citation": "visant à séparer les matières valorisables (95 % d'uranium et 1 % de plutonium) des déchets ultimes",
+    "verifie_le": "2026-12-24"
   }
 ]
