@@ -9489,5 +9489,73 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "sec-363",
+    "theme": "securite",
+    "texte_neutre": "Recruter des pompiers professionnels et volontaires.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "recruter des pompiers professionnels et volontaires",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17
+      }
+    ],
+    "explication": "Les pompiers volontaires ont souvent un autre métier et interviennent quand on les appelle ; ils forment la majorité des pompiers en France. Les professionnels en font leur métier à plein temps. La mesure augmenterait le nombre des uns et des autres.",
+    "sources": [
+      "src-senat-commission-des-affaires-europeenne-2024-06"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "sec-366",
+    "theme": "securite",
+    "texte_neutre": "Investir dans la surveillance à distance (télédétection), les points d'eau et les pistes forestières.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "investir dans la télédétection, les points d’eau et les pistes forestières",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17
+      }
+    ],
+    "explication": "La mesure prévoit d'investir dans la télédétection, c'est-à-dire la surveillance à distance, par exemple par satellite. L'argent irait aussi aux points d'eau et aux pistes qui traversent les forêts.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

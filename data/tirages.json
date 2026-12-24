@@ -21959,5 +21959,56 @@
         "tiree": true
       }
     ]
+  },
+  {
+    "lot": "pcf-securite-complement",
+    "parti": "pcf",
+    "theme": "securite",
+    "graine": "pcf-securite-2026-12-24-c1",
+    "n": 2,
+    "regle": "tirage complémentaire : graine = « parti-thème-date du relevé-cK » (K = rang du complément : 1, 2…) ; même calcul d'empreinte ; n = places encore libres (N moins les mesures déjà tirées pour ce parti et ce thème), 0 si elles sont toutes prises ; les tirages précédents ne changent pas",
+    "date_tirage": "2026-12-24",
+    "extraits": [
+      {
+        "id": "sec-363",
+        "citation": "recruter des pompiers professionnels et volontaires",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "2e86dd4dcd33d86cbe4a596ac57fdd1673a418bcb72deda99e1c0c6de1226120",
+        "tiree": true
+      },
+      {
+        "id": "sec-366",
+        "citation": "investir dans la télédétection, les points d’eau et les pistes forestières",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "5b2d5b35e934fc9dee5c2709f6744c12e25c402813ba9db86c60600bfe8f023f",
+        "tiree": true
+      },
+      {
+        "id": "sec-365",
+        "citation": "créer une base permanente à Mont-de-Marsan",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "64b68bfa251127fb9492a83bce909978e47b8d3b6c24665ccd6bb1de60b22466",
+        "tiree": false
+      },
+      {
+        "id": "sec-362",
+        "citation": "Enfin, le plan renforce les moyens d’intervention : réouvrir des casernes rurales",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "6a546067215c035b4fc646ffefe4d6d394d0acf1ab2c76de800ae34547e6f2cb",
+        "tiree": false
+      },
+      {
+        "id": "sec-364",
+        "citation": "renouveler et développer les bombardiers d’eau",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 17,
+        "empreinte": "fa173116bf02d09f83e74097cf99d8413d3b61716b2ff28f473f03e469500a2d",
+        "tiree": false
+      }
+    ]
   }
 ]
