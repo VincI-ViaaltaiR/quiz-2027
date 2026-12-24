@@ -3088,5 +3088,16 @@
     "date": "2026-12-02",
     "citation": "visant à séparer les matières valorisables (95 % d'uranium et 1 % de plutonium) des déchets ultimes",
     "verifie_le": "2026-12-24"
+  },
+  {
+    "id": "src-senat-2024-03",
+    "titre": "Rapport n° 414 (2023-2024) sur la proposition de loi visant à expérimenter le transfert de la compétence médecine scolaire aux départements volontaires",
+    "auteur": "Sénat",
+    "categorie": "institutionnel",
+    "usage": "fait",
+    "url": "https://www.senat.fr/rap/l23-414/l23-4141.html",
+    "date": "2024-03-13",
+    "citation": "En raison de la pénurie de médecins scolaires, peu d'élèves bénéficient des visites médicales pourtant obligatoires prévues par la loi.",
+    "verifie_le": "2026-12-24"
   }
 ]

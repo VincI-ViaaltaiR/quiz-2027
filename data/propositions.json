@@ -9421,5 +9421,73 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "san-265",
+    "theme": "sante",
+    "texte_neutre": "Assurer la présence d'une équipe de santé et d'accompagnement des élèves dans chaque lycée.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Garantir une équipe de santé et d'accompagnement dans chaque lycée",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 6
+      }
+    ],
+    "explication": "Chaque lycée aurait sa propre équipe chargée de veiller à la santé des élèves et de les accompagner.",
+    "sources": [],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-redacteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
+  },
+  {
+    "id": "san-266",
+    "theme": "sante",
+    "texte_neutre": "Passer d'un médecin scolaire pour 13 000 élèves aujourd'hui à un médecin scolaire pour 3 000 élèves au collège et au lycée.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Alors qu’aujourd’hui la France dispose d’un médecin scolaire pour 13 000 élèves, ce ratio doit être descendu à un médecin scolaire pour 3 000 élèves du secondaire.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 6
+      }
+    ],
+    "explication": "Les médecins scolaires sont des médecins de l'Éducation nationale qui font les visites médicales et les dépistages des élèves. Il faudrait en recruter pour arriver à un médecin pour 3 000 élèves au collège et au lycée. Selon les auteurs de la mesure, on en compte aujourd'hui un pour 13 000 élèves.",
+    "sources": [
+      "src-senat-2024-03"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

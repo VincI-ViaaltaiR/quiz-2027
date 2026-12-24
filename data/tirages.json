@@ -21932,5 +21932,32 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "pcf-sante-complement",
+    "parti": "pcf",
+    "theme": "sante",
+    "graine": "pcf-sante-2026-12-24-c1",
+    "n": 2,
+    "regle": "tirage complémentaire : graine = « parti-thème-date du relevé-cK » (K = rang du complément : 1, 2…) ; même calcul d'empreinte ; n = places encore libres (N moins les mesures déjà tirées pour ce parti et ce thème), 0 si elles sont toutes prises ; les tirages précédents ne changent pas",
+    "date_tirage": "2026-12-24",
+    "extraits": [
+      {
+        "id": "san-265",
+        "citation": "Garantir une équipe de santé et d'accompagnement dans chaque lycée",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 6,
+        "empreinte": "0d4449b5b384f59bdfc0c9c2207ef78c9c98afd97d6f6c3a2e169ff0aa87d69c",
+        "tiree": true
+      },
+      {
+        "id": "san-266",
+        "citation": "Alors qu’aujourd’hui la France dispose d’un médecin scolaire pour 13 000 élèves, ce ratio doit être descendu à un médecin scolaire pour 3 000 élèves du secondaire.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 6,
+        "empreinte": "0f47e49e0e5e2ef44b38ed91fc531079f929d7315584a288435f414765073ee4",
+        "tiree": true
+      }
+    ]
   }
 ]
