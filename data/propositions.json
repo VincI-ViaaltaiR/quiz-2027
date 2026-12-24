@@ -9557,5 +9557,40 @@
         "par": "agent-auditeur-neutralite"
       }
     ]
+  },
+  {
+    "id": "edu-536",
+    "theme": "education",
+    "texte_neutre": "Dégeler le point d'indice (base du salaire), rattraper les salaires et revaloriser les grilles sur toute la carrière des enseignants et personnels d'encadrement.",
+    "origines": [
+      {
+        "parti": "pcf",
+        "citation": "Nous souhaitons une meilleure reconnaissance des enseignants et des personnels d’encadrements, qui est indispensable pour leur rôle et leur métier :  dégel du point d’indice, rattrapage salariale et revalorisation des grilles tout au long de leur carrière.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 4
+      }
+    ],
+    "explication": "Le point d'indice est la valeur qui sert à calculer le salaire de tous les fonctionnaires : le dégeler, c'est recommencer à l'augmenter. Les enseignants et les personnels d'encadrement auraient aussi un rattrapage de salaire et des grilles relevées. Ces grilles sont les tableaux qui fixent la paie à chaque étape de la carrière.",
+    "sources": [
+      "src-ministere-de-la-transformation-et-de-la-2023-12"
+    ],
+    "statut": "neutre_ok",
+    "historique": [
+      {
+        "date": "2026-12-24",
+        "etape": "brouillon",
+        "par": "agent-extracteur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "sources_ok",
+        "par": "agent-verificateur"
+      },
+      {
+        "date": "2026-12-24",
+        "etape": "neutre_ok",
+        "par": "agent-auditeur-neutralite"
+      }
+    ]
   }
 ]

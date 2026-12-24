@@ -22010,5 +22010,136 @@
         "tiree": false
       }
     ]
+  },
+  {
+    "lot": "pcf-education-complement",
+    "parti": "pcf",
+    "theme": "education",
+    "graine": "pcf-education-2026-12-24-c1",
+    "n": 1,
+    "regle": "tirage complémentaire : graine = « parti-thème-date du relevé-cK » (K = rang du complément : 1, 2…) ; même calcul d'empreinte ; n = places encore libres (N moins les mesures déjà tirées pour ce parti et ce thème), 0 si elles sont toutes prises ; les tirages précédents ne changent pas",
+    "date_tirage": "2026-12-24",
+    "extraits": [
+      {
+        "id": "edu-536",
+        "citation": "Nous souhaitons une meilleure reconnaissance des enseignants et des personnels d’encadrements, qui est indispensable pour leur rôle et leur métier :  dégel du point d’indice, rattrapage salariale et revalorisation des grilles tout au long de leur carrière.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 4,
+        "empreinte": "10eeb653d3e506561c819f56e1b6dd58776b80e5eaaa6708547d88553ba25355",
+        "tiree": true
+      },
+      {
+        "id": "edu-538",
+        "citation": "Un statut pour les AESH et un plan d’embauche dédié.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 7,
+        "empreinte": "195af85c189262ca3eb7415d69897b8d6ffa4895683a8fc80d3ff0aa2f273743",
+        "tiree": false
+      },
+      {
+        "id": "edu-535",
+        "citation": "Dans les lycées professionnels, des ateliers capables de répondre aux besoins de formation seront installés ou rénovés.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 5,
+        "empreinte": "24d793950b96e735aad6cc3abc964ca100f077890ecb4093e91b72844e90b951",
+        "tiree": false
+      },
+      {
+        "id": "edu-537",
+        "citation": "Chaque élève dont la situation le justifie disposera d'un AESH dès le jour de la rentrée.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 7,
+        "empreinte": "37504deb179665d0f471cd23c5742d893900a70a131328e8ebe694ac40ef9784",
+        "tiree": false
+      },
+      {
+        "id": "edu-546",
+        "citation": "Tous domaines confondus, le Parti communiste français défend le recrutement d’au moins 30 000 personnels de recherche, 10 000 enseignant·es chercheurs·euses à l’université, 5 000 chercheurs·euses dans les établissements de recherche et 15 000 travailleurs·euses administratifs·ves et techniques sous statut de la fonction publique (technicien·nes, ingénieur·es d’études, assistant·es ingénieur·es, ingénieur·es de recherche, personnels de bibliothèque, administratifs·ves), essentiels au bon fonctionnement de la recherche et à recruter sous statuts favorables.",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 20,
+        "empreinte": "46369ec2f497a2b59c95c32839c73a23533cd48e2234a265d5699e4cfe0940cd",
+        "tiree": false
+      },
+      {
+        "id": "edu-547",
+        "citation": "en terme de formation grâce à un CFA public du bâtiment",
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "page": 15,
+        "empreinte": "529285b8bf5dd9ad9aeafaae4b9e41467ed97051337af1b3255ea4d0fff9ac9e",
+        "tiree": false
+      },
+      {
+        "id": "edu-542",
+        "citation": "Les spécialités seront supprimées et le lycée retrouvera des filières, comme avant 2019. Des options complèteront chaque filière et permettront à chaque élève d'approfondir ce qui l'intéresse.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 8,
+        "empreinte": "5904e6ba6e40f455d9b6259ea0a9742ca6941611f7ec5f224643489cd2944d5a",
+        "tiree": false
+      },
+      {
+        "id": "edu-541",
+        "citation": "Le bac professionnel se déroulera en quatre ans au lieu de trois ans.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 4,
+        "empreinte": "64568e1d86c4848e4dc32959cbf3cebf3f952a0954a65b4888473707f401fef5",
+        "tiree": false
+      },
+      {
+        "id": "edu-533",
+        "citation": "Nous proposons qu’un projet de loi de finance rectificatif ouvre immédiatement 5 milliards d’euros pour les lycées, afin d’engager les travaux et investissements les plus urgents, sur la base d’un état des lieux réalisé établissement par établissement avec les personnels et les lycéens.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 5,
+        "empreinte": "773e83b93100afa7b778dce7047e4e6999fbf9ac71fd425380a850e3ee6ba69e",
+        "tiree": false
+      },
+      {
+        "id": "edu-544",
+        "citation": "L'orientation se construira tout au long de la scolarité, avec des professionnels d’un service public recréé, et se décidera avec l'élève.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 8,
+        "empreinte": "7eeea9175862ce2069ee4253c9c8b026157f65e46794d402016d2fb97f611f00",
+        "tiree": false
+      },
+      {
+        "id": "edu-534",
+        "citation": "L'État engagera 5 milliards d’euros par an pendant cinq ans, soit 25 milliards d’euros sur le quinquennat, sous la forme de prêts à taux zéro, en soutien aux régions et des départements, propriétaires des bâtiments. Les établissements les plus dégradés passeront en premier, avec une priorité donnée aux toitures, au chauffage, à l'isolation, aux sanitaires et à l'accessibilité.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 5,
+        "empreinte": "8404839d38d292643ea6e1d03594ce45cb3067c9a8c457d30c27fedee840a5d7",
+        "tiree": false
+      },
+      {
+        "id": "edu-543",
+        "citation": "Une plateforme publique d'orientation prendra le relais : elle informera, conseillera et inscrira chaque élève dans la formation de son choix.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 8,
+        "empreinte": "9593de71be46205102bc395642a69f526e9407e3c386a0fffef4e31f39533cc1",
+        "tiree": false
+      },
+      {
+        "id": "edu-540",
+        "citation": "Ces heures seront mieux réparties, avec moins de trous dans l'emploi du temps, des journées qui finissent à 17 h et une pause d'au moins une heure le midi.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 7,
+        "empreinte": "995957bead9473884fa2e966e25468a70d17aab65d37c668185b0d3a4a6760d7",
+        "tiree": false
+      },
+      {
+        "id": "edu-539",
+        "citation": "Les lycéens recevront 32 heures de cours par semaine, assurées par des enseignants.",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 7,
+        "empreinte": "9a4b6fb8869712324268c01b7737105cfee1a7dcb20b11fccd461f048a67cf97",
+        "tiree": false
+      },
+      {
+        "id": "edu-545",
+        "citation": "Revaloriser le statut de délégué des élèves",
+        "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "page": 9,
+        "empreinte": "e14759417524ad97c5de10b0dd33581e8c8a70b799474e3c7995949eeabe66b1",
+        "tiree": false
+      }
+    ]
   }
 ]
